@@ -5,9 +5,6 @@
 #{channelName} is excluded. Slackbot won’t respond there.
 #{channelName} is restricted from AI use, which already keeps Slackbot out. Allow AI use in Channel management first.
 #{channelName} isn’t excluded. Slackbot responds there when mentioned.
-% in direct messages
-% in private channels
-% in public channels
 (Agent Deleted)
 (Agent Unavailable)
 (Agentforce not enabled)
@@ -63,8 +60,6 @@ Activate as a Frontline Member
 Activate as a Multi-Channel Guest
 Activate as a Single-Channel Guest
 Activation requested
-Active people in your organization
-Active people in your workspace
 Acts as an MCP server
 Add Agent To Workspaces
 Add Agent To {workspaceCount} Workspaces
@@ -461,7 +456,6 @@ Currently in {numPrivateChannels, plural, =1 {a private channel} other {# privat
 Cypher
 D
 Daily actions taken
-Daily active people
 Darn, that name is already taken. Try another one?
 Dart
 Data Retention
@@ -500,11 +494,6 @@ Default workspaces
 Delete Profile
 Delete messages & revisions after set number of days (History still accessible via Corporate Export)
 Delete messages and their revisions after a set number of days
-Delete messages and their revisions after {policyDurationValue} days
-Delete messages and their revisions after {policyDurationValue} days (History still accessible via Corporate Export), locked to the org setting
-Delete messages and their revisions after {policyDurationValue} days (History still accessible via Corporate Export), not locked to the org setting
-Delete messages and their revisions after {policyDurationValue} days, locked to the org setting
-Delete messages and their revisions after {policyDurationValue} days, not locked to the org setting
 Delete messages older than {amount} {amount, plural, =1 {day} other {days}}
 Delete profile
 Delete records
@@ -674,7 +663,6 @@ File summary translation
 File translations generated
 File uploads
 Files Uploaded
-Files uploaded
 Filter by app name
 Filter by app or server name
 Filter by channel owner
@@ -756,16 +744,12 @@ If you have a moment, we would love to know why you decided to switch to the Fre
 If you move forward, everyone in your organization will have access to this permission.
 If you move forward, no one in your organization will be able to start a huddle with external people. Links your members have already shared will stop working until you turn this back on.
 If you move forward, no one in your organization will have access to this permission.
-If you need to modify this request, please cancel it and initiate a new one. 
 If you'd like help keeping apps running after you deactivate, please choose <b>Contact Support</b> below.
 If you'd like to keep those apps and integrations, you'll need to select <b>Contact Support</b> below.
 Immediately
 In addition to including {appName} in traditional search results, choose if these people can also access this source in AI search.
 In another workspace
-In direct messages
 In order to use our services, you must agree to all the Terms of Services and to collection and use of your personal information.
-In private channels
-In public channels
 In workspace
 Included in bill
 Includes external people, guests, and your coworkers
@@ -821,13 +805,10 @@ Keep files, but only for a set number of days
 Keep messages forever
 Keep the current limit set by your organization
 Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}}
-Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} for {policyDurationValue, plural, =1 {# day} other {# days}}
 Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} including deleted {category, select, lists {lists} canvases {canvases} other {canvases and lists}}
-Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} including deleted {category, select, lists {lists} canvases {canvases} other {canvases and lists}} for {policyDurationValue, plural, =1 {# day} other {# days}}
 Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} including deleted {category, select, lists {lists} canvases {canvases} other {canvases and lists}}, but only for a set number of days
 Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}}, but only for a set number of days
 Keep {salesHomePluralPrefs}
-Keep {salesHomePluralPrefs} for {policyDurationValue} days
 Keep {salesHomePluralPrefs}, but only for a set number of days
 Keep {targetName} in {numPrivateChannels, plural, =1 {the private channel} other {the # private channels}} you’re not a member of
 Keeping apps when deactivating members
@@ -852,9 +833,6 @@ Last used
 Last used on
 Launch {workspaceName}
 Learn More about {recommendation}, opens in a new tab
-Learn how information is shared in your organization.
-Learn how information is shared in your workspace.
-Learn how information is shared, and whether it’s bots or members doing the talking.
 Learn how to get started
 Learn how to set up Agentforce
 Learn how your team is using Slack
@@ -966,7 +944,6 @@ Messages consumed by Discovery API
 Messages consumed by Events API
 Messages consumed by Real-Time Search API
 Messages consumed by Web API
-Messages from members
 Messages posted
 Messages posted by members
 Messages posted in channels
@@ -984,7 +961,6 @@ Mobile passcode disabled
 Mobile passcode enabled
 Mobile passcode updated
 Mobile phone
-Monthly active people
 More options for {channelName}
 Move {ruleName} rule one row down
 Move {ruleName} rule one row up
@@ -1152,7 +1128,6 @@ Pending app requests
 Pending verification
 People and groups
 People and groups for {objectLabel}
-People who posted
 Perl
 Permanently delete {possessiveTargetName} profile?
 Permission
@@ -1369,7 +1344,6 @@ See Pricing Plans
 See all external people in direct message conversations and channels.
 See all invalid range values
 See and update the data you gave it access to, even when users are not currently using the app
-See how many people are active — meaning they posted a message or read at least one channel or direct message.
 See how much each AI feature is being used and by how many people. Slack’s native AI tools offer users secure and efficient ways to summarize, search, and create.
 See your personal info, including any personal info you’ve made publicly available
 See your primary Google Account email address
@@ -1524,7 +1498,6 @@ Slackbot won’t respond in an excluded channel, even when mentioned. Members ca
 Smalltalk
 Some DNS providers add your domain to the host for you. If yours does, enter only the part of the host before that domain, or @ if nothing comes before it.
 Some people or groups the server allows no longer exist.
-Some people post a lot of little messages. Others try to get it all in one. This data is best used for understanding your whole organization’s use of Slack, not evaluating an individual’s performance.
 Some people will use AI more than others. This data is best used for understanding trends in your whole organization’s use of AI and not for evaluating an individual’s productivity.
 Some required fields are empty — please take another look?
 Some tools in this MCP server require an agent to perform actions in Slack.
@@ -1777,8 +1750,6 @@ Unable to verify MCP server status. Please try again later.
 Unapprove
 Unarchive recommendation
 Uncheck to remove this setting. Your selection will be saved when the last step is complete.
-Understand where conversations are happening, in public channels, private channels, and direct messages.
-Understand where your members have conversations, and where messages are most commonly read. Most messages will have multiple readers.
 Unexpected API call volume
 Unexpected user agents
 Unfortunately, names can’t be longer than {maxlength} characters.
@@ -1868,7 +1839,6 @@ We had trouble verifying that email domain. Please try again later.
 We ran into a problem loading its tools.
 We suggest sharing your email
 We weren’t able to save changes.
-Weekly active people
 Welcome back!
 We’ll get you back to the app in just a minute.
 We’ll pass your feedback along to the team. Thanks for taking the time to share it with us.
@@ -1892,7 +1862,6 @@ When enabled, Slackbot can create, update, and delete records in this Salesforce
 When enabled, Slackbot can use data from this Salesforce organization in channel responses, based on the Salesforce access of the person asking. Slackbot doesn’t use Salesforce data in channels with guests or Slack Connect members.
 When enabled, people in your organization can search across connected apps.
 When enabled, unfurl cards from automations will display fields using the Platform Integration User permissions. Otherwise unfurls from automation messages will only show the record name and object.
-When messages are sent
 When selected, everyone with access can turn on AI notes automatically for their own channels. When unchecked, no one will be able to turn on automatic AI notes.
 When selected, everyone with access will have AI generated alt text added to their shared images automatically
 When sending invitations to this email domain, people will see your company name and logo. Here’s how that will look:
@@ -1902,9 +1871,6 @@ When you remove {appName}, all workflows that use {appName} steps will stop work
 When you work with other organizations in channels or DMs, those organizations will appear here.
 Where are you assigning this role?
 Where can new channels live when MPDMs are changed to a private channel?
-Where conversations happen
-Where messages are sent
-Where people are reading
 Which objects Slackbot can create records for
 Which objects Slackbot can delete records for
 Which objects Slackbot can read records for
@@ -1926,7 +1892,6 @@ Who can use
 Who can use this data source in workflows?
 Who can use this server?
 Who can use {permissionLocalizedDisplayName}?
-Who is uploading files
 Will be added
 Will not be added
 Workflow Managers can export workflows
@@ -2121,14 +2086,10 @@ you@{example_com}
 {count, plural, one {Select members who can use this server.} other {Select members who can use these servers.}}
 {count} ({privateCount} private)
 {count} members
-{count} {count, plural, =1 {active person} other {active people}}
-{count} {count, plural, =1 {person posted} other {people posted}}
 {date}
 {directConversationCount, plural, =0 {No direct message conversations} =1 {# direct message conversation} other {# direct message conversations}}
-{dmPercentage}% in direct messages
 {domainsToShowText} and {numAdditionalDomains, plural, =1 {# other domain} other {# other domains}}.
 {externalOrgCount} organizations
-{fileCount} {fileCount, plural, =1 {file} other {files}} uploaded
 {fileName} (uploading)
 {fileType, select, quip {Canvases} other {Lists}} are undergoing ownership transfer.
 {first} and {second}
@@ -2155,7 +2116,6 @@ you@{example_com}
 {membersRemovedCount, plural, =1 {# person was} other {# people were}} removed as Channel {membersRemovedCount, plural, =1 {Manager} other {Managers}}, but something went wrong and the other {membersFailedToBeUpdatedCount, plural, =1 {# wasn’t} other {# weren’t}} updated
 {membershipCount, plural, =0 {No members} =1 {# member} other {# members}}
 {members} and {groups}
-{messageCount} {messageCount, plural, =1 {message} other {messages}} sent
 {name} is not yet ready for org wide install and can only be installed to individual workspaces from the App Directory.
 {name}, already added
 {numAppTypes} categories for {appName}
@@ -2178,10 +2138,7 @@ you@{example_com}
 {possessiveMemberName} channels.
 {possessiveTargetName} channel
 {possessiveTargetName} channels
-{privatePercentage}% in private channels
-{publicPercentage}% in public channels
 {query_length, plural, =0 {Start typing to see results…} other {Keep typing to see results…}}
-{requesterName} requested the following policy updates on {displayDate}
 {selectedObjectsCount, plural, =1 {Revoke selected invitation} other {Revoke selected invitations}}
 {selectedTeamsCount} selected
 {selected} selected of {total} members
