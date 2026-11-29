@@ -480,7 +480,7 @@
   ],
   "snippets": [
    "t:O,onClick:x},secondaryCta:{text:S,onClick:P,iconProps:{name:\"arrow-down-right\"}}}:void 0,[P,S,x,T,O]),R=N.rt(\"Adding unlimited apps, including AI apps, is a paid feature available with your free tri",
-   "t:K,onClick:N},secondaryCta:{text:F,onClick:B,iconProps:{name:\"arrow-down-right\"}}}:void 0,[B,F,N,T,K]),W=k?A?{title:M,trialEndSize:\"small\"}:{title:H,body:T?R:E,trialEndSize:\"large\"}:{title:j};return "
+   "()=>({canUserPurchase:n}),[n]),T=(0,o.useMemo)(()=>({iconName:\"arrow-down-right\"}),[]),x=_?F.t(\"Explain my upgrade options\"):\"Explain my upgrade options\",renderHeaderText=()=>(0,r.jsxs)(\"div\",{classNa"
   ]
  },
  "arrow-expand": {
@@ -584,7 +584,7 @@
   "labels": [],
   "snippets": [
    ",{className:\"icon__zhFAF\",children:(0,r.jsx)(c.Ah,{name:\"arrow-up-circle-filled\",size:\"20\"})})})]})})};WorkspaceMenuBannerCard.displayName=\"WorkspaceMenuBannerCard\";let NewYearPromo27WorkspaceMenuBann",
-   "\"div\",{className:f.A.icon,children:(0,r.jsx)(o.Ah,{name:\"arrow-up-circle-filled\",size:\"20\"})})})]})})})};AdminPeekFooterUpsellBanner.displayName=\"AdminPeekFooterUpsellBanner\";var C=a(\"vT5P\"),j=a(\"L4/s"
+   "\"div\",{className:h.A.icon,children:(0,t.jsx)(o.Ah,{name:\"arrow-up-circle-filled\",size:\"20\"})})})]})})})};PlusTrialOfferAdminMenuBottomBanner.displayName=\"PlusTrialOfferAdminMenuBottomBanner\",a.d(n,{},"
   ]
  },
  "arrow-up-left": {
@@ -1624,7 +1624,7 @@
   ],
   "snippets": [
    "xt:l,ariaLabel:as.t(\"People with access\")},[e4.b.Channels]:{icon:{name:\"channel\"},title:as.t(\"Channels\"),getSubText:d,ariaLabel:as.t(\"Channels with access\")},[e4.b.Settings]:{icon:{name:\"settings\"},ti",
-   "els, like those used for announcements, distraction-free.\"),icon:{name:\"channel\"},cta:{title:l.t(\"Advanced channel permissions\"),subtitle:l.t(\"Say who can manage and post in channels\")},helpArticle:{i"
+   "ren:(0,i.jsxs)(D.v,{style:\"informative\",children:[(0,i.jsx)(h.Ah,{name:\"channel\"}),(0,i.jsx)(\"span\",{className:\"missingText__S2Vun\",children:(0,i.jsx)(B.a,{showTooltip:!1,width:\"medium\",showHash:!0,ap"
   ]
  },
  "channel-add": {
@@ -3829,7 +3829,7 @@
   ],
   "snippets": [
    "ndow\",size:\"18\"},U={name:\"share-message\",size:\"18\"},q={name:\"move-to-split-view\",size:\"18\"},PageBlockCard=({fileId:e,appId:t,fallbackText:a,hasAiGeneratedContent:r})=>{let C=(0,s.wA)(),{channelId:Q,ts",
-   "pan\",{className:\"icon__RJBTp\",children:(0,s.jsx)(k.Ah,{name:\"move-to-split-view\",inline:!0,\"aria-hidden\":\"true\"})})]})})};SuggestedPromptsButton.displayName=\"SuggestedPromptsButton\";var tb=n(\"zjEm\");l"
+   "text:\"Close\",emoji:!0}})},[i,e]),m=(0,a.useMemo)(()=>({name:\"move-to-split-view\"}),[]),p=(0,a.useMemo)(()=>({name:\"share\"}),[]),h=(0,a.useMemo)(()=>({name:\"lock\"}),[]);return(0,t.jsxs)(B.A,{children:["
   ]
  },
  "multiparty-dm-10-filled": {
@@ -3959,8 +3959,8 @@
    "View your organization\\u2019s policies."
   ],
   "snippets": [
-   "he App on GitHub\"):\"Install the App on GitHub\",(0,n.jsx)(h.Ah,{name:\"new-window\",size:\"16\"})]})})]}),(0,n.jsx)(AddInstallationForm,{host:N,installations:t,isTranslationOn:b,onAdded:M})]})};GithubInsta",
-   "hildren:eN.t(\"Learn about Salesforce lists\")}),(0,i.jsx)(k.Ah,{name:\"new-window\",inline:!0,size:\"20\"})]}),secondaryActionHref:(0,z.v)(q.EN)}:void 0},role:\"presentation\"}),[]),ai=(0,n.useCallback)(({te"
+   "hildren:eN.t(\"Learn about Salesforce lists\")}),(0,i.jsx)(k.Ah,{name:\"new-window\",inline:!0,size:\"20\"})]}),secondaryActionHref:(0,z.v)(q.EN)}:void 0},role:\"presentation\"}),[]),ai=(0,n.useCallback)(({te",
+   "assName:\"padding_right_25\",children:t}),(0,n.jsx)(u.Ah,{size:a,name:\"new-window\",inline:!0})]}):null;ExternalRecordLink.displayName=\"ExternalRecordLink\";var dB=t(\"OzOk\"),dq=t(\"aVpb\");let dz=new d.Ay(\""
   ]
  },
  "next": {
@@ -4658,8 +4658,8 @@
    "Upgrade Plan"
   ],
   "snippets": [
-   "\");let C=\"cta__YiZ70\",P=new l.Ay(\"pnp_salesforce_embed_growth\"),y={name:\"rocket\"},A={},RequestToPurchaseCtaBase=({type:e=\"button\",requestButtonClassName:t,requestedButtonClassName:a,buttonSize:r=\"medi",
-   "abel:an.t(\"See Upgrade Options\"),cancelButtonLabel:an.t(\"Not Now\"),icon:\"rocket\",onCancel:e,onContinue:eE,onContinueAfterTrialStart:ef.noop,reason:\"channel_invite_modal_speedbump\",context:n4.M.channel"
+   "abel:an.t(\"See Upgrade Options\"),cancelButtonLabel:an.t(\"Not Now\"),icon:\"rocket\",onCancel:e,onContinue:eE,onContinueAfterTrialStart:ef.noop,reason:\"channel_invite_modal_speedbump\",context:n4.M.channel",
+   "\");let C=\"cta__YiZ70\",P=new l.Ay(\"pnp_salesforce_embed_growth\"),y={name:\"rocket\"},A={},RequestToPurchaseCtaBase=({type:e=\"button\",requestButtonClassName:t,requestedButtonClassName:a,buttonSize:r=\"medi"
   ]
  },
  "rotate": {
@@ -4719,7 +4719,7 @@
    "Schedule message",
    "Cancel schedule and save to drafts",
    "Delete message",
-   "Edit message"
+   "Delete draft"
   ],
   "snippets": [
    "=s(\"o4hX\"),eM=s(\"TmmS\");let eP=new i.Ay(\"share-dialog\"),eN={name:\"schedule-send\"};function ScheduleForwardToast(){return(0,n.jsx)(eM.A,{position:\"bottom-right\",shouldAutoFade:!0,svgIconProps:eN,childr",
@@ -4851,8 +4851,8 @@
   "labels": [
    "Send message",
    "Edit draft",
-   "Reschedule message",
    "Schedule message",
+   "Reschedule message",
    "Send this notification"
   ],
   "snippets": [
@@ -6258,8 +6258,8 @@
    "This app is no longer available."
   ],
   "snippets": [
-   "s.add\");var S=a(\"LKZ6\");let N=new o.Ay(\"enterprise_dashboard\"),G={name:\"warning\"},AddInstallationForm=({host:e,installations:t,isTranslationOn:a,onAdded:s})=>{let o=(0,l.wA)(),[h,p]=(0,i.useState)(\"\")",
-   "roval\");var T=a(\"Vd5Q\");let R=new o.Ay(\"enterprise_dashboard\"),E={name:\"warning\"},GithubInstallationsSection=()=>{let e=(0,l.wA)(),[t,a]=(0,i.useState)(null),[o,g]=(0,i.useState)(!1),b=(0,y.d4)(H.jd),"
+   "jsx)(\"span\",{className:\"margin_right_25\",children:(0,n.jsx)(u.Ah,{name:\"warning\",inline:!0})}),a]})})};e.push(t)}return e};return maybeGetErrors.displayName=\"maybeGetErrors\",(0,n.jsxs)(F.dW,{closeModa",
+   " Z=new r.Ay(\"channel-email-addresses\"),$={name:\"check-circle\"},Y={name:\"warning\"},BaseDeleteChannelEmailAddressModal=({channel:e,showToast:a,channelDisplayName:t,deleteEmailAddress:l,channelEmail:i,cl"
   ]
  },
  "warning-filled": {
