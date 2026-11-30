@@ -2662,6 +2662,7 @@ assistant.2121b6c: Create a project kickoff document.
 assistant.2145a1d: Layout was easy to read
 assistant.223dead: Prep for meeting with {recordName}
 assistant.2266fe4: You’re all caught up
+assistant.237aacd: Loading more conversations…
 assistant.23e52b0: Open your device’s system preferences and grant microphone access to Slack. If you’ve already done so, quit and reopen Slack.
 assistant.2428053: Microphone
 assistant.24969b5: Prep your next big meeting
@@ -2828,6 +2829,7 @@ assistant.62ed4cf: Task conversation
 assistant.635bd2f: Delete "{title}"
 assistant.6382e33: End and start new call
 assistant.63ee126: I’d offer you coffee, but the last time I tried that it was just a GIF.
+assistant.6402331: Load Older Conversations
 assistant.6403f2b: New
 assistant.6406510: case
 assistant.6437014: Yours are just the eyes this canvas needs.
@@ -2879,6 +2881,7 @@ assistant.72fef14: You’ve reached the limit for saved topics. Remove one to ad
 assistant.74a796c: Leave channel
 assistant.756a514: No microphones found
 assistant.760f2d5: Something went wrong moving this conversation. Please try again.
+assistant.7673c56: {count, plural, one {# unread conversation} other {# unread conversations}}
 assistant.76ae82e: Please give feedback — it matters, a lot.
 assistant.771b3cf: Changes to recap saved
 assistant.7740b05: Style and Format Preferences
@@ -3230,6 +3233,7 @@ assistant.ebcc0a0: Rate this answer
 assistant.ec6a430: Get caught up anytime
 assistant.eccacc4:  information
 assistant.ecd245e: Prep for meeting with 
+assistant.ed11f11: No unread conversations in recent history
 assistant.edb4ee9: Here for your breakthroughs — or breaks.
 assistant.ee0d9dc: Stop recording
 assistant.ef37e17: Ready to get started?
@@ -6880,11 +6884,13 @@ cmd_handlers.2d599e1: That channel has been archived.
 cmd_handlers.30292d4: You don’t have permission to invite people to this channel.
 cmd_handlers.31aed9e: leave
 cmd_handlers.32e50a9: Only 9 people can be in a group DM (including you). Create a private channel to add more.
+cmd_handlers.34c0a87: It looks like *{user}* isn’t in an IDP group connected to {formattedChannelName}, so it’s not possible to add them to this channel.
 cmd_handlers.3559d7a: search
 cmd_handlers.3814c47: *{member_name}* from *{team_name}* isn’t in this channel. If you’d like to add them to the channel, you’ll need to ask someone from *{host_name}* to invite them.
 cmd_handlers.3b1633b: You don’t have permission to add this app to the channel. Contact your workspace admin for access.
 cmd_handlers.3ddd73e: A GIF is worth a thousand words
 cmd_handlers.3fc88b8: part
+cmd_handlers.40cb978: *{user}* is not a member of {team_name}.
 cmd_handlers.46a41fc: Removing someone from a channel is a restricted action.
 cmd_handlers.50902f1: Channel names can’t contain spaces, periods, or most punctuation. Try again?
 cmd_handlers.58f9e3c: this agent
@@ -6908,11 +6914,13 @@ cmd_handlers.786592f: *{member_name}* can’t be invited to this channel because
 cmd_handlers.796ff13: You don’t have permission to rename.
 cmd_handlers.79d41a4: colour
 cmd_handlers.7a5ff41: Rename a channel
+cmd_handlers.7b6476c: We can’t add anyone from *{userGroupName}* right now. They’ll need to join an associated workspace before they can access this channel.
 cmd_handlers.8374304: Hmm, something went wrong. Try again?
 cmd_handlers.86d3bfb: collapse
 cmd_handlers.86d86f2: All of the users in that user group are already in this channel.
 cmd_handlers.8ebc66c: *{agent_name}* can be removed in Channel Settings.
 cmd_handlers.8f489e7: dm
+cmd_handlers.8f8cc8c: {user} is already in this channel.
 cmd_handlers.9057f2b: I couldn’t find a channel named “{channel_name}”, sorry!
 cmd_handlers.90bc356: *{user}* is not a member of {workspaces}.
 cmd_handlers.9315433: That private channel has been archived.
@@ -6929,6 +6937,7 @@ cmd_handlers.a0fe4ca: *{user}* is a Multi-Channel Guest. Only your Workspace Adm
 cmd_handlers.a3f4bf1: Sorry, you can’t perform this action.
 cmd_handlers.a8568b6: Removing someone from a private channel is a restricted action.
 cmd_handlers.a9adb27: To add people to a private channel, invite them separately from apps and user groups.
+cmd_handlers.ae0b4cf: It looks like this user group has some users who aren’t in an IDP group connected to {formattedChannelName}, so it’s not possible to add them to this channel.
 cmd_handlers.ae237f2: *{agent_name}* can be added in Channel Settings.
 cmd_handlers.ae75aba: *{member_name}* can’t be invited to this channel because they’re not on Slack.
 cmd_handlers.b0263c4: *{cmd}* can only invite one user. Try the invite shortcut to add multiple users!
@@ -9368,6 +9377,7 @@ edit_profile.cf6ea6c: Edit Profile Select
 edit_profile.d2ad8bd: People in your organization still see your profile photo.
 edit_profile.d4283cd: Upload Photo for people outside your organization
 edit_profile.d492eca: Are you sure you want to remove your photo? We’ll replace it with a default Slack avatar.
+edit_profile.d4d6ddd: That’s a very nice photo, but it’s a bit too small. Try one that’s larger than {minSize} tall by {minSize} wide.
 edit_profile.d62027d: Close & Discard
 edit_profile.db8e72a: Search for people by name
 edit_profile.e16e77b: Please add at least one assistant suggested prompt.
@@ -9378,6 +9388,7 @@ edit_profile.eea5311: Prompts
 edit_profile.eea79af: Time zone
 edit_profile.eeb6920: Full name
 edit_profile.eec61f0: Natural lighting
+edit_profile.eeea3d2: Try a larger image
 edit_profile.eef1bec: Drop to upload
 edit_profile.efb3a32: Third
 edit_profile.efc007a: Save
@@ -10642,6 +10653,7 @@ emoji_keywords.4ff88aa: free
 emoji_keywords.4ffa4b4: hm
 emoji_keywords.5009c8e: turkey
 emoji_keywords.5019bac: museum
+emoji_keywords.501e85c: );e((0,l.BV)(t())[a]?(0,s.p6)({appId:a,isInteractable:n.is_interactable}):(0,o.G)([n]))}catch(e){(0,i.A)({getState:t}).error(
 emoji_keywords.501e85c: 6:30
 emoji_keywords.503548d: left-facing
 emoji_keywords.505eabd: weekend
@@ -15656,12 +15668,21 @@ express_templates_hardcoded.f0cdaed: When [[column_key_and_value]], notify me in
 express_templates_hardcoded.f15c917: Adds an item to your list from a [[column_ids_to_add_to_form]]
 express_templates_hardcoded.f23c8a2: Alert to channel
 express_templates_hardcoded.fe5a6f9: Send a notification to [[channel_id]] when a [[column_ids_to_add_to_form]] is recorded
+external-directory.0c5fb9f: Need more permissions
+external-directory.372a745: Something went wrong trying to search your directory.
+external-directory.45ed8f6: This is not a Google Workspace account
 external-directory.61cc55a: Add
+external-directory.75e1bf0: Reconnect account
 external-directory.83a6fd7: Please try again.
+external-directory.8ceef23: To show your contacts, we need access to all group and user info from your Google account. Please try again.
 external-directory.9fdc911: Users list
+external-directory.a99e51a: Looks like this account is not associated with an organization’s Google Workspace.
 external-directory.b096012: Search for people by name or email
 external-directory.b1ed3b5: Invite from Google Workspace
 external-directory.b52b36b: Back
+external-directory.b55b502: Try logging in to a work account.
+external-directory.d27b82c: Something seems wrong with your account.
+external-directory.e611ef5: No users found.
 external-directory.e720554: Search Google Workspace Directory
 external-directory.e7a3b1f: Add {count}
 external-directory.f1bfdee: Switch Google account
@@ -26583,9 +26604,14 @@ referral_welcome_modal.871f7be: Quickly find answers from across Slack and beyon
 referral_welcome_modal.a35975b: Welcome to Slack
 referral_welcome_modal.baeb154: Get answers from your team’s conversations and connected tools
 referral_welcome_modal.c5bccc1: Your team now has access to advanced AI and other premium features, through your {partnerName} partnership discount.
+refreshed_header.2ba4023: Sign Up
+refreshed_header.2f63cb0: Don’t have an account yet?
 refreshed_header.3cd1f50: New to Slack?
 refreshed_header.3f4f547: Create an account
 refreshed_header.5eaf09a: Sign in to another account
+refreshed_header.778d7f5: Setup {stepNumber} of {totalStepsCount}
+refreshed_header.8559034: Already have an account?
+refreshed_header.b33149e: Sign in instead
 refreshed_header.b8cc542: New to Slack’s Developer Program?
 refreshed_header.c2d7919: Missing something?
 related-messages.f1702b4: Messages
@@ -27125,6 +27151,7 @@ saved_for_later.fcac47f: Remove to-dos for deleted messages?
 saved_for_later.fe629e8: {count} to-dos marked incomplete
 saved_for_later.ff62b50: Save a message to keep it here.
 saved_for_later.ff9c3e4: Added by you ({count})
+saved_items.23130f9: Go online to load more saved items.
 saved_items.29cabd8: <strong>{file}</strong> removed from saved items.
 saved_items.3322678: Go online to get the latest saved items.
 saved_items.39fc721: Undo
@@ -28807,6 +28834,7 @@ share-dialog.7ca6882: You’re about to forward a private message from <b>{sourc
 share-dialog.7cc3dbd: {channel_name_1}, {channel_name_2}, and {channel_count, plural, =1 {# other} other {# others}}
 share-dialog.7e2eefc: At least one person is not in the {workspaceName} workspace so this channel can’t be shared.
 share-dialog.7eff6e8: Unable to remove access. Refresh and try again later.
+share-dialog.7f1b1ab: If you’d like, you can <a>share just the file</a> elsewhere.
 share-dialog.7f5fae5: Heads up — only the comment will be shared. The owner of this canvas has limited sharing so only they’ll be able to grant access.
 share-dialog.7fb5d3d: You’re about to forward a private message to a public channel. As a reminder, make sure you’re not forwarding sensitive info before sending.
 share-dialog.7fe825d: Remove {name} from this folder?
@@ -29665,15 +29693,20 @@ sign_in.4cba2ff: Use Authentication App
 sign_in.674c101: Problems with your code?
 sign_in.67b335e: Send Code to Primary Phone
 sign_in.71ea93e: Problems with your authentication app?
+sign_in.7773426: You’ve been trying to log in too often. Wait a few minutes and try again.
+sign_in.77bf938: We’ve detected too many failed attempts to enter a code. For safety we’ve reset your password. Please check your email for further information.
 sign_in.7b32b21: Enter the code from your two-factor authentication app or SMS
 sign_in.8a4d4bf: {codeLength}-digit confirmation code
+sign_in.95b60f3: <a>Having trouble finding your code?</a>
 sign_in.9ad3e75: We don’t recognize this browser
 sign_in.9b2db62: Go to {teamName} on Slack
 sign_in.a57d1f7: Resend Code
 sign_in.a5e1ad4: We’ve sent a fresh code to your phone for signing into <strong>{teamName}</strong>.
 sign_in.ab7d3bf: We hate to be a bother, but we need to do our due diligence to keep your account safe. Please enter the code we’ve just sent to {emailAddress} below to complete your sign-in.
 sign_in.ace54f0: We don’t recognize this device
+sign_in.b2d3d1e: Your two-factor authentication code was incorrect. Please try again.
 sign_in.b4f98be: Use Backup Authentication App
+sign_in.b5141bd: Apologies! There were too many SMS message requests in a short period, so you’ll have to wait a moment to try again.
 sign_in.bff237b: Check the list of emergency backup codes provided when setting up 2FA.
 sign_in.c7a15a7: Enter your authentication code
 sign_in.ca75faa: Check your authentication app for your code.
@@ -31245,6 +31278,7 @@ slack_connect.023959e: Work with {invitingTeamName} in Slack
 slack_connect.0279e13: 6-digit confirmation code
 slack_connect.03b6629: Which workspace should this channel live in?
 slack_connect.0510480: Accept and Join Channel
+slack_connect.0539df0: Set {selfOrgOrTeamName} up for safe, secure collaboration
 slack_connect.05d5ed7: Created invite link to:
 slack_connect.0760524: Organizations
 slack_connect.0872de2: {user} from {team}
@@ -31255,6 +31289,7 @@ slack_connect.0bc6ed6: Chat bubble icon
 slack_connect.0be7207: Revoke
 slack_connect.0de7a97: Denied by your admin
 slack_connect.0e09bcb: You won’t be able to send each other messages, but you’ll still be able to view the conversation history.
+slack_connect.0f71781: Other {selfOrgOrTeamName} connections
 slack_connect.1055dea: Invitation no longer active
 slack_connect.10a797b: You can also {changeWorkspaceLink} or {createWorkspaceLink}
 slack_connect.13201a7: DM with external people
@@ -31272,6 +31307,7 @@ slack_connect.1ab1f19:  Awaiting admin approval from {team}.
 slack_connect.1bb0ac2: You {actionTaken} an invitation {date} from {member} to direct message.{inviteStatus}{introducedby}
 slack_connect.1fc0a0e: Link has been disabled
 slack_connect.200439b:  Introduced by {introducingUser}.
+slack_connect.211a770: All {selfOrgOrTeamName} connections
 slack_connect.21c5080: created
 slack_connect.21e7c57: Remove this connection?
 slack_connect.23a6732: View message
@@ -31284,6 +31320,7 @@ slack_connect.2ae7d03: Add to {currentWorkspaceName}
 slack_connect.2c74491: invited you to direct message
 slack_connect.2cb7e04: This won’t impact the channel name for {invitingTeamName}.
 slack_connect.2f84eea: Copy link
+slack_connect.2f955f1: You might want to check for typos or try different keywords. If you’re trying to see if someone is on Slack, make sure you’ve entered a full email address.
 slack_connect.3056788: Denied by {team}’s admin
 slack_connect.3668efa: Add an email address
 slack_connect.378cbbf: Learn More
@@ -31356,6 +31393,7 @@ slack_connect.824d76b: Learn more
 slack_connect.8375cdf: revoked
 slack_connect.86686c8: Add to {topSuggestedWorkspaceName}
 slack_connect.876218d: This premium feature is covered as part of {teamName}’s paid plan.
+slack_connect.8762bba: Your connections
 slack_connect.89171e8: Customize settings
 slack_connect.8c90661: You’ve invited <strong>{emailAddress}</strong> to start a conversation in Slack. They’ll have 14 days to accept — once they do, they’ll appear in your list of DMs.
 slack_connect.8d2e1e5:  You already joined this channel.
@@ -31568,12 +31606,14 @@ slack_connect_hub_next.1a154fc: <b>{profileDisplay}</b> uses Slack, but they’r
 slack_connect_hub_next.2949c9e: We couldn’t find an account for <b>{profileDisplay}</b>. But you can still invite them to start a conversation.
 slack_connect_hub_next.29c95d4: Looks like this person is a coworker
 slack_connect_hub_next.2f287be: You don’t have permission to start a DM with people outside your company.
+slack_connect_hub_next.31808f6: You’ve hit our character limit of {limit} characters.
 slack_connect_hub_next.3bff4f9: This organization’s identity has been verified by Slack.
 slack_connect_hub_next.3d1aa56: {count, plural, =1 {# members} other {# members}}
 slack_connect_hub_next.43a1c62: Joined
 slack_connect_hub_next.551b057: ({memberCount} people)
 slack_connect_hub_next.5766f1f: Search for a channel or person
 slack_connect_hub_next.5f090e8: Nobody has started the conversation — yet.
+slack_connect_hub_next.7553359: You’ve hit our search limit. Try again
 slack_connect_hub_next.8374304: Hmm, something went wrong. Try again?
 slack_connect_hub_next.892dd5b: (direct message)
 slack_connect_hub_next.897585b: <b>What’s next:</b> Once they accept, you can send each other messages. They’ll only have access to this specific conversation.
@@ -33985,6 +34025,7 @@ snippet-dialog.3deb745: Type
 snippet-dialog.494ee98: Delete Snippet
 snippet-dialog.4f9be05: Content
 snippet-dialog.5e44616: No, Keep It
+snippet-dialog.621521f: Untitled
 snippet-dialog.66b47ef: Press {key} to stop editing.
 snippet-dialog.77dfd21: Cancel
 snippet-dialog.79a66cc: Share this file
@@ -34762,6 +34803,7 @@ tabbed-channel.73efb32: Canvas or list
 tabbed-channel.7500bfa: Removing this tab will disable the automatic nightly refresh of the Channel Knowledge Canvas for this channel. You can re-enable it later.
 tabbed-channel.7531734: You can’t set up tasks that post in this channel, so Slackbot sends each run to you in a direct message.
 tabbed-channel.7582cb7: Create a folder
+tabbed-channel.75e1bf0: Reconnect account
 tabbed-channel.75e6a6b: {count, plural, =1 {# item} other {# items}}
 tabbed-channel.76859a9: Pins
 tabbed-channel.7744218: Add template to channel

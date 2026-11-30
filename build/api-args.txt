@@ -326,13 +326,13 @@ conversations.create: team
 conversations.createChild: channel, migrate_history_end_ts, migrate_history_start_ts, team, user_ids
 conversations.createFromDmMpdm: is_private, migrate_history_start_ts, name, source_channel_id, team_id, user_ids
 conversations.delete: channel
-conversations.emailaddresses.create: conversation_id
-conversations.emailaddresses.delete: address, conversation_id
-conversations.emailaddresses.info: app_user, channel, conversation_id, did_confirm, invite_message_ts, send_ephemeral_error_message
-conversations.emailaddresses.update: address, avatar_id, conversation_id, did_confirm, emoji, name, scopes, trigger_id, use_default_icon
-conversations.export: channel, num_minutes
-conversations.genericInfo: channels, updated_channels, users
-conversations.getRetention: channel
+conversations.emailaddresses.create: app_user, channel, conversation_id, did_confirm, invite_message_ts, send_ephemeral_error_message
+conversations.emailaddresses.delete: address, conversation_id, did_confirm, scopes, trigger_id
+conversations.emailaddresses.info: conversation_id, did_confirm, scopes, trigger_id
+conversations.emailaddresses.update: address, avatar_id, conversation_id, emoji, name, use_default_icon
+conversations.export: channel
+conversations.genericInfo: channels, updated_channels
+conversations.getRetention: channel, num_minutes
 conversations.history: channel, ignore_replies_and_broadcasts, inclusive, limit, oldest, slackbot_filter
 conversations.info: channel, display_counts, no_members, return_app_home, timezone_count
 conversations.inviteShared: channel, external_limited, tracking_id
@@ -445,7 +445,6 @@ files.collections.create: emoji, name
 files.collections.delete: collection
 files.collections.list: include_recently_viewed
 files.collections.update: collection, emoji, is_collapsed, name, sort
-files.completeUpload: room, room_name
 files.createCanvas: loosen_validation, markdown, title
 files.createExternal: create_slack_file, filename, mime_type, open_edit, service_stub
 files.createSkillCanvas: markdown, title
@@ -471,7 +470,7 @@ files.getContentHtml: file_id
 files.getMetadata: file_id, limit, offset, type
 files.getProviderPreviewUrlForFileStore: file_url, provider_token
 files.getShares: file_id
-files.getUploadURL: action_id, alt_txt, block_id, client_context_team_id, container, filename, function_execution_id, length, service_id, service_team_id, snippet_type, subtype, value
+files.getUploadURL: alt_txt, client_context_team_id, filename, length, snippet_type, subtype
 files.getUploadURLForFileStore: files, filestore
 files.getViewerCounts: file_id
 files.hasShares: channel_id, exclude_channel_tab_shares, file_id
@@ -706,7 +705,7 @@ search.modules.channels: browse, channel_type, count, cursor, exclude_my_channel
 search.modules.external: app_id, client_req_id, cursor, highlight, query, query_rewrite_disabled, search_app_args
 search.modules.files: canvas_template_type_filter, count, exclude_org_visible, file_title_only, filters, module, only_org_visible, page, query, search_exclude_bots, skip_excluding_canned_templates, sort, sort_dir
 search.modules.workObjects: client_req_id, highlight, query, query_rewrite_disabled, search_only_my_channels, sort, sort_dir
-search.save: channel_section_id, slackbot_thread_ts, terms, type
+search.save: slackbot_thread_ts, terms, type
 search.team: query
 sfdc.activities.list: item_types, next_limit, owned_by_me, page_key, past_limit, record_id, relative_date_range, salesforce_org_id
 sfdc.activities.listForUser: include_completed, limit, salesforce_org_id
