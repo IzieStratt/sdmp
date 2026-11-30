@@ -604,12 +604,10 @@ $ {amount} USD
 9:00
 9:30
 : Rebooting...
-:(F?(0,k.SR)(t,D):void 0)??
 :(F?(0,x.SR)(t,D):void 0)??
-:(L?(0,A.SR)(i,P):void 0)??
 :(L?(0,C.SR)(i,P):void 0)??
 :(M?(0,A.SR)(t,P):void 0)??
-:(P?(0,C.SR)(i,R):void 0)??
+:(P?(0,C.SR)(a,R):void 0)??
 :(P?(0,C.SR)(t,!1):void 0)??
 :(R?(0,C.SR)(t,!1):void 0)??
 :(ad?(0,eL.SR)(ej,ac):void 0)??
@@ -721,6 +719,7 @@ $ {amount} USD
 <{listUrl}|Open in Slack lists>
 ?a:void 0)?
 ?t.header:void 0)??e?.header??nh,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??nu,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
 @ symbol illustration
 @-mention
@@ -2144,7 +2143,6 @@ Addresses not allowed
 Addresses overlap
 Adds a cryptographic signature to your emails for stronger authentication and better deliverability.
 Adds a custom skill category, or renames it if already present
-Adds a reminder for a message via API call
 Adds a single related channel to a record
 Adds a step to a workflow
 Adds a third-party A2A agent by its Agent Card URL, then refreshes the agent list on success
@@ -4341,7 +4339,6 @@ Build a Template
 Build a dashboard in minutes
 Build a decision-oriented agenda for your next 1:1.
 Build a partner kit
-Build a quote request from a whole message
 Build a sales hub
 Build a template
 Build a winning sales culture
@@ -4377,7 +4374,6 @@ Bulk archive channels
 Bulk clear all to-do items, in-progress and completed
 Bulk clear draft
 Bulk clear in-progress to-do items
-Bulk deletes drafts
 Bulk loads:
 Bulk manage conversations
 Bulk manage files
@@ -4563,7 +4559,6 @@ Call to preview bookmarks API for a given link and channel id
 Call to reorder bookmarks API for a given channel and bookmark id
 Call to reorder bookmarks API for a given channel and bookmark id for a folder
 Call to save work object edits timed out
-Call to send an email to all pending users
 Call to update channel email address information
 Call to workflowCopyFetcher failed
 Call with Slackbot
@@ -4601,7 +4596,6 @@ Calls files.getMetadata and updates file-store with the response
 Calls files.sharedPublicURL and upserts response
 Calls files.unshare
 Calls files.uploadExternal
-Calls team.admins.list until no more roles to fetch
 Calls the conversations.info endpoint
 Calls the conversations.teamConnections endpoint
 Calls the files.createExternal endpoint
@@ -11163,7 +11157,6 @@ Feeling great!
 Feeling stuck?
 Feels good to get organized!
 Fetch Available Plans
-Fetch IMs from the API
 Fetch MCP servers
 Fetch MPIMs from the API
 Fetch Salesforce list view recommendations for an org
@@ -11184,7 +11177,6 @@ Fetch all roles a member has
 Fetch and set team targeting info from CDS
 Fetch and sort leave channels recommendations
 Fetch and upsert What
-Fetch and upsert channel latest timestamp
 Fetch and upsert the result of connectableContacts.lookup
 Fetch boot API data when provisionally connected
 Fetch builtin skill metadata and re-map
@@ -11192,7 +11184,6 @@ Fetch builtin skill metadata, keeping resolved answers on failure
 Fetch calendar events for days
 Fetch channel file counts in the admin workspace
 Fetch channel section suggestions on channel join
-Fetch company info for a team
 Fetch completed migrations
 Fetch connect invites
 Fetch connect invites with retries
@@ -11209,7 +11200,6 @@ Fetch focus mode recap
 Fetch help categories into the store
 Fetch help sections into the store
 Fetch if a user has submitted their review indicated by a pending status served from the backend
-Fetch installed agents from apps.index
 Fetch list mentions
 Fetch list mentions with retries
 Fetch list of authed Salesforce orgs for the user, either from Redux or by fetching from API
@@ -11239,7 +11229,6 @@ Fetch teams connected to a shared channel and upsert into frontend store.
 Fetch teams that share a channel with current team using Slack Connect API
 Fetch the Quip ID for a given file ID and upsert
 Fetch the agent sunroof apps from agents.sunroof.get
-Fetch the agents in a channel
 Fetch the app
 Fetch the apps supporting code channels if not yet loaded
 Fetch the authoritative workspace member count for the Sales Tracker share gate
@@ -11305,7 +11294,6 @@ Fetches app permission related data and adds it to store
 Fetches auth and sets the currently focused workspace (and channel if provided)
 Fetches chunks of channel history for the add to mpdm history preview
 Fetches chunks of channel history for the given message IDs
-Fetches custom user statuses
 Fetches data for existing workflow, hydrates form data and opens notification builder
 Fetches data needed to complete a new record channel config for the selected object type
 Fetches decorated versions of workflow templates for previews
@@ -11338,6 +11326,7 @@ Fetches the list of role members
 Fetches the list of roles
 Fetches the most recent EKM change timestamp via conversations.historyChanges
 Fetches the next set of members
+Fetches the org
 Fetches the org retention settings for an org
 Fetches today items and populates the store
 Fetches user-level state machines for the Slackbot zero state cards
@@ -11856,7 +11845,6 @@ Focus on taking action on opportunity
 Focus on the conversation and let Slack do the note taking for you.
 Focus on {name}
 Focus soundtrack by Miles Davis
-Focus the search of the Browse pane a directory shortcut opens
 Focus time
 Focus transition
 Focus transition timed out
@@ -12465,7 +12453,6 @@ Get the premium features of Business+ for {costPerMonth} per person/month
 Get the premium features of our most popular plan at {discountedPrice} per person/month at {promoDiscountPercent}% off for {promoDuration, plural, =1 {# month} other {# months}}.
 Get the premium features of the Business+ plan for {costPerMonth} per person/month.
 Get the profile for the current team
-Get the profile for the current team from the API
 Get the search message result summary text
 Get the simplicity of Slack with the power of Salesforce. Enter the email you use for work to sign up for Slack CRM.
 Get the {appName} mail extension 
@@ -13293,7 +13280,6 @@ Hide yourself
 Hide {name}?
 Hide {title} from companion
 Hide: {count}
-Hides a custom status entry
 High
 High Risk
 High gain down
@@ -15661,6 +15647,7 @@ Load more threads
 Load older suggestions
 Load published workflow count for free teams only
 Load sorted channel data
+Load the asymmetric STP discount plan costs for setup
 Load the members named in agent social proof
 Load the sunroof agents and members a $-mention suggests
 Load the workflow and trigger into the editor store
@@ -17308,7 +17295,6 @@ Metadata and usage information;
 Metadata users list
 Metered Consumption for Slackbot
 Metered consumption
-Method not available
 Method not available, defaulting to true
 Metric
 Metrics collection sampling has been reset.
@@ -17424,7 +17410,6 @@ Missing or invalid linkTriggerUrl
 Missing provider key
 Missing required 
 Missing required arguments for sending email
-Missing required params
 Missing server_key in mcp_tool_blocked_change_prefs action value
 Missing some account types?
 Missing some required data, throwing away persisted state
@@ -18568,7 +18553,6 @@ No direct messages match your search.
 No display_id match, falling back to the only screen source
 No displays available to capture system audio from
 No download URL
-No draft ids provided
 No draft provided
 No drafts
 No drafts found - continuing with sign out
@@ -19879,7 +19863,6 @@ Open a channel, thread, or canvas and I\u2019ll follow along. Or just ask me any
 Open a conversation in a new window
 Open a data_visualization block in a new window
 Open a file channel from sidebar
-Open a file in a new unified browser window
 Open a record channel
 Open a record to view details and conversations, right in Slack
 Open a sidebar thread row from the unread navigation shortcut
@@ -20111,7 +20094,6 @@ Opens a permalink in the client or the browser
 Opens a preview in Slack (Current)
 Opens a search feedback dialog
 Opens a shut group of the wiki side column, or shuts an open one
-Opens a view in a different surface
 Opens an existing Slackbot thread, or starts a new one
 Opens another Gantry app in a new window
 Opens app dialog
@@ -21174,7 +21156,6 @@ Prepare drafts block unfurls for scheduled send
 Prepare drafts gif unfurls for scheduled send
 Prepare for a customer meeting
 Prepare for meetings
-Prepare the message send log for a composer app suggestion pick
 Prepare to record Redux store size stats on an interval
 Prepare to record SSB memory usage stats on an interval
 Prepare your team for sales success
@@ -22396,7 +22377,6 @@ Remove Workflow Step Success
 Remove a channel from a section
 Remove a channel from the list of overrides on the client only
 Remove a collection from unified files
-Remove a file from a message
 Remove a flagged message
 Remove a joiner
 Remove a leaver
@@ -23903,6 +23883,7 @@ Scopes (optional)
 Scopes requested
 Scopes resolved
 Scopes to request during authorization.
+Scopes to request during authorization. Separate them with spaces.
 Score a joined channel for the programmable sidebar
 Score debugger
 Scores your current sidebar with the settings below, including changes you haven\u2019t applied. Bold tiers differ from what the sidebar shows now.
@@ -24796,7 +24777,6 @@ Send a request to use
 Send a request to your team for access to sales, service and marketing features in Slack.
 Send a reviewed Singer message to its selected Slack destination
 Send a scheduled message
-Send a slash command to the API
 Send a snippet instead?
 Send a summary of due items in channel
 Send a test from your tool, or use the example request below to post one yourself.
@@ -28021,7 +28001,6 @@ Switched to choosing an existing account
 Switched to choosing an existing contact
 Switched to creating a new account
 Switched to creating a new contact
-Switches to the App Launcher view
 Switching audio track : flushing all audio
 Switching integrations could be disruptive for your team.
 Switching on alternate audio, use video.buffered to schedule main fragment loading
@@ -31213,7 +31192,6 @@ Unfortunately, you can\u2019t leave this blank.
 Unfreeze all columns
 Unfreeze column
 Unfurl settings
-Unfurls an attachment for a given URL in an optional channel context
 Ungrouped
 Ungrouped Records
 Unhandled list merge
@@ -31600,7 +31578,6 @@ Update the store with whether a user has filtered the member list
 Update the teams this channel is shared with on your organization or update to cross-workspace or org-wide
 Update the text in brackets to provide a personalized and relevant message to the channel (and avoid any awkwardness).
 Update the todo state of a saved item
-Update the user
 Update the workflow permissions if you\u2019d like all channel members to be able to use it.
 Update this variable
 Update to keep using Slack
@@ -31782,7 +31759,6 @@ Uploading {fileName}
 Uploading\u2026
 Uploading\u2026 {percent}%
 Uploads a file to be used as an CRM email attachment via Salesforce
-Uploads a profile photo for the current user
 Uploads disabled
 Upon Request
 Upon accepting your invite, they\u2019ll set up the shared channel in their own workspace.
