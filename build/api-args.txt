@@ -64,7 +64,7 @@ agents.a2a.request: agent_card_url
 agents.bindings.add: binding
 agents.bindings.detect: url
 agents.bindings.draft: mode, url
-agents.bindings.request: binding
+agents.bindings.request: binding, is_personal
 agents.bindings.test: binding, message
 agents.mcp.settings.list: agent_app_id
 agents.mcp.settings.listTools: agent_app_id, cursor, server_id
@@ -102,6 +102,7 @@ ai.alpha.sidekicks.delete: app
 ai.alpha.sidekicks.draft: agent_type, description, tools
 ai.alpha.sidekicks.getOrCreateMemoryCanvas: channel_id
 ai.alpha.sidekicks.rewritePrompt: instructions
+ai.alpha.sidekicks.setChannelRestriction: app, channel_ids, channel_restriction_mode, expected_channel_id
 ai.alpha.sidekicks.testPrompt: effort, history, instructions, knowledge, model, name, persona
 ai.alpha.sidekicks.update: app, avatar_temp_id, effort, instructions, knowledge, model, name, persona, tools
 ai.alpha.singer.browsers.viewer: expected_revision, task_id
@@ -320,19 +321,18 @@ conversations.canCreateSharedInvite: channel_id
 conversations.canSetProperties: channel_id, props
 conversations.channelPrefixes.list: team_id
 conversations.close: channel
-conversations.convertToPrivate: channel, name, team, user_ids, workspace
+conversations.convertToPrivate: channel, name, user_ids, workspace
 conversations.convertToPublic: channel
-conversations.create: team
 conversations.createChild: channel, migrate_history_end_ts, migrate_history_start_ts, team, user_ids
 conversations.createFromDmMpdm: is_private, migrate_history_start_ts, name, source_channel_id, team_id, user_ids
-conversations.delete: channel
+conversations.delete: channel, team
 conversations.emailaddresses.create: app_user, channel, conversation_id, did_confirm, invite_message_ts, send_ephemeral_error_message
 conversations.emailaddresses.delete: address, conversation_id, did_confirm, scopes, trigger_id
 conversations.emailaddresses.info: conversation_id, did_confirm, scopes, trigger_id
 conversations.emailaddresses.update: address, avatar_id, conversation_id, emoji, name, use_default_icon
 conversations.export: channel
 conversations.genericInfo: channels, updated_channels
-conversations.getRetention: channel, num_minutes
+conversations.getRetention: channel
 conversations.history: channel, ignore_replies_and_broadcasts, inclusive, limit, oldest, slackbot_filter
 conversations.info: channel, display_counts, no_members, return_app_home, timezone_count
 conversations.inviteShared: channel, external_limited, tracking_id
@@ -349,6 +349,7 @@ conversations.mark: channel, reason, ts
 conversations.meetingnotes.getLock: channel
 conversations.meetingnotes.unlock: channel
 conversations.members: channel, limit
+conversations.open: name
 conversations.permissions.accountTypes.list: channel_id, permissions
 conversations.permissions.accountTypes.set: account_type, channel_id, permissions
 conversations.preview: channel_id
@@ -370,7 +371,7 @@ conversations.unarchive: channel
 conversations.updateDefaultState: channel_id, set_as_default
 conversations.updateTab: channel_id, data, id, label
 conversations.validateName: name, team_id
-conversations.view: channel
+conversations.view: channel, no_emojis
 dataResidency.status: mock_region_name
 developer.apps.mcp.updateToolsSnapshot: app_id, mcp_server_id
 developer.apps.owners.add: app_id, user_id
@@ -691,7 +692,6 @@ saved.update: date_due, description, item_detail, item_id, item_type, mark, todo
 schemaless.getClientLock: unique_id, unique_id_type
 screenhero.rooms.info: room
 screenhero.rooms.join: regions, room, use_room_scoped_token
-screenhero.rooms.proxyLogs: content_channel_id, content_message_ts, review_channel_id, review_message_ts
 screenhero.rooms.rename: room, room_name
 search.autocomplete.files: include_shares, query
 search.autocomplete.tags: element_id, query
