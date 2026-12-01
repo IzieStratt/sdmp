@@ -18,7 +18,6 @@
 0 invitations
 0 requests to review
 0 sent invitations to review
-2 minutes before
 2-factor authentication required by your admins
 A count of emoji reactions left on messages over the selected time period.
 A count of people in this channel who have a Regular Member account.
@@ -31,6 +30,7 @@ A member of the Slack support team will contact you shortly. Please check out ou
 A new tab will be opened for you to complete the installation process.
 A new temporary password was generated
 A quick note about analytics
+A specific channel
 A step that has been added to a workflow from a 3rd party connector.
 AI Features
 AI analytics
@@ -129,6 +129,7 @@ Agree to continue
 All AI Usage
 All AI uses
 All Settings
+All admins, via Slackbot
 All available workspaces
 All channel owners
 All default
@@ -340,7 +341,6 @@ Channel renamed
 Channel summaries
 Channel summaries viewed
 Channel unarchived
-Check again
 Check back in 24 hours to see additional metrics and details about your organization’s channels
 Check back in 24 hours to see additional metrics and details about your workspace’s channels.
 Check back in 24 hours to see additional metrics and details.
@@ -356,6 +356,7 @@ Choose a server
 Choose a workspace
 Choose access
 Choose account type
+Choose how work object previews will appear for members.
 Choose member access
 Choose servers
 Choose specific channels
@@ -379,6 +380,7 @@ CoffeeScript
 ColdFusion
 Comments added to canvases
 Comments added to lists
+Compact preview
 Compares members who posted in the selected month to the previous month.
 Configured
 Connect Salesforce Org
@@ -398,7 +400,6 @@ Connection pending
 Connection status
 Contact (opens in new tab)
 Contact Slack if the issue persists.
-Contact Support, opens in a new tab
 Contact information;
 Continue With Apple
 Continue With Email
@@ -513,6 +514,7 @@ Depending on the number of invitations, revoking may take some time.
 Descriptions can’t be longer than {num} characters.
 Desktop
 Detailed preview
+Detailed preview (recommended)
 Details to show in channel message unfurls
 Details to show in record previews
 Details to show in record unfurls
@@ -521,6 +523,7 @@ Device bound sessions
 Didn’t use Slack enough
 Didn’t use the paid features
 Diff
+Directly to everyone who can manage Slack Connect
 Disable 2FA
 Disable canvas update messages
 Disable two-factor authentication
@@ -632,13 +635,11 @@ Exclude from Slackbot
 Excluded users and groups for {anomaly}
 Excluding a channel only stops Slackbot from responding there. To keep its content out of Slackbot answers everywhere, restrict the channel from AI use in Channel management.
 Expiration date
-Export
 External Huddle Guest
 External People
 External access blocked 
 External approval status
 External domains apply when rendering HTML in emails. By default, external content can be loaded from all domains.
-External people can use workflows created by your organization
 External people using workflows created by {orgName}
 External person
 External user cannot join this channel
@@ -677,6 +678,7 @@ Filter by workspace name
 Filter members
 Find an app to install
 Find and sign in to your team’s existing workspace.
+Finish the year strong with a boost for your team. Offer ends {offerEndDate}.
 First automation on
 First message sent on
 First used
@@ -699,6 +701,7 @@ Generally, no one is under a statutory or contractual obligation to provide any 
 Generate CSV
 Generate a different password
 Generate a temporary password
+Generating CSV…
 Get a quick view of people from external orgs
 Get notified about new servers
 Get started on Slack
@@ -823,7 +826,6 @@ Last message sent on
 Last used
 Last used on
 Launch {workspaceName}
-Learn More about {recommendation}, opens in a new tab
 Learn how to get started
 Learn how to set up Agentforce
 Learn how your team is using Slack
@@ -914,7 +916,6 @@ Member profile
 Members can only view lists. They can not create new lists.
 Members couldn’t be added.
 Members filter
-Members from your organization can use workflows created by external organizations
 Members of selected workspaces will no longer have access to this server.
 Members of these workspaces will no longer have access to this {appType}. Org admins and owners will be notified that this {appType} will be removed.
 Members that could not be removed
@@ -1007,6 +1008,7 @@ No one can use this server.
 No one will be able to accept these invitations. If these people need to join a channel in the future, you can send new invitations.
 No open requests at the moment
 No people have been selected
+No preview
 No record found. Make sure the domain was entered correctly. Then try again.
 No requests at the moment
 No sent invitations at the moment
@@ -1059,7 +1061,6 @@ One or more of these domains are formatted incorrectly. Please update them to th
 One or more selected members could not be found. Update your selection and try again.
 One workspace
 Only Org Owners can change this setting
-Only Workspace Owners can manage SSO settings.
 Only alphanumeric, period (.), understore (_), and dashes (-) can be used
 Only email invitations
 Only link invitations
@@ -1154,6 +1155,7 @@ Posting permissions updated
 Potential spam activity
 PowerShell
 Preferred language
+Preview Settings
 Preview contains static sample data
 Preview:
 Previous Month ({shortenedMonth})
@@ -1161,6 +1163,7 @@ Previous resolution
 Primary Workspace Owner
 Primary organization
 Primary phone
+Private Channels
 Private channels
 Pro plan
 Protect Chrome and Edge sessions from stolen session cookies.
@@ -1252,6 +1255,7 @@ Request was not {invalidApprovalsText}
 Requested By
 Requested by
 Requests to install or update apps and use connectors will appear here.
+Require admin approval
 Require approvals
 Require mobile passcode:
 Resend Invitation
@@ -1270,13 +1274,10 @@ Retry Passkey
 Retry connecting
 Retrying
 Review Agent
-Review Anomalies
 Review App Approval Settings
 Review App Approval settings
 Review App Management Policy
 Review Archived Recommendations
-Review Setting
-Review Setting for {recommendation}
 Review recommendations from Slack to help ensure {orgName} is following security best practices.
 Review this app’s requested permissions
 Review tools
@@ -1326,6 +1327,7 @@ Search by name or app ID
 Search by name or keyword
 Search by name, URL or organization
 Search by name, description, URL or organization
+Search for a member…
 Search for an app to approve
 Search for an app to restrict
 Search for an app…
@@ -1383,6 +1385,8 @@ Select {workspaceName} ({memberCount, plural, =1 {# member} other {# members}})
 Send Feedback
 Send SSO binding email
 Send a password reset email
+Send invitation requests to...
+Sending invitations with permission to post only
 Sending invitations with permission to post, invite, and more.
 Sent by
 Sent invitations
@@ -1418,6 +1422,8 @@ Show all servers
 Show archived channels
 Show details for {count, plural, =1 {# object} other {# objects}}
 Show fewer workspaces
+Show icon, name and description only
+Show icon, name, description, and all provided fields
 Show in the table…
 Show organizations with these customized settings…
 Show {workspaceCount, plural, =1 {# more workspace} other {# more workspaces}}
@@ -1629,6 +1635,7 @@ This can’t be undone. People who sent a request will be notified and can send 
 This can’t be undone. This user will be notified their request was cancelled, but can request this app again anytime.
 This can’t be undone. {name} will be notified their request was cancelled, but can request this app again anytime.
 This channel can’t be public because the owning organization set it to private.
+This channel:
 This data set is large, so your CSV will take some time to generate. We’ll send it to you via Slackbot as soon as it’s ready.
 This doesn’t seem like an email address. Sorry!
 This domain has already been added by a different organization. If this doesn’t seem right, contact us.
@@ -1669,7 +1676,6 @@ This server is not available to connect.
 This server’s access doesn’t include any groups.
 This setting changed since you opened it. Close and reopen to see the latest.
 This setting has been customized for this organization
-This setting isn’t available to you.
 This type of user cannot be removed.
 This will also disable <b>all the apps and integrations</b> installed by you. Those apps will no longer work for any members of {team_name}.
 This will also disable <b>all the apps and integrations</b> installed by {real_name}. Those apps will no longer work for any members of {team_name}.
@@ -1799,11 +1805,7 @@ Verilog
 Video clip plays
 Video clips created
 View Agent in Slack
-View Audit Logs
-View Flagged Content
 View Salesforce organization page
-View Setting
-View Setting for {recommendation}
 View a summary of Confluence page content
 View all workspaces (opens in a new tab)
 View and download all your Google Drive files
@@ -1869,6 +1871,7 @@ When sending invitations to this email domain, people won’t see your company n
 When you archive recommendations from the admin advisor, they will show up here.
 When you remove {appName}, all workflows that use {appName} steps will stop working.
 When you work with other organizations in channels or DMs, those organizations will appear here.
+Where are requests sent for approval
 Where are you assigning this role?
 Where can new channels live when MPDMs are changed to a private channel?
 Which objects Slackbot can create records for
@@ -1879,6 +1882,7 @@ Who can access?
 Who can approve requests and manage Slack Connect Channels?
 Who can create
 Who can delete
+Who can join external channels?
 Who can read
 Who can send and accept DM invitations?
 Who can send invitations with these permissions?
@@ -1891,6 +1895,7 @@ Who can use this server?
 Who can use {permissionLocalizedDisplayName}?
 Will be added
 Will not be added
+Work object previews let members see key information from some connected apps like Jira, Google Drive and more — no extra click required.
 Workflow Managers can export workflows
 Workflow runs
 Workflow steps & triggers
@@ -1901,7 +1906,9 @@ Workspace Admins
 Workspace Admins or Owners
 Workspace Admins or Owners, as well as…
 Workspace Owners
+Workspace Owners and Admins only
 Workspace Owners and Admins only (default)
+Workspace Owners and Admins, as well as…
 Workspace Owners only
 Workspace Primary Owner
 Workspace Select
@@ -1920,6 +1927,7 @@ Write tools ({count})
 Write/delete tools
 XML
 YAML
+Year end offer
 Yes, Enable Now
 You are not a member of the channel currently selected, so the name can’t be shown
 You can adjust this setting for only this organization and keep the default for all other organizations you work with.
@@ -1931,6 +1939,7 @@ You can only add {managerLimitCount} more Channel Managers to this channel. Chan
 You can only create private channels in this workspace
 You can only create public channels in this workspace
 You can remove up to {max} members at a time. Deselect some members to select others.
+You can’t send requests to this channel. Please choose another one instead.
 You do not have permission to create channels
 You do not have permission to manage this type of channel
 You do not have the permissions to remove this user.
@@ -1973,7 +1982,6 @@ active agents table
 agent creator
 an internal app
 any
-approved
 apps
 between {startDateStr} and {endDateStr}
 denied

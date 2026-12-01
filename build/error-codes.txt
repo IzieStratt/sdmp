@@ -40,8 +40,10 @@ all_invites_failed
 already_answered
 already_enabled
 already_enforced
+already_exported
 already_in_channel
 already_in_huddle
+already_in_list
 already_licensed
 already_locked
 already_marked
@@ -106,6 +108,7 @@ cannot_bookmark_restricted_sharing_enabled
 cannot_change_default_view_name
 cannot_change_salesforce_organization
 cannot_combine_frontline_and_ultra_restricted
+cannot_dm
 cannot_fetch_function_execution
 cannot_get_available_data_for_trigger
 cannot_huddle_here
@@ -116,6 +119,8 @@ cannot_load_plugin
 cannot_overwrite_configured_org
 cannot_reach_org
 cannot_reply_to_message
+cannot_see_task
+cannot_share
 cannot_share_channel_space
 cannot_share_cross_workspace_channel
 cannot_share_file_uploads_disabled
@@ -315,6 +320,8 @@ event_link_id_invalid
 event_not_found
 excluded_from_slack_ai
 expired
+export_failed
+export_in_progress
 external_api_failed
 external_channel_migrating
 external_file_not_allowed_in_shared_channel
@@ -422,6 +429,7 @@ function_invalid_inputs
 function_not_found
 function_returned_error
 g_channel_conversion_started
+gateway_not_supported
 general_channel_cannot_be_linked
 generic
 giphy_no_match
@@ -557,6 +565,7 @@ invalid_name_specials
 invalid_namespace
 invalid_oauth_config
 invalid_operations
+invalid_option_id
 invalid_option_type
 invalid_parameters
 invalid_parent_type
@@ -605,6 +614,7 @@ invalid_thread_ts
 invalid_time
 invalid_time_range
 invalid_timestamp
+invalid_title
 invalid_token_url
 invalid_trigger_config
 invalid_trigger_input
@@ -696,6 +706,7 @@ mcp_tools_fetch_failed
 meeting_not_found
 member_limit_exceeded
 memory_not_found
+message_has_task
 message_is_not_in_expected_handoff_state
 message_limit_exceeded
 message_not_found
@@ -806,6 +817,7 @@ not_found
 not_implemented
 not_in_channel
 not_in_huddle
+not_in_list
 not_in_team
 not_in_workspace
 not_object
@@ -819,6 +831,7 @@ not_redacted
 not_starred
 not_supported
 not_supported_for_item_type
+not_task_list
 not_task_owner
 not_thread_agent_session
 not_verified
@@ -1078,6 +1091,7 @@ too_many_frontline_channels
 too_many_global_actions
 too_many_ids_provided
 too_many_invitees
+too_many_lists
 too_many_mcp_servers
 too_many_members
 too_many_message_actions
@@ -1085,12 +1099,15 @@ too_many_named_entities
 too_many_opt_outs
 too_many_options
 too_many_pending_invites
+too_many_people
 too_many_pins
 too_many_quotes
 too_many_reactions
 too_many_requests
 too_many_role_scopes
+too_many_shares
 too_many_tabs
+too_many_tasks
 too_many_teams_provided
 too_many_users
 too_many_vips

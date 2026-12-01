@@ -471,6 +471,8 @@ calls.request
 canvases.agents.list
 canvases.agents.markRead
 canvases.drafts.get
+canvases.export
+canvases.export.undo
 canvases.getCannedTemplates
 canvases.getTemplates
 canvases.listHeaders
@@ -586,7 +588,6 @@ conversations.createFromDmMpdm
 conversations.delete
 conversations.disconnectShared
 conversations.disconnectSharedTeam
-conversations.dms.mark
 conversations.emailaddresses.create
 conversations.emailaddresses.delete
 conversations.emailaddresses.info
@@ -1032,10 +1033,8 @@ megaphone.visualizer.spaces.get
 messages.list
 messages.sent.list
 moderation.flags.create
-moderation.flags.dismiss
 moderation.locks.create
 moderation.locks.remove
-moderation.removeMessage
 moderation.thread.hide
 mpim.history
 mpim.list
@@ -1159,7 +1158,6 @@ saved.update
 schemaless.getClientLock
 screenhero.rooms.info
 screenhero.rooms.invite
-screenhero.rooms.inviteResponse
 screenhero.rooms.join
 screenhero.rooms.proxyLogs
 screenhero.rooms.proxyMeetingEvents
@@ -1399,6 +1397,9 @@ slackbot.projects.threads.list
 slackbot.projects.threads.remove
 slackbot.projects.threads.update
 slackbot.projects.update
+slackbot.skills.library.add
+slackbot.skills.library.remove
+slackbot.skills.list
 slackbot.suggestions.list
 slackbot.suggestions.listForDesktop
 slides.addAttachment
@@ -1430,6 +1431,19 @@ subteams.info
 subteams.validateHandle
 subteams.validateName
 tableau.embeds.list
+tasksV2.checkAccess
+tasksV2.create
+tasksV2.info
+tasksV2.lists.addTask
+tasksV2.lists.checkShare
+tasksV2.lists.create
+tasksV2.lists.info
+tasksV2.lists.list
+tasksV2.lists.removeTask
+tasksV2.messages.lookup
+tasksV2.myTasks.list
+tasksV2.share
+tasksV2.update
 team.admins.list
 team.changeInfo
 team.checkEmailDomains
