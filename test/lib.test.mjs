@@ -65,7 +65,7 @@ test('buildInfo only ever yields a plain numeric or 12-hex build id', () => {
   assert.ok(validBuild('134791') && validBuild('54e9692853f0') && !validBuild('abc') && !validBuild('1 2'));
 });
 
-import { checkHealth } from '../src/health.mjs';
+import { checkHealth, nextChunksBaseline } from '../src/health.mjs';
 test('health: flags missing sources and collapsing categories, passes a healthy run', () => {
   const ok = { entryScripts: 17, entryFetched: 17, iconGlyphs: 720, experimentsSelector: 1, apiMethods: 1553, chunks: 1800, mined: { 'ui-strings': 32000, scopes: 3 } };
   assert.deepEqual(checkHealth(ok, ok), []);
@@ -77,6 +77,22 @@ test('health: flags missing sources and collapsing categories, passes a healthy 
   for (const needle of ['no entry scripts', 'icon glyph set', 'experiments selector', 'API methods dropped', 'ui-strings dropped']) assert.ok(p.includes(needle), needle);
   assert.ok(!p.includes('scopes'), 'tiny lists are not flagged');
   assert.ok(checkHealth(ok, { ...ok, entryFetched: 10 }).join().includes('Only 10 of 17'));
+});
+test('health: a one-run chunk spike does not become the baseline for the next normal run', () => {
+  const normal = { entryScripts: 26, entryFetched: 26, iconGlyphs: 727, experimentsSelector: 3, apiMethods: 1696, gantryPage: true, chunks: 3070, mined: {} };
+  const spike = { ...normal, chunks: 3878, entryScripts: 31, entryFetched: 31 };
+  const after = { ...normal, chunks: 3084 };
+  // the spike run: baseline stays at the normal level, so nothing is flagged going up
+  const spikeBase = nextChunksBaseline(normal, spike.chunks);
+  assert.equal(spikeBase, 3070);
+  assert.deepEqual(checkHealth({ ...normal, chunksBaseline: spikeBase }, { ...spike, chunksBaseline: spikeBase }), []);
+  // the run after: back to normal, must not be reported as a drop from 3878 (the old behaviour)
+  assert.deepEqual(checkHealth({ ...spike, chunksBaseline: spikeBase }, after), []);
+  // a real 20%+ loss against the baseline is still flagged
+  assert.ok(checkHealth({ ...normal, chunksBaseline: 3070 }, { ...after, chunks: 2400 }).join().includes('Chunks fetched dropped from 3070 to 2400'));
+  // a first run and a run without a baseline still work
+  assert.equal(nextChunksBaseline(undefined, 3070), 3070);
+  assert.equal(nextChunksBaseline({ chunks: 3070 }, 3500), 3070);
 });
 
 import { pageAssets, chunkFamilies, sourceIds, diffSources } from '../src/sources.mjs';

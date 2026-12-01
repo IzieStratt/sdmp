@@ -11,7 +11,7 @@ import zlib from 'node:zlib';
 import { extractParams, mergeParams, serializeParams } from './params.mjs';
 import { emptyExtras, extractExtras, finishBlockRegistry, finishExperiments, scanExperiments } from './extras.mjs';
 import { emptyIconUsage, extractIconSet, finishIconUsage, scanIconUsage } from './icons.mjs';
-import { checkHealth } from './health.mjs';
+import { checkHealth, nextChunksBaseline } from './health.mjs';
 import { emptyFrontend, finishFrontend, scanFrontend } from './frontend.mjs';
 import { emptyPresence, finishPresence, scanWatched } from './watch.mjs';
 import { diffSources, pageAssets, sourceIds } from './sources.mjs';
@@ -307,7 +307,7 @@ async function main() {
   counts.redux = fe.reduxNames.length;
   counts.experiments = Object.keys(exp.experiments).length;
   counts.experimentsWithGroups = Object.values(exp.experiments).filter((g) => g.length).length;
-  const metaOut = { buildNumber, capturedDate: date, ...stats, gantryBoot, gantryPage, iconGlyphs: iconSet ? Object.keys(iconSet.icons).length : 0, experimentsSelector: exp.selectorModules, apiMethods: names.size, tracked: Object.keys(state).length, absent, methodsWithObservedParams: [...params].filter(([, k]) => k.size).length, chunks: chunkNames.length, mined: counts };
+  const metaOut = { buildNumber, capturedDate: date, ...stats, gantryBoot, gantryPage, iconGlyphs: iconSet ? Object.keys(iconSet.icons).length : 0, experimentsSelector: exp.selectorModules, apiMethods: names.size, tracked: Object.keys(state).length, absent, methodsWithObservedParams: [...params].filter(([, k]) => k.size).length, chunks: chunkNames.length, chunksBaseline: nextChunksBaseline(prevMeta, chunkNames.length), mined: counts };
   fs.writeFileSync(`${OUT}/meta.json`, JSON.stringify(metaOut, null, 1) + '\n');
   // typed, versioned copies of components.json / redux.json for plugin authors (build/plugin-api/, schemas in packages/slack-client-surface/)
   writePluginApi(OUT);
