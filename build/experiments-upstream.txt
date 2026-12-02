@@ -6,8 +6,8 @@ a11y_message_replay: on
 a11y_underline_button_link: on
 a11y_updated_activity_labels: on
 a2a_publish: on
-a2a_publish_unified_flow: on
 aaa_request_message_cards: on
+activity_agent_app_badge: on
 activity_automations_only: on
 activity_bot_item_type_reads: on
 activity_bulk_unread_tool: on
@@ -23,10 +23,10 @@ activity_slackbot_task_row: on
 activity_unreads_filter_persistence: on
 activity_with_sidebar: on
 admin_advisor_feature_access: on
-admin_advisor_non_grid: on
 admin_browser_deprecation_warning_october_2026_second_refresh: on
 admin_menu_saml_sso_paywall_non_purchasers: control, treatment
 admin_needs_review_redesign: on
+admin_requests_in_client: on
 admin_slack_dm_nudge: on
 adoption_instant_slack: treatment
 adoption_instant_slack_invitee: on
@@ -92,6 +92,7 @@ agentic_ia_native_feedback_form: on
 agentic_ia_opt_in: on
 agentic_ia_quiet_badging
 agentic_ia_sidebar_filter: bottom_synth, top_list
+agentic_ia_slackbot_history_secondary: on
 agentic_ia_slackbot_jellyfish: on
 agentic_ia_slackbot_rev2: on
 agentic_ia_slackbot_sessions_in_slackbot: on
@@ -191,7 +192,6 @@ bk_refresh_input_polish: on
 bk_refresh_message_container: on
 bk_refresh_progress_bar: on
 bk_refresh_split_button: on
-bk_table_action_cells: on
 block_kit_card_block: on
 block_kit_gifs_thumbs: on
 block_kit_revamp_blocks: on
@@ -219,6 +219,7 @@ calendar_huddles_auto_record: on
 calendar_jit_background_notifications: on
 calendar_jit_delay_dismiss: on
 calendar_jit_huddle_channel: on
+calendar_jit_huddle_join_soon: on
 calendar_jit_two_minute_timing: on
 calendar_mo_agenda: on
 calendar_mo_jit: on
@@ -329,6 +330,7 @@ clips_thumbnail: on
 clog_flush_interval_120s: on
 code_block_strings: on
 code_channel_composer_skills: on
+code_channels_as_artifacts: on
 code_channels_auto_close: on
 code_channels_browse: on
 code_channels_canvas_menu: on
@@ -344,6 +346,7 @@ code_channels_pr_comment_mentions: on
 code_channels_pr_link_tabs: on
 code_channels_pr_markdown_it: on
 code_channels_pr_state_picker: on
+code_channels_pr_tab_peek_github: on
 code_diff_comments: on
 code_review_requested_in_activity: on
 composer_control_simplification_expansion: on
@@ -360,13 +363,13 @@ composer_control_simplifications_send_button: on
 composer_dictation: on
 composer_type_time_smart_quotes: on
 composer_unfurl_blocked_link_warning: on
-consolidate_app_profile_fetching: on
 contact_sales_modal_refactor: on
 conversations_archive_recommendations: on
 conversations_archive_ui: on
 convert_expired_bespoke_to_ss: control, treatment
 convert_md_to_canvas: on
 copy_messages_as_markdown: on
+crm_pulse: on
 crm_upsell_modal: control, treatment
 cssi_remove_feedback_at_slack_email_fe: on
 cuddles_unset_property: on
@@ -391,6 +394,7 @@ desktop_search_indexing: on
 desktop_search_recents_read: on
 desktop_search_recents_write: on
 desktop_stealth_dogfood_updates: on
+desktop_theme_follows_os: on
 desktop_transcript_reading_integrity_metric: on
 detect_go_links: on
 disable_existing_window_refocus: on
@@ -447,6 +451,7 @@ exclude_automations_filter: on
 exclude_joiner_setup_flow: on
 expand_flag_message_to_private_threads_v2: on
 external_connections_already_member_copy: on
+external_file_unread_badge: on
 external_huddles: on
 external_huddles_experiment: control
 fe_block_sharing_file_types: on
@@ -479,7 +484,7 @@ file_trash_updates: on
 files_and_artifacts_from_meetings: on
 files_info_pane_count_style: on
 files_suggestions_api: on
-files_tab_nux_v2: control, treatment_vertical_banner
+files_tab_nux_ga: on
 filter_dormant_channels: on
 find_in_thread: on
 find_in_thread_resolve_mentions: on
@@ -730,6 +735,7 @@ ml_autocomplete_search_filter_self_boost: treatment
 ml_autocomplete_top_users_by_name: treatment
 ml_message_eisenhower_labeling: on
 mny_13634_trial_menu_compare_plans: on
+mny_13636_trial_cta_fallback: on
 mny_13954_slackbot_pro_trial_campaign: on
 mobile_browser_file_links_bug_fix: on
 move_channel_tabs_settings: on
@@ -857,8 +863,10 @@ rich_html_import: on
 rich_text_headers_and_dividers: on
 rimeto_profile_show_default_phone_webapp: on
 rtl_support: on
+rtm_member_count_deltas: on
 rtp_modal: control, treatment
 sales_home_recent_updates: on
+sales_home_surface_widget: on
 salesforce_channels_swarm_knowledge_ai: on
 salesforce_channels_wfb_trigger: on
 salesforce_channels_wfb_trigger_granular_filters: on
@@ -970,10 +978,12 @@ skill_author_role: on
 skip_redundant_jump_to_timestamp: treatment
 slack6_clogging_visit_attribution: on
 slack6_cmdk_thread_recents: on
+slack6_pinned_agents: on
 slack6_search_cmdk_centered: on
 slack6_search_find_in_channel_popover: on
 slack6_search_find_in_channel_split_view: on
 slack6_search_srp_polish: on
+slack6_thread_quick_nav: on
 slack6_todo_badging: on
 slack_agent_bindings: on
 slack_ai_file_summaries: on
@@ -1041,6 +1051,7 @@ slackbot_ai_gpt_live_desktop: on
 slackbot_ai_gpt_live_view_context: on
 slackbot_ai_grace_period_admin: on
 slackbot_ai_live_voice_coachmark: on
+slackbot_ai_mcp_suggestion_card: treatment
 slackbot_ai_model_override_button: on
 slackbot_ai_org_instructions: on
 slackbot_ai_paywall_redesign: on
@@ -1119,6 +1130,7 @@ slackbot_member_profile_prompts: on
 slackbot_message_actions_suggested_prompts: on
 slackbot_onboarding: control, treatment
 slackbot_onboarding_next: on
+slackbot_paywall_redesign: control, treatment
 slackbot_pro: on
 slackbot_prompt_sharing_slimline: on
 slackbot_quick_share: on
@@ -1420,6 +1432,7 @@ workflow_interactivity_next: on
 workflow_templates_collaborators: on
 workflow_templates_editing: on
 workflow_templates_previews: on
+working: button
 workspace_context_for_netskope: on
 workspace_modal_shared_invite_link_tenured_teams: control, treatment
 workspace_switcher_improvements: on

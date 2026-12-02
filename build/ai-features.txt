@@ -1,5 +1,3 @@
-a2a_agent_credential
-a2a_agent_oauth
 a2a_agent_slack_access
 a2a_agent_slack_access_events
 a2a_agent_slack_access_scopes
@@ -11,6 +9,7 @@ about_page_features_mcp_servers
 accepter_email_verification_prompt
 action_items_empty_state_slackbot_button
 action_library_context_agents
+activity_agent_app_badge
 activity_agent_sessions_peek
 activity_agent_sessions_tab
 activity_slackbot_task_row
@@ -42,6 +41,7 @@ admin_analytics_admin_site_slackbot
 admin_analytics_agents_usage_agent_filter
 admin_analytics_agents_usage_agent_select
 admin_analytics_agents_usage_channel_agents_panel
+admin_analytics_agents_usage_chart_agent_select
 admin_analytics_agents_usage_clear_filters
 admin_analytics_agents_usage_no_data_banner
 admin_analytics_agents_usage_tab_click
@@ -86,7 +86,6 @@ agent_binding_line_too_large
 agent_browser
 agent_browser_message_sent
 agent_browser_open_dm
-agent_browser_tab_rail_coachmark
 agent_browser_tabbed_view_header_title
 agent_builder_prototype
 agent_button
@@ -131,6 +130,7 @@ agent_dm_details_settings
 agent_dm_details_settings_empty
 agent_dm_details_settings_shown_in_conversation
 agent_dm_details_settings_view
+agent_dm_details_skill_limit
 agent_dm_details_skill_row
 agent_dm_details_skill_switch
 agent_dm_details_skills
@@ -145,7 +145,6 @@ agent_dm_sessions_indicator
 agent_dm_sessions_missing_roots_fetch
 agent_dm_sessions_section
 agent_dm_sessions_section_empty
-agent_dm_sessions_section_empty_filtered
 agent_dm_sessions_section_empty_state
 agent_dm_sessions_section_groups
 agent_dm_sessions_section_loading
@@ -376,12 +375,14 @@ agentic_ia_opted_out
 agentic_ia_product_demo_mode_active_everywhere
 agentic_ia_product_demo_mode_turned_on_privacy_mode
 agentic_ia_quiet_badging
+agentic_ia_sidebar_admin_requests
 agentic_ia_sidebar_agenda
 agentic_ia_sidebar_browse
 agentic_ia_sidebar_filter
 agentic_ia_sidebar_inbox
 agentic_ia_sidebar_nav
 agentic_ia_slackbot
+agentic_ia_slackbot_history_secondary
 agentic_ia_slackbot_jellyfish
 agentic_ia_slackbot_jellyfish_composer
 agentic_ia_slackbot_jellyfish_keep_chatting
@@ -482,6 +483,7 @@ ai_app_data_access_details_modal
 ai_app_history_conversation_item
 ai_app_history_tab_view
 ai_app_history_view
+ai_app_overview_message_column
 ai_app_split_view_id_self_heal
 ai_app_view_column
 ai_apps
@@ -746,6 +748,7 @@ anthropic
 app_3p_agent_tasks
 app_agent_nugget
 app_agent_reply_nugget
+app_not_agent
 app_profile_suggested_prompt
 app_requests_agentic_ia_browse
 app_update_button_mcp_connect
@@ -883,7 +886,6 @@ channel_invite_suggestions_file_share_slackbot_message
 channel_join_ai_section_recommendation
 channel_join_experience_with_agents
 channel_join_slackbot_summary
-channel_onboarding_banner_prompt
 channel_open_with_ai_sampling_channel_summary_contextual_nudge
 channel_section_menu__slackbot_more_conversation
 channel_section_menu__slackbot_recents_count
@@ -934,6 +936,7 @@ create_task_with_slackbot
 create_with_slackbot
 crm_assistant
 crm_onboarding_resolve_slackbot_permission
+custom_agents_browser
 custom_prompt
 custom_prompt_result
 customize_emoji_add_dialog_upload_image_prompt
@@ -1253,10 +1256,14 @@ mcp_servers_admin
 mcp_servers_changed
 mcp_servers_list
 mcp_servers_settings_modal
+mcp_service
+mcp_service_type
 mcp_slack_connect_allowlist
 mcp_status_check_failed
 mcp_suggest_turn_on_
 mcp_suggest_turn_on_deny
+mcp_suggestion_connect
+mcp_suggestion_dismiss
 mcp_task_
 mcp_tool_blocked_change_prefs
 mcp_tool_details_modal
@@ -1361,6 +1368,12 @@ permanent_browser_instance_agent_tasks
 permanent_browser_instance_unified_file_picker_skills
 permissions_prompt
 pinned_agent_suggestion_dismissed
+pinned_agents_activity
+pinned_agents_card
+pinned_agents_chat
+pinned_agents_resize_handle
+pinned_agents_scrim
+pinned_agents_toggle
 pinned_slackbot
 plans_page_slack_ai_banner
 plans_page_slack_ai_discount_hero_banner
@@ -1621,6 +1634,7 @@ skill_canvas
 skill_detail
 skill_detail_aggregate_metrics_fetch_failed
 skill_detail_record_view_failed
+skill_enabled_for_other_agent
 skill_file_id
 skill_general_access_level
 skill_instructions_modal
@@ -1630,6 +1644,7 @@ skill_mcp_recommendation_auth
 skill_menu_canvas
 skill_menu_detail
 skill_name
+skill_not_found
 skill_overflow_menu
 skill_permalink
 skill_permalink_missing
@@ -1667,6 +1682,7 @@ skill_suggestion_create
 skill_suggestion_create_scheduled
 skill_suggestion_create_task
 skill_suggestion_dismiss
+skill_suggestion_enable
 skill_suggestion_report_copy_link
 skill_suggestion_report_share
 skill_suggestion_share
@@ -1681,6 +1697,7 @@ skills_invoked_count_28d
 skills_popup_banner
 skills_popup_banner_create_skill
 skills_popup_banner_dismiss
+slack6_pinned_agents
 slack_agent_bindings
 slack_ai
 slack_ai__access
@@ -1903,6 +1920,7 @@ slackbot_ai_live_voice_button_shown
 slackbot_ai_live_voice_coachmark
 slackbot_ai_mcp_connector_suggestions
 slackbot_ai_mcp_context_bar_cta
+slackbot_ai_mcp_suggestion_card
 slackbot_ai_meet_slackbot
 slackbot_ai_memory_nux
 slackbot_ai_mini_nux
@@ -2078,6 +2096,7 @@ slackbot_desktop_context
 slackbot_dive_deeper
 slackbot_dm
 slackbot_dm_nudge
+slackbot_dm_only
 slackbot_dm_sent
 slackbot_embed
 slackbot_enabled
@@ -2217,6 +2236,7 @@ slackbot_onboarding_guided
 slackbot_onboarding_next
 slackbot_onboarding_next_force
 slackbot_paywall_previews_tried
+slackbot_paywall_redesign
 slackbot_peek
 slackbot_plan_card
 slackbot_plan_limits_learn_more
@@ -2440,6 +2460,7 @@ toggle_slackbot
 too_many_agents
 too_many_mcp_servers
 translate_mcp_reload
+trial_start_slackbot_dm
 trigger_not_allowed_for_ai_prompt_step
 trigger_type_not_supported_ask_agentforce
 try_other_prompts

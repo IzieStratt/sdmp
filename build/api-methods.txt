@@ -49,7 +49,6 @@ admin.apps.allowlistAutomation.rules.reorder
 admin.apps.allowlistAutomation.rules.update
 admin.apps.approve
 admin.apps.approved.list
-admin.apps.cancel
 admin.apps.clearResolution
 admin.apps.config.lookup
 admin.apps.config.set
@@ -1261,6 +1260,8 @@ sfdc.activities.listRecentUpdates
 sfdc.activities.update
 sfdc.admin.configs.get
 sfdc.admin.configs.set
+sfdc.admin.connectRequests.get
+sfdc.admin.connectRequests.set
 sfdc.admin.currency.get
 sfdc.admin.currency.set
 sfdc.admin.emailCapture.get
@@ -1383,6 +1384,7 @@ sfdc.records.performQuickAction
 sfdc.records.undelete
 sfdc.salesTracker.convertLead
 sfdc.salesTracker.getContent
+sfdc.salesTracker.getPipelineSummary
 sfdc.salesTracker.getSchema
 sfdc.salesTracker.getStageSettings
 sfdc.salesTracker.updateStageSettings
@@ -1670,7 +1672,6 @@ workflows.channels.add
 workflows.createFromTemplate
 workflows.errorVisibility.alertSettings.get
 workflows.errorVisibility.alertSettings.set
-workflows.errorVisibility.digest.send
 workflows.featured.add
 workflows.featured.remove
 workflows.notificationOptOut.info

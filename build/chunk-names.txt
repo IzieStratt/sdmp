@@ -46,7 +46,6 @@ canvas-data-visualization-block
 canvas-mermaid
 canvas-model-browser
 canvas-share-dialog
-channel-join-requests-debug
 child-window-slackbot-jellyfish
 client-about-ai-app-view
 client-activity-agent-sessions
@@ -57,6 +56,7 @@ client-activity-huddles
 client-activity-inbox-view
 client-activity-pull-requests
 client-activity-sidebar-prototype-view
+client-admin-requests-view
 client-agenda-view
 client-agent-browser-agent-exchange-view
 client-agent-browser-my-agents-view
@@ -125,7 +125,9 @@ client-code-channel-view-renderer
 client-code-channels-browser-view
 client-creator-guided-setup-canvas-banner
 client-creator-guided-setup-list-banner
+client-crm-pulse-view
 client-crm-sales-home-view
+client-custom-agents-view
 client-deleted-unified-files-view
 client-dev-tools-panel
 client-dms-list-view
@@ -365,6 +367,8 @@ gif-picker-by-slash-command
 hls.js
 huddle-compact-device-menu-overlay
 huddle-files-view
+huddle-readiness-checker
+huddle-runtime-tracers
 img_dragdrop_threads_sprites_2x_png-img_multi-channel-guest-invite-modal_request-sent-dark_sv-cbf18e
 img_setup_blob_svg-img_trial_gift-box_svg-img_trial_tag_svg-js_modern_components_growth-kit_c-f0f479
 jp-pocket-guide-v2-flow-host
@@ -581,8 +585,6 @@ lottie-sales-tracker
 lottie-settings-animations.json
 lottie-shared-invite-confetti.json
 lottie-sidebar-party-emoji.json
-lottie-sidebar-simplification-coachmark-animation-dark.json
-lottie-sidebar-simplification-coachmark-animation-light.json
 lottie-sidebar-sweeper-leave-inactive-channels.de-DE.json
 lottie-sidebar-sweeper-leave-inactive-channels.en-GB.json
 lottie-sidebar-sweeper-leave-inactive-channels.en-US.json
@@ -595,7 +597,6 @@ lottie-sidebar-sweeper-leave-inactive-channels.ko-KR.json
 lottie-sidebar-sweeper-leave-inactive-channels.pt-BR.json
 lottie-sidebar-sweeper-leave-inactive-channels.zh-CN.json
 lottie-sidebar-sweeper-leave-inactive-channels.zh-TW.json
-lottie-sidebar-visual-updates-coachmark-animation.json
 lottie-slack-ai-nux-recap-coachmark-dark
 lottie-slack-ai-nux-recap-coachmark-light
 lottie-slack-ai-recap-empty-state-dark
@@ -934,6 +935,7 @@ megaphone-dunning-notice-container
 megaphone-eac-onboarding-secondary-view-banner
 megaphone-edu-discount-sidebar-promo
 megaphone-education-manage-sidebar-coachmark
+megaphone-education-promotion-workspace-menu
 megaphone-education-share-channel-section-coachmark
 megaphone-email-to-case-setup-promo-banner
 megaphone-end-upgrade-banner
@@ -989,7 +991,6 @@ megaphone-message-pane-input-channel-archive-banner
 megaphone-message-pane-input-channel-join-banner
 megaphone-mobile-social-proof-banner
 megaphone-muted-channels-reactive-coachmark
-megaphone-nested-branches-awareness-banner
 megaphone-new-entry-point-coachmark
 megaphone-new-support-home-for-orgcs-coachmark
 megaphone-new-team-cloud-storage-hero-banner
@@ -1055,7 +1056,6 @@ megaphone-sidebar-menu-header-upgrade-cta
 megaphone-sidebar-setup-space-header-banner
 megaphone-sidebar-sweeper-leave-channels-banner
 megaphone-sidebar-trial-badge-wrapper
-megaphone-sidebar-visual-updates-coachmark
 megaphone-skills-command-autocomplete-menu-header-banner
 megaphone-slack-connect-external-channel-disconnection-warning-banner
 megaphone-slack-connect-message-input-invitee-banner
@@ -1088,6 +1088,7 @@ megaphone-stp-floating-banner
 megaphone-stp-modal
 megaphone-straight-to-biz-plus-header-banner
 megaphone-straight-to-paid-modal
+megaphone-straight-to-paid-workspace-menu-primary
 megaphone-straight-to-paid-workspace-menu-primary-time-limit
 megaphone-straight-to-paid-workspace-menu-secondary
 megaphone-straight-to-paid-workspace-menu-secondary-upgrade-cta
@@ -1569,10 +1570,12 @@ shared-js_modern_components_portable_quip-popout_quip-comment-stream-view_tsx
 shared-js_modern_components_saved-for-later_bookmarks_bookmarks-page_tsx
 shared-js_modern_components_saved-for-later_later-todos-ui_row-renderers_later-todo-row_tsx-j-323db6
 shared-js_modern_components_saved-for-later_saved-for-later-page_tsx
+shared-js_modern_components_search_agentic-ia_find-in-channel_use-find-in-channel-announcer_t-93087d
 shared-js_modern_components_search_filters_search-filter-celebration_tsx-js_modern_components-fb2013
 shared-js_modern_components_search_filters_search-filter-in_tsx-js_modern_components_search_f-f319c7
-shared-js_modern_components_search_search-filter-sort_tsx-js_modern_components_search_search--fb6957
+shared-js_modern_components_search_search-filter-sort_tsx
 shared-js_modern_components_search_search-filters_tsx
+shared-js_modern_components_search_search-message_search-message-skeleton_tsx-js_modern_compo-e3118d
 shared-js_modern_components_search_search-view_tsx
 shared-js_modern_components_search_unified_message-list-item_tsx
 shared-js_modern_components_setup-page_hooks_use-stp-asymmetric-discount-costs_ts-js_modern_c-684468
@@ -1615,17 +1618,17 @@ shared-js_modern_redux_stores_bookmarks-store_thunks_ensure-bookmarks-are-presen
 shared-js_modern_redux_stores_modern-selling-store_thunks_open-edit-workflow_ts-js_projects_s-bdf161
 shared-js_modern_redux_stores_slack-connect-prefs-store_selectors_ts
 shared-js_modern_redux_stores_tasks-v2-store_thunks_ts
-shared-js_modern_utility_navigation_is-navigation-shortcut_ts-js_projects_client-v2_component-b32d78
 shared-js_modern_utility_snippet-file-types_ts
 shared-js_modern_utility_video-effects_segmentation-effect-pipeline_ts
 shared-js_projects_client-v2_components_agentic-ia_browse-and-find_panes_automations-browser--f4a826
-shared-js_projects_client-v2_components_agentic-ia_browse-and-find_panes_files-browser-instan-fb1f57
+shared-js_projects_client-v2_components_agentic-ia_browse-and-find_panes_files-browser-instan-cb3047
 shared-js_projects_client-v2_components_agentic-ia_browse-and-find_toolbar_browse-filters-menu_tsx
 shared-js_projects_client-v2_components_agentic-ia_browse-and-find_toolbar_browse-toolbar_tsx
 shared-js_projects_client-v2_components_agentic-ia_conversation-lists_get-thread-activity_ts--553cef
 shared-js_projects_client-v2_components_agentic-ia_conversation-lists_use-dms-list_ts-js_mode-7dc7ce
 shared-js_projects_client-v2_components_agentic-ia_slackbot-jellyfish_slackbot-jellyfish_tsx
 shared-js_projects_client-v2_components_find-tab_browse-sidebar_browse-sidebar_tsx
+shared-js_projects_client-v2_components_ia4_sidebar-header_tsx
 shared-js_projects_client-v2_components_ia4_views_browse-channels-view_tsx
 shared-js_projects_client-v2_components_ia4_views_external-file-view_tsx
 shared-js_projects_client-v2_components_ia4_views_hooks_use-files-from-meetings-explorer_tsx
@@ -1655,7 +1658,6 @@ singer-web-companion
 skill-share-consent-modal
 slack-kit-debug
 slack_beacon
-slackbot-ai-skill-templates-modal
 slackbot-ai-skills-explore-modal
 slackbot-ai-upgrade-paywall
 slackbot-apps-modal
@@ -1709,15 +1711,15 @@ vendors-js_modern_generated_types_api_methods_slackbot_mcp_call-tool_ts-js_moder
 vendors-legacy-node_modules_amazon-chime-sdk-js-exp_build_audiovideocontroller_DefaultAudioVi-fac2df
 vendors-legacy-node_modules_bidi-js_dist_bidi_mjs
 vendors-legacy-node_modules_c3_c3_js
-vendors-legacy-node_modules_codemirror-graphql_mode_js-node_modules_codemirror_mode_apl_apl_j-cb004c
 vendors-legacy-node_modules_codemirror-mode-elixir_dist_codemirror-mode-elixir_m_js-node_modu-dd9dcd
 vendors-legacy-node_modules_codemirror_addon_mode_overlay_js-node_modules_codemirror_addon_mo-575ca1
 vendors-legacy-node_modules_codemirror_lib_codemirror_js
+vendors-legacy-node_modules_codemirror_mode_apl_apl_js-node_modules_codemirror_mode_diff_diff-d7cce8
 vendors-legacy-node_modules_codemirror_mode_asciiarmor_asciiarmor_js-node_modules_codemirror_-2d867a
 vendors-legacy-node_modules_codemirror_mode_clike_clike_js-node_modules_codemirror_mode_pug_p-1302c7
 vendors-legacy-node_modules_codemirror_mode_handlebars_handlebars_js-node_modules_codemirror_-fb770f
 vendors-legacy-node_modules_codemirror_mode_htmlmixed_htmlmixed_js
-vendors-legacy-node_modules_cuid_index_js-node_modules_grapheme-splitter_index_js-node_module-e27f6e
+vendors-legacy-node_modules_cuid_index_js-node_modules_murmurhash-js_index_js-node_modules_au-48b24d
 vendors-legacy-node_modules_cytoscape_dist_cytoscape_esm_mjs
 vendors-legacy-node_modules_d3-path_src_path_js-node_modules_d3-scale_src_index_js
 vendors-legacy-node_modules_d3-selection_index_js
@@ -1725,6 +1727,7 @@ vendors-legacy-node_modules_dagre-d3-es_src_dagre_index_js
 vendors-legacy-node_modules_echarts_core_js-node_modules_echarts_lib_chart_bar_install_js-nod-48d001
 vendors-legacy-node_modules_fflate_esm_browser_js
 vendors-legacy-node_modules_formik_dist_formik_esm_js
+vendors-legacy-node_modules_grapheme-splitter_index_js
 vendors-legacy-node_modules_hls_js_dist_hls_mjs-node_modules_hls_js_dist_hls_worker_js
 vendors-legacy-node_modules_lottie-web_build_player_lottie_js
 vendors-legacy-node_modules_markdown-it_index_mjs
@@ -1871,6 +1874,7 @@ vendors-legacy-node_modules_zod_v4_index_js
 vendors-node_modules_bidi-js_dist_bidi_mjs
 vendors-node_modules_codemirror_addon_mode_overlay_js-node_modules_codemirror_addon_mode_simp-9e4109
 vendors-node_modules_codemirror_lib_codemirror_js
+vendors-node_modules_codemirror_mode_apl_apl_js-node_modules_codemirror_mode_diff_diff_js-nod-69efb1
 vendors-node_modules_codemirror_mode_clike_clike_js-node_modules_codemirror_mode_pug_pug_js-n-848729
 vendors-node_modules_codemirror_mode_handlebars_handlebars_js-node_modules_codemirror_mode_ha-19a04b
 vendors-node_modules_codemirror_mode_htmlmixed_htmlmixed_js
@@ -2046,7 +2050,7 @@ vendors-node_modules_shikijs_themes_dist_rose-pine-moon_mjs
 vendors-node_modules_shikijs_themes_dist_rose-pine_mjs
 vendors-node_modules_shikijs_themes_dist_snazzy-light_mjs
 vendors-node_modules_shikijs_themes_dist_tokyo-night_mjs
-vendors-node_modules_tinyspeck_slack-desktop-types_utils_utils_ts-js_modern_generated_types_a-6c54d9
+vendors-node_modules_tinyspeck_slack-desktop-types_utils_utils_ts-js_modern_generated_types_a-e94a17
 vendors-node_modules_zod_v4_index_js
 video-effects
 video-recorder

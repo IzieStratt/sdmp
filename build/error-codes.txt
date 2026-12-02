@@ -32,6 +32,7 @@ agent_disabled
 agent_is_not_cka
 agent_not_found
 agent_session_not_found
+agent_skill_limit_reached
 agent_state_invalid_type
 agent_state_not_found
 agent_unavailable
@@ -41,6 +42,7 @@ already_answered
 already_enabled
 already_enforced
 already_exported
+already_in_call
 already_in_channel
 already_in_huddle
 already_in_list
@@ -61,11 +63,12 @@ app_creation_failed
 app_dir_only_fail
 app_edit_disabled
 app_error
+app_id_mismatch
 app_install_failure
 app_management_app_not_installed_on_org
 app_missing_scope
+app_not_agent
 app_not_available_in_channel
-app_not_eligible_for_auto_install
 app_not_found
 app_not_installed
 app_not_subscribed
@@ -82,7 +85,6 @@ auth_not_available
 auth_required
 auth_type_not_supported
 authentication_failure
-auto_install_rule_creation_failed
 bad_email_domain
 bad_image
 bad_timestamp
@@ -307,6 +309,7 @@ error_bad_wide
 error_connecting_to_salesforce
 error_fetching_activities
 error_fetching_permissions
+error_fetching_pipeline
 error_fetching_tasks
 error_invalid_alias
 error_lower_case_names_only
@@ -501,6 +504,7 @@ invalid_block_id
 invalid_blocks
 invalid_blocks_format
 invalid_bookmark_type
+invalid_category
 invalid_channel
 invalid_channel_esc
 invalid_channel_id
@@ -534,6 +538,7 @@ invalid_field_api_name
 invalid_file_permissions_file_id
 invalid_file_permissions_format
 invalid_file_permissions_grant
+invalid_filter
 invalid_function_type
 invalid_grant
 invalid_handoff_channel_externally_shared
@@ -587,6 +592,7 @@ invalid_request
 invalid_request_id
 invalid_request_params
 invalid_requests
+invalid_response
 invalid_role_id
 invalid_salesforce_agent_user_id
 invalid_salesforce_org
@@ -802,7 +808,6 @@ not_allowed
 not_allowed_for_external_workspaces
 not_allowed_for_grid_workspace
 not_allowed_for_record_channels
-not_allowed_to_create_automation_rule
 not_an_admin
 not_an_enterprise
 not_authed
@@ -1008,6 +1013,7 @@ silent_share_is_not_allowed
 silent_share_not_supported_for_file_type
 single_click_button_in_use
 skill_is_auto_enabled
+skill_not_found
 skill_support_disabled
 slack_connect_blocked_file_type
 slack_connect_canvas_contain_file_sharing_blocked

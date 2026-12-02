@@ -14,6 +14,7 @@ fields: data_visualization: force_legacy_layout, chart, size, block_kit
 fields: data_visualization: force_legacy_layout, chart, size, block_kit, type, segments, label, value, axis_config, series, data, name
 fields: header: text, level, style
 fields: image: image_url, alt_text, is_image_full_width, image_width, image_height, image_bytes, title, container_id, slack_file, max_width, max_height, open_file_viewer, remove_top_margin, is_in_app_view, sender_member_id, service_id, disable_image_actions, display_image_without_link, display_image_with_border, can_collapse_image
+fields: loading: accessibility_label
 fields: mcp_app: service_type, executor_id, app_id, tool_name, tool_use_id, uri, mime_type
 fields: message_embed: team_id, channel, ts
 fields: page: file_id, fallback_text, app_id, has_ai_generated_content
@@ -45,11 +46,10 @@ fields: rich_text_quote: elements, border, no_border_top_cap, no_border_bottom_c
 fields: rich_text_section: elements
 fields: salesforce_record_card: fields, salesforce_org_id, sobject_api_name, record_name, object_label, record_id, total_field_count
 fields: search_top_results: query, results
-fields: section: text, fields, accessory, is_loading, action_error, should_stack_text_fields, should_truncate_text, remove_top_margin, should_use_small_status_indicators, should_stack_accessory, should_place_stacked_accessory_after_text, should_stack_fields_when_narrow
+fields: section: text, fields, accessory, is_loading, action_error, should_stack_text_fields, should_truncate_text, remove_top_margin, should_use_small_status_indicators, should_stack_accessory, should_stack_fields_when_narrow
 fields: share_prompt: block
 fields: share_shortcut: block
 fields: share_skill: label, file_id, description, team_id, source_org_name, share_code
-fields: share_workflow: app_id, blocks
 fields: table: rows, column_settings, container_id, caption, is_caption_visible
 fields: task_card: task_id, title, status, details, output, sources, app_id
 fields: timeline: points, summary
@@ -149,7 +149,6 @@ registered: section
 registered: share_prompt
 registered: share_shortcut
 registered: share_skill
-registered: share_workflow
 registered: skill
 registered: split_button
 registered: table

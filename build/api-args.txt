@@ -71,7 +71,7 @@ agents.mcp.settings.listTools: agent_app_id, cursor, server_id
 agents.mcp.settings.setServerEnabled: agent_app_id, is_enabled, server_id
 agents.sessions.setResponseMode: agent_response_mode, bot_user_id, channel_id, thread_ts
 agents.sessions.stop: bot_user_id, channel, thread_ts
-agents.socialProof.info: bot_user_id
+agents.socialProof.info: bot_user_id, is_prefetch
 agents.threads.archive: channel, thread_ts
 agents.threads.rename: channel, name, thread_ts
 ai.agents.channelAgent.configure: channel_id, custom_instructions, include_all_files, include_all_messages, proactive_replies
@@ -123,7 +123,7 @@ ai.alpha.slackbot.skillCategories.update: category_id, name
 ai.alpha.slackbot.skillSets.addToLibrary: skill_set_id
 ai.alpha.slackbot.skillSets.removeFromLibrary: skill_set_id
 ai.alpha.slackbot.skills.activate: skill_id
-ai.alpha.slackbot.skills.addToLibrary: builtin_skill_id, force_copy, skill_id, source
+ai.alpha.slackbot.skills.addToLibrary: force_copy, skill_id, source
 ai.alpha.slackbot.skills.adminDeactivate: deactivation_reason, skill_file_id
 ai.alpha.slackbot.skills.adminReactivate: skill_file_id
 ai.alpha.slackbot.skills.browse: created_by_user, cursor, in_library, is_browse_grid, is_org_template, item_type, limit, order_by, query
@@ -232,7 +232,7 @@ bookmarks.preview: channel, link
 bookmarks.remove: bookmark, channel
 bookmarks.reorder: bookmark_type, center, channel, entity_id, left, parent_id, right
 bots.info: bots
-calendar.event.copy: channel, event_id, file_id, key, message_ts, scope
+calendar.event.copy: channel, event_id, message_ts
 calendar.event.create: attendee_user_ids, calendar_id, description, end, meeting_url, start, title
 calendar.event.getByEventLinkId: event_link_id
 calendar.event.info: event_id
@@ -377,9 +377,11 @@ conversations.validateName: name, team_id
 conversations.view: channel, no_emojis
 dataResidency.status: mock_region_name
 developer.apps.mcp.updateToolsSnapshot: app_id, mcp_server_id
+developer.apps.migration.convertToGranularBotApp: app, scope_bot, scope_user, service
 developer.apps.owners.add: app_id, user_id
 developer.apps.owners.list: app_id
 developer.apps.owners.remove: app_id, user_id
+developer.apps.suggestions.update: app, service, suggestion_url, user
 dialog.get: dialog_id
 dialog.notifyCancel: dialog_id
 directory.disconnect: provider
@@ -405,7 +407,7 @@ emoji.collections.list: installed_only
 emoji.getInfo: name
 emoji.removeCollection: collection_id
 enterprise.apps.search: limit, query
-enterprise.channels.admin.listDefault: file, limit
+enterprise.channels.admin.listDefault: filename, limit, mime_type, open_edit, service_stub
 enterprise.channels.admin.removeDefault: channel
 enterprise.channels.admin.removeMandatory: channel, prefs
 enterprise.channels.admin.setDefault: channel, prefs
@@ -422,7 +424,6 @@ enterprise.teams.prefs.get: team
 enterprise.usergroups.teams.get: search_term, sort_dir, usergroup
 enterprise.usergroups.teams.remove: teams, usergroup
 enterprise.usergroups.teams.setProvisioning: auto_provision, team, usergroup
-enterprise.users.profile.set: profile, set_active, user
 enterpriseSearch.getConnectorFilters: app_id
 enterpriseSearch.getEntity: lookup_function, record_id
 enterpriseSearch.listConnectorActions: app_id
@@ -552,7 +553,6 @@ huddles.get: huddle_id
 huddles.history: channels, cursor, limit, missed_huddles_only, scope_to
 huddles.knock: channel_id
 huddles.knockResponse: huddle_id, response, user_id
-huddles.readiness: regions
 huddles.recording.auditLog: huddle_id
 huddles.recording.cancel: huddle_id, should_pause
 huddles.recording.setLanguage: huddle_id, locale
@@ -661,7 +661,7 @@ rooms.inviteResponse: channel_id, response, room_id
 rooms.join: multidevice, regions
 rooms.leave: attendee_id, call_id, channel_id, reason
 rooms.notifyMember: channel_id, user_id
-rooms.request: app, channel
+rooms.request: app, channel, room
 rooms.startTranscription: call_id
 rooms.stopTranscription: call_id
 salesHome.admin.addMembers: salesforce_org_id, users
@@ -708,7 +708,7 @@ search.modules.channels: browse, channel_type, count, cursor, exclude_my_channel
 search.modules.external: app_id, client_req_id, cursor, highlight, query, query_rewrite_disabled, search_app_args
 search.modules.files: canvas_template_type_filter, count, exclude_org_visible, file_title_only, filters, module, only_org_visible, page, query, search_exclude_bots, skip_excluding_canned_templates, sort, sort_dir
 search.modules.workObjects: client_req_id, highlight, query, query_rewrite_disabled, search_only_my_channels, sort, sort_dir
-search.save: slackbot_thread_ts, terms, type
+search.save: client_req_id, count, cursor, search_session_id, slackbot_thread_ts, terms, type, view
 search.team: query
 sfdc.activities.list: item_types, next_limit, owned_by_me, page_key, past_limit, record_id, relative_date_range, salesforce_org_id
 sfdc.activities.listForUser: include_completed, limit, salesforce_org_id
@@ -819,6 +819,9 @@ slackbot.projects.threads.add: channel_id, project_id, thread_ts, ui_surface
 slackbot.projects.threads.list: cursor, limit, project_id
 slackbot.projects.threads.remove: project_thread_id, ui_surface
 slackbot.projects.threads.update: project_id, project_thread_id, ui_surface
+slackbot.skills.library.add: app_id, skill_id
+slackbot.skills.library.remove: app_id, skill_id
+slackbot.skills.list: cursor, limit
 slackbot.suggestions.list: channel_id, limit, message_ts, type
 slides.update: content, id, title
 solutions.collaborators.add: collaborator_ids, solution_template_id

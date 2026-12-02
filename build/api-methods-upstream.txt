@@ -47,7 +47,6 @@ admin.apps.allowlistAutomation.rules.reorder
 admin.apps.allowlistAutomation.rules.update
 admin.apps.approve
 admin.apps.approved.list
-admin.apps.cancel
 admin.apps.clearResolution
 admin.apps.config.lookup
 admin.apps.config.set
@@ -662,10 +661,12 @@ developer.apps.config.listInstalledScopes
 developer.apps.events.subscriptions.updateSubs
 developer.apps.events.subscriptions.verifyURL
 developer.apps.mcp.updateToolsSnapshot
+developer.apps.migration.convertToGranularBotApp
 developer.apps.owners.add
 developer.apps.owners.list
 developer.apps.owners.remove
 developer.apps.secret.regenerate
+developer.apps.suggestions.update
 developer.apps.updateNotification.send
 dialog.get
 dialog.notifyCancel
@@ -1200,6 +1201,8 @@ sfdc.activities.listRecentUpdates
 sfdc.activities.update
 sfdc.admin.configs.get
 sfdc.admin.configs.set
+sfdc.admin.connectRequests.get
+sfdc.admin.connectRequests.set
 sfdc.admin.currency.get
 sfdc.admin.currency.set
 sfdc.admin.emailCapture.get
@@ -1322,6 +1325,7 @@ sfdc.records.performQuickAction
 sfdc.records.undelete
 sfdc.salesTracker.convertLead
 sfdc.salesTracker.getContent
+sfdc.salesTracker.getPipelineSummary
 sfdc.salesTracker.getSchema
 sfdc.salesTracker.getStageSettings
 sfdc.salesTracker.updateStageSettings
@@ -1616,7 +1620,6 @@ workflows.channels.add
 workflows.createFromTemplate
 workflows.errorVisibility.alertSettings.get
 workflows.errorVisibility.alertSettings.set
-workflows.errorVisibility.digest.send
 workflows.featured.add
 workflows.featured.remove
 workflows.notificationOptOut.info

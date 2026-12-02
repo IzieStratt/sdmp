@@ -5,6 +5,9 @@
 #{channelName} is excluded. Slackbot won’t respond there.
 #{channelName} is restricted from AI use, which already keeps Slackbot out. Allow AI use in Channel management first.
 #{channelName} isn’t excluded. Slackbot responds there when mentioned.
+% in direct messages
+% in private channels
+% in public channels
 (Agent Deleted)
 (Agent Unavailable)
 (Agentforce not enabled)
@@ -62,6 +65,8 @@ Activate as a Multi-Channel Guest
 Activate as a Single-Channel Guest
 Activate rule
 Activation requested
+Active people in your organization
+Active people in your workspace
 Acts as an MCP server
 Add Agent To Workspaces
 Add Agent To {workspaceCount} Workspaces
@@ -83,12 +88,14 @@ Add a prompt
 Add a workspace to control who can access this server.
 Add an asterisks (*) before the name if it’s a wildcard domain.
 Add an integration
+Add at least one person or group to save.
 Add default for future workspaces
 Add domain
 Add each URL domain on a different line.
 Add each domain on a different line.
 Add each email domain on a different line.
 Add members to {workspaceName}
+Add people to {workspaceName}
 Add to Workspaces
 Add to more workspaces
 Add to workspaces
@@ -137,10 +144,10 @@ All domains are allowed.
 All email and link invitations
 All files shared in this channel up until this point will remain publicly accessible.
 All invitations
-All ratings
 All recommendations are currently archived.
 All resolutions
 All search
+All-Time Usage
 Allow AI use of this channel’s content
 Allow Access
 Allow Slackbot
@@ -158,6 +165,7 @@ Allow automatic AI notes
 Allow automation unfurls to show record details too
 Allow for all objects except excluded ones
 Allow only for some objects
+Allow requests from members
 Allow these people to access this source in AI search
 Allowed IP ranges
 Allowed IP ranges for downloads
@@ -214,6 +222,7 @@ Approved to send
 Approved {login}.
 Approving invitation requests
 Apps Analytics Table
+Apps and Integrations Installed
 Apps built on the next-gen platform.
 Apps can’t have more than {num} actions
 Apps can’t have more than {num} global shortcuts.
@@ -233,6 +242,7 @@ Assign role
 Audio clip plays
 Audio clips created
 Authenticate another way
+Authorization
 Auto
 Automatic acceptance
 Automatic user account mapping
@@ -296,6 +306,8 @@ Cancel this app request?
 Cannot add any more members
 Cannot add yourself to private channels
 Cannot remove yourself from the workspace.
+Canvas Retention
+Canvas and List Retention
 Canvas edits
 Canvas shares
 Canvas views
@@ -305,7 +317,6 @@ Can’t have spaces
 Can’t have special characters (e.g. @, $, %, =) or emojis
 Can’t remove member
 Categories of Personal Information
-Certain people and groups
 Change access?
 Change account type
 Change email?
@@ -316,7 +327,6 @@ Change to Single-Channel Guest
 Change to approval required
 Changes to {possessiveMemberName} assignment saved
 Changes you made may not be saved.
-Channel Expert
 Channel Expert added to {teamName}
 Channel Expert unavailable
 Channel Management Table
@@ -356,7 +366,7 @@ Choose a server
 Choose a workspace
 Choose access
 Choose account type
-Choose how work object previews will appear for members.
+Choose an object first
 Choose member access
 Choose servers
 Choose specific channels
@@ -405,6 +415,7 @@ Continue With Apple
 Continue With Email
 Continue With Google
 Continue With Microsoft
+Continue to New Workspace
 Continue to new workspace
 Continue with Apple
 Continue your installation from the Slack Marketplace
@@ -428,7 +439,6 @@ Couldn’t load GitHub organizations.
 Couldn’t load automation rules
 Couldn’t load information
 Couldn’t load requests
-Couldn’t load scope ratings
 Couldn’t load the Slackbot record settings. Refresh the page to try again.
 Couldn’t load this server
 Couldn’t make {targetMemberName} a Single-Channel Guest. You’ve reached your limit for the number of Single-Channel Guests you can invite. You must invite more paid members before you can add more Single-Channel Guests.
@@ -455,6 +465,7 @@ Creation date
 Crunching the numbers. We’ll show your data shortly.
 Crystal
 Currently in {numPrivateChannels, plural, =1 {a private channel} other {# private channels}}
+Customer acknowledgement required
 Cypher
 D
 Daily actions taken
@@ -525,9 +536,9 @@ Didn’t use the paid features
 Diff
 Directly to everyone who can manage Slack Connect
 Disable 2FA
-Disable canvas update messages
 Disable two-factor authentication
 Disable two-factor authentication?
+Disabling Member Overrides will remove all overrides currently in place on DMs, MPDMs and channels. When disabled they will default to the Org wide policy (or Workspace policy). Verify the customer has been informed and the appropriate actions have been taken. The customer can run a channel audit export to review all current member overrides.
 Disallowed objects
 Discard entered ranges?
 Disclaimer: Generative AI can produce inaccurate or harmful responses. Make sure people review the output for accuracy and safety. They assume responsibility for how the outcomes of this agent are applied.
@@ -585,6 +596,7 @@ Enable domain allowlist for channel email addresses and personal forwarding emai
 Enable enterprise search
 Enable enterprise search for the entire organization
 Enable external file thumbnail previews for:
+Enable sharing and viewing canvases with external organizations.
 Enable sharing and viewing lists with external organizations.
 Enforce on Older Sessions
 Enforced on all Chrome and Edge sessions
@@ -657,12 +669,15 @@ Failed to save settings. Please try again later.
 Failed to update Slackbot setting. Please try again.
 Failed to update integration. Before changing Salesforce organizations, a Sales Admin needs to disconnect this integration in Sales settings.
 Failed to update setting. Please try again later.
+File Retention
+File Storage Used
 File download settings updated
 File summaries viewed
 File summary translation
 File translations generated
 File uploads
 Files Uploaded
+Files uploaded
 Filter by app name
 Filter by app or server name
 Filter by channel owner
@@ -694,6 +709,7 @@ Fortran
 Found in DNS:
 Free for this workspace. You can add up to 5 of them per paid member of your workspace.
 Free plan
+Free workspaces are limited to {servicesLimit} apps
 From {orgName} only
 Frontline Members
 Frontline members
@@ -701,7 +717,6 @@ Generally, no one is under a statutory or contractual obligation to provide any 
 Generate CSV
 Generate a different password
 Generate a temporary password
-Generating CSV…
 Get a quick view of people from external orgs
 Get notified about new servers
 Get started on Slack
@@ -728,7 +743,6 @@ Haxe
 Help (opens in new tab)
 Here’s what happens when a member’s profile is deleted:
 Hide archived channels
-High Risk
 High risk list
 Hmm, something’s gone wrong.
 Honorific prefix
@@ -754,7 +768,10 @@ If you'd like to keep those apps and integrations, you'll need to select <b>Cont
 Immediately
 In addition to including {appName} in traditional search results, choose if these people can also access this source in AI search.
 In another workspace
+In direct messages
 In order to use our services, you must agree to all the Terms of Services and to collection and use of your personal information.
+In private channels
+In public channels
 In workspace
 Inactive ({count})
 Included in bill
@@ -826,19 +843,21 @@ Last message sent on
 Last used
 Last used on
 Launch {workspaceName}
+Learn how information is shared in your organization.
+Learn how information is shared in your workspace.
+Learn how information is shared, and whether it’s bots or members doing the talking.
 Learn how to get started
 Learn how to set up Agentforce
 Learn how your team is using Slack
 Learn how your team is using channels
-Learn more about managing apps
 Learn more about permissions
 Learn more about unfurl settings
 Let’s find your team
 Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
-Limit sharing so only canvas owners can share their canvases with other people and channels.
 Limited access group updated
 Lisp
+List Retention
 List edits
 List shares
 Lists created
@@ -850,7 +869,6 @@ Looking for a different workspace?
 Looking for something?
 Looks like you belong to a few workspaces. To sign into one of these, you’ll need to download the app.
 Looks like you’re new to Slack! Start by creating a new workspace for your organization. 
-Low Risk
 Low risk list
 Lua
 MATLAB
@@ -904,7 +922,6 @@ Mathematica
 Max channels joined
 Maximum
 Maximum of {count} items allowed
-Medium Risk
 Medium risk list
 Member access
 Member access updated
@@ -930,15 +947,18 @@ Members with automations
 Membership limit updated
 Menu actions for 
 Menu actions for {name}
+Message Retention
 Message explanations viewed
 Message history settings updated
 Message translations generated
+Messages Sent
 Messages can’t be more than 4000 characters
 Messages consumed by Admin Oversight API
 Messages consumed by Discovery API
 Messages consumed by Events API
 Messages consumed by Real-Time Search API
 Messages consumed by Web API
+Messages from members
 Messages posted
 Messages posted by members
 Messages posted in channels
@@ -1052,6 +1072,7 @@ On average {selectedTimeRangeText}, at least one AI feature has been used {count
 On average {selectedTimeRangeText}, this feature has been used {count} {count, plural, =1 {time} other {times}} per {timeRangeText}.
 On average {selectedTimeRangeText}, {count} {count, plural, =1 {person} other {people}} per {timeRangeText} used at least one AI feature.
 On average {selectedTimeRangeText}, {count} {count, plural, =1 {person} other {people}} per {timeRangeText} used this feature.
+On the Free plan, you can only access the most recent {messagesLimit} messages in your workspace. Upgrading wil restore access to your complete message archives.
 Once removed, you’ll have to go through the whole process to add this domain again.
 Once they’re added to channels you host, you’ll see which organizations they’re from, what conversations they’re in, and other bits of useful information.
 Once you do, you’ll see them here.
@@ -1103,6 +1124,7 @@ Org-Wide Channels Table
 Org-wide channel analytics
 Org-wide channel data not available yet
 Org-wide channels
+Organization overview
 Organization search
 Organizations Table
 Other Personal Information that Slack Collects and Receives
@@ -1125,6 +1147,7 @@ Pending app requests
 Pending verification
 People and groups
 People and groups for {objectLabel}
+People with their email address
 Perl
 Permanently delete {possessiveTargetName} profile?
 Permission
@@ -1145,9 +1168,10 @@ Please enter a valid App ID.
 Please enter an App ID.
 Please enter at least one letter for your Workspace URL.
 Please enter up to 21 characters for your Workspace URL.
+Please enter your full name
 Please fill in a username.
+Please include information about who is requesting this update, and your name.
 Please select a list.
-Please select a rating
 Policies
 Policies (opens in new tab)
 Posting messages in channels helps make information more discoverable and transparent. This is the number of messages that a member posted to a public or private channel in the last 30 days.
@@ -1249,11 +1273,13 @@ Reorder Automation Rules
 Reorder list
 Reorder table menu actions for {rule}
 Reports if a member was considered billable for at least one day in the selected time period. This only applies to invoiced customers.
+Request Submitted
 Request for {appName} resolved and removed from the list
 Request type
 Request was not {invalidApprovalsText}
 Requested By
 Requested by
+Requests to connect Salesforce
 Requests to install or update apps and use connectors will appear here.
 Require admin approval
 Require approvals
@@ -1314,7 +1340,6 @@ Save {numberCanSave} {numberCanSave, plural, =1 {Change} other {Changes}}
 Saving your settings
 Scala
 Scheme
-Scope Ratings
 Scope groupings
 Scopes requested
 Scopes resolved
@@ -1324,14 +1349,12 @@ Search any organization
 Search any workspace
 Search by channel name, etc.
 Search by name or app ID
-Search by name or keyword
 Search by name, URL or organization
 Search by name, description, URL or organization
-Search for a member…
+Search for an app
 Search for an app to approve
 Search for an app to restrict
 Search for an app…
-Search for members or groups
 Search for someone to add…
 Search for workspaces
 Search summaries
@@ -1344,6 +1367,7 @@ See Pricing Plans
 See all external people in direct message conversations and channels.
 See all invalid range values
 See and update the data you gave it access to, even when users are not currently using the app
+See how many people are active — meaning they posted a message or read at least one channel or direct message.
 See how much each AI feature is being used and by how many people. Slack’s native AI tools offer users secure and efficient ways to summarize, search, and create.
 See more options
 See more options ({additionalWorkspacesCount})
@@ -1354,6 +1378,7 @@ Select Channel Guest
 Select a Salesforce org to use
 Select a role
 Select a rule type
+Select a time range to view analytics for
 Select an account to get started
 Select an organization
 Select at least one member or user group, then try again.
@@ -1416,10 +1441,12 @@ Setting applied
 Settings categories
 Settings saved
 Setup {providerName}
+Share Invite Link
 Shell
 Show all record details for these objects
 Show all servers
 Show archived channels
+Show canvas version history and allow restoration
 Show details for {count, plural, =1 {# object} other {# objects}}
 Show fewer workspaces
 Show icon, name and description only
@@ -1449,6 +1476,7 @@ Slack Connect Requests & Invitations table
 Slack Connect Sent Invitations table
 Slack Huddles
 Slack collects and uses these categories of personal information to operate our Services and business, including:
+Slack gives your team a home – a place where they can talk and work together. To create a new workspace, review and agree to terms below.
 Slack gives your team a home — a place where they can talk and work together. To create a new workspace, click the button below.
 Slack had a problem loading requests. If it keeps happening, contact Slack support.
 Slack has been disconnected from {orgName}. Contact Salesforce admin to get help or switch to another Salesforce org.
@@ -1500,7 +1528,9 @@ Slackbot skills created
 Slackbot skills used
 Slackbot won’t respond in an excluded channel, even when mentioned. Members can still use Slackbot elsewhere.
 Smalltalk
+Some messages can’t be accessed
 Some people or groups the server allows no longer exist.
+Some people post a lot of little messages. Others try to get it all in one. This data is best used for understanding your whole organization’s use of Slack, not evaluating an individual’s performance.
 Some people will use AI more than others. This data is best used for understanding trends in your whole organization’s use of AI and not for evaluating an individual’s productivity.
 Some required fields are empty — please take another look?
 Some tools in this MCP server require an agent to perform actions in Slack.
@@ -1544,7 +1574,6 @@ Switch Org
 Switch Salesforce Org
 Switch Salesforce Org for {agentName}
 Switched to another messaging app
-Syncing description from Agentforce Builder. This usually takes a few minutes.
 TSV
 TSX
 Team Public Channels Table
@@ -1575,6 +1604,7 @@ The average number of unique members who either read a message or replied from a
 The average number of unique members who had at least one automation completed on their behalf by a specific app per day
 The average number of unique users who interacted with a specific app at least once per day
 The categories of personal information that Slack collects from you to create a Workspace account include:
+The customer has acknowledged that enabling this option will disable their current file retention settings. Files with no active shares will be deleted after a 30-day grace period.
 The email that was associated with this deactivated account will be available. When this account is reactivated, the user will need to verify the updated email address.
 The following {count, plural, =1 {member} other {members}} could not be removed from {channelName}:
 The member will no longer be able to sign in to the workspace. 
@@ -1607,7 +1637,6 @@ There is no MCP server data in the selected time range.
 There is no app data in the selected time range.
 There was a problem loading excluded channels. Give it another try in a few minutes.
 There was a problem loading the automation rules. Give it another try in a few minutes.
-There was a problem loading the scope ratings. Give it another try in a few minutes.
 There was a problem loading these Channel Managers. Give it another try in a few minutes.
 There was a problem looking up the DNS records for {recordName}. Try again in a few minutes.
 There was a problem updating Slackbot access for #{channelName}. Give it another try in a few minutes.
@@ -1750,11 +1779,12 @@ Unable to remove {count, plural, =1 {# member} other {# members}}
 Unable to revoke passkeys. Try again later.
 Unable to save changes to role.
 Unable to save setting. Try again later
-Unable to save setting. Try again later.
 Unable to verify MCP server status. Please try again later.
 Unapprove
 Unarchive recommendation
 Uncheck to remove this setting. Your selection will be saved when the last step is complete.
+Understand where conversations are happening, in public channels, private channels, and direct messages.
+Understand where your members have conversations, and where messages are most commonly read. Most messages will have multiple readers.
 Unexpected API call volume
 Unexpected user agents
 Unfortunately, names can’t be longer than {maxlength} characters.
@@ -1764,7 +1794,6 @@ Uninstall Agent
 Uninstall this agent from your {teamType}?
 Universal
 Unlimited data exports from any channel or conversation
-Unrated
 Unrated list
 Update records
 Update required
@@ -1822,7 +1851,6 @@ Want advanced AI and security?
 Want to manage channels?
 Want to use Slack with a different team?
 We couldn’t confirm your changes were saved. Close and check the current settings before trying again.
-We couldn’t connect to Agentforce Builder to get the description. Try saving again. 
 We couldn’t disable two-factor authentication for {memberName}.
 We couldn’t make {memberName} a Full Member.
 We couldn’t make {memberName} a Multi-Channel Guest.
@@ -1842,6 +1870,7 @@ We ran into a problem loading its tools.
 We suggest sharing your email
 We weren’t able to save changes.
 Welcome back!
+We’ll add the workspaces you choose to your desktop app.
 We’ll get you back to the app in just a minute.
 We’ll pass your feedback along to the team. Thanks for taking the time to share it with us.
 We’re having trouble installing the agent right now. Wait a few minutes, and then try again.
@@ -1862,8 +1891,10 @@ When enabled, Slackbot can access and use data from this Salesforce organization
 When enabled, Slackbot can create new records and update existing records in this Salesforce organization. Requires data access to be enabled.
 When enabled, Slackbot can create, update, and delete records in this Salesforce organization. Requires data access to be enabled.
 When enabled, Slackbot can use data from this Salesforce organization in channel responses, based on the Salesforce access of the person asking. Slackbot doesn’t use Salesforce data in channels with guests or Slack Connect members.
+When enabled, members who share a link from a Salesforce org that isn’t connected can ask Slack admins to connect it. Each request is sent to admins in a direct message.
 When enabled, people in your organization can search across connected apps.
 When enabled, unfurl cards from automations will display fields using the Platform Integration User permissions. Otherwise unfurls from automation messages will only show the record name and object.
+When messages are sent
 When selected, everyone with access can turn on AI notes automatically for their own channels. When unchecked, no one will be able to turn on automatic AI notes.
 When selected, everyone with access will have AI generated alt text added to their shared images automatically
 When sending invitations to this email domain, people will see your company name and logo. Here’s how that will look:
@@ -1874,6 +1905,9 @@ When you work with other organizations in channels or DMs, those organizations w
 Where are requests sent for approval
 Where are you assigning this role?
 Where can new channels live when MPDMs are changed to a private channel?
+Where conversations happen
+Where messages are sent
+Where people are reading
 Which objects Slackbot can create records for
 Which objects Slackbot can delete records for
 Which objects Slackbot can read records for
@@ -1893,10 +1927,10 @@ Who can use this data source in workflows?
 Who can use this feature?
 Who can use this server?
 Who can use {permissionLocalizedDisplayName}?
+Who is uploading files
 Will be added
 Will not be added
 Work object previews let members see key information from some connected apps like Jira, Google Drive and more — no extra click required.
-Workflow Managers can export workflows
 Workflow runs
 Workflow steps & triggers
 Workflow steps, triggers, & integrations
@@ -1920,6 +1954,7 @@ Workspace members can create, view and edit lists.
 Workspace name must be 50 characters or less. Please try again.
 Workspace search
 Workspaces Table
+Workspaces not on paid plans can only install {servicesLimit} apps or integrations. Upgrading will unlock unlimited app installation.
 Workspaces removed from {serverName}
 Workspaces search table
 Would you like to continue and save changes anyway? Any fields with errors will not save.
@@ -2000,11 +2035,11 @@ members
 name@{example_com}
 of the following conditions are met:
 org
+out of {total} messages
 received by
 requested agents table
 restricted
 rows
-scope_ratings
 sent by
 slack marketplace approved
 submenu
@@ -2066,7 +2101,6 @@ you@{example_com}
 {count, plural, =1 {# person} other {# people}} used natural language search
 {count, plural, =1 {# request} other {# requests}}
 {count, plural, =1 {# rule} other {# rules}}
-{count, plural, =1 {# scope} other {# scopes}}
 {count, plural, =1 {# server is not available to connect and will be skipped.} other {# servers are not available to connect and will be skipped.}}
 {count, plural, =1 {# use} other {# uses}} of all search
 {count, plural, =1 {# use} other {# uses}} of any translation
@@ -2091,8 +2125,10 @@ you@{example_com}
 {count} members
 {date}
 {directConversationCount, plural, =0 {No direct message conversations} =1 {# direct message conversation} other {# direct message conversations}}
+{dmPercentage}% in direct messages
 {domainsToShowText} and {numAdditionalDomains, plural, =1 {# other domain} other {# other domains}}.
 {externalOrgCount} organizations
+{fileCount} {fileCount, plural, =1 {file} other {files}} uploaded
 {fileName} (uploading)
 {fileType, select, quip {Canvases} other {Lists}} are undergoing ownership transfer.
 {fileType} – {size}
@@ -2120,6 +2156,7 @@ you@{example_com}
 {membersRemovedCount, plural, =1 {# person was} other {# people were}} removed as Channel {membersRemovedCount, plural, =1 {Manager} other {Managers}}, but something went wrong and the other {membersFailedToBeUpdatedCount, plural, =1 {# wasn’t} other {# weren’t}} updated
 {membershipCount, plural, =0 {No members} =1 {# member} other {# members}}
 {members} and {groups}
+{messageCount} {messageCount, plural, =1 {message} other {messages}} sent
 {name} is not yet ready for org wide install and can only be installed to individual workspaces from the App Directory.
 {name}, already added
 {numAppTypes} categories for {appName}
@@ -2142,6 +2179,8 @@ you@{example_com}
 {possessiveMemberName} channels.
 {possessiveTargetName} channel
 {possessiveTargetName} channels
+{privatePercentage}% in private channels
+{publicPercentage}% in public channels
 {query_length, plural, =0 {Start typing to see results…} other {Keep typing to see results…}}
 {selectedObjectsCount, plural, =1 {Revoke selected invitation} other {Revoke selected invitations}}
 {selectedTeamsCount} selected
