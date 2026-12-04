@@ -142,7 +142,6 @@
  to always sound your best.
  to ask again.
  to confirm the change.
- to it under Advanced.
  to keep all of your message and file history searchable.
  to keep edit access for all your canvases.
  to keep group huddles and AI notes.
@@ -438,6 +437,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 . Now you can install it.
 . Permissions will be applied automatically on this date.
 . Skipping it!
+. To send only the new message, remove it from the request under Advanced.
 . Until then, the app keeps its current permissions.
 . Use the Call summary skill.
 . Use your existing links to free up space for new ones.
@@ -742,7 +742,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 <{googleSheetUrl}|Open in Google Sheets>
 <{listUrl}|Open in Slack lists>
 ?a:void 0)?
-?t.header:void 0)??e?.header??nd,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??nh,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
 @ symbol illustration
 @-mention
@@ -2282,6 +2282,7 @@ After a specific date
 After hours, {firstName}? I\u2019m here for it
 After market close
 After the app is installed:
+After the first {discountDuration, plural, =1 {month} other {# months}}, you\u2019ll be charged the standard price.
 After you connect, you can choose to save emails with contacts and leads to the matching records.
 After {dateString}
 After {daysRemaining, plural, =1 {# day} other {# days}}, your external channels won\u2019t reconnect automatically
@@ -2965,6 +2966,7 @@ Anchors may only be set for Scalar, Seq and Map nodes
 And
 And Slack becomes where work gets done.
 And all other messages in this conversation
+And more
 And more.
 Andorra
 Android 
@@ -3055,6 +3057,7 @@ Anyone
 Anyone can view and join the channel.
 Anyone from your workspace (except guests) can see its message history and join.
 Anyone here can message or mention it, and it signs in as you for all of them.
+Anyone here can message or mention it, and it signs in with your client ID and secret for all of them.
 Anyone in your entire organization
 Anyone in your organization can view
 Anyone in your workspace can DM it or @mention it.
@@ -3940,6 +3943,7 @@ Automatically turn on when I share or record my screen
 Automatically updates
 Automation
 Automation Rules
+Automation rules
 Automation tools
 Automation usage
 Automation will also show record details.
@@ -4622,6 +4626,7 @@ Calendar events will be saved as activities associated with your contacts
 Calendar huddle privacy
 Calendar huddles
 Calendar icon
+Calendar notification sound
 Calendar notifications
 Calendar popup watchdog: popup closed but status fetch confirmed connection
 Calendar popup watchdog: popup closed, status fetched
@@ -9143,6 +9148,7 @@ Do you have a taxpayer ID on hand?
 Do you want people to see and hear you?
 Do you work with people at other companies?
 DocEditor object not set
+Dock badge and bounce
 Dock the Slackbot thread a canvas edit link was clicked in into the split view
 Dock to Corner
 Dock to corner
@@ -10532,6 +10538,7 @@ Everyone in the channel will be able to view this file once it\u2019s added as a
 Everyone in the org sees the same currency, and all records use the same currency.
 Everyone in the organization
 Everyone in the workspace
+Everyone in the workspace who uses this agent will use your client ID and secret, so the agent has your app\u2019s access for everyone.
 Everyone in the workspace who uses this agent will use your key or password, so the agent acts as you for everyone.
 Everyone in this conversation can use Slackbot.
 Everyone in this conversation will get an invite.
@@ -11901,6 +11908,7 @@ Find in sent messages
 Find in sheet
 Find in thread
 Find it under Apps to message it. It signs in as you, so only you can message or mention it.
+Find it under Apps to message it. It signs in with your client ID and secret, so only you can message or mention it.
 Find links and files shared with me about my latest project
 Find links to viewing channel requests, revoking invitations, and organization settings\u2014all in one place.
 Find members
@@ -13742,6 +13750,7 @@ Huddle request approved
 Huddle requests expire after {minutes, plural, =1 {# minute} other {# minutes}}.
 Huddle scheduled
 Huddle secondary content
+Huddle sounds
 Huddle started in {channel}
 Huddle started with {names}
 Huddle summary is already started
@@ -13907,7 +13916,7 @@ I\u2019d like you to review this inappropriate message because\u2026
 I\u2019d offer you coffee, but the last time I tried that it was just a GIF.
 I\u2019ll Do This Later
 I\u2019ll also send Slack notifications from time to time. You can see those in History.
-I\u2019ll keep this updated as your work changes. If something\u2019s missing, add it in the chat.
+I\u2019ll keep this updated as your work changes. If something\u2019s missing from your profile, add it in the chat and I\u2019ll make the update.
 I\u2019ll look through your recent conversations again for sales-related activity.
 I\u2019ll remind you {time}
 I\u2019m Ready to Upgrade
@@ -14840,6 +14849,7 @@ It publishes how Slack should talk to it, at /.well-known/slack-agent.json.
 It seems like we\u2019re not able to import OneNote notebooks.
 It should contain only emails for each person to be added, separated by commas.
 It signs in as you, so only you can message or mention it.
+It signs in with your client ID and secret, so only you can message or mention it.
 It slipped, and the customer is waiting on pricing.
 It took too long to see results
 It was harder to do my job
@@ -14865,6 +14875,7 @@ It\u2019s neither early nor late. Perfectly balanced, like a good thread.
 It\u2019s not possible to set a topic here, unfortunately.
 It\u2019s not too late to save!
 It\u2019s not you. {source} didn\u2019t get back to us in time, so give it another go.
+It\u2019s now in Slack.
 It\u2019s okay not to read every message
 It\u2019s okay to send me marketing communications about Salesforce, including Slack. I can unsubscribe at any time.
 It\u2019s past its working deadline.
@@ -17505,9 +17516,11 @@ Message not found
 Message not scheduled
 Message not sent
 Message not shared with Slackbot
+Message notification sound
 Message options
 Message posts
 Message preview
+Message preview in notifications
 Message previews
 Message reactions
 Message removed.
@@ -18117,9 +18130,11 @@ Mute All
 Mute Channel
 Mute Channels
 Mute a DM to move it to the bottom of your list. You\u2019ll see a red badge if there\u2019s a new message.
+Mute all calendar sounds
 Mute all calendar sounds from Slack
 Mute all conversations
 Mute all huddle sounds from Slack
+Mute all messaging sounds
 Mute all messaging sounds from Slack
 Mute and hide
 Mute audio
@@ -22101,6 +22116,7 @@ React Scan
 React and mark done
 React class
 React to last message (or message with focus)
+React to messages
 React to say hi!
 React with :{emoji}:
 React with check mark
@@ -23434,6 +23450,7 @@ Reset to Defaults
 Reset to default
 Reset user prefs
 Reset zoom
+Resets all channel notification overrides
 Resets the current channel tab id when switching channels
 Resets the forceSingleColumnMode flag while navigate within the child window
 Resetting reachedEnd
@@ -26128,6 +26145,7 @@ Show all templates
 Show all threads
 Show all trial tasks
 Show an Example
+Show an example notification
 Show anyway
 Show app in your top bar
 Show archived channels
@@ -26610,6 +26628,7 @@ Slack AI data is available from {firstDate}.
 Slack AI does not support all workflow steps and triggers yet, but we are adding functionality by the day. Stay tuned!
 Slack AI doesn\u2019t have a good answer for that right now
 Slack AI drafted how to talk to the agent. Check the summary.
+Slack AI drafted this from the API\u2019s description. Check it, then try the agent.
 Slack AI drafted this from what you described. Check it, then try the agent.
 Slack AI fills in the name, instructions, knowledge, and tools. You can change anything before you create the agent.
 Slack AI has an answer for you
@@ -26748,6 +26767,7 @@ Slack hasn\u2019t seen this agent reply yet. Add it anyway?
 Slack hasn\u2019t seen this agent reply yet. Request it anyway?
 Slack huddle
 Slack huddles
+Slack identifies this agent by these URLs:
 Slack interface with names of two different companies in one channel
 Slack is a simple and fast way for teams to work together \u2014\xa0whether you\u2019re sitting side-by-side or scattered across the globe.
 Slack is a tool built by people. We\u2019re actively listening to all of the feedback you\u2019re sharing. If applicable, a member of our Slack team will reach out to you shortly.
@@ -26797,6 +26817,7 @@ Slack retains Customer Data in accordance with a Customer\u2019s instructions an
 Slack selected the wrong microphone/speaker, or couldn\u2019t find my device
 Slack sends messages to {path}.
 Slack sends messages without a key. Choose this only for an agent anyone can use.
+Slack sends only the new message
 Slack sends requests to the agent without a credential.
 Slack sends the earlier messages each time
 Slack sends the same key with every message, so the agent sees one account.
@@ -27476,6 +27497,8 @@ Souad Mahmassani
 Sound Bath
 Sound ID 
 Sound check
+Sound when receiving a message in the conversation
+Sound when sending a message
 Sounds & appearance
 Sounds good
 Source
@@ -28996,7 +29019,8 @@ The agent turned the message away. Check Details to see why.
 The agent turned this key away. Check the key and where it goes, then try again.
 The agent turned this username and password away. Check them, then try again.
 The agent will forward messages to this channel when people request more help.
-The agent won\u2019t see earlier messages. Slack sends each one on its own. To change that, choose under Remembers.
+The agent won\u2019t see earlier messages. Slack sends each one on its own. Add {history} to the request under Advanced, or choose \u201CSlack sends only the new message\u201D under Remembers.
+The agent won\u2019t see earlier messages. Slack sends each one on its own. To change that, edit the setup under Advanced.
 The agent\u2019s address must be a public https URL.
 The agent\u2019s reply was too large for Slack to read.
 The agent\u2019s server answers
@@ -29013,6 +29037,7 @@ The app couldn\u2019t be installed. Try again.
 The app is approved.
 The app is approved. Now you can install it.
 The app may have been uninstalled or you do not have permission to view it.
+The app was approved, but Slack couldn\u2019t create the auto-install rule. You can set it up in automated app approval rules.
 The app was created, but installation was unsuccessful.
 The app was created, but the admin approval request could not be submitted.
 The argument must be a React element, but you passed 
@@ -29237,6 +29262,7 @@ The registration request was declined by the server.
 The report isn\u2019t available.
 The request does not belong to this Salesforce org.
 The request has already been reviewed.
+The request sends the earlier messages with 
 The request timed out. You can compose the email manually.
 The request was aborted.
 The resources in this channel are AI generated and visible to everyone who joins the channel. Feel free to personalize it to your team.
@@ -29544,6 +29570,7 @@ There\u2019s a policy that doesn\u2019t allow you to message this group.
 There\u2019s a problem with your zip code.
 There\u2019s already a category with this name.
 There\u2019s already a view with this name.
+There\u2019s already an agent named {name}. A different name helps people tell them apart.
 There\u2019s an issue loading the page.
 There\u2019s no activity to show yet.
 There\u2019s no channel to search here.
@@ -34057,6 +34084,7 @@ Window changed. Move Singer over it again.
 Window detached.
 Window detached. You can continue this conversation with Slackbot.
 Window edits
+Window flashing and notification delivery
 Window focused
 Window focused without previous blur event
 Window gradient
@@ -35516,7 +35544,7 @@ Your calendar connection timed out.
 Your calendar couldn\u2019t load.
 Your calendar has a focus block
 Your calendar, in Slack
-Your calendar\u2019s already connected, so here\u2019s your day:
+Your calendar\u2019s already connected, so here\u2019s a peek at the rest of your day:
 Your calendar\u2019s clear
 Your calendar\u2019s connected, here\u2019s your day:
 Your call with Slackbot is in {workspace}. To see its messages, you\u2019ll switch to that workspace.
@@ -36007,6 +36035,7 @@ ZoomAudioDevice (Virtual)
 \xd7{multiplier, number}
 \xf7
 ]:void 0)??(t?U[e??
+]:void 0)??(z?eU[H??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
 _blank_
 _finalizeFirstBoot called, but we have already done this before. This is a progamming error.
@@ -42819,6 +42848,7 @@ zzz
 {appName} update
 {appName} wants to open this link in your browser:
 {appName} wants to send this message on your behalf:
+{appName} was approved, but Slack couldn\u2019t create the auto-install rule. You can set it up in automated app approval rules.
 {appName} was approved, but the access you chose wasn\u2019t set because the app already has access settings. To change who can use it, go to Member Permissions.
 {appName} was successfully approved
 {appName} was successfully denied
