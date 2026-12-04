@@ -8,7 +8,7 @@ activity.views.delete: view_id
 activity.views.hide: view_type
 activity.views.unhide: view_type
 admin.advisor.recommendations.list: list_type, locale
-admin.analytics.channels.modal.export: channel_id, relative_date_range
+admin.analytics.channels.modal.export: channel_id, current_member_count, relative_date_range
 admin.apps.approve: app_id, enterprise_id, team_id
 admin.apps.approved.list: legacy_integrations, limit
 admin.apps.domainWideAuth.addDomain: app_id, domain, team_id, token
@@ -23,7 +23,7 @@ admin.apps.lookup: app_ids, enterprise_id, include_configured_domains, include_n
 admin.apps.permissions.list: app_id
 admin.apps.permissions.set: app_id, channel_restriction_mode, permission_type
 admin.apps.productivity.list: suite, token
-admin.apps.requests.list: app_ids, certified, cursor, enterprise_id, limit, team_id
+admin.apps.requests.list: app_ids, certified, cursor, enterprise_id, legacy_integrations, limit, team_id
 admin.apps.restrict: app_id, enterprise_id, team_id
 admin.apps.restricted.list: legacy_integrations, limit
 admin.canvases.publishTemplate: file_id, publish_sales_template
@@ -106,6 +106,7 @@ ai.alpha.sidekicks.setChannelRestriction: app, channel_ids, channel_restriction_
 ai.alpha.sidekicks.testPrompt: effort, history, instructions, knowledge, model, name, persona
 ai.alpha.sidekicks.update: app, avatar_temp_id, effort, instructions, knowledge, model, name, persona, tools
 ai.alpha.singer.browsers.viewer: expected_revision, task_id
+ai.alpha.singer.voiceWindow: client_session_id, operation, transcript_item_id
 ai.alpha.singer.windowConversation: surface_id
 ai.alpha.slackbot.channelMemory.delete: channel_id, memory_id
 ai.alpha.slackbot.channelResponses.redact: channel_id, message_ts
@@ -114,6 +115,7 @@ ai.alpha.slackbot.channelSkills.addSkill: channel_id, skill_file_id
 ai.alpha.slackbot.channelSkills.removeSkill: channel_id, skill_file_id
 ai.alpha.slackbot.channelSkills.setCustomInstructions: channel_id, custom_instructions
 ai.alpha.slackbot.createSlackbotInitiatedThread: onboarding_next, variant
+ai.alpha.slackbot.googleDocEditPreview: invocation_id, message_ts
 ai.alpha.slackbot.resolveVoiceToolApproval: approval_id, client_session_id, decision
 ai.alpha.slackbot.skillCategories.create: name
 ai.alpha.slackbot.skillCategories.delete: category_id, move_to
@@ -270,7 +272,7 @@ chat.delete: channel, ts
 chat.deleteBulkJoinLeave: channel_id, first_message_ts, last_message_ts
 chat.moveMessageToThread: channel, thread_ts, ts
 chat.postMessage: blocks, channel, text, thread_ts
-chat.refreshUnfurl: channel, entity_id, ts
+chat.refreshUnfurl: attachment_id, channel, entity_id, ts
 chat.removeFile: channel, file, ts
 chat.removeUnfurlLink: url
 chat.shareMessage: blocks, channel, client_msg_id, pending_slug_urls, share_channel, skip_dlp_user_warning, text, timestamp
@@ -290,7 +292,7 @@ client.codeChannels.getDiff: channel_id
 client.codeChannels.getFileLines: path, pr_url, ranges, revision
 client.codeChannels.getMergeStatus: channel_id, head_sha, pr_url
 client.codeChannels.getPullRequest: channel_id, pr_url
-client.codeChannels.getPullRequestCommits: base_sha, channel_id, head_sha, pr_url
+client.codeChannels.getPullRequestCommits: base_sha, head_sha, pr_url
 client.codeChannels.getSummary: channel_id
 client.codeChannels.getViewedFiles: channel_id, cursor, pr_url
 client.codeChannels.join: channel_id, origin_channel_id
@@ -345,6 +347,8 @@ conversations.inviteShared: channel, external_limited, tracking_id
 conversations.join: channel, request_in_background
 conversations.joinConnectedShared: invite_id, sig
 conversations.joinPendingShared: invite_id, sig
+conversations.joinRequests.approveAll: channel_id, run_in_background, until
+conversations.joinRequests.denyAll: channel_id, run_in_background, until
 conversations.joinRequests.list: channel_id, cursor
 conversations.kick: channel, user
 conversations.leave.recommendations: max_ts
@@ -355,7 +359,6 @@ conversations.mark: channel, reason, ts
 conversations.meetingnotes.getLock: channel
 conversations.meetingnotes.unlock: channel
 conversations.members: channel, limit
-conversations.open: name
 conversations.permissions.accountTypes.list: channel_id, permissions
 conversations.permissions.accountTypes.set: account_type, channel_id, permissions
 conversations.preview: channel_id
@@ -381,11 +384,9 @@ conversations.validateName: name, team_id
 conversations.view: channel, no_emojis
 dataResidency.status: mock_region_name
 developer.apps.mcp.updateToolsSnapshot: app_id, mcp_server_id
-developer.apps.migration.convertToGranularBotApp: app, scope_bot, scope_user, service
 developer.apps.owners.add: app_id, user_id
 developer.apps.owners.list: app_id
 developer.apps.owners.remove: app_id, user_id
-developer.apps.suggestions.update: app, service, suggestion_url, user
 dialog.get: dialog_id
 dialog.notifyCancel: dialog_id
 directory.disconnect: provider
@@ -612,6 +613,7 @@ media.reactions.remove: channel, file, message_timestamp, name, offset_ms
 meetings.processRecording: canvas_file_id, create_thread, file_id, meeting_title, notify_only, speaker_attribution
 meetings.removeChannel: meeting_id
 meetings.resolve: allow_create, event_link_id
+meetings.sharedContent.check: channel_id, meeting_ids
 meetings.update: channel_id, event_link_id, files, meeting_id
 meetings.usersetdata: event_link_id, insights_thread_ts, meeting_id, slackbot_thread_ts
 megaphone.journeys.dismiss: journey_key, notification
@@ -637,7 +639,7 @@ promo.campaigns.eligibilityInfo: campaign_sub_type, campaign_type, context
 promo.campaigns.optOut: campaign_type
 promo.campaigns.redeem: campaign_sub_type, campaign_type, context
 quip.cloneCanvas: file_id, keep_original_title, target_file_created, target_file_id, title
-quip.getCanvasBulkSectionIdsData: file_id, include_dependent_sections, section_ids
+quip.getCanvasBulkSectionIdsData: comment_thread_id, file_id, include_dependent_sections, section_ids
 quip.getMentions: channel_ids
 quip.history.getVersions: file_id, limit, newest_created_usec, oldest_created_usec
 quip.history.restoreVersion: file_id, sequence, version_id
@@ -712,7 +714,7 @@ search.modules.channels: browse, channel_type, count, cursor, exclude_my_channel
 search.modules.external: app_id, client_req_id, cursor, highlight, query, query_rewrite_disabled, search_app_args
 search.modules.files: canvas_template_type_filter, count, exclude_org_visible, file_title_only, filters, module, only_org_visible, page, query, search_exclude_bots, skip_excluding_canned_templates, sort, sort_dir
 search.modules.workObjects: client_req_id, highlight, query, query_rewrite_disabled, search_only_my_channels, sort, sort_dir
-search.save: client_req_id, count, cursor, search_session_id, slackbot_thread_ts, terms, type, view
+search.save: slackbot_thread_ts, terms, type
 search.team: query
 sfdc.activities.list: item_types, next_limit, owned_by_me, page_key, past_limit, record_id, relative_date_range, salesforce_org_id
 sfdc.activities.listForUser: include_completed, limit, salesforce_org_id
@@ -936,6 +938,7 @@ visits.record: client_now_ms, visits
 workObjects.editEntity: channel_id, entity_id, entity_url, message_ts
 workObjects.getComments: cursor, entity_id, entity_url, thread_root_id
 workObjects.getEntity: appearance, channel_id, client_req_id, entity_id, entity_url, force_refetch, lookup_function, message_ts
+workObjects.openEmbedLink: entity_id, url
 workObjects.performDraftAction: action_id, channel_id, entity_id, message_ts, state
 workObjects.publishEntity: channel_id, entity_id, message_ts, state
 workflows.activity.export: filters, workflow_id

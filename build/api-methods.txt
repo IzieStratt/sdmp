@@ -210,7 +210,6 @@ ai.alpha.canvas.refineContent
 ai.alpha.canvas.resolveDraft
 ai.alpha.canvas.reviseContentWithSources
 ai.alpha.canvases.drafts.view
-ai.alpha.crmPulseHeaders.info
 ai.alpha.digest.addToDigest
 ai.alpha.digest.info
 ai.alpha.digest.list
@@ -240,6 +239,7 @@ ai.alpha.singer.browsers.viewer
 ai.alpha.singer.device
 ai.alpha.singer.prepareVoiceCall
 ai.alpha.singer.remoteResponse
+ai.alpha.singer.voiceWindow
 ai.alpha.singer.window
 ai.alpha.singer.windowConversation
 ai.alpha.singer.windowThread
@@ -253,6 +253,7 @@ ai.alpha.slackbot.channelSkills.getConfiguration
 ai.alpha.slackbot.channelSkills.removeSkill
 ai.alpha.slackbot.channelSkills.setCustomInstructions
 ai.alpha.slackbot.createSlackbotInitiatedThread
+ai.alpha.slackbot.googleDocEditPreview
 ai.alpha.slackbot.resolveVoiceToolApproval
 ai.alpha.slackbot.searchAnswerThreads.create
 ai.alpha.slackbot.skillCategories.create
@@ -332,6 +333,7 @@ ai.alpha.widgets.info
 ai.channelKnowledge.disable
 ai.crm.draftEmail
 ai.crm.records.create
+ai.crmPulse.header.info
 ai.feedback.request
 ai.savedPrompts.addTrigger
 ai.savedPrompts.create
@@ -626,7 +628,9 @@ conversations.join
 conversations.joinConnectedShared
 conversations.joinPendingShared
 conversations.joinRequests.approve
+conversations.joinRequests.approveAll
 conversations.joinRequests.deny
+conversations.joinRequests.denyAll
 conversations.joinRequests.list
 conversations.kick
 conversations.leave
@@ -679,9 +683,7 @@ developer.appdirectory.submissions.cancel
 developer.appdirectory.submissions.info
 developer.appdirectory.submissions.update
 developer.apps.actions.v2.create
-developer.apps.actions.v2.delete
 developer.apps.actions.v2.list
-developer.apps.actions.v2.save
 developer.apps.actions.v2.update
 developer.apps.appLevelTokens.create
 developer.apps.beta.create
@@ -1071,6 +1073,7 @@ meetings.list
 meetings.processRecording
 meetings.removeChannel
 meetings.resolve
+meetings.sharedContent.check
 meetings.sharedContent.list
 meetings.transcribeChunk
 meetings.update
@@ -1661,6 +1664,7 @@ workObjects.editComment
 workObjects.editEntity
 workObjects.getComments
 workObjects.getEntity
+workObjects.openEmbedLink
 workObjects.performDraftAction
 workObjects.postComment
 workObjects.publishEntity

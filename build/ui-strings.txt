@@ -95,7 +95,6 @@
  for you to use AI summaries with Business+.
  from 
  has been saved successfully.
- in canvases
  in this channel.
  information
  instead, which is now safe by default.
@@ -214,6 +213,7 @@
 #{number} is in the merge queue
 #{pr} is ready to merge.
 $ {amount} USD
+$130K ARR with no owner, and 9 days since anyone touched it.
 % in direct messages
 % in private channels
 % in public channels
@@ -289,7 +289,7 @@ $ {amount} USD
 ) contains HTML space characters, which are not valid in tokens.
 ) is not a string.
 ) that performed expensive computation.
-)&&(eH(!1),ou(void 0),eO(oC?
+)&&(eJ(!1),oA(void 0),eG(oK?
 ))),H((0,eg.R3)(eA)),H((0,eg.p4)(eA?q:void 0)),ey(eA?
 ))),e((0,m.R3)(g)),e((0,m.p4)(g?a:void 0)),_(g?
 ). If you meant to render a collection of children, use an array instead.
@@ -420,15 +420,15 @@ $ {amount} USD
 , with participants: 
 , {date} at {time}
 , {fileType}
+, {selectedTokenCount, plural, =1 {# item} other {# items}}, {unknownCount, plural, other {# unknown}}{errorCount, plural, =0 {} other {, # invalid}}
 , {selectedTokenCount, plural, =1 {# item} other {# items}}{errorCount, plural, =0 {} other {, # invalid}}
 , {unreadCount, plural, =1 {# unread} other {# unreads}}
 ,counter:0,seen:new Map,cycles:e?.cycles??
 ,e.includeFieldLabel??!1);break;case l.LS.CONVERT_VARIABLE:this.convertVariable_(e.recordId,e.fieldLabel,e.fieldApiName??
-,isSSBBrowserSignin:Z,onBeforeSubmit:eC?tb:void 0,passkeyError:eC?ty:void 0,onUseEmailInstead:eC?tN:void 0,experimentPasskeyAfterEmailEnabled:eC,autoComplete:eC?
 ,onChange:u?V:void 0,placeholder:u?
 ,onClick:x?w:void 0,onKeyDown:x?S:void 0,role:x?
 ,onClickPrimaryAction:a?void 0:t,primaryActionHref:a?
-,t),isEmpty:!!s,renderEmptyState:s?h:void 0,intervalProps:p(l,o),labelText:u?
+,t),isEmpty:!!s,renderEmptyState:s?h:void 0,intervalProps:m(l,o),labelText:u?
 ,teamId:n??void 0,responseType:s?.responseType??
 ,threadTs:a||void 0,tsLink:s?
 ,threadTs:n||void 0,tsLink:i?
@@ -665,8 +665,8 @@ $ {amount} USD
 :sun_with_face: Good afternoon!
 :v: Oh, hello!
 :v??(t?S:void 0)??
-:void 0),i.current?.info(e_,e?
-:void 0),i.current?.info(em,e?
+:void 0),i.current?.info(ep,e?
+:void 0),i.current?.info(ev,e?
 :void 0)||(y?
 :void 0,className:H?
 :void 0,className:e?
@@ -680,7 +680,7 @@ $ {amount} USD
 :void 0,overlayClassName:e?
 :void 0,skipDoneDialog:!0,buttonClassName:t?
 :void 0,skipDoneDialog:!0,buttonClassName:z?
-:void 0,subHeadingClassName:tQ,titleImage:t$,className:tm?
+:void 0,subHeadingClassName:tJ,titleImage:tX,className:tf?
 :wave: Hello, all!
 :wave: Hello, team!
 :wave: Hi everyone!
@@ -1240,6 +1240,7 @@ Access Type
 Access added for {numAddedUsers} {numAddedUsers, plural, one {Person} other {People}}
 Access denied
 Access granted.
+Access has ended
 Access information
 Access is limited
 Access key
@@ -1251,6 +1252,7 @@ Access ready-to-use templates with powerful automation built in. The Grid plan i
 Access removed for {numRemovedMembers, plural, one {# Person} other {# People}}
 Access restricted
 Access resumed after successful client.init
+Access revoked for {agentName}
 Access the channel, including the ability to post, use apps and workflows, and invite other people. After you\u2019re done collaborating, they\u2019ll get to keep a copy of the channel history.
 Access to #{channelName}
 Access to #{channelName} and {numChannels} more
@@ -1455,6 +1457,7 @@ Add Context with Slackbot
 Add Conversations
 Add Coworkers
 Add Custom Role
+Add Custom Server
 Add DND override channel
 Add Data Source
 Add Default Channels
@@ -1595,6 +1598,7 @@ Add a member\u2026
 Add a message
 Add a message (optional)
 Add a message input
+Add a message moved into a thread to the loaded thread history
 Add a message shortcut\u2026
 Add a message, if you\u2019d like.
 Add a name
@@ -2375,6 +2379,8 @@ Agents and apps in this channel
 Agents and apps may be able to access this channel\u2019s history
 Agents and tools
 Agents are here to help
+Agents aren\u2019t available to you
+Agents aren\u2019t available to you. Your admin hasn\u2019t allowed guests to use agents.
 Agents for {skillName}
 Agents removed from direct messages
 Agents required for Slack actions
@@ -2382,6 +2388,7 @@ Agents respond automatically
 Agents respond to @mentions
 Agents search results
 Agents this skill is on for
+Agents with access
 Agents with temporary access
 Agents with temporary access to this conversation
 Agree to continue
@@ -2435,6 +2442,7 @@ All Slack Connections will be lost.
 All Slack Elevate notifications for this org will stop. Be sure to alert your team to these changes.
 All Slackbot conversations
 All Suggested Records
+All Tasks
 All Threads
 All Unreads
 All Unreads, sorted alphabetically
@@ -2630,6 +2638,7 @@ Allow Sharing
 Allow Slack AI to search the web
 Allow Slack admins to send notifications to public channels, private channels, or Slack Connect channels
 Allow Slack in System Settings \u203A Privacy & Security \u203A Accessibility.
+Allow Slack in System Settings \u203A Privacy & Security \u203A Device Control and Data Access.
 Allow Slack in System Settings \u203A Privacy & Security \u203A Microphone.
 Allow Slack in System Settings \u203A Privacy & Security \u203A Screen & System Audio Recording.
 Allow Slack in System Settings, then try again.
@@ -2648,6 +2657,7 @@ Allow Slackbot to read records
 Allow Slackbot to search the web
 Allow Slackbot to update records
 Allow Slackbot to use this organization in channels
+Allow Window Access
 Allow access to this canvas for {destinationChannelOrMemberName}?
 Allow access to this canvas for {memberCount, plural, =1 {{memberCount} person} other {{memberCount} people}} in {destinationChannelOrMemberName}?
 Allow animations
@@ -2715,14 +2725,12 @@ Allowed for everyone except selected people and groups
 Allowed for only selected objects
 Allowed for only selected people and groups
 Allowed objects
-Allowed on all mobile devices
 Allowed on desktop
 Allowed on desktop for {count, plural, =1 {# specific IP range} other {# specific IP ranges}}
 Allowed on mobile
 Allowed only
 Allowed recording options
 Allowed related objects
-Allowed without IP restriction
 Allowed workspaces
 Allowed workspaces are required
 Allowing access to the canvas along with forwarding the comment will help people better understand the context. As a reminder, make sure you\u2019re not forwarding sensitive info before sending.
@@ -3166,6 +3174,7 @@ App request cancel failed
 App request cancel started
 App request canceled
 App request was already handled.
+App requests
 App source
 App status
 App suggestions collapsed
@@ -3187,6 +3196,7 @@ Apply
 Apply Custom Step Save
 Apply Edit
 Apply Slack theme
+Apply an acknowledged Singer Activity DM read
 Apply change in later_show_upcoming_reminders pref
 Apply changes immediately?
 Apply changes?
@@ -3195,6 +3205,7 @@ Apply crop
 Apply formatting
 Apply formatting?
 Apply or restore the Slackbot-tab-scoped sidebar collapse on tab switch or boot
+Apply the Activity entries covered by a Singer DM acknowledgement
 Apply to
 Apply to list views
 Applying changes to the floating container
@@ -3231,6 +3242,7 @@ Approve Plan
 Approve Update
 Approve a 15% discount for Globex
 Approve a pending channel join request
+Approve all loaded pending channel join requests
 Approve an app
 Approve an app for anyone to install
 Approve installing {appName}?
@@ -3502,6 +3514,7 @@ Ask Slackbot anything \u2014 from summarizing channels and finding files to pull
 Ask Slackbot anything\u2026
 Ask Slackbot for a hand
 Ask Slackbot for a recap, a draft, or help planning what\u2019s next.
+Ask Slackbot right in the channel, so everyone can see the thread and ask follow-ups.
 Ask Slackbot to create a task
 Ask Slackbot to customize
 Ask Slackbot to draft a reply in Singer
@@ -3510,6 +3523,8 @@ Ask Slackbot to edit opportunity stages
 Ask Slackbot to edit {object} stages
 Ask Slackbot to edit {object} statuses
 Ask Slackbot to explain this error
+Ask Slackbot to find the answer and share it in a thread.
+Ask Slackbot to list next steps and a meeting summary right in the channel.
 Ask Slackbot to organize your sidebar
 Ask Slackbot to update customer records
 Ask Slackbot to update details or log events.
@@ -3666,6 +3681,7 @@ At {time}: {message}
 Atkinson Hyperlegible Next
 Atlas profiles
 Attach
+Attach Meeting Window
 Attach Screenshots or Recordings
 Attach Singer to the window where your meeting chat is open.
 Attach Without Sharing
@@ -3688,6 +3704,8 @@ Attach, current step
 Attach, done
 Attach, needs attention
 Attached to a single channel.
+Attached to the meeting window.
+Attached to {app}.
 Attached to {app}. Copy the note, then paste and send it in the meeting chat.
 Attached window
 Attaching files\u2026
@@ -3914,7 +3932,6 @@ Automatically mute channels
 Automatically play consent message
 Automatically read new messages in the current conversation
 Automatically send alerts for more visibility with less overhead.
-Automatically sign users out
 Automatically summarize and see summaries from files you and your team share.
 Automatically sync your calendar to your Slack status
 Automatically turn on Privacy Mode
@@ -4043,6 +4060,9 @@ Backend development is finished, and frontend development is in the final stages
 Background Color
 Background JIT check failed
 Background color
+Background effect is off because blur and backgrounds aren\u2019t available on this device.
+Background effect is off because hardware acceleration is turned off in your preferences.
+Background effect is off because your organization turned off hardware acceleration.
 Background theme
 Background voice focus swap failed
 Backreference to undefined group 
@@ -4050,6 +4070,7 @@ Backreference to undefined group:
 Backslash
 Backspace
 Backtick
+Backtracker cannot evaluate Lookbehind instructions
 Backup selector
 Backup selector must be a unique value
 Bad
@@ -4167,8 +4188,6 @@ Block action failed
 Block all previews from {host}
 Block collection must not have preceding content here (e.g. directives-end indicator)
 Block file downloads and file previews
-Block file downloads and message copying on mobile
-Block file downloads on desktop
 Block file downloads on mobile apps
 Block invitations from this person
 Block is already at the bottom. Position {position} of {total}
@@ -4183,8 +4202,6 @@ Block scalars with more-indented leading empty lines must use an explicit indent
 Block selection cleared
 Blocked
 Blocked Slack Connect invitations
-Blocked, unless connected to specific IP addresses
-Blocked, unless the mobile device is managed by an EMM provider
 Blocker
 Blocking canvas tab creation: an admin restricted canvas creation
 Blocking huddles init since a huddlesSdk is already active
@@ -4210,6 +4227,8 @@ Blur
 Blur again
 Blur all conversations, including public channels
 Blur all conversations, including public channels, when Privacy Mode turns on.
+Blur and backgrounds aren\u2019t available on this device.
+Blur and backgrounds need hardware acceleration, which your organization has turned off.
 Blur background
 Blur video background
 Blur your video background when you\u2019re in a huddle with your camera on
@@ -4375,7 +4394,6 @@ Browse other apps
 Browse people and user groups
 Browse people, channels, workflows, files \u2014 you name it, you can find it in More.
 Browse recent activity and full record details, and click into fields to make changes.
-Browse sections
 Browse skills
 Browse skills in Slack
 Browse templates
@@ -4568,6 +4586,7 @@ CRDT Text
 CRDT Updates
 CRDT: Error getting cursor for encodedDoc given offset: 
 CRM Pulse
+CRM Pulse updated
 CRM access can be shared with up to 100 teammates.
 CRM in Slack follow-up survey
 CRM in Slack survey
@@ -4749,6 +4768,9 @@ Can only post
 Can post & invite
 Can post and invite
 Can post messages
+Can read back 24h from mention
+Can read from mention onward
+Can read full history
 Can remove coworkers
 Can upgrade other organization\u2019s permissions in the\xa0channel
 Can upload files
@@ -4810,7 +4832,6 @@ Can\u2019t leave
 Can\u2019t load MCP connectors.
 Can\u2019t load agents. Close this step and open it again.
 Can\u2019t load apps
-Can\u2019t load code channels
 Can\u2019t load code channels. Give it another try.
 Can\u2019t load email
 Can\u2019t load email.
@@ -4822,9 +4843,6 @@ Can\u2019t load scores from this model, so the score debugger is using the curre
 Can\u2019t load scores from {model}.
 Can\u2019t load some project context.
 Can\u2019t load this item
-Can\u2019t load your activity.
-Can\u2019t load your pipeline.
-Can\u2019t load your tasks.
 Can\u2019t move a record to a deleted stage
 Can\u2019t move a record to a deleted status
 Can\u2019t open Slackbot. Try again.
@@ -4934,6 +4952,7 @@ Cannot convert null or undefined to object
 Cannot convert undefined or null to object
 Cannot copy empty string to clipboard
 Cannot create a reference to an existing document object
+Cannot create task: no schedule or event provided
 Cannot decode transcript data message: 
 Cannot decrypt samples of type Uint8Array
 Cannot delete channel. Please contact a workspace admin.
@@ -5458,6 +5477,7 @@ Channel restrictions
 Channel results
 Channel results, page {page} of {pageCount}
 Channel search displayed nonexistent channel
+Channel search exclusions
 Channel search failed for location huddle picker
 Channel search: hide member channels flag changed
 Channel search: update an external org filter
@@ -5600,6 +5620,7 @@ Check your browser settings to make sure Slack has permission to access your cam
 Check your browser settings to make sure Slack has permission to access your microphone, and try again.
 Check your camera, microphone and speaker
 Check your connection and try again.
+Check your connection, then try again.
 Check your earlier messages in Slack before sending more. Your draft is saved here.
 Check your email
 Check your email for a link
@@ -5688,6 +5709,7 @@ Chinese
 Chinese (Simplified)
 Chinese (Traditional)
 Choco Mint
+Choose Another Window
 Choose Another Workspace
 Choose Attach in Singer to use this window
 Choose Attach to use this window.
@@ -5720,6 +5742,7 @@ Choose a huddle theme
 Choose a journey
 Choose a limit for how many people are allowed in this specific channel. You can update limits for all private channels from the Channel Management settings.
 Choose a markdown file to upload
+Choose a meeting or attach its window before you confirm.
 Choose a method
 Choose a new limit
 Choose a new owner
@@ -5851,7 +5874,6 @@ Choose who can add, remove, and reorder resources
 Choose who can add, remove, and reorder tabs
 Choose who can manage the Channel Agent
 Choose who can see information about a channel before being invited to join, including when they see it in search or when it\u2019s mentioned.
-Choose who can use it and where. You can change either one now or later.
 Choose who external people can invite to channels:
 Choose who to connect email for.
 Choose your 1:1 layout
@@ -5980,6 +6002,7 @@ Clear the channel ids
 Clear the filter in store by setting filter to the initial state
 Clear the off-shift blocker after successful client.init
 Clear the pro pocket guide channel overview success coachmark if it is set for the given tab id
+Clear the shouldRefetch flag for external file providers
 Clear the text below to unselect this
 Clear to-do
 Clear to-dos
@@ -6180,6 +6203,7 @@ Close split view
 Close summary of channel
 Close summary of thread
 Close survey
+Close the Northwind expansion
 Close the current modal
 Close the workflow open in the primary view from the channel sidebar
 Close this pull request?
@@ -7059,12 +7083,14 @@ Copy Invite Link
 Copy Link
 Copy Link to Item
 Copy Message Link
+Copy Note
 Copy Org Chart Deep Link
 Copy Prompt
 Copy Prompt Link
 Copy QR code
 Copy Results
 Copy Salesforce Url
+Copy Task
 Copy Template
 Copy Text & Close
 Copy URL
@@ -7187,9 +7213,11 @@ Copy thread link
 Copy to My Slackbot
 Copy to Your Calendar
 Copy to clipboard
+Copy to my Slackbot
 Copy user group id
 Copy value
 Copy value for {domain}
+Copy with edits
 Copy workflow ID
 Copy workflow link
 Copy {emailAddressLabel}
@@ -7385,6 +7413,7 @@ Couldn\u2019t assign role.
 Couldn\u2019t attach file
 Couldn\u2019t attach that meeting. Try again.
 Couldn\u2019t attach that window. Keep it open and choose Attach again.
+Couldn\u2019t attach the meeting window. Try another window.
 Couldn\u2019t cancel this request. Try again in a moment.
 Couldn\u2019t cancel your request for {appName}
 Couldn\u2019t capture your computer\u2019s audio. Please try again.
@@ -7467,6 +7496,7 @@ Couldn\u2019t load agent threads.
 Couldn\u2019t load agents.
 Couldn\u2019t load agents. Close this and try again.
 Couldn\u2019t load all of your agents. Try again later.
+Couldn\u2019t load app requests
 Couldn\u2019t load apps
 Couldn\u2019t load apps.
 Couldn\u2019t load automation rules
@@ -7474,6 +7504,7 @@ Couldn\u2019t load capabilities for {name}.
 Couldn\u2019t load changes
 Couldn\u2019t load channel preview
 Couldn\u2019t load channels. Try again in a few minutes.
+Couldn\u2019t load code channels
 Couldn\u2019t load code tasks. Open code channels in Slack to check.
 Couldn\u2019t load coding agents. Your task is saved in the input.
 Couldn\u2019t load comments.
@@ -7490,6 +7521,7 @@ Couldn\u2019t load information
 Couldn\u2019t load memory.
 Couldn\u2019t load more agents. Please try again.
 Couldn\u2019t load more channels.
+Couldn\u2019t load more code channels.
 Couldn\u2019t load more comments.
 Couldn\u2019t load more lines. Try again.
 Couldn\u2019t load more requests. Try again.
@@ -7497,6 +7529,7 @@ Couldn\u2019t load more results. Try again later.
 Couldn\u2019t load more threads.
 Couldn\u2019t load objects.
 Couldn\u2019t load older comments.
+Couldn\u2019t load older conversations.
 Couldn\u2019t load older replies.
 Couldn\u2019t load page
 Couldn\u2019t load paused workflows
@@ -7522,6 +7555,7 @@ Couldn\u2019t load the report.
 Couldn\u2019t load this app\u2019s access.
 Couldn\u2019t load this app\u2019s channels. Close this and try again.
 Couldn\u2019t load this channel\u2019s threads.
+Couldn\u2019t load this huddle\u2019s files and links
 Couldn\u2019t load this list.
 Couldn\u2019t load this page
 Couldn\u2019t load this request.
@@ -7539,7 +7573,9 @@ Couldn\u2019t load your conversations. Try again.
 Couldn\u2019t load your external-facing profile photo.
 Couldn\u2019t load your lists.
 Couldn\u2019t load your memories
+Couldn\u2019t load your pipeline.
 Couldn\u2019t load your pull requests
+Couldn\u2019t load your recent updates.
 Couldn\u2019t load your skills
 Couldn\u2019t load your skills.
 Couldn\u2019t load your tasks.
@@ -7552,6 +7588,7 @@ Couldn\u2019t mark it handled. Try again.
 Couldn\u2019t mark read. Try again.
 Couldn\u2019t mark task complete. Try again.
 Couldn\u2019t move Singer. Check that another display is connected and try again.
+Couldn\u2019t move \u201C{title}\u201D. Try again.
 Couldn\u2019t move to Saved. The item couldn\u2019t be found.
 Couldn\u2019t move to Saved. Try again?
 Couldn\u2019t move to your to-dos. The item couldn\u2019t be found.
@@ -7598,6 +7635,9 @@ Couldn\u2019t reopen task. Try again.
 Couldn\u2019t request to join the {teamName} workspace
 Couldn\u2019t reset sections.
 Couldn\u2019t restore this response. Only the person who removed it, a channel manager, or an admin of this channel\u2019s workspace can restore it.
+Couldn\u2019t retry
+Couldn\u2019t revoke access for {agentName} in this conversation.
+Couldn\u2019t revoke access for {agentName}. Try again.
 Couldn\u2019t run that command. Your draft is saved here.
 Couldn\u2019t run {command}. Your draft is saved here.
 Couldn\u2019t save \xb7 open the canvas to edit
@@ -7808,7 +7848,6 @@ Create a sandbox
 Create a scheduled reminder
 Create a section
 Create a section.
-Create a session channel
 Create a shared channel to work with external partners like {partnerName}
 Create a sidebar section
 Create a skill
@@ -8191,6 +8230,7 @@ DMs results timed out
 DMs results, page {page} of {pageCount}
 DMs tab now hidden. You can bring it back in Preferences, if you\u2019d like.
 DNS TXT record
+DOCX-VIEWER: most of the document text is drawn in a stand-in font
 DOD SRG ILx
 DOM structure error: list section parent is not LI
 DOMPurify and Trusted Types
@@ -8219,6 +8259,7 @@ Daily/Weekly Briefing
 Dan Hyvl
 Dan Hyvl, Kim Ward
 Dan owns the master agreement with Grant Kolling. Confirms go out the day of the deal; the city paused on us once over three missing ones.
+Dana wants 18% off the $96K renewal; you can approve up to 15%.
 Dang
 Danger (red)
 Daniel Lisk
@@ -8436,6 +8477,7 @@ Default option
 Default org-wide channel
 Default region
 Default selection
+Default sort for search results
 Default suggestions
 Default tool access
 Default tool permissions
@@ -8682,6 +8724,7 @@ Density: {option}
 Deny
 Deny Request
 Deny a pending channel join request
+Deny all loaded pending channel join requests
 Deny invitation request?
 Deny localization request
 Deny request
@@ -8719,7 +8762,6 @@ Describe what this skill set does
 Describe what you are looking for
 Describe what you want AI to write
 Describe what you want this step to do
-Describe what you want to write or how to edit your text and AI will handle a fast first draft.
 Describe what you want your skill to do and Slackbot will create it for you
 Describe what you\u2019d like AI to do in this step. Links in the prompt will not be crawled. Your prompt will be visible to end users in Workflow Details.
 Describe what you\u2019d like Slackbot to do
@@ -8796,6 +8838,8 @@ Developer tools
 Developer type
 Developers can deploy custom functions to Slack\u2019s secure, managed infrastructure at no additional cost.
 Development: 80% complete
+Device Control and Data Access
+Device Control and Data Access: so Slack can confirm you sent the recording note.
 Device ID
 Device Settings
 Device bound sessions
@@ -9021,6 +9065,7 @@ Dismiss trial countdown
 Dismiss updates
 Dismiss window suggestion
 Dismiss {task}
+Dismiss {title}
 Dismissable Error State
 Dismisses a failed calendar-first onboarding attempt for this session
 Dispatch clogMessageClick when clicking the play button
@@ -9116,6 +9161,7 @@ Document became visible without previous hidden event
 Document boundary indicators are not allowed within string values
 Document container had an unexpected child
 Document contents
+Document could not be rendered
 Document discussion topics and next steps.
 Document end marker line cannot have a non-comment suffix
 Document failed to load
@@ -9275,7 +9321,6 @@ Download with archived items
 Download without archived items
 Download {fileTitle}
 Download, share, or copy this code snippet and add it to your website. 
-Downloading & copying content
 Downloads
 Draft
 Draft Agent
@@ -9908,6 +9953,7 @@ Emails sent using Salesforce will be sent from a substitute domain instead of fr
 Emails to invite
 Emails will be sent from {fromAddress} until one of your admins verifies your domain.
 Embed
+Embed link.open audit failed
 Embed third-party agents and modern AI apps to work alongside you in Slack.
 Embed view
 Embedded Content
@@ -9970,7 +10016,6 @@ Enable auto-detection
 Enable automatic gain control
 Enable automatic tracing
 Enable camera in browser address bar
-Enable debug mode
 Enable domain allowlist for channel email addresses and personal forwarding email addresses
 Enable email imports to this workspace
 Enable enterprise search
@@ -10085,6 +10130,7 @@ Enhanced text is added as an attachment to the end of the configured message.
 Enjoy the quiet time
 Enjoy the tranquility, or invite someone.
 Enjoy with a snack
+Enjoy {discountDuration, plural, =1 {one month} =2 {two months} =3 {three months} other {# months}} of savings.
 Enjoying huddles?
 Enlarge message composer
 Enqueue a to-do error toast (gated by later_todos)
@@ -10171,6 +10217,7 @@ Enter folder name for link.
 Enter full email to add manually
 Enter full screen mode?
 Enter key
+Enter key usage
 Enter keyword\u2026
 Enter link URL
 Enter new topic
@@ -10184,6 +10231,7 @@ Enter the client ID.
 Enter the client secret.
 Enter the code below:
 Enter the code we sent you
+Enter the details for your custom server.
 Enter the domain you want to connect. Everyone with an email address on this domain will get access.
 Enter the email address associated with your Slack Developer Program account.
 Enter the email address to sign in Slack Developer sandbox.
@@ -10199,6 +10247,7 @@ Enter to call again.
 Enter to call back.
 Enter to decline the call
 Enter to join call.
+Enter to resolve
 Enter to show call.
 Enter url for link.
 Enter valid domains
@@ -10296,6 +10345,7 @@ Error handling device list change event
 Error in PropertyObserver callback:
 Error in additional trace reporter
 Error in initial PropertyObserver callback:
+Error in onSelectionChange
 Error in pre-reload tasks; continuing with reload
 Error in processPendingMetrics
 Error in scheduled batch
@@ -10363,7 +10413,9 @@ Error updating connection references on reconnection:
 Error updating segmentation state machine
 Error uploading files.
 Error uploading the file.
+Error when resolving an unknown token
 Error when submitting timestamp
+Error when updating selected options
 Error while destroying the Voice Focus instance: 
 Error while fetching call info, (error.data is undefined): 
 Error while fetching call info: 
@@ -10767,6 +10819,8 @@ Explore the premium features of our most popular plan for free with a 30-day tri
 Explore the premium features of our most popular plan for free with a {trialDuration}-day trial. After that, you\u2019ll be charged {costPerMonth} per person/month.
 Explore trial
 Explore tutorials
+Explore with Slackbot: the kickoff failed; Slackbot opened without the dashboard view
+Explore with Slackbot: the link carried a malformed context ID
 Explore your history
 Explore your premium AI features
 Explore your premium features
@@ -10862,7 +10916,6 @@ External results loaded successfully
 External results threw an error while loading
 External results timed out
 External user cannot join this channel
-External workspaces
 External-facing profile photo
 Extra, extra!
 Extracting node
@@ -10999,14 +11052,12 @@ Failed to fetch recaptcha sitekey in creator signup
 Failed to fetch recently deleted files
 Failed to fetch recommended channels
 Failed to fetch recommended skills
-Failed to fetch sales tracker schema
 Failed to fetch server-rendered markdown
 Failed to fetch shared channel invite info
 Failed to fetch skills
 Failed to fetch the first page of skills
 Failed to fetch thread comments
 Failed to fetch work object entity
-Failed to fetch work object entity refs
 Failed to fetch workflows
 Failed to find demuxer by probing fragment data
 Failed to flush a pending writer on teardown
@@ -11069,6 +11120,7 @@ Failed to load preview
 Failed to load settings. Please try again later.
 Failed to load skill details.
 Failed to load surface
+Failed to load the CRM Pulse feed
 Failed to load the CRM Pulse header
 Failed to load the rules. Please try again.
 Failed to load tools.
@@ -11189,6 +11241,7 @@ Failed to save media progress with media.progress.update
 Failed to save proactive instructions
 Failed to save settings. Please try again later.
 Failed to save skill set description
+Failed to save skill set title
 Failed to save task
 Failed to save the voice pref
 Failed to save title. Please try again.
@@ -11245,6 +11298,7 @@ Failed to unregister Slack Scribe combos
 Failed to unregister double-press shortcut
 Failed to unregister modifier capture combo
 Failed to unregister the talk keys
+Failed to update CRM Pulse. Try again.
 Failed to update Salesforce connect requests setting
 Failed to update Slackbot bypass-page-layout setting
 Failed to update Slackbot setting. Please try again.
@@ -11384,6 +11438,7 @@ Fetch members and IDP groups for a workspace
 Fetch more users from a given directory
 Fetch org-level retention settings
 Fetch page 1 of all search results for a given query and filters
+Fetch pinned items list for channel
 Fetch predefined apps for onboarding integration task
 Fetch product release cards into the store
 Fetch programmable sidebar recommend scores
@@ -11409,6 +11464,8 @@ Fetch the canonical visits.list page into the shared visits store
 Fetch the channels that are shared across the entire org
 Fetch the current user explicit personal default view for a list
 Fetch the default channels for an org
+Fetch the first page of the code channels sessions list
+Fetch the first page of the code channels sessions list unless it is fresh
 Fetch the general channel
 Fetch the history tail for a code channel preview
 Fetch the list of permissions assignments and add to store
@@ -11487,7 +11544,8 @@ Fetches rich text representation of a canvas section
 Fetches sent messages using messages.list
 Fetches shared channel url invite
 Fetches the ACTIVE_EXPERIENCE machine so the Sales Tracker header back button survives reloads
-Fetches the CRM Pulse header (stubbed)
+Fetches the CRM Pulse Top of mind feed (stubbed)
+Fetches the CRM Pulse header
 Fetches the SlackCRM BUILD_FROM_USER_INPUT user-level state machine
 Fetches the SlackCRM onboarding splash seen state machine
 Fetches the analytics apps real time (last 24 hours) timestamp
@@ -11756,6 +11814,7 @@ Filter to specific people as needed. Parent objects remain accessible.
 Filter unreads
 Filter value for {column_name}
 Filter views activity by organization
+Filter with {label}, {assignee}, {author} and any words in a title.
 Filter with {open}, {closed}, {label}, {assignee}, {author} and any words in a title.
 Filter workflows
 Filter, filter applied
@@ -11801,6 +11860,7 @@ Find a conversation\u2026
 Find a desk lamp under $60 with good reviews
 Find a field type
 Find a person or channel to huddle with
+Find a time that works for everyone in this thread.
 Find a time to meet with {name}
 Find action items
 Find action items from my conversations in the last 2 days
@@ -11866,6 +11926,7 @@ Find someone you know
 Find something in document
 Find the Right Plan for You
 Find the agent
+Find the answer to this question and share it here.
 Find the best Slack plan for your team
 Find the conversations that matter to your team.
 Find the information you need, when you need it
@@ -11977,6 +12038,7 @@ Flag this message
 Flag this message\u2026
 Flagged content
 Flags
+Flags should only be a combination of MULTILINE, DOTALL, CASE_INSENSITIVE, DISABLE_UNICODE_GROUPS, LONGEST_MATCH, LOOKBEHINDS
 Flakiness must be a number between 0 and 1
 Flamingo
 Flannel chunk fetch failed
@@ -12033,6 +12095,8 @@ Focused sidebar
 Focused sidebar on.
 Focused sidebar options
 Focusing figments\u2026
+Fold
+Fold List
 Fold \xb7 $72 \xb7 4.8\u2605
 Fold the input when idle
 Fold the thread
@@ -12579,6 +12643,7 @@ Get notified of Slackbot conversations
 Get or fetch a calendar event by event link ID
 Get organized at any time
 Get personal activity for resurrected user welcome
+Get pinned items for channel
 Get prepped for a customer meeting, with a detailed agenda, talking points and more.
 Get push notifications on desktop
 Get push notifications on mobile
@@ -12612,6 +12677,7 @@ Get team updates and assign tasks
 Get teams paid level and addons
 Get the AI scoop on this channel
 Get the Halloween emoji pack
+Get the Juniper Health renewal signed before it lapses on Friday, without slipping the start date they asked for
 Get the Slack App
 Get the Slack Mobile App
 Get the Two Factor Slackbot message
@@ -12626,7 +12692,6 @@ Get the key points of bulky files quickly
 Get the lay of the land \u2014 how people communicate here.
 Get the mail extension
 Get the most out of Slack
-Get the power of AI in context when you use an app\u2019s AI-powered assistant alongside Slack conversations. Just click to open, and the assistant can proofread drafts, answer questions, and more.
 Get the prefill DM canvas template to auto-open
 Get the premium features of Business+ for {costPerMonth} per person/month
 Get the premium features of our most popular plan at {discountedPrice} per person/month at {promoDiscountPercent}% off for {promoDuration, plural, =1 {# month} other {# months}}.
@@ -12671,7 +12736,6 @@ Get {discountPercent}% Off Slack {plan}
 Get {discountPercent}% off 3 months
 Get {discountPercent}% off Business+
 Get {discountPercent}% off Pro
-Get {discountPercent}% off Slack Business+ on your first {discountDuration, plural, =1 {month} other {# months}}.
 Get {discountPercent}% off Slack Pro
 Get {discountPercent}% off Slack {plan} on your first {discountDuration, plural, =1 {month} other {# months}}.
 Get {discountPercent}% off all plans
@@ -12745,6 +12809,7 @@ GitHub organizations
 Give AI a prompt to instantly create a workflow template
 Give Feedback
 Give Slack Accessibility access so it can confirm your note was sent. Nothing from the window is saved or sent.
+Give Slack Device Control and Data Access so it can confirm your note was sent. Nothing from the window is saved or sent.
 Give Slack permission to automatically connect people\u2019s accounts to their Google Workspace account for this domain.
 Give Slackbot access to your tools so it can help you across Jira, Figma, and more.
 Give Slackbot context to shape its answer \u2014 hidden from the conversation
@@ -12769,6 +12834,7 @@ Give people a quick start to chatting with the agent. Keep them short and sweet.
 Give someone from your Slack workspace access to customer management features with a user license for your Salesforce org.
 Give teammates access to Slack CRM
 Give the AI a role, add variables to reference information from the previous steps, define how you\u2019d like the response formatted, and clarify how you\u2019d like the sources to be used.
+Give the Orion renewal an owner
 Give this agent a prompt and a schedule. It runs the prompt for you and sends you what it finds, so you don\u2019t have to ask again.
 Give your agent a name
 Give your approval to merge these changes.
@@ -12838,6 +12904,7 @@ Go to Channel
 Go to DM
 Go to Home
 Go to Lists
+Go to My Tasks
 Go to Salesforce Admin
 Go to Sign In
 Go to Your Workflows
@@ -12891,7 +12958,9 @@ Google Calendar
 Google Calendar sync required
 Google Chrome
 Google Doc
+Google Doc edit preview action missing its invocation
 Google Docs
+Google Docs can\u2019t make these changes as Slackbot wrote them. Decline them and ask Slackbot to try again.
 Google Drawing
 Google Drive
 Google Drive files are not supported.
@@ -13086,6 +13155,8 @@ Halloween themes
 Halloween themes banner dismissed
 Halting stylesheet parsing: String stylesheet contains more to parse but no selector and block found in: 
 Hand off the legwork. Singer browses for you.
+Hand off to Slackbot
+Hand this off to Slackbot: {url}
 Handed off
 Handed to Slackbot
 Handed to you
@@ -13095,6 +13166,8 @@ Handle Chime meeting events
 Handle Comments tab dismissed
 Handle a notification click in its navigation visit origin
 Handle a start error during boot
+Handle activity
+Handle activity from {name}
 Handle change of the user groups filter
 Handle change of the user groups search term
 Handle ctrl+tab shortcut
@@ -13300,6 +13373,7 @@ Help people who just joined get up to speed.
 Help requests
 Help requests, opens in new window
 Help teammates automatically join all the necessary channels by setting up a workflow.
+Help us with follow-up questions about this.
 Help with
 Help you create a new {appName} account, if you don\u2019t already have one.
 Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
@@ -13362,7 +13436,6 @@ Hi everyone!
 Hi everyone. Here\u2019s a space for our {channelName} conversations!
 Hi there, here\u2019s your Slackbot preview
 Hi there, want to see more Slackbot?
-Hi {firstName}, I\u2019m Slackbot, your AI teammate.
 Hi {firstName}, here\u2019s your Slackbot preview
 Hi {firstName}, want to see more Slackbot?
 Hi {inviterName}! \u{1F44B} I\u2019m waiting on the channel to be connected, but I\u2019m excited to work together in channel soon.
@@ -13373,7 +13446,6 @@ Hi, I just saw a notice that there\u2019s no default payment method for our work
 Hi, I\u2019m Singer
 Hi, I\u2019m Slackbot
 Hi, I\u2019m Slackbot!
-Hi, I\u2019m Slackbot, your AI teammate.
 Hi, Slackbot here!
 Hidden
 Hidden Fields
@@ -13484,7 +13556,6 @@ High tier minimum
 High visibility
 High visibility caution message
 Highlight Handler
-Highlight Slack Kit components for discovery and testing purposes.
 Highlight control
 Highlights
 Highlights an app row
@@ -13877,6 +13948,7 @@ I\u2019ve got the skills. Let\u2019s put them to work.
 I\u2019ve installed my app on a new workspace to fully test the installation, onboarding, and functionality of the app before submitting it to the Slack Marketplace.
 I\u2019ve managed Slack workspaces
 I\u2019ve provided accurate pricing information for my app. (If your app is associated with a paid service that\u2019s required for the app to function, please choose one of the paid options.)
+I\u2019ve told everyone that Slackbot will record and transcribe this meeting.
 I\u2019ve used Slack before
 Iceland
 Icon
@@ -14856,7 +14928,6 @@ JSONPath to the unique user ID, e.g. $.id
 JSONPath to the user identifier in the response (ex. $.id, $.email, $.user.id).
 JSX
 Jade
-Jailbreak or Root Detection
 Jailbroken or rooted devices
 Jamaica
 James Steffes
@@ -15131,6 +15202,7 @@ Keep shared information secure and organized
 Keep tabs on your important messages
 Keep team details and resources organized.
 Keep teams organized and on track
+Keep the Meridian renewal inside policy
 Keep the Tasks v2 task lookup of a shown message fresh
 Keep the current limit set by your organization
 Keep the pasted content as plain-text Markdown
@@ -15429,6 +15501,8 @@ Layout has wrong number of spans
 Layout options
 Layout was difficult to read
 Layout was easy to read
+Layout: Board
+Layout: List
 Layouts
 Lazily loaded component that supports code splitting
 Lead
@@ -15476,7 +15550,6 @@ Learn more about Huddles
 Learn more about Sales Elevate
 Learn more about Slack Connect
 Learn more about agents
-Learn more about apps with assistants
 Learn more about automations
 Learn more about building workflows with AI
 Learn more about each feature
@@ -15568,6 +15641,7 @@ Let Speck choose
 Let VIPs speak up in Quiet
 Let a Coworker Set It Up
 Let additional organizations join this channel.
+Let everyone know Slackbot will record and transcribe this meeting. You can share this note in the meeting chat.
 Let everyone know by sending this note to the huddle thread.
 Let go, then choose Attach.
 Let me know how I can help with this list.
@@ -15581,6 +15655,7 @@ Let people know when responses might be delayed. If you already have a status se
 Let people know when responses might be delayed. If you already have a status set, Slack won\u2019t change it.
 Let people know which pronouns you use.
 Let people using the workflow fill out a form to update the step\u2019s information.
+Let the views showing a conversation mark it read again
 Let them invite their coworkers
 Let workflows take tasks off your plate
 Let your AI teammate do your busywork
@@ -15659,6 +15734,7 @@ Limit of {limit} addresses exceeeded
 Limit sharing
 Limit sharing so only canvas owners can share their canvases with other people and channels.
 Limit sharing so only list owners can share their lists with other people and channels.
+Limit the width of messages in wide windows
 Limited
 Limited - Anyone who can view record
 Limited - Record editors
@@ -15848,6 +15924,7 @@ Load megaphone notification data for the search dropdown
 Load more
 Load more agent exchange agents
 Load more comments
+Load more files and links from this huddle
 Load more mentions
 Load more messages
 Load more rows
@@ -15950,6 +16027,7 @@ Loading page\u2026
 Loading people
 Loading permissions
 Loading permissions\u2026
+Loading preview
 Loading preview\u2026
 Loading price history\u2026
 Loading project context
@@ -16609,7 +16687,6 @@ Make sure the channel is not archived and try again.
 Make sure the correct speaker is selected
 Make sure the value already matches the new type.
 Make sure the workflow details and permission are correct before publishing
-Make sure you trust Slack. You can remove access anytime in your Google Account.
 Make sure you trust the developer and source before interacting.
 Make sure you trust this developer and source before interacting with it.
 Make sure you use reCAPTCHA v2 keys. Other versions (like v3) are not supported.
@@ -16901,6 +16978,7 @@ Mark all messages in current channel as read
 Mark all permissions as stale
 Mark all seen
 Mark all selected as read
+Mark and update a conversation (locally and through API)
 Mark app as important
 Mark as Read
 Mark as important
@@ -16971,6 +17049,7 @@ Marking opportunity as closed lost\u2026
 Marking {object} as closed lost\u2026
 Marking {object} as unqualified\u2026
 Marks #{pr} ready for review and asks {name} on GitHub, as you.
+Marks a CRM Pulse item done (stubbed)
 Marks a CRM Pulse item not relevant (stubbed)
 Marks a SlackCRM onboarding zero state card as complete
 Marks a today item for delete for animation prior to calling deleteTodayItem
@@ -17143,6 +17222,7 @@ Meeting reminder: {title} starts {time}
 Meeting reminders
 Meeting reminders: {title} and {count} more
 Meeting room
+Meeting selection changed. Confirm again before starting.
 Meeting session url\u2019s not initialized
 Meeting started
 Meeting starts in about {hours, plural, one {# hour} other {# hours}}
@@ -17279,7 +17359,6 @@ Members who viewed
 Members will be able to reply and react
 Members will be able to share messages and download files from this channel.
 Members will need to be added manually and profile fields will stop syncing.
-Members will never have to sign back in and re-authenticate if this setting is disabled.
 Members will no longer be able to add or edit configurations.
 Members will not see any previews for URLs
 Members will only be able to download files on Slack desktop apps when connected to specific ranges.
@@ -17801,7 +17880,6 @@ More requested apps load stopped
 More results by type
 More results loaded
 More room to work
-More session channels
 More sidekicks sidebar
 More skill set actions
 More than one connected Salesforce org can reach this agent. Try again later.
@@ -17813,6 +17891,7 @@ More unread threads
 More unreads
 More ways to expand
 More: {selectedTabLabel}
+More: {source}
 More\u2026
 Morning
 Morning brief
@@ -17953,6 +18032,7 @@ Move {stepTitle} down
 Move {stepTitle} step down
 Move {stepTitle} step up
 Move {stepTitle} up
+Move {title}
 Move {title} to
 Moved image down:
 Moved image up:
@@ -17963,6 +18043,7 @@ Moved to empty section
 Moved to to-dos
 Moved to {content}
 Moved to {corner} corner
+Moved to {status}
 Moved {channel} to {section}
 Moved {count, plural, =1 {# file} other {# files}}.
 Moved {item} to {column}
@@ -18239,9 +18320,9 @@ Needs approval again
 Needs approval again for 
 Needs attention
 Needs attention. The Start conversation with Agent step must be the last step in its branch.
-Needs attention. Turn on Allow Slackbot to continue the workflow, or make this the last step in the workflow.
 Needs attention. Your access to AI workflow steps has ended. Remove this step to continue using this workflow.
 Needs connection
+Needs hardware acceleration
 Needs input
 Needs installation
 Needs regenotiation for local video simulcast layer change
@@ -18435,6 +18516,7 @@ New reply, {name} in {channel}, {date} at {time}: {message}
 New reply, {name} in {channel}: {message}
 New reply, {name} in {channel}: {message} At {time}.
 New reply, {name} in {channel}: {message} {date} at {time}.
+New requests show up here, grouped by app.
 New response
 New responses ({numResponses})
 New rows have loaded to the {tableAriaLabel}
@@ -18657,10 +18739,12 @@ No agents
 No agents are available for your search
 No agents available
 No agents available.
+No agents found for \u201C{query}\u201D
 No agents found. Try a different search query.
 No agents have access to this conversation. To give one access, mention it in a message and choose Allow here.
 No agents in this workspace can work in a code channel.
 No agents or apps are available in this workspace.
+No agents or apps found for \u201C{query}\u201D
 No allowed files passed to uploadFiles
 No alt text
 No app data
@@ -18710,6 +18794,7 @@ No call window
 No callback provided. Printing response
 No calling app found
 No cameras found
+No canvases found for \u201C{query}\u201D
 No canvases yet
 No capabilities available yet.
 No cards match \u201C{query}\u201D
@@ -18728,6 +18813,7 @@ No channels
 No channels added yet. Choose \u201CEdit channels\u201D to add channels this person can send to.
 No channels are connected to this group
 No channels found
+No channels found for \u201C{query}\u201D
 No channels yet.
 No client store; sessions will not end on sleep or lock
 No code
@@ -18806,6 +18892,7 @@ No file permalink available
 No file results for 
 No files
 No files found
+No files found for \u201C{query}\u201D
 No files found for this channel.
 No files have been shared in this channel yet
 No files here yet
@@ -18851,6 +18938,7 @@ No label
 No limit
 No link results for 
 No links found for this channel.
+No lists found for \u201C{query}\u201D
 No lists yet
 No longer in DOM
 No longer need Slack
@@ -18883,10 +18971,10 @@ No matching objects
 No matching people
 No matching requests
 No matching requests found.
-No matching session channels
 No matching sessions or workflows
 No matching sidekicks
 No matching skills
+No matching tasks.
 No matching updates from past 30 days
 No matching user found
 No matching views
@@ -18983,6 +19071,7 @@ No pending call state
 No pending huddle start in resolvePendingJoin
 No pending metrics to process
 No people found
+No people found for \u201C{query}\u201D
 No people have been selected
 No people or channels found
 No permission
@@ -19060,7 +19149,6 @@ No selection found to apply range for mutation
 No sent invitations at the moment
 No servers available
 No servers connected
-No session channels yet
 No sessions match these filters.
 No sessions yet
 No sessions yet.
@@ -19100,6 +19188,7 @@ No suggestions yet
 No summary available for this file yet.
 No surfaces yet
 No target node found for event
+No tasks
 No tasks assigned to you
 No tasks found
 No tasks in this list yet.
@@ -19146,6 +19235,7 @@ No update in {hours} hr
 No update in {minutes} min
 No update since {time}
 No updates yet
+No user groups found for \u201C{query}\u201D
 No user groups have been created yet
 No user groups to assign to this permission
 No user user action tracer set for request
@@ -19176,6 +19266,7 @@ No wasm multistream support detected: ensure dependency inclusion of :gl_graph_r
 No window token available after creation
 No window token available after meeting detected window creation
 No windowId for active call
+No workflows found for \u201C{query}\u201D
 No workflows found.
 No workflows or tasks are available in this workspace.
 No workflows yet
@@ -19380,6 +19471,7 @@ Not yet sent to
 Not your first Slack rodeo?
 Notched Rectangle
 Note
+Note Sent
 Note copied. Now paste it in the meeting chat and press Send.
 Note that deleting this message will not delete the comment.
 Note that deleting this message will not delete the file that was uploaded.
@@ -21043,6 +21135,7 @@ Pilot Feedback
 Pin
 Pin / unpin
 Pin Canvas
+Pin Message to channel
 Pin a canvas
 Pin a view for the current user
 Pin an agent
@@ -21396,8 +21489,10 @@ Prepare Conditional
 Prepare contextual search from Find
 Prepare drafts block unfurls for scheduled send
 Prepare drafts gif unfurls for scheduled send
+Prepare failed Singer draft attachments for retry
 Prepare for a customer meeting
 Prepare for meetings
+Prepare the pending Activity marks covered by a Singer DM read
 Prepare to record Redux store size stats on an interval
 Prepare to record SSB memory usage stats on an interval
 Prepare your team for sales success
@@ -21614,7 +21709,6 @@ Private list
 Private message
 Private object
 Private organization info
-Private session channel
 Private template
 Private to Template Managers
 Private to only you
@@ -21791,7 +21885,6 @@ Public channel, {channelName} {sharedChannelDisplay}, {memberCount} {memberCount
 Public channels
 Public code channel
 Public link to this file
-Public session channel
 Publish
 Publish Changes
 Publish Template
@@ -21843,7 +21936,6 @@ Push a reaction key to the back of the queue with debounced wait
 Push notifications off
 Push notifications on
 Put AI to work in Slack
-Put AI to work, anywhere in Slack
 Put Away All Cards
 Put DMs first
 Put a face to the name
@@ -21852,7 +21944,10 @@ Put agents to work in Slack
 Put away
 Put away all
 Put back deferred clears cancelled by a re-add whose save failed
+Put code channels whose latest changed at the top of the sessions list
+Put code channels with new messages at the top of the sessions list
 Put my unread DMs at the top of my sidebar
+Put newly active code channels at the top of the sessions list
 Put repetitive work on autopilot
 Put this prompt in the message box to edit and send.
 Put words here, or get a little help:
@@ -21905,7 +22000,6 @@ Quick app storage is not available for a file from another organization
 Quick app storage is not available with data residency
 Quick app storage is not enabled
 Quick app tool calls are not enabled
-Quick apps may not call that server or tool
 Quick apps may only call tools that read
 Quick edits
 Quick filters
@@ -22403,6 +22497,7 @@ Redux total store size:
 Reference
 References external instructions
 Refetch enabled skills
+Refetch the first page of the code channels sessions list after a full reconnect
 Refetch visits.list after a reconnect
 Refetch visits.list when the main window regains focus, at most once per interval
 Refetching credentials due to invalid_auth error, stay tuned...
@@ -22745,6 +22840,7 @@ Remove from hidden conversations list
 Remove from huddle
 Remove from huddle: {agentName}
 Remove from important conversations list
+Remove from island
 Remove from later
 Remove from list
 Remove from message
@@ -22905,6 +23001,7 @@ Remove {skillName}
 Remove {skillName} from message
 Remove {skillSetName}
 Remove {teamName}
+Remove {title} from island
 Remove {userName} from the huddle?
 Remove {workspaceName}
 Remove {workspaceName}?
@@ -23384,6 +23481,7 @@ Restart Slack for this preference to take effect.
 Restart and update Slack?
 Restart slideshow
 Restart task
+Restart to update Slack
 Restarted an expired session
 Restarting West gas marketing from Houston
 Restore
@@ -23447,6 +23545,7 @@ Resume AI notes
 Resume AI notes & transcription
 Resume AI notes and transcription?
 Resume Access
+Resume Focused sidebar history prewarming after a reconnect
 Resume Notifications
 Resume a paused huddle recording
 Resume a paused huddle summary
@@ -23493,6 +23592,7 @@ Retrying
 Retrying preview\u2026
 Retrying\u2026
 Return to Managed by you
+Return to the notch after
 Return to the notch when idle
 Return to the top center after 5 minutes. Turn off to keep Singer where you put it. You can still drag it to the notch.
 Returning all records for initialization analyses
@@ -23504,6 +23604,7 @@ Returns the full text that AI generates, plus visual elements like tables and gr
 Returns whether a user is already assigned to a role
 Reveal DMs, Activity and other views
 Reveal Views
+Reveal views
 Revert template to a canvas
 Revert template to a list
 Revert to Canvas
@@ -23611,6 +23712,8 @@ Revoke
 Revoke All Passkeys
 Revoke It
 Revoke access
+Revoke access for {agentName}
+Revoke access for {agentName}?
 Revoke all invitations
 Revoke all invitations?
 Revoke all passkeys
@@ -24231,7 +24334,6 @@ Sean Breen, Craig W. Lipke, Art Gelber, Tom Broderick, John Cogan
 Search
 Search AI answers
 Search API returned error
-Search Across Slack
 Search Again
 Search Channel Managers
 Search Confluence
@@ -24452,7 +24554,6 @@ Search results ({numSearchResultsFormatted})
 Search results for query {searchText}
 Search results navigation
 Search sales tracker
-Search session channels
 Search sidekicks
 Search skills
 Search spreadsheets
@@ -24619,7 +24720,6 @@ See all {slackActionsCount} related actions
 See all {total}
 See all {total} fields
 See all {total} {itemSeeAllType}
-See and download your calendars
 See and update the data you gave it access to, even when users are not currently using the app
 See and update your record
 See availability
@@ -25302,18 +25402,11 @@ Services desk
 Serving you the most relevant results
 Session Channel Command
 Session Channels
-Session Duration
 Session channel
-Session channel archive suggestion
 Session channel details
-Session channel leave suggestion
 Session channel views
-Session channels
 Session channels are a multiplayer coding environment designed for everyone, not just developers.
 Session duration
-Session duration disabled
-Session duration enabled
-Session duration updated
 Session ended
 Session expired
 Session name
@@ -25443,7 +25536,6 @@ Set status to
 Set status to:
 Set target environment for Add Datasource step
 Set team prefs from client.extras response
-Set that the message pane has unmounted at least once
 Set that the pro pocket guide v3 completion celebration animation has been seen this session
 Set the 
 Set the ID of the active speaker
@@ -25489,7 +25581,6 @@ Set time zone automatically
 Set to Active
 Set to true when last visible message in channel should be focused
 Set to true when quick reactions tip should not be shown
-Set to true when the message input should be focused
 Set unread VIP threads for channel
 Set up MFA
 Set up SAML SSO
@@ -25959,6 +26050,7 @@ Shiki instance has been disposed
 Shipped
 Shoot. It looks like this {recordLabel} may have moved or been deleted. You can try searching in Salesforce to find where it went.
 Short answer
+Short date
 Shortcut
 Shortcut options
 Shortcut preference is off; all shortcuts disabled
@@ -26282,7 +26374,6 @@ Sign in to an existing workspace
 Sign in to another account
 Sign in to another workspace
 Sign in to another workspace\u2026
-Sign in to continue to Slack
 Sign in to see this task
 Sign in to the Slack Developer Program
 Sign in to the Slack Developer sandbox
@@ -26370,6 +26461,8 @@ Singer couldn\u2019t answer that
 Singer destination unavailable
 Singer display is unavailable.
 Singer has a question
+Singer history request failed
+Singer history unavailable
 Singer intro
 Singer is asking: {title}
 Singer is typing\u2026
@@ -26380,6 +26473,7 @@ Singer lives up top.
 Singer looked through {source} and came up empty. Try asking another way.
 Singer message unavailable
 Singer moving onto a sample meeting window
+Singer needs access to this window. Choose Allow Window Access.
 Singer needs you in the chat
 Singer needs your OK to continue
 Singer offers you a heart
@@ -26623,6 +26717,7 @@ Slack connects to this agent at these URLs:
 Slack couldn\u2019t create the auto-install rule. You can set it up in automated app approval rules.
 Slack couldn\u2019t find anything by that name. You might try\u2026
 Slack couldn\u2019t finish that just now. Try again in a moment.
+Slack couldn\u2019t open this document with your Google Drive connection. Reconnect Google Drive, then try again.
 Slack couldn\u2019t reach the agent
 Slack couldn\u2019t reach the agent. Check that the address is right and the server is running.
 Slack couldn\u2019t read anything at that link. Check that it opens without signing in.
@@ -26730,7 +26825,6 @@ Slack users must also be added to a permission set so they can access to this Sa
 Slack uses Customer Data in accordance with a Customer\u2019s instructions and as required by applicable law. Slack uses Other Information to operate our Services and business, including:
 Slack uses your time zone to send summary and notification emails, for times in your activity feeds, and for reminders.
 Slack video tutorials
-Slack wants to access your Google Account
 Slack will archive the existing channel and automatically invite all of its members to a new channel.
 Slack will stay signed as the system user so the Sales team can set up notifications for opportunities in the Salesforce org.
 Slack worked this out from the agent\u2019s API. Check it, then try the agent.
@@ -26792,6 +26886,7 @@ Slackbot can delete records for all objects
 Slackbot can delete records for all objects except the ones you select
 Slackbot can edit fields if the user has permission.
 Slackbot can edit fields if they appear on the assigned layout and the user has permission.
+Slackbot can find a time that works for everyone.
 Slackbot can help you manage your whole sales cycle. To try it out, ask Slackbot to research this {recordType}.
 Slackbot can help you prep for meetings, too.
 Slackbot can help you research within Slack, draft emails, prep for meetings and update records\u2014all without leaving Slack.
@@ -26842,6 +26937,7 @@ Slackbot couldn\u2019t check your Slack admin\u2019s settings, so it didn\u2019t
 Slackbot couldn\u2019t finish this catch-up. These stay unread.
 Slackbot couldn\u2019t finish this reply.
 Slackbot couldn\u2019t finish this reply. Try again is available.
+Slackbot couldn\u2019t load that dashboard view. Ask Slackbot your question here.
 Slackbot couldn\u2019t respond. Give it another try.
 Slackbot couldn\u2019t write a draft. Your message is still here.
 Slackbot created lead and opportunity records for you. Open the Sales Tracker to check them out.
@@ -26909,6 +27005,7 @@ Slackbot preview
 Slackbot raised its hand
 Slackbot records you from your mic and everyone else from your computer audio \u2014 no extra hardware needed. It transcribes the meeting with AI until you press Stop, even when folded or hidden. Let everyone in the meeting know before you start.
 Slackbot records you from your mic and everyone else from your computer audio until you press Stop \u2014 no extra hardware needed.
+Slackbot records your mic and computer audio until you press Stop, even when Singer is folded or hidden.
 Slackbot replied.
 Slackbot said something about the wait; its hand stays down
 Slackbot saved these from your conversations to make future responses more relevant.
@@ -27034,11 +27131,14 @@ Solve problems aloud as a group, in real time
 Somalia
 Some DNS providers add your domain to the host for you. If yours does, enter only the part of the host before that domain, or @ if nothing comes before it.
 Some app ACL entity names could not be resolved
+Some app requests couldn\u2019t load.
 Some audio didn\u2019t transcribe.
 Some audio didn\u2019t transcribe. Live answers may have gaps.
 Some canvases hold plans, some hold secrets. Maybe secret plans?
 Some canvases will soon be view only
 Some cards update on their own. The island shows what Singer is working on, so you can keep going.
+Some changes can\u2019t be shown in this preview. They will still be made if the changes are accepted.
+Some changes may look different in Google Docs.
 Some channels couldn\u2019t be loaded due to a temporary error. Close and try again.
 Some comments aren\u2019t shown. View the pull request on GitHub to see them all.
 Some content failed to load
@@ -27046,6 +27146,7 @@ Some content in this list was generated by AI and may contain errors.
 Some content wasn\u2019t pasted because this table reached its cell limit.
 Some conversations you selected are already organized in other sections. Are you sure you want to move them here?
 Some data couldn\u2019t be refreshed. Previous values are still shown.
+Some files couldn\u2019t be attached.
 Some files couldn\u2019t be attached. Check the message and try again.
 Some files exceed the 25MB limit
 Some files unsupported
@@ -27151,6 +27252,7 @@ Something went wrong loading apps.
 Something went wrong loading content from this app.
 Something went wrong loading content from {appName}
 Something went wrong loading memories. Please try again.
+Something went wrong loading more members. Try again.
 Something went wrong loading skills. Please try again.
 Something went wrong loading this channel\u2019s apps. Please try again.
 Something went wrong loading what Slackbot has learned.
@@ -27343,6 +27445,7 @@ Sort field
 Sort fields
 Sort files
 Sort messages
+Sort option default
 Sort option default:
 Sort people
 Sort rule applicability check threw
@@ -27360,6 +27463,7 @@ Sort: {order}
 Sort: {sortOrder}
 Sort: {sort}
 Sort\u2026
+Sortable date
 Sorted alphabetically
 Sorted by
 Sorted by recommended order
@@ -28104,8 +28208,10 @@ Suggested blockquote insertion
 Suggested by {agent}
 Suggested callout deletion
 Suggested callout insertion
+Suggested changes
 Suggested changes from Slackbot
 Suggested changes from Slackbot. The canvas is read only until they\u2019re accepted or rejected.
+Suggested changes to {title}
 Suggested channel sections
 Suggested channels
 Suggested column layout deletion
@@ -28194,6 +28300,7 @@ Summarize this canvas.
 Summarize this case - 
 Summarize this case - {recordId}
 Summarize this file
+Summarize this huddle and list the next steps.
 Summarize this list
 Summarize this meeting
 Summarize this record
@@ -28557,7 +28664,9 @@ Task created, but some of its prompt variables couldn\u2019t be connected.
 Task deleted
 Task details
 Task enqueued! You will receive a response soon.
+Task filters
 Task handlers are not supported in MCP Apps
+Task history made no progress
 Task list
 Task lists include Assignee and Due Date fields. You can use existing people and date fields, or add new ones. You can change a list back to a standard list at any time.
 Task management
@@ -28762,6 +28871,7 @@ That file is too large and cannot be uploaded. Please contact your Box admin for
 That file is too large and cannot be uploaded. Please contact your Box admin.
 That file is too large and cannot be uploaded. The limit is {limit}.
 That item isn\u2019t in Later anymore.
+That link has expired. Ask Slackbot your question here.
 That looks like a Tableau Next link to {orgName}.
 That looks like a Tableau Next link to {salesforceOrgName}. To view this {tableauType} in Slack, you need to configure your Tableau Next user and then reload this page. Have you configured your Tableau Next user?
 That looks like a Tableau Next link to {salesforceOrgName}. To view this {tableauType} in Slack, you need to configure your Tableau user. Would you like to open Tableau Next?
@@ -28793,7 +28903,7 @@ That one\u2019s going on the fridge.
 That part of the canvas was deleted
 That private channel has been archived.
 That sample data is not available.
-That server could not be reached as the person using this app; they may need to sign in to it again
+That server could not be reached as the person using this app
 That server has no tool by that name
 That shortcut might not exist\u2026yet.
 That took longer than expected
@@ -29021,7 +29131,6 @@ The following people have requested access to customer management in Slack. Appr
 The following {count, plural, =1 {member} other {members}} could not be removed from {channelName}:
 The form title can\u2019t have more than {maxCharacterLimit, plural, =1 {# character} other {# characters}}.
 The free plan keeps 10 apps. The rest get switched off.
-The full context, right in Slack
 The future is yours.
 The group name @{handle} is reserved and cannot be used.
 The handover doc now marks all seven agreements and says who holds the November 29 letter.
@@ -29089,6 +29198,7 @@ The next day
 The note to Jay is saved in the chat; TBD has no way to send it.
 The opportunity field selections you\u2019ve made will be cleared.
 The option label can\u2019t have more than {maxCharacterLimit, plural, =1 {# character} other {# characters}}.
+The order form is two days late, Legal still has the redlines, and the usage report Slackbot needs is shared with the account team only, so the $142K renewal could slip into next quarter.
 The org you logged into has already been added
 The organization on {host} where the Slack Code app is installed.
 The original Slack sidekick
@@ -29104,11 +29214,13 @@ The people who can edit this automation will also have access to any files share
 The people you choose will be asked to review this pull request on GitHub, added to this channel, and mentioned here.
 The person using the workflow
 The person using the workflow must authenticate with their own account.
-The person using this app has not connected that server
+The person using this app has not turned that server on
 The person using this app has turned that tool off
+The person using this app needs to sign in to that server
 The person who last interacted with the workflow
 The person who sent this invitation hasn\u2019t verified their email address. Ask them to verify it, then try again.
 The person you\u2019re sharing this item with will have view access to the full list.
+The preview couldn\u2019t be loaded. Close this window and try again.
 The previous day
 The productivity features your team has been using are included on Pro, at a lower price.
 The query is only visible to the author
@@ -29144,6 +29256,7 @@ The scheduled time must be within one year.
 The scopes requested are the minimum necessary for the service to function. My app does not request broad access to message data or other sensitive information, circumvent Slack\u2019s administrative or privacy controls, nor use the following scopes: read, post, client, search:read.
 The search index for the Slack Connect channel will live in each organization\u2019s region.
 The section name is too long
+The security review is the last gate on the $220K expansion.
 The selected Salesforce organization is not connected.
 The selected agent is no longer available
 The selected channel can\u2019t be used due to Sales Home administrative channel restrictions.
@@ -29321,6 +29434,7 @@ There was a problem loading excluded channels. Give it another try in a few minu
 There was a problem loading opportunity fields.
 There was a problem loading recent runs.
 There was a problem loading tasks.
+There was a problem loading the Google Admin details. Give it another try.
 There was a problem loading the automation rules. Give it another try in a few minutes.
 There was a problem loading the details. Give it another try in a few minutes.
 There was a problem loading the scope ratings. Give it another try in a few minutes.
@@ -29377,6 +29491,7 @@ There was a problem syncing with Salesforce
 There was a problem unresolving this conversation. Give it another try.
 There was a problem updating Slackbot access for #{channelName}. Give it another try in a few minutes.
 There was a problem updating Slackbot for this channel. Give it another try.
+There was a problem updating automated messages. Give it another try in a few minutes.
 There was a problem updating permissions, please try again.
 There was a problem updating this step. Give it another try.
 There was a problem updating who can see the queries. Give it another try.
@@ -29444,6 +29559,7 @@ These are the channels your teammates use most\u2014joining them helps you follo
 These are the default scopes the developer configured for {appName}. Installed scopes may differ by workspace.
 These are the default scopes the developer configured for {appName}. The scopes installed on this workspace may differ.
 These articles give you an in depth look at individual features available in your plan. AI features are available based on your admin\u2019s settings.
+These changes are no longer waiting for an answer.
 These channels can live in all Slack Connect enabled workspaces and can be public.
 These channels can live in all Slack Connect enabled workspaces and can only be private.
 These channels can live in specific workspaces only and can be public.
@@ -29478,6 +29594,7 @@ These workflows will no longer work and have been unpublished. Delete them here 
 These {numMembers} members will have the {roleName} role in:
 They can be re-invited to this channel.
 They can read and reply in this conversation when mentioned.
+They can read this conversation and reply when someone mentions them. Anyone here can remove them.
 They can\u2019t be asked to review on GitHub. Mention them in this channel instead, with a link to connect GitHub?
 They can\u2019t be sent in DMs
 They can\u2019t post in private channels if their recipient doesn\u2019t have access
@@ -29570,7 +29687,6 @@ This adds seven fields to this list to track agent work: Work status, Agent, Age
 This agent
 This agent can\u2019t be added to the channel. Only channel managers can invite this agent.
 This agent can\u2019t be used to create a code channel.
-This agent can\u2019t be used to create a session channel.
 This agent can\u2019t create code channels in this workspace. Select a different workspace.
 This agent can\u2019t create code channels. Select a different agent.
 This agent cannot be invited to this channel.
@@ -29600,10 +29716,11 @@ This answer content is no longer valid. Try generating a new answer.
 This answer is no longer available to share.
 This app
 This app already stores the most keys it may
+This app can\u2019t be approved because it\u2019s restricted for your whole organization. To approve it, remove the restriction from your organization\u2019s settings, or ask an org admin.
 This app cannot be invited to this channel.
 This app doesn\u2019t allow any groups
 This app doesn\u2019t allow any people
-This app has MCP servers. To change who can use it, go to the app\u2019s settings.
+This app has MCP servers. To change who can use it, go to the Member Permissions tab on the app\u2019s page.
 This app has access restrictions. If you need it, ask your admin.
 This app has no description.
 This app has the following certifications & compliances:
@@ -29767,6 +29884,8 @@ This deal expires in {daysRemaining, plural, =1 {# day} other {# days}}
 This deletes its workflow in Workflow Builder, so new leads stop posting to this channel until you set up a new one. You can\u2019t undo this.
 This description was changed on GitHub. Reload the Code tab to edit the latest version.
 This desktop build cannot attach to windows; meeting consent stays locked
+This document has changed since Slackbot suggested these changes, so they can no longer be made. Ask Slackbot to suggest them again.
+This document is too large to preview. The changes can still be accepted or declined.
 This doesn\u2019t look like a JSON request body. Paste the body your tool sends, starting with {openingBrace}.
 This doesn\u2019t seem like a proper link. Sorry!
 This doesn\u2019t seem like an email address. Sorry!
@@ -30107,7 +30226,6 @@ This project is full. Remove a channel from it to add another.
 This project no longer exists.
 This project no longer exists. Close this and refresh to see your projects.
 This prompt uses skills you haven\u2019t added yet. Add them to your library to get the best results.
-This pull request can\u2019t be shown here yet
 This pull request has already merged.
 This pull request has new changes since this message was posted.
 This pull request has new changes. Reload the Code tab to comment on them.
@@ -30170,6 +30288,7 @@ This shortcut is no longer available. To share files from {connector_name}, copy
 This shortcut is reserved by the system. Try a different one.
 This should not happen: Alias anchor was not resolved?
 This should only take a moment.
+This site needs you to sign in. Ask Singer directly to finish this, and sign in when it asks.
 This skill can\u2019t be reactivated with this label
 This skill is already back on.
 This skill is already on for another agent. Turn it off there first.
@@ -30299,7 +30418,6 @@ This will only affect new invites. Members who already joined an external worksp
 This will permanently remove the selected servers, and their tools will no longer be available in Slackbot.
 This will permanently remove the server, and its tools will no longer be available in Slackbot.
 This will permanently remove the unavailable servers.
-This will prevent jailbroken or rooted devices from accessing Slack. It will sign out any members currently using those devices.
 This will remove all {name} tools from Slackbot. You can reconnect anytime.
 This will remove the app from appearing in AI answers and search results. You can re-enable it anytime by selecting Manage.
 This will remove the field from the list view for everyone. The field and its data will not be deleted.
@@ -30572,6 +30690,7 @@ To move this status, mark a different status as Unqualified
 To prevent this, please pass a 
 To provide, update, maintain and protect our Services, Websites and business;
 To provide, update, maintain, and protect our Services and business;
+To read a window you drop Singer on, Slack needs the macOS {permission} permission. Singer works without it.
 To reconnect this org, a Slack admin will need to request approval from Salesforce and re-configure Elevate. People on your team will need to recreate their Slack Elevate notifications.
 To rejoin, you\u2019ll need to be invited back.
 To remove people from this user group, the person who publishes the workflow needs permission to edit user groups.
@@ -30592,6 +30711,8 @@ To share files from {connector_name}, copy the link to the file, then paste it i
 To share information with others including law enforcement and to respond to legal requests;
 To share this prompt, add a space before the slash \u201C/\u201D.
 To show your contacts, we need access to all group and user info from your Google account. Please try again.
+To take meeting notes and read a window you drop Singer on, Slack needs the macOS {permission} permission. Singer works without it.
+To take meeting notes, Slack needs the macOS {permission} permission. Singer works without it.
 To use Asana, you must have a paid account (Starter or above) to use the Asana search integration.
 To use Slack to its full potential
 To use this step, the workflow must start with one of the Salesforce \u201COn a schedule\u201D triggers.
@@ -30777,6 +30898,7 @@ Top decreased opportunities
 Top filter
 Top increased opportunities
 Top left
+Top of mind
 Top result
 Top result: {resultName}. Press Enter to activate.
 Top results
@@ -31029,6 +31151,7 @@ Triggers a side-effect that opens the data_visualization data as a table modal
 Triggers a side-effect that opens the edit record modal in client from block kit
 Triggers a side-effect that opens the page block share modal
 Triggers a side-effect that opens the plan sources modal
+Triggers a side-effect that opens the preview of a Google Doc edit Slackbot proposed (noop)
 Triggers a side-effect that opens the record creation modal in client
 Triggers a side-effect that opens the record dialog in client (noop)
 Triggers a side-effect that opens the remove member dialog
@@ -31085,6 +31208,7 @@ Try Pro for Free
 Try Slack Connect
 Try Slack Connect for channels
 Try Slack Pro
+Try Slackbot
 Try Slackbot voice mode
 Try Stopping Again
 Try \u201C
@@ -31104,6 +31228,7 @@ Try a different search term
 Try a different search term.
 Try a different search.
 Try a different speaker
+Try a different word, check your filters, or expand your search to all of Slack.
 Try a larger image
 Try a new app
 Try a pipeline update
@@ -31226,6 +31351,7 @@ Turn off Privacy Mode
 Turn off Product Demo Mode
 Turn off Simplified layout mode
 Turn off all channel suggestions
+Turn off automated messages
 Turn off automatic AI notes and transcription?
 Turn off automatic AI notes?
 Turn off automatic transcription?
@@ -31240,6 +31366,7 @@ Turn off notifications for replies
 Turn off notifications in sidebar
 Turn off proactive replies?
 Turn off replies
+Turn off to keep Singer where you put it. You can still drag it to the notch.
 Turn off video
 Turn off videos and camera to improve performance.
 Turn on
@@ -31248,6 +31375,7 @@ Turn on AI Notes for a better Meeting Assistant experience.
 Turn on Privacy Mode
 Turn on Product Demo Mode
 Turn on Simplified layout mode
+Turn on automated messages
 Turn on camera
 Turn on captions
 Turn on captions for this video
@@ -31302,7 +31430,6 @@ Two-Factor (2FA)
 Two-chip color area sensor
 Two-factor (2FA)
 Two-factor authentication
-Two-factor authentication for email sign-in
 Type
 Type a / in the message field of any channel or direct message to see available slash commands. Type a command, then send the message to complete the action.
 Type a channel name\u2026
@@ -31418,6 +31545,7 @@ Unable to display the full contents of this file. You must be connected to a tru
 Unable to do anything with api response
 Unable to edit {memberName}\u2019s profile.
 Unable to edit {possessiveMemberName} channels
+Unable to encode Speck task size scope
 Unable to export your CSV. Please wait a minute and try again.
 Unable to fetch Salesforce org ID
 Unable to fetch active agents. Please try again later.
@@ -31938,6 +32066,7 @@ Update a comment on a loaded code channel pull request
 Update a customer\u2019s details
 Update a few keys for multiple channels
 Update a has:[emoji] filter for search
+Update a provider connection status after auth completion
 Update a saved canvas section
 Update a saved file
 Update a saved file in redux and call the API
@@ -32456,6 +32585,7 @@ Using native hls
 Using no-op processor because background replacement is not supported
 Using the Canadian master agreement as a template
 Using the v2 auth flow
+Using this app is recommended, but you can still add a custom MCP server
 Using transceiver controller with simulcast support
 Using urlRewriterMulti for dual UDP support
 Using video only transceiver controller
@@ -32694,6 +32824,7 @@ View Message History
 View More
 View N more drafts
 View Org Chart
+View PR
 View PR #{prNumber}
 View Paid Benefits
 View Prep
@@ -32812,7 +32943,6 @@ View details for {taskTitle}
 View details regarding spaces and their associated properties
 View drafts
 View error
-View events on all your calendars
 View everyone
 View external link\u2026
 View file details
@@ -32898,17 +33028,12 @@ View project brief
 View project tracker
 View raw
 View reactions
-View real-time details and see what others are saying about this file right within Slack.
-View real-time details and see what others are saying about this {displayType} right within Slack.
 View reasoning trace
 View reminders and save your own.
 View reply
 View report
 View response
 View response for {title}
-View rich, real-time details about this file right within Slack.
-View rich, real-time details about this {displayType} right within Slack.
-View rich, real-time details about this {productName} {displayType} right within Slack.
 View saved
 View section
 View session details
@@ -33121,6 +33246,9 @@ Want advanced AI and security?
 Want daily recaps of this channel?
 Want each button to do something different? Turn them into workflow branches in one click.
 Want each emoji reaction to do something different? Turn them into workflow branches in one click.
+Want help in meetings and other apps?
+Want help in meetings?
+Want help in other apps?
 Want higher usage limits? Upgrade your plan.
 Want others in {teamName} to discover and use your skill? Change its general access.
 Want to add this agent instead?
@@ -33249,6 +33377,7 @@ We couldn\u2019t send {memberName} an SSO rebind email.
 We couldn\u2019t start Google sign-in. Please try again later.
 We couldn\u2019t start Google verification. Please try again later.
 We couldn\u2019t start Office 365 sign-in. Please try again later.
+We couldn\u2019t verify that passkey. It may have been removed from your account. Try another passkey or sign in another way.
 We couldn\u2019t verify your email. Please try again.
 We created a place for you to go and share your feelings and feedback about Slack.
 We created a project tracker for you
@@ -33728,7 +33857,6 @@ When the conditions you\u2019ve set up are met,
 When the conditions you\u2019ve set up are met, the notifications will appear here.
 When the huddle starts, the host or another teammate will let you in.
 When the task runs
-When they close Slack on desktop
 When this file appears in a channel or conversation, it\u2019ll also appear here.
 When this link is shared in other Slack messages, they will show up here.
 When this {type} is shared in other Slack messages, they will show up here.
@@ -33742,6 +33870,7 @@ When turned on, all huddles in {channelDisplayName} will be transcribed and summ
 When turned on, all huddles in {channelDisplayName} will be transcribed by default.
 When typing code with three backticks, Enter should not send the message. With this checked use Shift + Enter to send
 When users are signed in to their Salesforce accounts, they\u2019ll have access to their Salesforce data in Slack.
+When writing a message, press Enter to
 When you add a channel to recap, it will be muted by default
 When you archive a channel, it\u2019s archived for everyone. That means\u2026
 When you archive recommendations from the admin advisor, they will show up here.
@@ -34199,6 +34328,8 @@ Workspace admins
 Workspace admins and owners must be converted to full members before they can be changed to a guest account.
 Workspace analytics
 Workspace and channel membership information
+Workspace automated messages can be sent in this channel.
+Workspace automated messages won\u2019t be sent in this channel.
 Workspace compliance could be at risk
 Workspace created :tada:
 Workspace filter
@@ -34264,7 +34395,6 @@ Write a topic
 Write an outline of a project brief for # 
 Write an outline of a project brief for {channelName} 
 Write an overview for
-Write and edit with 
 Write and organize content
 Write me a haiku about my week
 Write now, send later
@@ -34419,7 +34549,6 @@ You can change the appearance of the email that gets posted in channel to make i
 You can choose from these available workflows.
 You can choose to delete messages in this channel after a set amount of time or use the default time period for the workspace
 You can choose to have members set a passcode to access Slack from unmanaged mobile devices.
-You can choose to sign users out after a specific amount of time or upon closing the app.
 You can choose which Gmail address you want Slack to access in order to bring emails into this channel.
 You can come back to your sales settings to make changes for your team any time.
 You can continue setting up Slack and we\u2019ll let you know when your contacts are ready to go.
@@ -34482,7 +34611,6 @@ You can only schedule a huddle in a channel you\u2019re a member of.
 You can only upload up to 10 files
 You can only upload {count, plural, =1 {# file} other {# files}} at a time.
 You can post & reply to messages
-You can prevent users on jailbroken or rooted unmanaged devices from accessing Slack.
 You can provide a way better UX than this when your app throws errors by providing your own 
 You can read the reply in your conversation after the intro.
 You can reconnect anytime.
@@ -34626,6 +34754,7 @@ You don\u2019t have access
 You don\u2019t have access to any other Salesforce lists
 You don\u2019t have access to customer management
 You don\u2019t have access to one or more selected files. Remove the restricted file to continue.
+You don\u2019t have access to that data anymore. Ask Slackbot your question here.
 You don\u2019t have access to the organization that owns this record. You can still view the record in Salesforce.
 You don\u2019t have access to this
 You don\u2019t have access to this canvas.
@@ -34635,6 +34764,7 @@ You don\u2019t have access to this channel (ex. it\u2019s private or in a worksp
 You don\u2019t have access to this file.
 You don\u2019t have access to this folder.
 You don\u2019t have access to this item
+You don\u2019t have access to this item.
 You don\u2019t have access to this list
 You don\u2019t have access to this list.
 You don\u2019t have access to this message (either it\u2019s private or in a workspace you\u2019re not a part of)
@@ -34675,7 +34805,6 @@ You don\u2019t have permission to create channels with people outside your compa
 You don\u2019t have permission to create external huddle invites.
 You don\u2019t have permission to create private channels in this workspace.
 You don\u2019t have permission to create this code channel.
-You don\u2019t have permission to create this session channel.
 You don\u2019t have permission to create workflows, as your Slack Admin has restricted access to workflows for your organization.
 You don\u2019t have permission to delete memories in this channel.
 You don\u2019t have permission to do that.
@@ -34786,7 +34915,6 @@ You may spot something that\u2019s not quite right. Please review AI outputs to 
 You may want to try adjusting search criteria.
 You may want to try adjusting your filters.
 You may want to try adjusting your search term.
-You may want to try different keywords or check for typos.
 You may want to try different keywords, check for typos, or adjust your filters.
 You may want to try different keywords, check for typos, or adjust your filters. Slack can show up to 50 external results in search, so there might be results that match your search but aren\u2019t shown here.
 You may want to try using different keywords, checking for typos, or adjusting filters.
@@ -35024,6 +35152,7 @@ You\u2019re all caught up :tada:
 You\u2019re all caught up on to-dos.
 You\u2019re all caught up.
 You\u2019re all caught up. Enjoy the rest of your day.
+You\u2019re all caught up. New things that need you will show up here.
 You\u2019re all caught up. Nice work!
 You\u2019re all done here.
 You\u2019re all done in Activity.
@@ -35327,6 +35456,7 @@ Your admin has restricted who can edit canvases.
 Your admin has restricted who can edit lists.
 Your admin has to review this first.
 Your admin has to review this invite to {name} first.
+Your admin hasn\u2019t allowed guests to use agents.
 Your admin hasn\u2019t enabled this trigger for use in private channels within the workspaces you are a member of.
 Your admin hasn\u2019t enabled this trigger for use in private channels within {workspaceName}.
 Your admin hasn\u2019t made any app connectors available for Slackbot. Check back soon.
@@ -42066,6 +42196,7 @@ uniform
 unimpressed
 universal
 unknown
+unknown selection
 unknown-channel
 unknown-group
 unlimited apps
@@ -42589,6 +42720,7 @@ zzz
 {agentAppCount, plural, =1 {# agent & app in this channel} other {# agents & apps in this channel}}
 {agentAppCount, plural, =1 {# agent & app in this conversation} other {# agents & apps in this conversation}}
 {agentCanvasCount, plural, =1 {# new canvas from an agent} other {# new canvases from agents}}
+{agentCount, plural, =1 {# agent has access: {agents}} other {# agents have access: {agents}}}
 {agentCount, plural, =1 {# agent in this channel} other {# agents in this channel}}
 {agentCount, plural, =1 {# agent in this conversation} other {# agents in this conversation}}
 {agentName}
@@ -42684,6 +42816,7 @@ zzz
 {appName} steps will be removed from all workflows and will not be available in Workflow Builder. 
 {appName} stopped.
 {appName} tried to use {toolName}
+{appName} update
 {appName} wants to open this link in your browser:
 {appName} wants to send this message on your behalf:
 {appName} was approved, but the access you chose wasn\u2019t set because the app already has access settings. To change who can use it, go to Member Permissions.
@@ -42832,6 +42965,7 @@ zzz
 {count, plural, =0 {Add} other {Add (#)}}
 {count, plural, =0 {Deleted {name}.} one {Deleted {name}. # skill moved to {target}.} other {Deleted {name}. # skills moved to {target}.}}
 {count, plural, =0 {Empty} =1 {# item} other {# items}}
+{count, plural, =0 {New} one {# day} other {# days}}
 {count, plural, =0 {No apps found} =1 {# app found} other {# apps found}}
 {count, plural, =0 {No canvases} =1 {# canvas} other {# canvases}}
 {count, plural, =0 {No channels found} =1 {# channel found} other {# channels found}}
@@ -42846,6 +42980,7 @@ zzz
 {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
 {count, plural, =0 {No scopes} =1 {# scope} other {# scopes}}
 {count, plural, =0 {No shortcuts found} =1 {# shortcut found} other {# shortcuts found}}
+{count, plural, =0 {No tasks found} one {# task found} other {# tasks found}}
 {count, plural, =0 {No tasks match} =1 {# task} other {# tasks}}
 {count, plural, =0 {No unread chats} one {# unread chat} other {# unread chats}}
 {count, plural, =0 {No workspaces selected} one {# workspace selected} other {# workspaces selected}}
@@ -42853,6 +42988,7 @@ zzz
 {count, plural, =0 {Skill removed, no skills selected} one {Skill removed, # skill selected} other {Skill removed, # skills selected}}
 {count, plural, =0 {Waiting on {names}} =1 {Waiting on {names}, plus # other} other {Waiting on {names}, plus # others}}
 {count, plural, =0 {You aren\u2019t in any external conversations yet.} =1 {It will be visible in # external conversation:} other {It will be visible in # external conversations:}}
+{count, plural, =0 {{name}} one {{name} and # other} other {{name} and # others}}
 {count, plural, =1 { { teamName } } other {other organizations}}
 {count, plural, =1 {# Channel Manager} other {# Channel Managers}}
 {count, plural, =1 {# Direct message} other {# Direct messages}}
@@ -42987,7 +43123,6 @@ zzz
 {count, plural, =1 {# search result} other {# search results}}
 {count, plural, =1 {# selected} other {# selected}}
 {count, plural, =1 {# server is not available to connect and will be skipped.} other {# servers are not available to connect and will be skipped.}}
-{count, plural, =1 {# session channel found} other {# session channels found}}
 {count, plural, =1 {# session needs you} other {# sessions need you}}
 {count, plural, =1 {# session working} other {# sessions working}}
 {count, plural, =1 {# share} other {# shares}}
@@ -43106,6 +43241,12 @@ zzz
 {count, plural, =1 {member} other {members}}
 {count, plural, =1 {press 1, or pick above} =2 {press 1 or 2, or pick above} =3 {press 1, 2 or 3, or pick above} other {press 1 to #, or pick above}}
 {count, plural, =1 {video} other {# videos}}
+{count, plural, =1 {{displayCount} DM found} other {{displayCount} DMs found}}
+{count, plural, =1 {{displayCount} channel found} other {{displayCount} channels found}}
+{count, plural, =1 {{displayCount} file found} other {{displayCount} files found}}
+{count, plural, =1 {{displayCount} message found} other {{displayCount} messages found}}
+{count, plural, =1 {{displayCount} person found} other {{displayCount} people found}}
+{count, plural, =1 {{displayCount} result found} other {{displayCount} results found}}
 {count, plural, =1 {{name}} other {# servers}}
 {count, plural, =1 {{optionLabel}, {position} of # result} other {{optionLabel}, {position} of # results}}
 {count, plural, =1 {{teamsListFormatted} has notifications} other {{teamsListFormatted} have notifications}}
@@ -43230,6 +43371,7 @@ zzz
 {count, plural, one {Show # more line} other {Show # more lines}}
 {count, plural, one {Showing # skill} other {Showing # skills}}
 {count, plural, one {Skill used} other {Skills used}}
+{count, plural, one {Slackbot can find a time that works for you.} other {Slackbot can find a time that works for all # of you.}}
 {count, plural, one {Slackbot prompt} other {Slackbot prompts}}
 {count, plural, one {Status of my code task} other {Status of my # code tasks}}
 {count, plural, one {Summary of # unread update} other {Summary of # unread updates}} in #{channel}
@@ -43408,6 +43550,7 @@ zzz
 {directMessageCopy} {memberDisplayName}. Is {onlineStatus}.
 {disallowedFieldCount, plural, =1 {# field is} other {# fields are}} not supported: {names}. Unsupported fields will not be available in the form.
 {discountPercent}% off 3 months
+{discountPercent}% off Business+
 {discountPercent}% off {discountDuration, plural, =1 {# month} other {# months}}
 {discountPercent}% off*
 {displayName} invited you to a huddle
@@ -43464,12 +43607,8 @@ zzz
 {fileCount, plural, =1 {# file} other {# files}}
 {fileCount, plural, =1 {1 attachment} other {# attachments}}
 {fileCount, plural, =1 {Attachment} other {# attachments}} available to download
-{fileCount, plural, =1 {File} other {# files}} available to download
-{fileCount, plural, =1 {Remove file} other {Remove files}}
 {fileCount, plural, =1 {Toggle attachment} other {Toggle # attachments}}
-{fileCount, plural, =1 {Toggle file} other {Toggle # files}}
 {fileCount, plural, =1 {attachment} other {# attachments}}
-{fileCount, plural, =1 {file} other {# files}}
 {fileCount} files
 {fileCount} {fileCount, plural, =1 {file} other {files}} uploaded
 {fileName} (uploading)
@@ -43630,6 +43769,7 @@ zzz
 {label}, turned off in this channel
 {label}, {buttonText}
 {label}, {count} selected
+{label}, {selectedTokenCount, plural, =1 {# item} other {# items}}, {unknownCount, plural, other {# unknown}}{errorCount, plural, =0 {} other {, # invalid}}
 {label}, {selectedTokenCount, plural, =1 {# item} other {# items}}{errorCount, plural, =0 {} other {, # invalid}}
 {label}, {selectionText}
 {label}, {summary}
@@ -43852,6 +43992,7 @@ zzz
 {name} checkbox group
 {name} combo box
 {name} contact card.
+{name} copied to your Slackbot.
 {name} date and time picker
 {name} date picker
 {name} declined this call
@@ -44160,7 +44301,7 @@ zzz
 {productName} previews will open in Slack. You can always change this setting in this menu.
 {productName} previews will open in your browser. You can always change this setting in this menu.
 {productName} renews in {numDays, plural, =1 {# day} other {# days}}
-{promoDaysRemaining, plural, =1 {# day} other {# days}} left on your Business+ offer
+{promoDaysRemaining, plural, =1 {# day} other {# days}} left
 {prompt} \u2014 Connect to try
 {providerName} account used
 {providerName} account used for this step
@@ -44338,6 +44479,7 @@ zzz
 {size} {emojiName} {size, plural, =1 {emoji} other {emojis}} with {skinToneDescription}
 {skillCount} skills added
 {skillCount}/{maxSkills} skills
+{skillName} Slackbot skill
 {skillName} instructions
 {skillName} removed
 {skillName} skill
@@ -44375,6 +44517,7 @@ zzz
 {status} for {title}
 {status} task
 {status} until {date}
+{status}, Unread
 {status}, task assigned to {people}
 {status}, task assigned to {people}, in {lists}
 {status}, task in {lists}
@@ -44433,6 +44576,7 @@ zzz
 {teamName} Member Analytics Prior 30 Days - {formattedDate}.csv
 {teamName} \u2014 passkey authentication failed.
 {teamName} \u2014 passkey challenge expired, please try again.
+{teamName} \u2014 we couldn\u2019t verify that passkey. It may have been removed from your account. Try another passkey or sign in another way.
 {teamName} is a verified organization
 {teamName} is on a free trial :tada:
 {teamName} manages this list
@@ -44517,6 +44661,7 @@ zzz
 {title}, unread
 {title}, working
 {title}, {count, plural, one {# item} other {# items}}
+{title}, {count, plural, one {# request} other {# requests}}, {requesters}, {waited}
 {title}, {date}
 {title}, {kind}, {date}
 {title}, {provider}
@@ -44537,6 +44682,9 @@ zzz
 {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} and {notificationCount, plural, =1 {# unread notification, new since your last visit} other {# unread notifications, with new ones since your last visit}}
 {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}} and {notificationCount, plural, =1 {# unread notification} other {# unread notifications}}
 {tokenLabel} added
+{tokenLabel} added. All entries resolved
+{tokenLabel} added. No unknown entries left
+{tokenLabel} added. {count, plural, =1 {# unknown entry left} other {# unknown entries left}}
 {tokenLabel} removed
 {tokenLabel} selected
 {tokenLabel} selected. Press again to also select search query
@@ -44627,6 +44775,7 @@ zzz
 {userName1} made updates to {title}.
 {userName1}, {userName2}, and <tooltip>{otherCount, plural, =1 {# other user} other {# others}}</tooltip> added items to the {folderLink} folder.
 {userName1}, {userName2}, and {otherCount, plural, =1 {# other} other {# others}} made updates to {title}.
+{userName} (agent) joined this huddle. Anyone in the huddle can remove it at any time.
 {userName} could not be invited as Huddles is not enabled for them.
 {userName} could not be invited to the Huddle.
 {userName} has declined the huddle invite.

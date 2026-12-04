@@ -238,6 +238,7 @@ ai.alpha.singer.browsers.viewer
 ai.alpha.singer.device
 ai.alpha.singer.prepareVoiceCall
 ai.alpha.singer.remoteResponse
+ai.alpha.singer.voiceWindow
 ai.alpha.singer.window
 ai.alpha.singer.windowConversation
 ai.alpha.singer.windowThread
@@ -251,6 +252,7 @@ ai.alpha.slackbot.channelSkills.getConfiguration
 ai.alpha.slackbot.channelSkills.removeSkill
 ai.alpha.slackbot.channelSkills.setCustomInstructions
 ai.alpha.slackbot.createSlackbotInitiatedThread
+ai.alpha.slackbot.googleDocEditPreview
 ai.alpha.slackbot.resolveVoiceToolApproval
 ai.alpha.slackbot.searchAnswerThreads.create
 ai.alpha.slackbot.skillCategories.create
@@ -330,6 +332,7 @@ ai.alpha.widgets.info
 ai.channelKnowledge.disable
 ai.crm.draftEmail
 ai.crm.records.create
+ai.crmPulse.header.info
 ai.feedback.request
 ai.savedPrompts.addTrigger
 ai.savedPrompts.create
@@ -611,7 +614,9 @@ conversations.join
 conversations.joinConnectedShared
 conversations.joinPendingShared
 conversations.joinRequests.approve
+conversations.joinRequests.approveAll
 conversations.joinRequests.deny
+conversations.joinRequests.denyAll
 conversations.joinRequests.list
 conversations.kick
 conversations.leave
@@ -664,12 +669,10 @@ developer.apps.config.listInstalledScopes
 developer.apps.events.subscriptions.updateSubs
 developer.apps.events.subscriptions.verifyURL
 developer.apps.mcp.updateToolsSnapshot
-developer.apps.migration.convertToGranularBotApp
 developer.apps.owners.add
 developer.apps.owners.list
 developer.apps.owners.remove
 developer.apps.secret.regenerate
-developer.apps.suggestions.update
 developer.apps.updateNotification.send
 dialog.get
 dialog.notifyCancel
@@ -1018,6 +1021,7 @@ meetings.list
 meetings.processRecording
 meetings.removeChannel
 meetings.resolve
+meetings.sharedContent.check
 meetings.sharedContent.list
 meetings.transcribeChunk
 meetings.update
@@ -1609,6 +1613,7 @@ workObjects.editComment
 workObjects.editEntity
 workObjects.getComments
 workObjects.getEntity
+workObjects.openEmbedLink
 workObjects.performDraftAction
 workObjects.postComment
 workObjects.publishEntity

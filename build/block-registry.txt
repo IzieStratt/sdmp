@@ -12,7 +12,7 @@ fields: data_table: rows, page_size, row_header_column_index, is_salesforce, cap
 fields: data_visualization: force_legacy_layout, chart, size, block_kit
 fields: data_visualization: force_legacy_layout, chart, size, block_kit, type, segments, label, value, axis_config, series, data, name
 fields: header: text, level, style
-fields: image: image_url, alt_text, is_image_full_width, image_width, image_height, image_bytes, title, container_id, slack_file, max_width, max_height, open_file_viewer, remove_top_margin, is_in_app_view, sender_member_id, service_id, disable_image_actions, display_image_without_link, display_image_with_border, can_collapse_image
+fields: image: image_url, alt_text, is_image_full_width, image_width, image_height, image_bytes, title, container_id, slack_file, max_width, max_height, open_file_viewer, remove_top_margin, is_in_app_view, sender_member_id, service_id, disable_image_actions, display_image_without_link, display_image_with_border, can_collapse_image, stop_animations
 fields: loading: accessibility_label
 fields: mcp_app: service_type, executor_id, app_id, tool_name, tool_use_id, uri, mime_type
 fields: message_embed: team_id, channel, ts
@@ -104,6 +104,7 @@ registered: context_actions
 registered: data_table
 registered: data_visualization
 registered: date
+registered: datetime
 registered: datetimepicker
 registered: divider
 registered: email_text_input

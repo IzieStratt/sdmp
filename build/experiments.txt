@@ -103,6 +103,7 @@ agentic_ia_feedback_button
 agentic_ia_internal
 agentic_ia_native_feedback_form
 agentic_ia_opt_in
+agentic_ia_opt_out
 agentic_ia_quiet_badging
 agentic_ia_sidebar_filter
 agentic_ia_slackbot_history_secondary
@@ -138,7 +139,6 @@ ai_image_alt_text
 ai_image_alt_text_copy_translations
 ai_slackbot_sampling
 ai_slackbot_sampling_free
-ai_slackbot_sampling_nux
 ai_slackbot_sampling_prompt_cards_translations
 ai_thread_summary_via_slackbot
 albert_i18n
@@ -147,6 +147,7 @@ allow_spaceship_override
 allow_sso_exclusion_for_individual_guests
 allow_workflow_import_any_step
 allowed_file_upload_types
+analytics_slackbot_explore_context
 animate_images_on_window_focus
 app_acl_aaa_rule
 app_acl_channel_restriction_feature
@@ -183,6 +184,7 @@ audit_logs_client
 auto_requests_for_app_updates
 auto_status_edu
 autocomplete_frequently_used_emojis_frecency
+automated_messages_channel_setting
 automatic_reply_ooo_label
 availability_prefs_section
 biz_plus_upgrade_pocket_guide_v2
@@ -265,6 +267,7 @@ canvas_in_composer
 canvas_in_composer_defer_post_insert
 canvas_in_composer_parity
 canvas_in_simple_text_inputs
+canvas_in_slackbot_text_inputs
 canvas_in_workflow_builder
 canvas_in_workflow_builder_other_rich_text
 canvas_in_workflow_builder_plain_text
@@ -347,13 +350,12 @@ code_channels_html_only
 code_channels_i18n
 code_channels_in_parent_channel
 code_channels_internal
-code_channels_naming
 code_channels_owner_hover
 code_channels_pr_comment_mentions
 code_channels_pr_link_tabs
-code_channels_pr_markdown_it
 code_channels_pr_state_picker
 code_channels_pr_tab_peek_github
+code_channels_sessions_paging
 code_diff_comments
 code_review_requested_in_activity
 composer_control_simplification_expansion
@@ -366,6 +368,7 @@ composer_control_simplifications_mention_menu
 composer_control_simplifications_mention_menu_slackbot
 composer_control_simplifications_mention_menu_suggested_agents
 composer_control_simplifications_plus_menu
+composer_control_simplifications_plus_menu_education
 composer_control_simplifications_send_button
 composer_dictation
 composer_type_time_smart_quotes
@@ -375,7 +378,6 @@ conversations_archive_recommendations
 conversations_archive_ui
 convert_md_to_canvas
 copy_messages_as_markdown
-creator_landing_view_refactor
 crm_pulse
 crm_upsell_modal
 cssi_remove_feedback_at_slack_email_fe
@@ -485,6 +487,7 @@ fe_system_messages_redesign_m2
 fe_unread_counts_recount_fixes
 feat_agent_sessions
 feat_agents_dms
+feat_agents_dms_pilot_rollout
 feat_flag_message_hide_replies
 feat_gx_jp_competitor_invites
 feat_invoice_referral
@@ -498,7 +501,6 @@ file_trash_updates
 files_and_artifacts_from_meetings
 files_info_pane_count_style
 files_suggestions_api
-files_tab_nux_ga
 filter_dormant_channels
 find_in_thread
 find_in_thread_resolve_mentions
@@ -646,7 +648,6 @@ jira_cloud_multi_domain_enabled
 jit_meeting_details_view
 joiner_mobile_task_fix_v2_translation
 jp_creator_pocket_guide_v2
-jp_pocket_guide_megaphone_loop_fix
 keyboard_shortcuts_search
 knock_to_enter
 korea_consent_required_label
@@ -731,6 +732,7 @@ meeting_objects_drops_switcher
 meetings_associate_channel
 meetings_prompts_summarize
 meetings_sidebar
+member_analytics_pagination
 mentions_full_names_only_pref
 message_actions_non_member_hints
 message_actions_truncate
@@ -747,7 +749,6 @@ ml_autocomplete_top_users_by_name
 ml_message_eisenhower_labeling
 mny_13636_trial_cta_fallback
 mny_13954_slackbot_pro_trial_campaign
-mobile_browser_file_links_bug_fix
 move_channel_tabs_settings
 move_message_to_new_channel
 move_message_to_thread
@@ -808,7 +809,6 @@ plan_block_sidebar
 platform_3p_steps_distribution
 platform_tech_arch_ema_oidc
 platform_tech_arch_slackbot_mcp_client_ema
-pnp_session_duration_device_settings
 portable_content_composer
 post_wfb_ga_content
 prefill_dm_canvas_removal
@@ -1020,7 +1020,6 @@ slack_crm_list_ui_parity
 slack_crm_meeting_pane
 slack_crm_onboarding_friction_reduction
 slack_crm_onboarding_template_xp
-slack_crm_org_currency
 slack_crm_outlook_calendar
 slack_crm_pnp
 slack_crm_proactive_signal_detection
@@ -1044,7 +1043,7 @@ slack6_pinned_agents
 slack6_search_cmdk_centered
 slack6_search_find_in_channel_popover
 slack6_search_find_in_channel_split_view
-slack6_search_srp_polish
+slack6_srp_redesign
 slack6_thread_quick_nav
 slack6_todo_badging
 slackbot_3p_handoff
@@ -1110,7 +1109,6 @@ slackbot_big_mode_fast_follow
 slackbot_big_mode_ga
 slackbot_big_mode_greetings_refresh
 slackbot_big_mode_onboarding
-slackbot_big_mode_onboarding_demo
 slackbot_big_mode_recs
 slackbot_big_mode_search
 slackbot_big_mode_sidebar_artifacts
@@ -1129,6 +1127,7 @@ slackbot_deep_thoughts
 slackbot_desktop_context
 slackbot_enhanced_explain
 slackbot_free_teams_segmented_offer
+slackbot_google_docs_editing
 slackbot_huddle_voice
 slackbot_in_channels
 slackbot_in_channels_i18n
@@ -1144,6 +1143,7 @@ slackbot_mcp_apps
 slackbot_mcp_apps_disable_speedbumps
 slackbot_mcp_apps_translation
 slackbot_mcp_auth
+slackbot_mcp_custom_server_on_app_match
 slackbot_mcp_oauth_scopes
 slackbot_mcp_tasks_card_auto_collapse_when_complete
 slackbot_member_profile_prompts
@@ -1245,6 +1245,7 @@ stp_asymmetric_discount_eligibility
 stp_bizplus_pro_escape_hatch
 stream_renderer_worker
 streamline_exposure_fix
+student_use_case_onboarding
 submit_forward_keybinding
 suggested_sections_auto_sort_killswitch
 suggested_sections_auto_sort_v2
@@ -1332,10 +1333,13 @@ troops_wfb_send_summary_to_my_sales_home
 truncated_url_hover_card
 tsf_snitch
 two_factor_recommend_totp_app
+uam_invitations
 uam_manage_members
 unarchive_channel_banner_polish
+unfurl_skeleton_retry
 unfurl_skeletons
 unfurl_skeletons_grow
+unified_attachment_remove_x
 unified_file_picker
 unified_file_picker_media
 unified_files_3p_primary_custom_sections
@@ -1352,6 +1356,7 @@ updated_scheduled_sends_desktop
 user_expectations_survey
 user_proposed_acls_during_approval
 video_effects_stateful_longpipe
+video_effects_unavailable_notice
 view_header_overflow_borders
 vip_section_pref
 visits_changed_client
@@ -1408,7 +1413,6 @@ wfb_enable_custom_outputs
 wfb_enforce_slackbot_tasks_limit_in_dev
 wfb_ergo_builder_whats_new_section
 wfb_error_messaging_ux_improvements
-wfb_export_activity_log_as_csv
 wfb_huddle_trigger
 wfb_link_preview_toggle
 wfb_lookups
@@ -1424,7 +1428,6 @@ wfb_relax_tasks_past_start_validation
 wfb_repeaters_lookups_gsheets
 wfb_repeaters_lookups_gsheets_i18n
 wfb_segment_explain_error_button
-wfb_send_slackbot_prompt_handback
 wfb_sf_channel_data_warning
 wfb_sf_channel_restriction_hint
 wfb_sf_event_trigger_undo_unpublished_changes
@@ -1439,6 +1442,7 @@ wo_browser_pdf_viewer
 wo_comment_sync_client_xp
 wo_file_preview_export_performance
 wo_file_preview_open_new_window
+wo_unfurl_request_access
 work_object_record_channels
 work_objects_ask_slackbot
 work_objects_ask_slackbot_all_apps
@@ -1447,8 +1451,8 @@ work_objects_embed_owner_attribution
 work_objects_embedded_preview
 work_objects_embedded_preview_sandbox
 work_objects_file_summary_recycling
+work_objects_gif_hover
 work_objects_link_open_via_block_kit
-work_objects_rearrangement
 work_objects_related_conversations_canvas_previews
 workflow_builder_ai_generate_prompt_analysis
 workflow_execution_window

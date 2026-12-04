@@ -47,6 +47,7 @@ admin_analytics_agents_usage_clear_filters
 admin_analytics_agents_usage_no_data_banner
 admin_analytics_agents_usage_tab_click
 admin_analytics_agents_usage_workspace_filter
+admin_analytics_explore_with_slackbot
 admin_analytics_slackbot_tab_click
 admin_analytics_team_site_slack_ai
 admin_analytics_team_site_slackbot
@@ -227,6 +228,7 @@ agent_ids
 agent_install__select_workspaces__data_table
 agent_install__select_workspaces__table_header
 agent_is_not_cka
+agent_joined
 agent_landing_page_translations
 agent_list_item
 agent_manager_save_error
@@ -412,6 +414,8 @@ agentic_sidebar_agent_row_collapse
 agentic_sidebar_agent_row_menu
 agentic_sidebar_header
 agentic_sidebar_header_actions
+agentic_sidebar_header_app_update_button
+agentic_sidebar_header_app_update_dot
 agentic_sidebar_header_create_button
 agentic_sidebar_header_toggle_sidebar_button
 agentic_sidebar_header_workspace_row
@@ -492,7 +496,6 @@ ai_app_data_access_details_modal
 ai_app_history_conversation_item
 ai_app_history_tab_view
 ai_app_history_view
-ai_app_overview_message_column
 ai_app_split_view_id_self_heal
 ai_app_view_column
 ai_apps
@@ -661,7 +664,6 @@ ai_setup_flow_canvas
 ai_setup_flow_list
 ai_slackbot_sampling
 ai_slackbot_sampling_free
-ai_slackbot_sampling_nux
 ai_slackbot_sampling_prompt_cards_translations
 ai_step_knowledge_source_add_menu
 ai_step_knowledge_source_removed
@@ -753,6 +755,7 @@ analytics_member_plan_with_ai_feature__view
 analytics_slack_ai
 analytics_slack_ai__no_data_yet_hero
 analytics_slackbot__view
+analytics_slackbot_explore_context
 anthropic
 app_3p_agent_tasks
 app_agent_nugget
@@ -832,8 +835,6 @@ canvas_ai_discard_button
 canvas_ai_disclaimer
 canvas_ai_error_alert
 canvas_ai_formatting_toolbar_button
-canvas_ai_intro_modal
-canvas_ai_intro_nux
 canvas_ai_keep_button
 canvas_ai_menu_button
 canvas_ai_mermaid_support
@@ -856,6 +857,7 @@ canvas_empty_state_create_skill
 canvas_excluded_from_slack_ai
 canvas_gutter_ai_menu
 canvas_header_ask_slackbot
+canvas_in_slackbot_text_inputs
 canvas_share_dialog_ai_visibility_checkbox
 canvas_share_dialog_settings_ai_visibility
 canvas_share_dialog_share_contained_skills_checkbox
@@ -1013,6 +1015,7 @@ excluded_from_slack_ai
 expandable_channel_row_ai_topic
 expired_agent_message
 explore_skills
+explore_with_slackbot
 export_prompt_banner
 failed_creating_aea_agent_user
 failed_to_add_skill
@@ -1021,6 +1024,7 @@ fe_activity_agent_sessions_peek
 fe_activity_agent_sessions_tab
 feat_agent_sessions
 feat_agents_dms
+feat_agents_dms_pilot_rollout
 file_image_ai_generated_badge
 file_summary_ask_slackbot_popover
 file_summary_slackbot_preview_message
@@ -1067,10 +1071,6 @@ gpt_live_call_bottom_bar_expand
 gpt_live_call_bottom_bar_mute
 gpt_live_call_bottom_bar_status
 gpt_live_call_dock
-gpt_live_call_dock_end_call
-gpt_live_call_dock_mute
-gpt_live_call_dock_speed
-gpt_live_call_dock_status
 gpt_live_call_error_toast
 gpt_live_call_go_to_conversation
 gpt_live_call_minimize
@@ -1327,6 +1327,8 @@ new_slackbot_conversation
 new_team_ai_app_invites_channel_nudge_popout
 no_agent
 no_agent_urls_condition
+no_slackbot_access
+no_slackbot_dm
 not_a_skill
 not_agent_app
 not_agent_channel
@@ -1387,8 +1389,6 @@ plans_page_slack_ai_banner
 plans_page_slack_ai_discount_hero_banner
 plans_page_slack_ai_promo_banner
 platform_ai
-platform_ai_apps
-platform_ai_apps_app_home
 platform_ai_apps_data_access_consent_alert
 platform_ai_apps_data_access_consent_banner
 platform_forward_message_shareable_prompts_coachmark
@@ -1602,6 +1602,7 @@ setup_slackbot_joiner_channel_join
 setup_slackbot_joiner_channel_preview
 setup_slackbot_joiner_person_profile
 setup_slackbot_task_joiners
+sfdc_mcp_acls__access
 sfdc_record_slackbot_ai_deeplink
 share_agent_prompt
 share_prompt
@@ -1666,6 +1667,7 @@ skill_rerun
 skill_run_completed
 skill_set
 skill_set_add_skill
+skill_set_description
 skill_set_detail_inline_description
 skill_set_detail_inline_title
 skill_set_detail_record_view_failed
@@ -1677,6 +1679,7 @@ skill_set_library_changed
 skill_set_remove_skill
 skill_set_reorder_item
 skill_set_share
+skill_set_title
 skill_share
 skill_share_consent_add
 skill_share_consent_loading
@@ -2047,7 +2050,6 @@ slackbot_big_mode_ga
 slackbot_big_mode_greetings_refresh
 slackbot_big_mode_nux_modal
 slackbot_big_mode_onboarding
-slackbot_big_mode_onboarding_demo
 slackbot_big_mode_onboarding_force
 slackbot_big_mode_recs
 slackbot_big_mode_routing_self_heal
@@ -2073,6 +2075,8 @@ slackbot_channel_exclusion_modal
 slackbot_channel_exclusion_status
 slackbot_channel_feedback
 slackbot_channel_mcp_salesforce
+slackbot_channel_nudge
+slackbot_channel_nudges
 slackbot_channel_setting_updated
 slackbot_code_channel
 slackbot_collaborate_on_artifact
@@ -2083,6 +2087,7 @@ slackbot_connectors_authentication
 slackbot_context_prioritization
 slackbot_conversation_ctx_menu_open_in_new_window
 slackbot_conversation_ctx_menu_open_in_split_view
+slackbot_conversation_name
 slackbot_conversation_timeline
 slackbot_convert_thread_invitee_picker
 slackbot_convert_thread_toast
@@ -2109,6 +2114,7 @@ slackbot_file_trash_notification
 slackbot_follow_up_button
 slackbot_free_teams_segmented_offer
 slackbot_gated_mention_files
+slackbot_google_docs_editing
 slackbot_history
 slackbot_history_opened
 slackbot_huddle_activity
@@ -2183,6 +2189,8 @@ slackbot_mcp_connector_suggestions_chip_click
 slackbot_mcp_connector_suggestions_dismiss_click
 slackbot_mcp_connector_suggestions_see_all_apps_click
 slackbot_mcp_connectors_button
+slackbot_mcp_custom_over_existing_app
+slackbot_mcp_custom_server_on_app_match
 slackbot_mcp_discover_probe_failed
 slackbot_mcp_es_connector_disconnect
 slackbot_mcp_existing_app_found
@@ -2379,6 +2387,7 @@ slackbotai_nux_joiner_composer
 slackbotai_nux_joiner_follow_up
 slackbotai_nux_joiner_redirect
 slackbotai_nux_joiner_redirect_failed
+slackbotai_nux_joiner_redirect_skipped
 slackbotai_nux_joiner_setup_entrypoint
 slackbotai_nux_joiner_splash
 slackbotai_nux_joiner_system_kickoff
@@ -2523,7 +2532,6 @@ wfb_open_3p_agent_conversation_handoff
 wfb_open_3p_agent_conversation_step
 wfb_open_3p_agent_structured_outputs
 wfb_open_slackbot_conversation_instructions
-wfb_send_slackbot_prompt_handback
 work_object_unfurl_ask_slackbot
 work_object_unfurl_ask_slackbot_button
 work_objects_ask_slackbot
