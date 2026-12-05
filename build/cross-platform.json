@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "coverage": {"web":{"apiMethods":1707,"featureFlags":1890},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":602},"ios":{"apiMethods":null,"featureFlags":null}},
+ "coverage": {"web":{"apiMethods":1709,"featureFlags":1891},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":602},"ios":{"apiMethods":null,"featureFlags":null}},
  "notes": {
    "web": "api-methods.txt; flags: feature-flags.txt (prefix dropped) and experiments.txt",
    "desktop": "only the Electron shell's own API calls; the app runs the web client for everything else, which is not repeated here. No flag list is mined.",
    "android": "api-methods.txt; flags: android_* feature flags and the web flag names the app also reads (shared-flags.txt)",
    "ios": "not mined: App Store binaries are FairPlay-encrypted, only store metadata is available. Absent from a row means unknown, not missing."
  },
- "summary": {"apiMethods":{"web":1175,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1865,"android":577,"web+android":25}},
+ "summary": {"apiMethods":{"web":1177,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1866,"android":577,"web+android":25}},
  "apiMethods": {
   "activity.archive": ["web","android"],
   "activity.badgeCounts": ["android"],
@@ -664,6 +664,8 @@
   "conversations.joinPendingShared": ["web","android"],
   "conversations.joinRequests.approve": ["web"],
   "conversations.joinRequests.approveAll": ["web"],
+  "conversations.joinRequests.cancel": ["web"],
+  "conversations.joinRequests.create": ["web"],
   "conversations.joinRequests.deny": ["web"],
   "conversations.joinRequests.denyAll": ["web"],
   "conversations.joinRequests.list": ["web"],
@@ -2651,7 +2653,6 @@
   "auto_status_edu": ["web"],
   "autocomplete_frequently_used_emojis_frecency": ["web"],
   "automated_messages_channel_setting": ["web"],
-  "automatic_reply_ooo_label": ["web"],
   "automation_api_limits": ["web"],
   "availability_prefs_section": ["web"],
   "bitmoji": ["web"],
@@ -2724,6 +2725,7 @@
   "canvas_content_drafts_slackbot": ["web"],
   "canvas_copy_section": ["web"],
   "canvas_copy_toast": ["web"],
+  "canvas_crdt_last_insert_reset": ["web"],
   "canvas_crdts_client_team": ["web"],
   "canvas_cursor_awareness": ["web"],
   "canvas_defer_controller_init_data": ["web"],
@@ -3376,6 +3378,7 @@
   "mcp_slack_connect_allowlist": ["web"],
   "media_viewer_resizable_thread": ["web"],
   "meeting_assistant": ["web"],
+  "meeting_assistant_user_attribution": ["web"],
   "meeting_channel": ["web"],
   "meeting_channel_i18n": ["web"],
   "meeting_channel_lifecycle": ["web"],
