@@ -33,6 +33,7 @@ admin.analytics.channels.modal
 admin.analytics.channels.modal.availableDateRange
 admin.analytics.channels.modal.export
 admin.analytics.export
+admin.analytics.exportApiCreditUsageAnalytics
 admin.analytics.getAppsAnalytics
 admin.analytics.getAvailableDateRange
 admin.analytics.getChannelAnalytics
@@ -72,8 +73,10 @@ admin.apps.requests.list
 admin.apps.restrict
 admin.apps.restricted.list
 admin.apps.search
+admin.apps.teamAccess.getConfig
 admin.apps.teamAccess.grant
 admin.apps.teamAccess.revoke
+admin.apps.teamAccess.setConfig
 admin.apps.uninstall
 admin.audit.anomalyResponse.allow.list
 admin.audit.anomalyResponse.allow.set
@@ -330,6 +333,7 @@ ai.alpha.widgets.info
 ai.channelKnowledge.disable
 ai.crm.draftEmail
 ai.crm.records.create
+ai.crmPulse.feed.info
 ai.crmPulse.header.info
 ai.feedback.request
 ai.savedPrompts.addTrigger
@@ -393,18 +397,6 @@ apps.index.list
 apps.index.search
 apps.limit
 apps.onboarding.list
-apps.permissions.internal.add
-apps.permissions.internal.addScope
-apps.permissions.internal.addUser
-apps.permissions.internal.addWildcard
-apps.permissions.internal.denyAdd
-apps.permissions.internal.info
-apps.permissions.internal.removeWildcard
-apps.permissions.internal.summary
-apps.permissions.internal.uninstallApp
-apps.permissions.internal.user
-apps.permissions.internal.userRevoke
-apps.permissions.internal.userSearch
 apps.productivity.list
 apps.profile.check
 apps.profile.get
@@ -533,6 +525,7 @@ client.codeChannels.getPullRequestCommits
 client.codeChannels.getPullRequestConnection
 client.codeChannels.getPullRequestStates
 client.codeChannels.getPullRequestSummary
+client.codeChannels.getPullRequestSummaryLite
 client.codeChannels.getSummary
 client.codeChannels.getView
 client.codeChannels.getViewedFiles
@@ -715,6 +708,7 @@ emoji.removeCollection
 enterprise.apps.listAllTeams
 enterprise.apps.listTeams
 enterprise.apps.search
+enterprise.apps.searchInstallable
 enterprise.auth.session.set
 enterprise.auth.sso.get
 enterprise.channels.admin.listDefault
@@ -1082,7 +1076,6 @@ quip.thread.unarchive
 quip.unfurl
 quip.updateRootComment
 reactions.add
-reactions.get
 reactions.remove
 recordChannels.configs.delete
 recordChannels.configs.getObjectTypes
@@ -1363,7 +1356,6 @@ signup.addLead
 signup.checkSignupDomains
 signup.confirmEmail
 signup.createTeam
-signup.getGroup
 slackAi.permissions.getForUser
 slackConnect.domain.setPrimary
 slackbot.mcp.callTool
@@ -1491,6 +1483,7 @@ templates.provision
 test.getOauthCode
 test.getOauthCodeV2
 test.versionInfo
+threads.setName
 threads.shareThread
 today.focus
 today.ignoreChannels

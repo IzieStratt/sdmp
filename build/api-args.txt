@@ -329,14 +329,14 @@ conversations.canSetProperties: channel_id, props
 conversations.channelPrefixes.list: team_id
 conversations.close: channel, team
 conversations.convertToPrivate: channel, name, user_ids, workspace
-conversations.convertToPublic: channel, team
-conversations.create: team
-conversations.createChild: channel, include_primary_owner, include_profile_fields, migrate_history_end_ts, migrate_history_start_ts, user_ids
+conversations.convertToPublic: action_type, channel, resource_id, resource_type, team
+conversations.create: resource_id, resource_type, team
+conversations.createChild: action_id, app_id, channel, client_token, include_primary_owner, include_profile_fields, message_ts, migrate_history_end_ts, migrate_history_start_ts, type, user_ids
 conversations.createFromDmMpdm: is_private, migrate_history_start_ts, name, source_channel_id, team_id, user_ids
 conversations.delete: channel
-conversations.emailaddresses.create: app_user, channel, conversation_id, did_confirm, invite_message_ts, send_ephemeral_error_message
-conversations.emailaddresses.delete: address, conversation_id, did_confirm, scopes, trigger_id
-conversations.emailaddresses.info: conversation_id, did_confirm, scopes, trigger_id
+conversations.emailaddresses.create: conversation_id
+conversations.emailaddresses.delete: address, conversation_id
+conversations.emailaddresses.info: conversation_id
 conversations.emailaddresses.update: address, avatar_id, conversation_id, emoji, name, use_default_icon
 conversations.export: channel
 conversations.genericInfo: channels, updated_channels
@@ -422,6 +422,7 @@ enterprise.migrations.getHistory: status
 enterprise.migrations.getStatus: include_enterprise_info, include_team_info, migration_id
 enterprise.prefs.setAndLock: prefs
 enterprise.teams.creationrequests.create: enterprise_token, name, reason
+enterprise.teams.info: client_req_id, count, cursor, search_session_id, view
 enterprise.teams.join: team
 enterprise.teams.joinrequests.create: team
 enterprise.teams.leave: team
@@ -649,7 +650,6 @@ quip.thread.mark: channel_id, mark_unread, thread_ts, ts
 quip.thread.synchronize: channel_id, thread_ts
 quip.unfurl: acknowledged_private_share, file_id, url
 quip.updateRootComment: content_snippet, file_id, is_source_deleted, thread_id
-reactions.get: full
 recordChannels.create: record, work_object_args
 recordChannels.digest: record_id
 recordChannels.info: record
@@ -667,7 +667,7 @@ rooms.inviteResponse: channel_id, response, room_id
 rooms.join: multidevice, regions
 rooms.leave: attendee_id, call_id, channel_id, reason
 rooms.notifyMember: channel_id, user_id
-rooms.request: app, channel, room
+rooms.request: app, channel, room, room_name
 rooms.startTranscription: call_id
 rooms.stopTranscription: call_id
 salesHome.admin.addMembers: salesforce_org_id, users
@@ -709,7 +709,7 @@ search.autocomplete.triggers: current_channel_id, query, strict_exposure_rules, 
 search.autocomplete: limit, query, query_suggestion_limit, type, use_hash
 search.delete: hash, terms, type
 search.enterprise: count, cursor_mark, include_bots, include_counts, include_dangling, include_deleted, query, sort, sort_dir
-search.inline: channel, count, cursor, find_in_channel, find_in_thread, query, thread_ts, token
+search.inline: channel, count, cursor, find_in_thread, query, thread_ts, token
 search.modules.channels: browse, channel_type, count, cursor, exclude_my_channels, module, query, sort, sort_dir
 search.modules.external: app_id, client_req_id, cursor, highlight, query, query_rewrite_disabled, search_app_args
 search.modules.files: canvas_template_type_filter, count, exclude_org_visible, file_title_only, filters, module, only_org_visible, page, query, search_exclude_bots, skip_excluding_canned_templates, sort, sort_dir
@@ -865,6 +865,7 @@ team.slackConnectGuidelines.get: type
 team.stateMachine: machines
 teams.authorized.ip.range.checkIp: file
 templates.provision: channel_id, channel_template_id, excluded_items, skip_simple_array_serialization_in_get_form_data, solution_template_id
+threads.setName: channel, name, thread_ts
 threads.shareThread: blocks, channel, share_channel, thread_ts
 today.focus: future, ignore_cache
 today.ignoreChannels: channel_ids

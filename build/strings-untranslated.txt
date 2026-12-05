@@ -60,6 +60,7 @@ Activate as a Frontline Member
 Activate as a Multi-Channel Guest
 Activate as a Single-Channel Guest
 Activation requested
+Active Agents
 Acts as an MCP server
 Add Agent To Workspaces
 Add Agent To {workspaceCount} Workspaces
@@ -189,7 +190,6 @@ App ID
 App activity metrics (aggregated only)
 App activity metrics (aggregated)
 App activity metrics (real-time or aggregated)
-App analytics
 App analytics sections
 App category
 App data is available from {firstDate}.
@@ -236,7 +236,6 @@ Assign role
 Audio clip plays
 Audio clips created
 Authenticate another way
-Authorization
 Auto
 Automatic acceptance
 Automatic user account mapping
@@ -261,7 +260,9 @@ Block Jailbroken/Rooted Devices updated
 Block file downloads and file previews
 Block file downloads on mobile apps
 Block members using this domain to join external workspaces
+Bot scopes requested
 Browser session protection
+Built By
 Built by
 Business+ allows you to manage your team better with enhanced control and work faster with advanced AI and automations.
 Business+ plan
@@ -298,8 +299,6 @@ Cancel this app request?
 Cannot add any more members
 Cannot add yourself to private channels
 Cannot remove yourself from the workspace.
-Canvas Retention
-Canvas and List Retention
 Canvas edits
 Canvas shares
 Canvas views
@@ -460,7 +459,6 @@ Creation date
 Crunching the numbers. We’ll show your data shortly.
 Crystal
 Currently in {numPrivateChannels, plural, =1 {a private channel} other {# private channels}}
-Customer acknowledgement required
 Cypher
 D
 Daily actions taken
@@ -532,7 +530,6 @@ Directly to everyone who can manage Slack Connect
 Disable 2FA
 Disable two-factor authentication
 Disable two-factor authentication?
-Disabling Member Overrides will remove all overrides currently in place on DMs, MPDMs and channels. When disabled they will default to the Org wide policy (or Workspace policy). Verify the customer has been informed and the appropriate actions have been taken. The customer can run a channel audit export to review all current member overrides.
 Disallowed objects
 Discard entered ranges?
 Disclaimer: Generative AI can produce inaccurate or harmful responses. Make sure people review the output for accuracy and safety. They assume responsibility for how the outcomes of this agent are applied.
@@ -588,6 +585,7 @@ Enable domain allowlist for channel email addresses and personal forwarding emai
 Enable enterprise search
 Enable enterprise search for the entire organization
 Enable external file thumbnail previews for:
+Enable sharing and viewing canvases with external organizations.
 Enable sharing and viewing lists with external organizations.
 Enforce on Older Sessions
 Enforced on all Chrome and Edge sessions
@@ -645,6 +643,7 @@ External People
 External access blocked 
 External approval status
 External domains apply when rendering HTML in emails. By default, external content can be loaded from all domains.
+External people can use workflows created by your organization
 External people using workflows created by {orgName}
 External person
 External user cannot join this channel
@@ -662,7 +661,6 @@ Failed to save settings. Please try again later.
 Failed to update Slackbot setting. Please try again.
 Failed to update integration. Before changing Salesforce organizations, a Sales Admin needs to disconnect this integration in Sales settings.
 Failed to update setting. Please try again later.
-File Retention
 File Storage Used
 File download settings updated
 File summaries viewed
@@ -701,6 +699,7 @@ Fortran
 Found in DNS:
 Free for this workspace. You can add up to 5 of them per paid member of your workspace.
 Free plan
+Free workspaces are limited to {filesSizeLimit} of file storage. Upgrading to a paid plan will increase your workspaces' file storage
 Free workspaces are limited to {servicesLimit} apps
 From {orgName} only
 Frontline Members
@@ -829,7 +828,6 @@ Last message sent on
 Last used
 Last used on
 Learn how to get started
-Learn how your team is using apps
 Learn how your team is using channels
 Learn more about permissions
 Learn more about unfurl settings
@@ -837,7 +835,6 @@ Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
 Limited access group updated
 Lisp
-List Retention
 List edits
 List shares
 Lists created
@@ -911,6 +908,7 @@ Member profile
 Members can only view lists. They can not create new lists.
 Members couldn’t be added.
 Members filter
+Members from your organization can use workflows created by external organizations
 Members of selected workspaces will no longer have access to this server.
 Members of these workspaces will no longer have access to this {appType}. Org admins and owners will be notified that this {appType} will be removed.
 Members that could not be removed
@@ -925,7 +923,6 @@ Members with automations
 Membership limit updated
 Menu actions for 
 Menu actions for {name}
-Message Retention
 Message explanations viewed
 Message history settings updated
 Message translations generated
@@ -972,6 +969,7 @@ Natural language search
 Natural language search summaries viewed
 Need to fix a duplicate account? There’s no need to delete this profile. 
 Need to keep specific apps or integrations up and running? We're happy to help. No users or apps will be disabled in the meantime.
+Needs Review
 New servers will use these settings by default. Already connected servers keep their current settings.
 New! Custom settings for external organizations
 New:
@@ -1040,7 +1038,6 @@ OTHER OPTIONS
 Oauth redirect URLs should not contain a fragment component (#)
 Objective-C
 Old:
-On a call
 On a paid plan, you can explore data on all public channels and members. You can also learn how your members are using apps, files, message reactions, and more.
 On average {selectedTimeRangeText}, at least one AI feature has been used {count} {count, plural, =1 {time} other {times}} per {timeRangeText}.
 On average {selectedTimeRangeText}, this feature has been used {count} {count, plural, =1 {time} other {times}} per {timeRangeText}.
@@ -1117,7 +1114,6 @@ Pending invitations
 Pending verification
 People and groups
 People and groups for {objectLabel}
-People with their email address
 Perl
 Permanently delete {possessiveTargetName} profile?
 Permission updated.
@@ -1136,9 +1132,7 @@ Please enter a valid App ID.
 Please enter an App ID.
 Please enter at least one letter for your Workspace URL.
 Please enter up to 21 characters for your Workspace URL.
-Please enter your full name
 Please fill in a username.
-Please include information about who is requesting this update, and your name.
 Please select a list.
 Policies
 Policies (opens in new tab)
@@ -1164,6 +1158,7 @@ Puppet
 Purposes of Collection and Use
 Python
 Ranges
+Rating lists
 Reactions added
 Reactions added to canvases
 Read Jira project and issue data, search for issues and objects associated with issues like attachments and worklogs.
@@ -1239,7 +1234,6 @@ Reorder Automation Rules
 Reorder list
 Reorder table menu actions for {rule}
 Reports if a member was considered billable for at least one day in the selected time period. This only applies to invoiced customers.
-Request Submitted
 Request for {appName} resolved and removed from the list
 Request type
 Request was not {invalidApprovalsText}
@@ -1476,10 +1470,6 @@ Slackbot cannot create or update these objects
 Slackbot cannot create, update, or delete records from this organization.
 Slackbot cannot create, update, or delete these objects
 Slackbot cannot manage any objects
-Slackbot can’t create records
-Slackbot can’t delete records
-Slackbot can’t read records
-Slackbot can’t update records
 Slackbot excluded from #{channelName}
 Slackbot permissions to create and update records
 Slackbot permissions to create, update, and delete records
@@ -1564,7 +1554,6 @@ The average number of unique members who either read a message or replied from a
 The average number of unique members who had at least one automation completed on their behalf by a specific app per day
 The average number of unique users who interacted with a specific app at least once per day
 The categories of personal information that Slack collects from you to create a Workspace account include:
-The customer has acknowledged that enabling this option will disable their current file retention settings. Files with no active shares will be deleted after a 30-day grace period.
 The email that was associated with this deactivated account will be available. When this account is reactivated, the user will need to verify the updated email address.
 The following {count, plural, =1 {member} other {members}} could not be removed from {channelName}:
 The list of teams you can join is no longer available because the session has expired.
@@ -1759,7 +1748,6 @@ Updated channel visibility
 Updating workspaces…
 Upgrade to unlock more insights
 Upgrade your Plan
-Upgrade your plan to see activity and information for all of your apps.
 Upgrade your plan to see activity and information for all of your channels.
 Upload CSV
 Upload CSV view
@@ -1772,6 +1760,7 @@ Use a different email instead of
 Use description from Agentforce Builder
 User Avatar
 User Type
+User scopes requested
 Username is set by the organization and can’t be changed.
 Usernames cannot be longer than 21 characters.
 Usernames can’t contain special characters. Sorry about that!
@@ -1949,6 +1938,7 @@ Your organization currently blocks Feedback due to special preferences for HIPAA
 Your organization currently blocks Feedback due to special preferences for Machine Learning and HIPAA at your org
 Your organization currently blocks Feedback due to special preferences for Machine Learning at your org
 Your server connected, but the default settings weren’t saved.
+Your workspace can’t upload more files
 Your {planName} plan is expiring soon
 You’ll need to enter the Slack URL of the other organization.
 You’re already signed in to…
@@ -1988,6 +1978,7 @@ of the following conditions are met:
 org
 out of {total} messages
 received by
+requested agents table
 restricted
 rows
 sent by
@@ -2109,13 +2100,13 @@ you@{example_com}
 {numPrivateChannels, plural, =1 {The private channel you’re not a member of doesn’t allow guests. Uncheck the box below to continue.} other {At least one of the private channels you’re not a member of doesn’t allow guests. Uncheck the box below to continue.}}
 {numPrivateChannels, plural, =1 {You can’t see this channel, so it isn’t listed. If you leave this unchecked, {targetName} will be removed from it.} other {You can’t see these channels, so they aren’t listed. If you leave this unchecked, {targetName} will be removed from them.}}
 {numWorkspaces} workspaces
+{numberOfAgents, plural, one { # request } other { # requests }}
 {numberOfInvites, plural, =1 {Revoke invitation} other {Revoke invitations}}
 {numberOfOrgs, plural, one { # organization } other { # organizations }}
 {numberOfServers, plural, one {# server} other {# servers}}
 {orgName} details | Slack Admin
 {orgsCount, plural, =1 {# Organization} other {# Organizations}}
 {pendingEmail} (pending)
-{people, select, named_entities {Allowed for only selected people and groups} named_entities_exclude {Allowed for everyone except selected people and groups} other {Allowed for everyone}}
 {permissionCount, plural, =1 {# filtered result} other {# filtered results}}
 {permissionCount} permissions
 {possessiveMemberName} channels.
