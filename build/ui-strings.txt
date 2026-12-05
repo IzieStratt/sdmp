@@ -288,6 +288,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 ) contains HTML space characters, which are not valid in tokens.
 ) is not a string.
 ) that performed expensive computation.
+)&&(e2(!1),o5(void 0),eX(lf?
 )&&(e2(!1),oT(void 0),eX(oQ?
 ))),H((0,eg.R3)(eA)),H((0,eg.p4)(eA?q:void 0)),ey(eA?
 ))),e((0,m.R3)(g)),e((0,m.p4)(g?a:void 0)),_(g?
@@ -664,6 +665,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 :studio_microphone: Testing, testing\u2026 is this thing on?
 :sun_with_face: Good afternoon!
 :v: Oh, hello!
+:v??(t?S:void 0)??
 :v??(t?w:void 0)??
 :void 0),i.current?.info(ep,e?
 :void 0),i.current?.info(ev,e?
@@ -3629,6 +3631,7 @@ Ask {agentName} in Channel
 Ask {agent}
 Ask {appName}
 Ask {name}
+Ask, search, or code
 Asked
 Asked Singer
 Asked Singer to move {item} to {column}
@@ -3725,6 +3728,7 @@ Attach {windowName}
 Attach, current step
 Attach, done
 Attach, needs attention
+Attached files
 Attached to a single channel.
 Attached to the meeting window.
 Attached to {app}.
@@ -7568,6 +7572,7 @@ Couldn\u2019t load groups. Try again in a few minutes.
 Couldn\u2019t load history
 Couldn\u2019t load information
 Couldn\u2019t load memory.
+Couldn\u2019t load message previews.
 Couldn\u2019t load more agents. Please try again.
 Couldn\u2019t load more channels.
 Couldn\u2019t load more code channels.
@@ -7648,6 +7653,7 @@ Couldn\u2019t open comments. Please try again.
 Couldn\u2019t open that conversation. Try again.
 Couldn\u2019t open that item. Try again.
 Couldn\u2019t open this activity. Try again.
+Couldn\u2019t open this conversation
 Couldn\u2019t open this reply. Dismiss the update to get back to Slackbot.
 Couldn\u2019t open this version.
 Couldn\u2019t open your sections. Try again.
@@ -14283,6 +14289,7 @@ In addition to including {appName} in traditional search results, choose if thes
 In addition to public channel access granted by your admins, this will allow {appName} to securely access information like messages and files from your private channels and direct messages.
 In another workspace
 In browser
+In call \xb7 ends {end}
 In channel
 In channels
 In conversations using Slack Connect, allow members of your organization to upload files from their device and share files already uploaded to Slack.
@@ -19111,6 +19118,7 @@ No mentions\u2026yet
 No merge conflicts
 No message
 No message ({count, plural, one {# attachment} other {# attachments}})
+No message preview available
 No message results found, Try other related matches
 No messages
 No messages in at least 30 days
@@ -20280,6 +20288,7 @@ Open Slack on your mobile device. From the home tab, select your team icon at th
 Open Slack on your mobile device. From the home tab, swipe right.
 Open Slackbot
 Open Slackbot conversation: {topic}
+Open Slackbot history as card stacks
 Open Slackbot mini
 Open Slackbot on the side
 Open Slackbot to help you respond to this thread
@@ -22454,6 +22463,7 @@ Recent searches
 Recent sidekicks
 Recent templates
 Recent threads
+Recent threads aren\u2019t available right now.
 Recent updates
 Recent workflows
 Recent workspaces
@@ -26612,6 +26622,7 @@ Since you only have permission to manage public channels, private channels are h
 Since you\u2019re the last one here, you\u2019ll need to invite an admin and ask them to archive the channel.
 Singapore
 Singer
+Singer activity unavailable
 Singer animation window is unavailable
 Singer attachments changed before sending.
 Singer browser continuation unavailable.
@@ -27939,6 +27950,7 @@ Start loading the sunroof agents the @-mention menu suggests
 Start me at the newest message, and mark the channel read
 Start me at the newest message, but leave unseen messages unread
 Start me where I left off, and mark the channel read
+Start meeting assistant
 Start muted barrier active
 Start muted barrier released
 Start new chat
@@ -28027,6 +28039,7 @@ Starting new query session
 Starting new search session
 Starting non-incremental boot
 Starting now
+Starting now \xb7 ends {end}
 Starting on {day}, {date} at {time}
 Starting parallel download...
 Starting recording. Meeting controls
@@ -28048,6 +28061,7 @@ Starts from a button
 Starts from a link in Slack
 Starts in {minutes, plural, one {# minute} other {# minutes}}
 Starts in {minutes, plural, other {# min}} \xb7 agenda and who\u2019s attending
+Starts in {minutes} min \xb7 {start}
 Starts on
 Starts on a schedule
 Starts on a schedule, when Salesforce records are found
@@ -33420,6 +33434,7 @@ Waiting for blur event to reload
 Waiting for confirmation
 Waiting for connection (offline)
 Waiting for datasource sync to complete
+Waiting for files\u2026
 Waiting for huddle to end to reload
 Waiting for others to join
 Waiting for people to join
@@ -44121,6 +44136,7 @@ zzz
 {minutes, plural, one {# minute} other {# minutes}}
 {minutes} min
 {minutes} min in
+{minutes} min in \xb7 ends {end}
 {minutes} {minutes, plural, =1 {minute} other {minutes}}, {seconds} {seconds, plural, =1 {second} other {seconds}}
 {minutes}m
 {mode, select, voice {Voice session} other {Typed session}}, {count, plural, one {# card} other {# cards}}, {time}{live, select, yes {, live} other {}}
