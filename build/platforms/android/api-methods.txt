@@ -11,7 +11,9 @@ activity.unarchive
 activity.views
 admin.roles.entity.listAssignments
 admin.roles.getMemberAssignments
+agents.sessions.setResponseMode
 agents.sessions.stop
+agents.socialProof.info
 agents.threads.archive
 agents.threads.rename
 ai.alpha.agents.channels.list
@@ -153,7 +155,9 @@ client.codeChannels.browse
 client.codeChannels.create
 client.codeChannels.getBlockKitView
 client.codeChannels.getDiff
+client.codeChannels.getMergeStatus
 client.codeChannels.getPullRequest
+client.codeChannels.getPullRequestStates
 client.codeChannels.getPullRequestSummary
 client.codeChannels.getSummary
 client.codeChannels.listPullRequestComments
@@ -236,6 +240,7 @@ drafts.delete
 drafts.list
 drafts.listActive
 drafts.listInactive
+drafts.sync
 drafts.update
 emails.info
 emoji.add
@@ -299,6 +304,7 @@ files.updatePermission
 folders.items.add
 folders.items.remove
 functions.workflows.executions.confirmDelivery
+functions.workflows.executions.continueAgentConversation
 functions.workflows.executions.getAgentConversationHandoffStatus
 functions.workflows.executions.resume
 functions.workflows.findWorkflowForBotUsers
@@ -388,6 +394,7 @@ profiling.addLogging
 promo.campaigns.eligibilityInfo
 promo.campaigns.redeem
 quip.getCanvasBulkSectionIdsData
+quip.getControllerInitData
 quip.getJWT
 quip.lookupFileId
 quip.thread.archive
@@ -626,7 +633,6 @@ workObjects.publishEntity
 workflows.activity.list
 workflows.activity.listRecentForUser
 workflows.get
-workflows.suggestions.feedback
 workflows.triggers.getForChannel
 workflows.triggers.info
 workflows.triggers.list

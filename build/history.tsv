@@ -9592,7 +9592,9 @@ android/api-methods	activity.unarchive	2026-11-14
 android/api-methods	activity.views	2026-11-14		
 android/api-methods	admin.roles.entity.listAssignments	2026-11-14		
 android/api-methods	admin.roles.getMemberAssignments	2026-11-14		
+android/api-methods	agents.sessions.setResponseMode	2026-12-05		
 android/api-methods	agents.sessions.stop	2026-11-14		
+android/api-methods	agents.socialProof.info	2026-12-05		
 android/api-methods	agents.threads.archive	2026-11-14		
 android/api-methods	agents.threads.rename	2026-11-14		
 android/api-methods	ai.alpha.agents.channels.list	2026-11-14		
@@ -9734,7 +9736,9 @@ android/api-methods	client.codeChannels.browse	2026-11-14
 android/api-methods	client.codeChannels.create	2026-11-14		
 android/api-methods	client.codeChannels.getBlockKitView	2026-11-14		
 android/api-methods	client.codeChannels.getDiff	2026-11-14		
+android/api-methods	client.codeChannels.getMergeStatus	2026-12-05		
 android/api-methods	client.codeChannels.getPullRequest	2026-11-21		
+android/api-methods	client.codeChannels.getPullRequestStates	2026-12-05		
 android/api-methods	client.codeChannels.getPullRequestSummary	2026-11-21		
 android/api-methods	client.codeChannels.getSummary	2026-11-21		
 android/api-methods	client.codeChannels.listPullRequestComments	2026-11-21		
@@ -9817,6 +9821,7 @@ android/api-methods	drafts.delete	2026-11-14
 android/api-methods	drafts.list	2026-11-14		
 android/api-methods	drafts.listActive	2026-11-14		
 android/api-methods	drafts.listInactive	2026-11-14		
+android/api-methods	drafts.sync	2026-12-05		
 android/api-methods	drafts.update	2026-11-14		
 android/api-methods	emails.info	2026-11-14		
 android/api-methods	emoji.add	2026-11-14		
@@ -9880,6 +9885,7 @@ android/api-methods	files.updatePermission	2026-11-14
 android/api-methods	folders.items.add	2026-11-14		
 android/api-methods	folders.items.remove	2026-11-14		
 android/api-methods	functions.workflows.executions.confirmDelivery	2026-11-14		
+android/api-methods	functions.workflows.executions.continueAgentConversation	2026-12-05		
 android/api-methods	functions.workflows.executions.getAgentConversationHandoffStatus	2026-11-14		
 android/api-methods	functions.workflows.executions.resume	2026-11-14		
 android/api-methods	functions.workflows.findWorkflowForBotUsers	2026-11-14		
@@ -9969,6 +9975,7 @@ android/api-methods	profiling.addLogging	2026-11-14
 android/api-methods	promo.campaigns.eligibilityInfo	2026-11-14		
 android/api-methods	promo.campaigns.redeem	2026-11-14		
 android/api-methods	quip.getCanvasBulkSectionIdsData	2026-11-14		
+android/api-methods	quip.getControllerInitData	2026-12-05		
 android/api-methods	quip.getJWT	2026-11-14		
 android/api-methods	quip.lookupFileId	2026-11-14		
 android/api-methods	quip.thread.archive	2026-11-14		
@@ -10207,7 +10214,7 @@ android/api-methods	workObjects.publishEntity	2026-11-14
 android/api-methods	workflows.activity.list	2026-11-14		
 android/api-methods	workflows.activity.listRecentForUser	2026-11-14		
 android/api-methods	workflows.get	2026-11-14		
-android/api-methods	workflows.suggestions.feedback	2026-11-14		
+android/api-methods	workflows.suggestions.feedback	2026-11-14	2026-12-05	2026-12-05
 android/api-methods	workflows.triggers.getForChannel	2026-11-14		
 android/api-methods	workflows.triggers.info	2026-11-14		
 android/api-methods	workflows.triggers.list	2026-11-14		
@@ -10218,17 +10225,19 @@ android/deep-links	slack://	2026-11-14
 android/deep-links	slack://file	2026-11-14		
 android/deep-links	slack://list	2026-11-14		
 android/feature-flags	android_3p_custom_sections	2026-11-14		
+android/feature-flags	android_account_storage_orphan_sweep	2026-12-05		
 android/feature-flags	android_activity_agent_status	2026-11-14		
 android/feature-flags	android_activity_better_indicators	2026-11-14		
 android/feature-flags	android_activity_dms_opt_out	2026-11-14		
 android/feature-flags	android_activity_entry_refinements	2026-11-14		
 android/feature-flags	android_activity_feed_compose	2026-11-14		
 android/feature-flags	android_activity_inbox_tab_badging_rtm_backup	2026-11-14		
-android/feature-flags	android_activity_live_reactions	2026-11-14		
+android/feature-flags	android_activity_live_reactions	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_activity_reentry_refresh	2026-11-14		
 android/feature-flags	android_activity_responsiveness	2026-11-14		
 android/feature-flags	android_activity_swipe_actions	2026-11-14		
 android/feature-flags	android_add_to_mpdm_preview_transcript	2026-11-14		
+android/feature-flags	android_agent_app_profile_revamp	2026-12-05		
 android/feature-flags	android_agent_badge	2026-11-14		
 android/feature-flags	android_agent_channel_thread_naming	2026-11-14		
 android/feature-flags	android_agent_ux_revamp	2026-11-21		
@@ -10276,9 +10285,11 @@ android/feature-flags	android_asset	2026-11-14
 android/feature-flags	android_async_login	2026-11-14		
 android/feature-flags	android_at_menu_hide_external_bots	2026-11-14		
 android/feature-flags	android_auth_options_circuit	2026-11-14		
+android/feature-flags	android_autocomplete_cache_only_agent_lookup	2026-12-05		
 android/feature-flags	android_autocomplete_cache_warmup	2026-11-14		
 android/feature-flags	android_autocomplete_scorer_cache_only_read	2026-11-14		
 android/feature-flags	android_badge_all_unreads	2026-11-14		
+android/feature-flags	android_biz_plus_trial_awareness	2026-12-05		
 android/feature-flags	android_bk_auth_provider_block	2026-11-14		
 android/feature-flags	android_bk_block_interactivity_unavailable	2026-11-14		
 android/feature-flags	android_bk_canvas_blocks	2026-11-14		
@@ -10293,11 +10304,12 @@ android/feature-flags	android_bk_in_compose	2026-11-14
 android/feature-flags	android_bk_layout_block	2026-11-14		
 android/feature-flags	android_bk_mcp_app	2026-11-14		
 android/feature-flags	android_bk_preserve_circuit_blocks_on_rebind	2026-11-14		
+android/feature-flags	android_bk_progress_bar_block	2026-12-05		
 android/feature-flags	android_bk_rich_code_blocks	2026-11-14		
 android/feature-flags	android_bk_table_action_cells	2026-11-14		
 android/feature-flags	android_bk_unfurl_block_truncation	2026-11-14		
 android/feature-flags	android_block_share_support	2026-11-14		
-android/feature-flags	android_boot_refactor_new_api	2026-11-14		
+android/feature-flags	android_boot_refactor_new_api	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_calendar_jit	2026-11-14		
 android/feature-flags	android_calendar_rewrite	2026-11-14		
 android/feature-flags	android_calendar_stacked_view	2026-11-14		
@@ -10311,8 +10323,12 @@ android/feature-flags	android_canvas_allow_spaceship_override	2026-11-14
 android/feature-flags	android_canvas_comment_only_mode	2026-11-14		
 android/feature-flags	android_canvas_diff_container_block	2026-11-14		
 android/feature-flags	android_canvas_mobile_starring	2026-11-14		
-android/feature-flags	android_canvas_new_resources	2026-11-14		
+android/feature-flags	android_canvas_new_resources	2026-11-14	2026-12-05	2026-12-05
+android/feature-flags	android_canvas_read_mode	2026-12-05		
+android/feature-flags	android_canvas_rtl_support	2026-12-05		
 android/feature-flags	android_canvas_salesforce_data_block	2026-11-14		
+android/feature-flags	android_canvas_unsupported_section_placeholder	2026-12-05		
+android/feature-flags	android_car_auto_experience	2026-12-05		
 android/feature-flags	android_catch_up_local_thread_cache	2026-11-14		
 android/feature-flags	android_channel_agents_apps_screen	2026-11-14		
 android/feature-flags	android_channel_based_settings	2026-11-14		
@@ -10324,7 +10340,7 @@ android/feature-flags	android_channel_links_in_files_tab	2026-11-14
 android/feature-flags	android_channel_list_compose_migration	2026-11-14		
 android/feature-flags	android_channel_list_duplicate_row	2026-11-14		
 android/feature-flags	android_channel_list_smooth_scroll	2026-11-14		
-android/feature-flags	android_channel_list_sticky_header	2026-11-14		
+android/feature-flags	android_channel_list_sticky_header	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_channel_list_user_entity_remove_subcircuit	2026-11-14		
 android/feature-flags	android_channel_permission_denial_check_kill_switch	2026-11-14		
 android/feature-flags	android_channel_restriction_repair_kill_switch	2026-11-14		
@@ -10334,23 +10350,26 @@ android/feature-flags	android_channel_sessions_context_bar	2026-11-14
 android/feature-flags	android_channel_updated_refresh_kill_switch	2026-11-14		
 android/feature-flags	android_channel_view_blank_screen_fix	2026-11-14		
 android/feature-flags	android_channel_view_calls_udf_migration	2026-11-14		
+android/feature-flags	android_channel_view_hold_unloaded_tab	2026-12-05		
 android/feature-flags	android_channel_view_infinite_loading_fix	2026-11-14		
+android/feature-flags	android_channel_view_inline_tabs	2026-12-05		
+android/feature-flags	android_channel_view_resolver	2026-12-05		
 android/feature-flags	android_chunked_trace_upload	2026-11-14		
 android/feature-flags	android_citation_source_notation	2026-11-14		
 android/feature-flags	android_client_badge_counts	2026-11-14		
 android/feature-flags	android_client_files_metadata_refresh	2026-11-14		
 android/feature-flags	android_code_channel_agent_commands	2026-11-14		
-android/feature-flags	android_code_channel_artifact_sheet	2026-11-14		
+android/feature-flags	android_code_channel_artifact_sheet	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_code_channel_pr_view	2026-11-21		
 android/feature-flags	android_code_channel_share_artifact	2026-11-14		
-android/feature-flags	android_code_channel_unfurl_v2	2026-11-14		
+android/feature-flags	android_code_channel_unfurl_v2	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_coding_channels	2026-11-14		
 android/feature-flags	android_coding_channels_agent_mute	2026-11-14		
-android/feature-flags	android_coding_channels_agents_tile	2026-11-14		
+android/feature-flags	android_coding_channels_agents_tile	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_coding_channels_create	2026-11-14		
 android/feature-flags	android_coding_channels_diff_preview	2026-11-14		
 android/feature-flags	android_coding_channels_live_updates	2026-11-14		
-android/feature-flags	android_coding_channels_native_diff	2026-11-14		
+android/feature-flags	android_coding_channels_native_diff	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_coding_channels_rename	2026-11-14		
 android/feature-flags	android_coding_channels_timeline	2026-11-21		
 android/feature-flags	android_coding_channels_voice_dictation	2026-11-14		
@@ -10367,7 +10386,9 @@ android/feature-flags	android_composer_toolbar_contributions	2026-11-14
 android/feature-flags	android_consolidate_filter_chains	2026-11-14		
 android/feature-flags	android_context_bar	2026-11-14		
 android/feature-flags	android_conversation_inflate_reuse	2026-11-14		
+android/feature-flags	android_conversation_is_file_column_reads	2026-12-05		
 android/feature-flags	android_conversation_join_free_reads	2026-11-14		
+android/feature-flags	android_conversation_list_split_counts	2026-12-05		
 android/feature-flags	android_conversation_read_snapshot_txn	2026-11-14		
 android/feature-flags	android_conversation_style_threads	2026-11-14		
 android/feature-flags	android_conversation_syncer_persistence	2026-11-14	2026-11-21	2026-11-21
@@ -10384,8 +10405,8 @@ android/feature-flags	android_custom_file_sections	2026-11-14
 android/feature-flags	android_custom_file_sections_all_file_types	2026-11-14		
 android/feature-flags	android_custom_status_offline	2026-11-14		
 android/feature-flags	android_custom_status_pause_notification	2026-11-14		
-android/feature-flags	android_datastore_for_authed	2026-11-14		
-android/feature-flags	android_datastore_for_un_authed	2026-11-14		
+android/feature-flags	android_datastore_for_authed	2026-11-14	2026-12-05	2026-12-05
+android/feature-flags	android_datastore_for_un_authed	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_defer_loading_in_workspacepane	2026-11-14		
 android/feature-flags	android_delete_recent_search	2026-11-14		
 android/feature-flags	android_deprecation_banner	2026-11-14		
@@ -10410,6 +10431,7 @@ android/feature-flags	android_draft_query_optimizations	2026-11-14
 android/feature-flags	android_drafts_bulk_delete	2026-11-14		
 android/feature-flags	android_drop_timeout_cancellation_errors	2026-11-21		
 android/feature-flags	android_dynamic_back_handler	2026-11-14		
+android/feature-flags	android_eco_agent_response_mode	2026-12-05		
 android/feature-flags	android_eco_join_facepile	2026-11-14		
 android/feature-flags	android_eco_join_temporarily	2026-11-14		
 android/feature-flags	android_eddge_to_edge_screens	2026-11-14		
@@ -10424,7 +10446,7 @@ android/feature-flags	android_enable_cached_draft_dao	2026-11-14
 android/feature-flags	android_enable_message_consistency_daily_sample	2026-11-14		
 android/feature-flags	android_enable_usage_stats_collection	2026-11-14		
 android/feature-flags	android_enable_workspace_view_model_converter	2026-11-14		
-android/feature-flags	android_extended_navigation_history_store	2026-11-14		
+android/feature-flags	android_extended_navigation_history_store	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_external_huddles	2026-11-14		
 android/feature-flags	android_fab_users_list	2026-11-14		
 android/feature-flags	android_failed_messages_in_sent	2026-11-14		
@@ -10465,6 +10487,7 @@ android/feature-flags	android_hide_muted_channel_sidebar	2026-11-14
 android/feature-flags	android_high_contrast	2026-11-14		
 android/feature-flags	android_highlight_text_interop	2026-11-14		
 android/feature-flags	android_home_move_user_edu_dialogs	2026-11-14		
+android/feature-flags	android_home_quick_return	2026-12-05		
 android/feature-flags	android_home_v2	2026-11-14		
 android/feature-flags	android_home_v2_active_view_fix	2026-11-21		
 android/feature-flags	android_home_v2_app_navigation_fix	2026-11-14		
@@ -10476,12 +10499,15 @@ android/feature-flags	android_http_priority_metrics_enabled	2026-11-14
 android/feature-flags	android_huddle_background_blur	2026-11-14		
 android/feature-flags	android_huddle_channel_hide_edit	2026-11-14		
 android/feature-flags	android_huddle_quick_reaction_menu	2026-11-14		
-android/feature-flags	android_huddle_reaction_explosion	2026-11-14		
-android/feature-flags	android_huddles_audio_telecom	2026-11-14		
+android/feature-flags	android_huddle_reaction_explosion	2026-11-14	2026-12-05	2026-12-05
+android/feature-flags	android_huddles_ai_notes_app_disclosure	2026-12-05		
+android/feature-flags	android_huddles_audio_telecom	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_huddles_better_thread_visibility	2026-11-14		
-android/feature-flags	android_huddles_lockscreen_invite_cache_update	2026-11-14		
+android/feature-flags	android_huddles_lockscreen_invite_cache_update	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_huddles_lockscreen_reply	2026-11-14		
 android/feature-flags	android_huddles_notification_icon	2026-11-14		
+android/feature-flags	android_huddles_ongoing_call_full_screen_intent	2026-12-05		
+android/feature-flags	android_huddles_skip_empty_task_on_exit	2026-12-05		
 android/feature-flags	android_huddles_transcript_modernization	2026-11-14		
 android/feature-flags	android_ia4_awareness	2026-11-14		
 android/feature-flags	android_ia_next_salesforce_in_autocomplete	2026-11-14		
@@ -10505,13 +10531,14 @@ android/feature-flags	android_jump_to_list	2026-11-14
 android/feature-flags	android_later_todos	2026-11-14		
 android/feature-flags	android_launcher_screen_shortcuts	2026-11-14		
 android/feature-flags	android_link_trigger_overview_compose_conversion	2026-11-14		
-android/feature-flags	android_lists	2026-11-14		
+android/feature-flags	android_lists	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_lists_activity_bundled_list_record_edited	2026-11-14		
 android/feature-flags	android_lists_approvals_in_activity	2026-11-14		
-android/feature-flags	android_lists_item_reminder	2026-11-14		
+android/feature-flags	android_lists_item_reminder	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_lists_schema_protection	2026-11-14		
 android/feature-flags	android_lists_schema_protection_delete_view	2026-11-14		
 android/feature-flags	android_lock_free_metrics	2026-11-14		
+android/feature-flags	android_log_cloudfront_request_id	2026-12-05		
 android/feature-flags	android_log_metrics	2026-11-14		
 android/feature-flags	android_logs_kill_switch	2026-11-14		
 android/feature-flags	android_low_connectivity_catch_up_mark_all_read	2026-11-14		
@@ -10523,6 +10550,7 @@ android/feature-flags	android_memory_metrics	2026-11-14
 android/feature-flags	android_mentions_full_names_only_pref	2026-11-14		
 android/feature-flags	android_message_announcements	2026-11-14		
 android/feature-flags	android_message_cache_cleaner_invalidate_only	2026-11-14		
+android/feature-flags	android_message_cache_cleaner_keep_set	2026-12-05		
 android/feature-flags	android_message_compose	2026-11-14		
 android/feature-flags	android_message_consistency_skip_false_positives	2026-11-14		
 android/feature-flags	android_message_file_upload_helper	2026-11-14		
@@ -10536,7 +10564,7 @@ android/feature-flags	android_metadata	2026-11-14
 android/feature-flags	android_metrics_enabled	2026-11-14		
 android/feature-flags	android_migrate_compose_find_tabs	2026-11-14		
 android/feature-flags	android_mk_message_preview_later	2026-11-14		
-android/feature-flags	android_mk_message_preview_lists	2026-11-14		
+android/feature-flags	android_mk_message_preview_lists	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_mobile_web_load_full_site	2026-11-14		
 android/feature-flags	android_mpdm_naming_in_search	2026-11-14		
 android/feature-flags	android_msg_engagement_clog	2026-11-14		
@@ -10553,7 +10581,7 @@ android/feature-flags	android_new_activity_log_and_docs	2026-11-14
 android/feature-flags	android_new_chat	2026-11-14		
 android/feature-flags	android_new_link_unfurl_previews	2026-11-14		
 android/feature-flags	android_new_message_indicator_fix	2026-11-14		
-android/feature-flags	android_new_plan_block_ui	2026-11-14		
+android/feature-flags	android_new_plan_block_ui	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_new_share_sheet	2026-11-14		
 android/feature-flags	android_new_shimmer_for_agents	2026-11-14		
 android/feature-flags	android_non_locale_aware_emoji_rendering	2026-11-14		
@@ -10591,15 +10619,19 @@ android/feature-flags	android_prototype_block	2026-11-14
 android/feature-flags	android_prototype_slack6	2026-11-14		
 android/feature-flags	android_quick_reply_multi_option	2026-11-14		
 android/feature-flags	android_quote_reply	2026-11-21		
-android/feature-flags	android_quote_reply_send	2026-11-21		
+android/feature-flags	android_quote_reply_send	2026-11-21	2026-12-05	2026-12-05
 android/feature-flags	android_reaction_alias_dedupe	2026-11-14		
 android/feature-flags	android_recap_deep_link	2026-11-14		
+android/feature-flags	android_recent_visits_cross_client_recording	2026-12-05		
+android/feature-flags	android_recent_visits_thread_recording	2026-12-05		
 android/feature-flags	android_record_channel_expanded_filter	2026-11-14		
 android/feature-flags	android_remote_trace_config	2026-11-14		
 android/feature-flags	android_resilient_message_sending	2026-11-14		
 android/feature-flags	android_restart_ime_override	2026-11-14		
 android/feature-flags	android_restricted_folder_list_item_redesign	2026-11-14		
+android/feature-flags	android_rich_text_empty_text_fix	2026-12-05		
 android/feature-flags	android_rich_text_headers_and_dividers	2026-11-14		
+android/feature-flags	android_rich_text_nested_list_fix	2026-12-05		
 android/feature-flags	android_rtm_transient_boot_recovery	2026-11-14		
 android/feature-flags	android_salesforce_single_record_slackbot	2026-11-14		
 android/feature-flags	android_schedule_message_new_conversation_fix	2026-11-14		
@@ -10651,16 +10683,18 @@ android/feature-flags	android_share_huddle_link	2026-11-14	2026-11-21	2026-11-21
 android/feature-flags	android_share_intent_mime_restriction	2026-11-14		
 android/feature-flags	android_share_message_offline	2026-11-14		
 android/feature-flags	android_share_sheet	2026-11-14		
+android/feature-flags	android_share_to_agents	2026-12-05		
 android/feature-flags	android_shared_conversation_list_query	2026-11-14		
 android/feature-flags	android_sign_in_2fa_redesign	2026-11-21		
 android/feature-flags	android_sign_in_experience_qr_auth_v2	2026-11-14		
 android/feature-flags	android_sign_out_logout_manager_v2	2026-11-21		
+android/feature-flags	android_skip_redundant_user_invalidation	2026-12-05		
 android/feature-flags	android_slack_crm_agenda	2026-11-14		
 android/feature-flags	android_slack_crm_event_edit	2026-11-14		
 android/feature-flags	android_slack_crm_m2	2026-11-14		
 android/feature-flags	android_slack_file_viewer_v2	2026-11-14		
 android/feature-flags	android_slackbot_ai_hang_bar_updates	2026-11-14		
-android/feature-flags	android_slackbot_ai_history_bottom_sheet	2026-11-14		
+android/feature-flags	android_slackbot_ai_history_bottom_sheet	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_slackbot_app_widget	2026-11-14		
 android/feature-flags	android_slackbot_big_mode_fast_follows	2026-11-14		
 android/feature-flags	android_slackbot_big_mode_phase_2	2026-11-14		
@@ -10683,12 +10717,12 @@ android/feature-flags	android_slackbot_file_viewer_email	2026-11-14
 android/feature-flags	android_slackbot_file_viewer_entry_point	2026-11-14		
 android/feature-flags	android_slackbot_file_viewer_video	2026-11-14		
 android/feature-flags	android_slackbot_follow_up_prompt	2026-11-14		
-android/feature-flags	android_slackbot_forked_thread	2026-11-14		
+android/feature-flags	android_slackbot_forked_thread	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_slackbot_history_redesign	2026-11-14		
 android/feature-flags	android_slackbot_history_search	2026-11-14		
 android/feature-flags	android_slackbot_inline_composer	2026-11-14		
 android/feature-flags	android_slackbot_inline_search_results	2026-11-14		
-android/feature-flags	android_slackbot_inline_threads	2026-11-14		
+android/feature-flags	android_slackbot_inline_threads	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_slackbot_legacy_fallback	2026-11-21		
 android/feature-flags	android_slackbot_list_header_entry_point	2026-11-14		
 android/feature-flags	android_slackbot_mcp	2026-11-14		
@@ -10705,7 +10739,7 @@ android/feature-flags	android_slackbot_profile_channel	2026-11-14
 android/feature-flags	android_slackbot_sampling_migration_fus	2026-11-14		
 android/feature-flags	android_slackbot_skill_sets	2026-11-14		
 android/feature-flags	android_slackbot_skill_simple_view	2026-11-14		
-android/feature-flags	android_slackbot_skills	2026-11-14		
+android/feature-flags	android_slackbot_skills	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_slackbot_skills_slash_command	2026-11-14		
 android/feature-flags	android_slackbot_stop_streaming	2026-11-14		
 android/feature-flags	android_slackbot_suggested_prompts_bottom_sheet	2026-11-14		
@@ -10714,13 +10748,15 @@ android/feature-flags	android_slackbot_thread_unread_v2	2026-11-14
 android/feature-flags	android_slackbot_tile	2026-11-14		
 android/feature-flags	android_slackbot_two_way_voice	2026-11-14		
 android/feature-flags	android_slackbot_two_way_voice_adts_mic	2026-11-14		
-android/feature-flags	android_slackbot_two_way_voice_pip	2026-11-14		
+android/feature-flags	android_slackbot_two_way_voice_feedback	2026-12-05		
+android/feature-flags	android_slackbot_two_way_voice_pip	2026-11-14	2026-12-05	2026-12-05
+android/feature-flags	android_slackbot_two_way_voice_screen_reader_mic_gate	2026-12-05		
 android/feature-flags	android_slackbot_two_way_voice_sounds	2026-11-14		
 android/feature-flags	android_slackbot_unread_history_indicator	2026-11-14		
 android/feature-flags	android_slackbot_voice_dictation	2026-11-14		
 android/feature-flags	android_slackbot_voice_dictation_hint	2026-11-14		
 android/feature-flags	android_slackbot_voice_tooltip	2026-11-14		
-android/feature-flags	android_slackbot_web_search	2026-11-14		
+android/feature-flags	android_slackbot_web_search	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_slackbot_widget	2026-11-14		
 android/feature-flags	android_slackbot_work_object_header_entry_point	2026-11-14		
 android/feature-flags	android_slackcrm_show_past_meeting_events_for_insights	2026-11-14		
@@ -10762,26 +10798,30 @@ android/feature-flags	android_thread_mark_read_pending_action	2026-11-14
 android/feature-flags	android_thread_sessions_context_bar	2026-11-14		
 android/feature-flags	android_thread_v2_data_layer	2026-11-14		
 android/feature-flags	android_threads_polling	2026-11-14		
-android/feature-flags	android_threads_read_state_coroutines	2026-11-14		
+android/feature-flags	android_threads_read_state_coroutines	2026-11-14	2026-12-05	2026-12-05
+android/feature-flags	android_threads_resume_catch_up	2026-12-05		
 android/feature-flags	android_top_emoji	2026-11-14		
 android/feature-flags	android_transcript_channel_view	2026-11-14		
 android/feature-flags	android_transcript_thread_jump_to_latest	2026-11-21		
 android/feature-flags	android_transcript_thread_view	2026-11-14		
 android/feature-flags	android_trial_starts	2026-11-14		
 android/feature-flags	android_true_dark	2026-11-14		
+android/feature-flags	android_unfurl_truncation	2026-12-05		
 android/feature-flags	android_upgrade_required_sign_out	2026-11-14		
 android/feature-flags	android_upload_custom_emoji	2026-11-14		
 android/feature-flags	android_upload_user_channel_list	2026-11-14		
 android/feature-flags	android_use_larger_giphy_gifs	2026-11-14		
 android/feature-flags	android_use_local_editor	2026-11-14		
 android/feature-flags	android_use_net_capability_validated	2026-11-14		
-android/feature-flags	android_user_degraded_polling	2026-11-14		
+android/feature-flags	android_user_degraded_polling	2026-11-14	2026-12-05	2026-12-05
 android/feature-flags	android_user_dm_read_age_decay_2h_v3	2026-11-14		
 android/feature-flags	android_user_dm_read_age_decay_7d_v3	2026-11-14		
 android/feature-flags	android_user_group_list	2026-11-14		
 android/feature-flags	android_user_list	2026-11-14		
 android/feature-flags	android_user_profile_offline_db_fallback	2026-11-14		
 android/feature-flags	android_user_role_accidental_downgrade_fix	2026-11-14		
+android/feature-flags	android_user_role_read_without_transaction	2026-12-05		
+android/feature-flags	android_users_list_channel_scoped	2026-12-05		
 android/feature-flags	android_view_dm_loading_state_enabled	2026-11-14	2026-11-21	2026-11-21
 android/feature-flags	android_view_system	2026-11-14		
 android/feature-flags	android_websocket_batch_coalescing	2026-11-14		
@@ -10795,6 +10835,7 @@ android/feature-flags	android_work_object_drafts	2026-11-14
 android/feature-flags	android_work_object_edit	2026-11-14		
 android/feature-flags	android_work_object_embed	2026-11-14		
 android/feature-flags	android_work_object_embed_actions	2026-11-21		
+android/feature-flags	android_work_object_embed_open_link	2026-12-05		
 android/feature-flags	android_work_object_file_field	2026-11-14		
 android/feature-flags	android_work_object_file_routing	2026-11-14		
 android/feature-flags	android_work_object_minimal_layout	2026-11-14		
@@ -10830,17 +10871,27 @@ android/libraries	androidx.appcompat_appcompat-resources@1.8.0	2026-11-14
 android/libraries	androidx.appcompat_appcompat@1.8.0	2026-11-14		
 android/libraries	androidx.arch.core_core-runtime@task ':arch:core:core-runtime:writeVersionFile' property 'version'	2026-11-14		
 android/libraries	androidx.autofill_autofill@1.3.0	2026-11-14		
-android/libraries	androidx.biometric_biometric@1.4.0-alpha02	2026-11-14		
+android/libraries	androidx.biometric_biometric@1.4.0-alpha02	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.biometric_biometric@1.4.0-rc01	2026-12-05		
 android/libraries	androidx.browser_browser@1.10.0	2026-11-14		
-android/libraries	androidx.camera.featurecombinationquery_featurecombinationquery@1.6.2	2026-11-14		
+android/libraries	androidx.camera.featurecombinationquery_featurecombinationquery@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera.featurecombinationquery_featurecombinationquery@1.7.0	2026-12-05		
 android/libraries	androidx.camera.viewfinder_viewfinder-core@1.5.1	2026-11-14		
-android/libraries	androidx.camera_camera-camera2-pipe@1.6.2	2026-11-14		
-android/libraries	androidx.camera_camera-camera2@1.6.2	2026-11-14		
-android/libraries	androidx.camera_camera-core@1.6.2	2026-11-14		
-android/libraries	androidx.camera_camera-extensions@1.6.2	2026-11-14		
-android/libraries	androidx.camera_camera-lifecycle@1.6.2	2026-11-14		
-android/libraries	androidx.camera_camera-video@1.6.2	2026-11-14		
-android/libraries	androidx.camera_camera-view@1.6.2	2026-11-14		
+android/libraries	androidx.camera_camera-camera2-pipe@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera_camera-camera2-pipe@1.7.0	2026-12-05		
+android/libraries	androidx.camera_camera-camera2@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera_camera-camera2@1.7.0	2026-12-05		
+android/libraries	androidx.camera_camera-common@1.7.0	2026-12-05		
+android/libraries	androidx.camera_camera-core@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera_camera-core@1.7.0	2026-12-05		
+android/libraries	androidx.camera_camera-extensions@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera_camera-extensions@1.7.0	2026-12-05		
+android/libraries	androidx.camera_camera-lifecycle@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera_camera-lifecycle@1.7.0	2026-12-05		
+android/libraries	androidx.camera_camera-video@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera_camera-video@1.7.0	2026-12-05		
+android/libraries	androidx.camera_camera-view@1.6.2	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.camera_camera-view@1.7.0	2026-12-05		
 android/libraries	androidx.car.app_app@1.7.0	2026-11-14		
 android/libraries	androidx.cardview_cardview@1.0.0	2026-11-14		
 android/libraries	androidx.compose.animation_animation-core@1.12.1	2026-11-14		
@@ -10870,7 +10921,8 @@ android/libraries	androidx.compose.ui_ui-viewbinding@1.12.1	2026-11-14
 android/libraries	androidx.compose.ui_ui@1.12.1	2026-11-14		
 android/libraries	androidx.constraintlayout_constraintlayout-compose@1.1.2	2026-11-14		
 android/libraries	androidx.constraintlayout_constraintlayout@2.2.2	2026-11-14		
-android/libraries	androidx.coordinatorlayout_coordinatorlayout@1.3.0	2026-11-14		
+android/libraries	androidx.coordinatorlayout_coordinatorlayout@1.3.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.coordinatorlayout_coordinatorlayout@1.4.0-beta01	2026-12-05		
 android/libraries	androidx.core_core-backported-fixes@1.0.0	2026-11-14		
 android/libraries	androidx.core_core-ktx@1.19.1	2026-11-14		
 android/libraries	androidx.core_core-performance-play-services@1.0.0	2026-11-14		
@@ -10885,7 +10937,8 @@ android/libraries	androidx.cursoradapter_cursoradapter@1.0.0	2026-11-14
 android/libraries	androidx.customview_customview-poolingcontainer@1.1.0	2026-11-14		
 android/libraries	androidx.customview_customview@1.2.0	2026-11-14		
 android/libraries	androidx.databinding_viewbinding@9.4.1	2026-11-14	2026-11-21	2026-11-21
-android/libraries	androidx.databinding_viewbinding@9.5.0	2026-11-21		
+android/libraries	androidx.databinding_viewbinding@9.5.0	2026-11-21	2026-12-05	2026-12-05
+android/libraries	androidx.databinding_viewbinding@9.5.2	2026-12-05		
 android/libraries	androidx.datastore_datastore-core@1.3.0	2026-11-14		
 android/libraries	androidx.datastore_datastore-preferences-core@1.3.0	2026-11-14		
 android/libraries	androidx.datastore_datastore-preferences@1.3.0	2026-11-14		
@@ -10896,7 +10949,8 @@ android/libraries	androidx.dynamicanimation_dynamicanimation@1.1.0	2026-11-14
 android/libraries	androidx.emoji2_emoji2-views-helper@1.7.0	2026-11-14		
 android/libraries	androidx.emoji2_emoji2@1.7.0	2026-11-14		
 android/libraries	androidx.exifinterface_exifinterface@1.4.2	2026-11-14	2026-11-21	2026-11-21
-android/libraries	androidx.exifinterface_exifinterface@1.5.0-beta01	2026-11-21		
+android/libraries	androidx.exifinterface_exifinterface@1.5.0-beta01	2026-11-21	2026-12-05	2026-12-05
+android/libraries	androidx.exifinterface_exifinterface@1.5.0-beta02	2026-12-05		
 android/libraries	androidx.fragment_fragment-compose@1.9.1	2026-11-14		
 android/libraries	androidx.fragment_fragment-ktx@1.9.1	2026-11-14		
 android/libraries	androidx.fragment_fragment@1.9.1	2026-11-14		
@@ -10908,19 +10962,32 @@ android/libraries	androidx.graphics_graphics-path@1.0.1	2026-11-14
 android/libraries	androidx.graphics_graphics-shapes@1.0.1	2026-11-14		
 android/libraries	androidx.interpolator_interpolator@1.0.0	2026-11-14		
 android/libraries	androidx.legacy_legacy-support-core-utils@1.0.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-livedata-core-ktx@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-livedata-core@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-livedata-ktx@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-livedata@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-process@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-runtime-compose@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-runtime-ktx@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-runtime@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-service@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-viewmodel-compose@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-viewmodel-ktx@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-viewmodel-savedstate@2.11.0	2026-11-14		
-android/libraries	androidx.lifecycle_lifecycle-viewmodel@2.11.0	2026-11-14		
+android/libraries	androidx.lifecycle_lifecycle-livedata-core-ktx@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-livedata-core-ktx@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-livedata-core@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-livedata-core@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-livedata-ktx@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-livedata-ktx@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-livedata@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-livedata@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-process@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-process@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-runtime-compose@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-runtime-compose@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-runtime-ktx@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-runtime-ktx@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-runtime@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-runtime@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-service@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-service@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-viewmodel-compose@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-viewmodel-compose@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-viewmodel-ktx@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-viewmodel-ktx@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-viewmodel-savedstate@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-viewmodel-savedstate@2.11.1	2026-12-05		
+android/libraries	androidx.lifecycle_lifecycle-viewmodel@2.11.0	2026-11-14	2026-12-05	2026-12-05
+android/libraries	androidx.lifecycle_lifecycle-viewmodel@2.11.1	2026-12-05		
 android/libraries	androidx.loader_loader@1.2.0	2026-11-14		
 android/libraries	androidx.localbroadcastmanager_localbroadcastmanager@1.0.0	2026-11-14		
 android/libraries	androidx.media_media@1.7.0	2026-11-14		
@@ -11025,6 +11092,7 @@ android/permissions	com.google.android.c2dm.permission.RECEIVE	2026-11-14
 android/permissions	com.google.android.c2dm.permission.SEND	2026-11-14		
 android/permissions	com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE	2026-11-14		
 android/permissions	com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION	2026-11-14		
+android/shared-flags	bk_disable_undispatchable_elements	2026-12-05		
 android/shared-flags	channel_knowledge_canvas	2026-11-14		
 android/shared-flags	composer_dictation	2026-11-14		
 android/shared-flags	enterprise_search	2026-11-14		
@@ -11036,12 +11104,15 @@ android/shared-flags	feature_usage	2026-11-14
 android/shared-flags	feature_usage_data	2026-11-14		
 android/shared-flags	feature_usage_updated	2026-11-14		
 android/shared-flags	find_in_thread	2026-11-14		
+android/shared-flags	forward_message_attachments	2026-12-05		
 android/shared-flags	media_playback_speed_1_75x	2026-11-14	2026-11-21	2026-11-21
 android/shared-flags	programmable_sidebar	2026-11-14		
 android/shared-flags	session_channels	2026-11-14		
 android/shared-flags	slackbot_mcp_apps	2026-11-14		
 android/shared-flags	tracing_sampling_rate	2026-11-14		
-android/urls	https://a.slack-edge.com/canvas_blob/android	2026-11-14		
+android/urls	https://a.slack-edge.com/canvas_blob/android	2026-11-14	2026-12-05	2026-12-05
+android/urls	https://a.slack-edge.com/canvas_blob/android/2.0.69/web	2026-12-05		
+android/urls	https://a.slack-edge.com/canvas_blob/android/2.0.69/web.toc	2026-12-05		
 android/urls	https://app.slack-gov.com/docs	2026-11-14		
 android/urls	https://app.slack.com/docs	2026-11-14		
 android/urls	https://app.slack.com/slackhelp/en-US/8810358407955	2026-11-14		
