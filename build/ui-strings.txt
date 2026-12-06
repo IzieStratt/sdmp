@@ -906,6 +906,7 @@ A popular skill \u2014 used {count} times
 A preview of a Google Calendar integration within Slack, displaying an event card with the app logo, attendee avatars, placeholder text for details, and action buttons.
 A preview of the file\u2019s AI summary will no longer appear when the file is shared in a conversation, and will be deleted from the file details. This can\u2019t be undone.
 A private code channel, just you and Speck
+A private code channel, just you and {agent}
 A profile is required when approving a license request.
 A profile picture can help team members recognize you
 A public code channel, like the message\u2019s channel
@@ -4639,6 +4640,7 @@ Calendar huddles
 Calendar icon
 Calendar notification sound
 Calendar notifications
+Calendar out of date \xb7 Retry
 Calendar popup watchdog: popup closed but status fetch confirmed connection
 Calendar popup watchdog: popup closed, status fetched
 Calendar prefs updated
@@ -6714,6 +6716,7 @@ Connect to a new org
 Connect to apps
 Connect to desktop store
 Connect to external apps
+Connect to see this
 Connect to socket
 Connect to test this step
 Connect to the existing server or go back and choose a different server
@@ -6754,6 +6757,7 @@ Connect your account at any time
 Connect your account in Salesforce connection settings
 Connect your account to browse {provider_name} files.
 Connect your account to see this app\u2019s tools.
+Connect your account to see your answer.
 Connect your account to send email
 Connect your account to view and review pull requests from this channel.
 Connect your accounts to see even more information in Slack search results. Anything you can find there, you\u2019ll be able to find here, too. The below have been approved by your administrator.
@@ -6788,6 +6792,8 @@ Connect your {provider} account on {host} to view pull requests in this channel.
 Connect your {provider} account to view pull requests in this channel.
 Connect {appName}
 Connect {appName} with Slack
+Connect {apps} to see your answer.
+Connect {apps} to see your meetings.
 Connect {app} to Slackbot
 Connect {calendarName}
 Connect {calendar}
@@ -13560,6 +13566,7 @@ Hide image
 Hide instructions
 Hide key
 Hide manage automations
+Hide meeting titles
 Hide message
 Hide muted channels from your sidebar
 Hide muted conversations
@@ -15109,6 +15116,7 @@ Join {channel}
 Join {duration} early
 Join {name} and Launch Slack
 Join {name} and Open
+Join {place}
 Join {provider}
 Join {teamName}
 Join {teamName} ({memberCount, plural, =1 {# member} other {# members}})
@@ -16024,6 +16032,7 @@ Loading automations
 Loading browser settings\u2026
 Loading browser\u2026
 Loading calendar
+Loading calendar\u2026
 Loading calendars
 Loading canvas\u2026
 Loading capabilities
@@ -17258,6 +17267,7 @@ Meeting ended. {time}
 Meeting in < 1 min
 Meeting in progress
 Meeting in {minutes} mins
+Meeting link
 Meeting microphone
 Meeting notes
 Meeting notes are a breeze with AI recordings and notes.
@@ -18405,6 +18415,7 @@ Needs installation
 Needs regenotiation for local video simulcast layer change
 Needs reinstall
 Needs reviewers
+Needs sign-in
 Needs to wait for attendee presence? 
 Needs work
 Needs you
@@ -18626,6 +18637,7 @@ New week, {firstName}. Where do we start?
 New window
 New words
 New workflow
+New {agent} task
 New {objectType}
 New {recordLabelLowercase}
 New {sfObjectLabel}
@@ -19757,6 +19769,7 @@ Now, use your variables to power an automated workflow in Slack. Your new workfl
 Now, you can view and update your latest progress on deals, right from Slack.
 Now: {status}
 Now: {text}
+Now: {title}
 Now: {topic}
 Now\u2019s a great time for a stretch break.
 Nudge the owner
@@ -21565,6 +21578,7 @@ Prep for tomorrow
 Prep for your next meeting
 Prep for {meetingTitle}
 Prep for {title}
+Prep me
 Prep me for my meeting with {name} in {duration}
 Prep me for my meeting with {name} starting now
 Prep me for my meeting {meetingTitle}: pull the agenda, related threads, and attendee context
@@ -23955,6 +23969,7 @@ Run workflow only for
 Run {name}
 Run {skill} and send me the results.
 Running
+Running ({count})
 Running a department or program
 Running an operational team
 Running placeholder step
@@ -26220,6 +26235,7 @@ Show Salesforce connection banner prompt in Slack Home
 Show Salesforce results for: 
 Show Searchable Text Debug
 Show Sidebar
+Show Singer
 Show Slackbot in the navigation bar
 Show Threads in sidebar
 Show Today when you first open Slack
@@ -26605,6 +26621,7 @@ Singer options
 Singer sees only the window you choose. macOS may ask for permission first.
 Singer send is no longer available.
 Singer settings
+Singer settings\u2026
 Singer suggests these first. Change them anytime in Settings.
 Singer tools
 Singer will ask
@@ -27003,6 +27020,7 @@ Slackbot allowed in #{channelName}
 Slackbot already has this skill
 Slackbot asks Speck for you
 Slackbot asks before opening pages, clicking, typing, or pressing keys. Sign-ins and questions always pause.
+Slackbot asks {agent} for you
 Slackbot can also search:
 Slackbot can create and add content to canvases.
 Slackbot can create and update any records
@@ -27806,6 +27824,7 @@ Start a Different Task
 Start a Huddle
 Start a Review
 Start a Slackbot voice call, confirming first if a huddle or another call is live
+Start a Speck task\u2026
 Start a call
 Start a call in this channel shortcut - starts platform call, but asks first
 Start a call with {appName}
@@ -39287,6 +39306,7 @@ in {count} hr
 in {count} min
 in {duration}
 in {laneTitle} column
+in {minutes}m
 in:
 inaccurate {type} link
 inbox
@@ -44061,6 +44081,7 @@ zzz
 {minutes} min in \xb7 ends {end}
 {minutes} {minutes, plural, =1 {minute} other {minutes}}, {seconds} {seconds, plural, =1 {second} other {seconds}}
 {minutes}m
+{minutes}m left
 {mode, select, voice {Voice session} other {Typed session}}, {count, plural, one {# card} other {# cards}}, {time}{live, select, yes {, live} other {}}
 {mode} \u2014 the agents reply only when @-mentioned
 {mode} \u2014 the agents reply to every message
@@ -44766,6 +44787,7 @@ zzz
 {thing}, once there is one
 {time, plural, =1 {# min} other {# mins}}
 {timeRange} \xb7 {provider}
+{time}  {title}
 {time} (tomorrow) local time
 {time} (yesterday) local time
 {time} \xb7 in #{channel}
@@ -44797,6 +44819,7 @@ zzz
 {title} \xb7 {date}
 {title} \xb7 {date} at {time}
 {title} \xb7 {detail}
+{title} \xb7 {minutes}m
 {title} canvas.
 {title} event, cancelled.
 {title} event, {date} at {startTime} to {endTime}.
