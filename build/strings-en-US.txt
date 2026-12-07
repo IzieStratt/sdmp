@@ -6764,6 +6764,7 @@ classic_nav.de33883: Has new messages
 classic_nav.df839bd: Canvases, lists, workflows, and huddles
 classic_nav.dfbc285: Add a topic
 classic_nav.e0049a6: On
+classic_nav.e0250a7: {productName} Trial
 classic_nav.e1b9001: See plan details
 classic_nav.e1eb97a: Invite people
 classic_nav.e304d50: Get unlimited access to your full history.
@@ -9422,7 +9423,6 @@ embedded_message_unfurl.b7ae64f: Message from {senderName}
 embedded_message_unfurl.c1e9003: Direct Message
 embedded_unfurl_in_hovercard.0e2d9b0: URL
 embedded_unfurl_in_hovercard.3da4c8f: Ex. Project tracker
-embedded_unfurl_in_hovercard.491ce43: Enter link URL
 embedded_unfurl_in_hovercard.529dba0: Display as
 embedded_unfurl_in_hovercard.5301648: Edit
 embedded_unfurl_in_hovercard.77dfd21: Cancel
@@ -11306,6 +11306,7 @@ emoji_keywords.7c49f71: arrows
 emoji_keywords.7c4d337: &
 emoji_keywords.7c8e9de: ttyl
 emoji_keywords.7ca0afb: buddhist
+emoji_keywords.7ca6c15: ,children:(0,r.jsx)("p",{className:"bannerText__X85q_",children:h})})}SemanticOnlyBanner.displayName="SemanticOnlyBanner";var ri=a("dEMJ");let rl=new ey.Ay("search"),ro="ai-summary-inline",AiSummaryListItem=({inlineSearchSummary:e,currentRequestQuery:t})=>{if(!(0,i.d4)(t=>(0,eX.li)(t,e)))return null;let a=rl.t("Ai Summary");return(0,r.jsx)(e7.A,{id:ro,"aria-label":a,className:"margin_top_50 margin_bottom_50",children:(0,r.jsx)(AiGradientBorderContainer,{fadeDirection:"top-to-bottom",children:(0,r.jsx)(e1.P,{searchSummary:e,topicIndex:0,currentRequestQuery:t,useInlineStyle:!0})})},ro)};AiSummaryListItem.displayName="AiSummaryListItem";var rc=a("co2i"),rd=a("63cR"),ru=a("Ak7A"),rm=a("Z7Mk");let rh=20,rp=new ey.Ay("search"),renderBold=({text:e})=>(0,r.jsx)("strong",{children:e}),rS="message",rg="ai-summary",ry="related-results-divider",rf="no-keyword-results",canonicalBaseEmojiName=(e,t,a)=>(0,ru.I9)(e,{text:t,teamId:a})?.split("::")[0]??null,MessagesList=({isLoading:e,loadingSkeletonCount:t=rh,messages:a,tabIndex:l,pageCount:o,page:d,inlineSearchSummary:u,currentRequestQuery:m=""})=>{let{windowId:h}=(0,c.ox)(),p=(0,i.d4)(e=>(0,F.Rr)(e,h)),S=(0,i.d4)(au.WR),g=(0,i.d4)(H.ZT),{getState:y}=(0,s.Pj)(),f=(0,n.useMemo)(()=>{var e;let t;return p.length>0&&S&&g?(e=y(),0===(t=p.map(t=>canonicalBaseEmojiName(e,t,g)).filter(e=>!!e)).length?a:a.filter(a=>{let r=a.messages?.[0]?.ts,n=a.channel?.id;if(!r||!n)return!0;let s=(0,rm.bk)(e,(0,rd.B)("message",r,n));return!s||t.every(t=>s.some(a=>!!a.users.includes(S)&&(canonicalBaseEmojiName(e,a.baseName,g)??a.baseName)===t))})):a},[a,p,S,g,y]),A=(0,n.useMemo)(()=>{let e=new Map;return a.forEach((t,a)=>e.set(t.iid,a)),e},[a]),_=(0,i.d4)(e=>(0,eX.li)(e,u)?u:void 0),x=(0,i.d4)(e=>(0,N.WJ)(e,h)),C=(0,i.d4)(e=>(0,z.ag)(e,ew.Qt.MESSAGES,h))||x===G.kK.recentMessages||x===G.kK.oldest,b=(0,n.useMemo)(()=>{let e=[],t=[];if(C)for(let a=0;a<f.length;a++){let r=f[a],n=r.messages[0],s=A.get(r.iid)??a;n?.is_semantic_highlight?t.push({msg:r,index:s}):e.push({msg:r,index:s})}if(!(C&&t.length>0)){if(!_)return f.map((e,t)=>({...e,id:e.iid,itemType:rS,originalIndex:A.get(e.iid)??t}));let e=[],t=Math.min(3,f.length);for(let a=0;a<f.length;a++){a===t&&e.push({id:"ai-summary-inline",itemType:rg,inlineSearchSummary:_});let r=f[a];e.push({...r,id:r.iid,itemType:rS,originalIndex:A.get(r.iid)??a})}return e}let a=[];if(0===e.length)a.push({id:"no-keyword-results",itemType:rf});else{let t=Math.min(3,e.length);for(let r=0;r<e.length;r++)_&&r===t&&a.push({id:"ai-summary-inline",itemType:rg,inlineSearchSummary:_}),a.push({...e[r].msg,id:e[r].msg.iid,itemType:rS,originalIndex:e[r].index})}for(let{msg:e,index:r}of(a.push({id:"related-results-divider",itemType:ry}),t))a.push({...e,id:e.iid,itemType:rS,originalIndex:r});return a},[C,f,A,_]),j=(0,n.useCallback)(e=>e.itemType===rg?(0,r.jsx)(AiSummaryListItem,{inlineSearchSummary:e.inlineSearchSummary,currentRequestQuery:m}):e.itemType===ry?(0,r.jsx)(e7.c,{id:"related-results-divider","aria-label":rp.t("Other related matches"),children:(0,r.jsx)("div",{className:"divider__7t8hy",children:(0,r.jsx)("span",{className:"label__VZHgL",children:rp.t("Other related matches")})})}):e.itemType===rf?(0,r.jsx)(e7.c,{id:"no-keyword-results","aria-label":rp.t("No message results found, Try other related matches"),children:(0,r.jsxs)("div",{className:"noResults__VxXP0",children:[(0,r.jsx)("img",{src:ri,width:60,alt:""}),(0,r.jsx)("p",{className:"noResultsText__OAuxp",children:rp.rt("No message results found, Try <bold>other related matches:</bold>",{"<bold>":renderBold})})]})}):(0,r.jsx)(rc.V,{index:e.originalIndex??-1,result:e,tabIndex:l}),[l,m]),v=(0,n.useMemo)(()=>[...Array(t)].map((e,t)=>(0,r.jsx)("div",{className:"margin_top_50 margin_bottom_50",children:(0,r.jsx)(ad.P,{})},t)),[t]);return e?(0,r.jsx)("div",{children:v}):0===f.length&&a.length>0?(0,r.jsx)(al.c,{moduleName:ew.Qt.MESSAGES}):(0,r.jsx)(UnifiedSearchInteractiveList,{module:ew.Qt.MESSAGES,page:d,ariaLabel:rp.t("Message results, page {page} of {pageCount}",{page:d,pageCount:o}),items:b,renderItem:j})};MessagesList.displayName="MessagesList";let MessageResults=({scrollToTop:e,tabIndex:t,isConversationalSearchView:a=!1,inlineSearchSummary:s,currentRequestQuery:i})=>{let{windowId:l}=(0,c.ox)(),{page:o,pageCount:d,visibleResults:u,onPageSelect:m,isLoading:h,isSuccessful:p,isEmpty:S}=(0,tf.i)({moduleName:ew.Qt.MESSAGES,searchApiContext:"desktop_messages_tab",isConversationalSearchView:a,windowId:l}),g=(0,n.useMemo)(()=>isSemanticOnlyPage(u),[u]);return useSearchModuleRenderTiming({module:"messages",isLoading:h}),(0,n.useEffect)(()=>{e()},[h,o,e]),(0,r.jsxs)("div",{className:"margin_top_50",children:[p&&g&&(0,r.jsx)(SemanticOnlyBanner,{moduleName:ew.Qt.MESSAGES}),(p||h)&&(0,r.jsx)(MessagesList,{isLoading:h,messages:u,tabIndex:t,page:o,pageCount:d,inlineSearchSummary:s,currentRequestQuery:i}),S&&(0,r.jsx)(al.c,{moduleName:ew.Qt.MESSAGES}),(d??0)>1?(0,r.jsx)("div",{className:"margin_top_100 margin_bottom_100",children:(0,r.jsx)(tk.A,{onPageSelect:m,page:o,totalPageCount:d??0})}):null]})};MessageResults.displayName="MessageResults";var rA=a("TRg4"),r_=a("uS1K"),rx=a("K2bt");let rC=new ey.Ay("search"),PeopleGrid=({users:e,tabIndex:t})=>{let a=(0,s.wA)(),i=e.map(e=>e.id),l=(0,n.useCallback)((t,{key:a})=>{let n=e?.findIndex(e=>e.id===a),s=e?.[n],i=s?.profile.display_name??void 0;return(0,r.jsx)("div",{className:"profileCard__KRk6t",children:(0,r.jsx)(r_.H,{memberId:a,isUnifiedPeopleResult:!0,highlightedDisplayName:i})},a)},[e]),o=(0,n.useCallback)(()=>({hasNoPadding:!0}),[]),c=(0,n.useCallback)(r=>{let{key:n}=r,s=e.findIndex(e=>e.id===n),i=e[s];a((0,tO.o)((0,aD.Fo)({memberId:n}))),a((0,rx.h)({type:t4.s7.people,userId:n,position:s,iid:i.iid,extras:{tab_position:t}})),a((0,rx.e)({iid:i.iid,position:s,userId:n,subtargetType:t4.s7.resultBody}))},[a,t,e]);return(0,r.jsx)("div",{className:"display_flex",children:(0,r.jsx)(rA.A,{"aria-label":rC.t("Relevant people"),keys:i,cellRenderer:l,getPropsForCell:o,gridGap:20,cellHeight:174,cellWidth:250,minColumns:1,onCellClick:c,shouldStretchCell:!0,includeScrollbar:!1})})};PeopleGrid.displayName="PeopleGrid";var rb=a("+V3v");let rj={small:"30%",medium:"50%",large:"100%"},MemberCardSkeleton=()=>{let e=[rb.o.Small,rb.o.Small],t=(0,i.d4)(e=>!(0,v.ty)(e,"a11y_animations"));return(0,r.jsx)("div",{className:"cardSkeletonContainer__SerYA",children:(0,r.jsxs)("div",{className:(0,o.A)("memberCardSkeletonLoading__dmmKh",{memberCardSkeletonLoadingNoAnimation__EOwN9:t}),children:[(0,r.jsxs)("div",{className:"memberCardSkeletonLoadingTitle__vwINL",children:[(0,r.jsx)(tC.S,{size:72}),(0,r.jsxs)("div",{className:"memberCardSkeletonLoadingTitleTexts__aSngN",children:[(0,r.jsx)(eB.A,{size:rb.o.Medium}),(0,r.jsx)(eB.A,{size:rb.o.Small})]})]}),(0,r.jsx)("div",{className:"memberCardSkeletonLoadingContent__EwOdZ",children:e.map((e,t)=>(0,r.jsx)(eB.A,{size:e,sizes:rj,className:"memberCardSkeletonLoadingContentText__NYEwp"},
 emoji_keywords.7ca6c15: bulb
 emoji_keywords.7ca7a4a: drink
 emoji_keywords.7cacb75: corn
@@ -14174,6 +14175,7 @@ emoji_names.7c3dc38: worried
 emoji_names.7c5b740: six_pointed_star
 emoji_names.7c5cb6c: flag-bd
 emoji_names.7c82f87: flag-ba
+emoji_names.7ca6c15: ,children:(0,r.jsx)("p",{className:"bannerText__X85q_",children:h})})}SemanticOnlyBanner.displayName="SemanticOnlyBanner";var ri=a("dEMJ");let rl=new ey.Ay("search"),ro="ai-summary-inline",AiSummaryListItem=({inlineSearchSummary:e,currentRequestQuery:t})=>{if(!(0,i.d4)(t=>(0,eX.li)(t,e)))return null;let a=rl.t("Ai Summary");return(0,r.jsx)(e7.A,{id:ro,"aria-label":a,className:"margin_top_50 margin_bottom_50",children:(0,r.jsx)(AiGradientBorderContainer,{fadeDirection:"top-to-bottom",children:(0,r.jsx)(e1.P,{searchSummary:e,topicIndex:0,currentRequestQuery:t,useInlineStyle:!0})})},ro)};AiSummaryListItem.displayName="AiSummaryListItem";var rc=a("co2i"),rd=a("63cR"),ru=a("Ak7A"),rm=a("Z7Mk");let rh=20,rp=new ey.Ay("search"),renderBold=({text:e})=>(0,r.jsx)("strong",{children:e}),rS="message",rg="ai-summary",ry="related-results-divider",rf="no-keyword-results",canonicalBaseEmojiName=(e,t,a)=>(0,ru.I9)(e,{text:t,teamId:a})?.split("::")[0]??null,MessagesList=({isLoading:e,loadingSkeletonCount:t=rh,messages:a,tabIndex:l,pageCount:o,page:d,inlineSearchSummary:u,currentRequestQuery:m=""})=>{let{windowId:h}=(0,c.ox)(),p=(0,i.d4)(e=>(0,F.Rr)(e,h)),S=(0,i.d4)(au.WR),g=(0,i.d4)(H.ZT),{getState:y}=(0,s.Pj)(),f=(0,n.useMemo)(()=>{var e;let t;return p.length>0&&S&&g?(e=y(),0===(t=p.map(t=>canonicalBaseEmojiName(e,t,g)).filter(e=>!!e)).length?a:a.filter(a=>{let r=a.messages?.[0]?.ts,n=a.channel?.id;if(!r||!n)return!0;let s=(0,rm.bk)(e,(0,rd.B)("message",r,n));return!s||t.every(t=>s.some(a=>!!a.users.includes(S)&&(canonicalBaseEmojiName(e,a.baseName,g)??a.baseName)===t))})):a},[a,p,S,g,y]),A=(0,n.useMemo)(()=>{let e=new Map;return a.forEach((t,a)=>e.set(t.iid,a)),e},[a]),_=(0,i.d4)(e=>(0,eX.li)(e,u)?u:void 0),x=(0,i.d4)(e=>(0,N.WJ)(e,h)),C=(0,i.d4)(e=>(0,z.ag)(e,ew.Qt.MESSAGES,h))||x===G.kK.recentMessages||x===G.kK.oldest,b=(0,n.useMemo)(()=>{let e=[],t=[];if(C)for(let a=0;a<f.length;a++){let r=f[a],n=r.messages[0],s=A.get(r.iid)??a;n?.is_semantic_highlight?t.push({msg:r,index:s}):e.push({msg:r,index:s})}if(!(C&&t.length>0)){if(!_)return f.map((e,t)=>({...e,id:e.iid,itemType:rS,originalIndex:A.get(e.iid)??t}));let e=[],t=Math.min(3,f.length);for(let a=0;a<f.length;a++){a===t&&e.push({id:"ai-summary-inline",itemType:rg,inlineSearchSummary:_});let r=f[a];e.push({...r,id:r.iid,itemType:rS,originalIndex:A.get(r.iid)??a})}return e}let a=[];if(0===e.length)a.push({id:"no-keyword-results",itemType:rf});else{let t=Math.min(3,e.length);for(let r=0;r<e.length;r++)_&&r===t&&a.push({id:"ai-summary-inline",itemType:rg,inlineSearchSummary:_}),a.push({...e[r].msg,id:e[r].msg.iid,itemType:rS,originalIndex:e[r].index})}for(let{msg:e,index:r}of(a.push({id:"related-results-divider",itemType:ry}),t))a.push({...e,id:e.iid,itemType:rS,originalIndex:r});return a},[C,f,A,_]),j=(0,n.useCallback)(e=>e.itemType===rg?(0,r.jsx)(AiSummaryListItem,{inlineSearchSummary:e.inlineSearchSummary,currentRequestQuery:m}):e.itemType===ry?(0,r.jsx)(e7.c,{id:"related-results-divider","aria-label":rp.t("Other related matches"),children:(0,r.jsx)("div",{className:"divider__7t8hy",children:(0,r.jsx)("span",{className:"label__VZHgL",children:rp.t("Other related matches")})})}):e.itemType===rf?(0,r.jsx)(e7.c,{id:"no-keyword-results","aria-label":rp.t("No message results found, Try other related matches"),children:(0,r.jsxs)("div",{className:"noResults__VxXP0",children:[(0,r.jsx)("img",{src:ri,width:60,alt:""}),(0,r.jsx)("p",{className:"noResultsText__OAuxp",children:rp.rt("No message results found, Try <bold>other related matches:</bold>",{"<bold>":renderBold})})]})}):(0,r.jsx)(rc.V,{index:e.originalIndex??-1,result:e,tabIndex:l}),[l,m]),v=(0,n.useMemo)(()=>[...Array(t)].map((e,t)=>(0,r.jsx)("div",{className:"margin_top_50 margin_bottom_50",children:(0,r.jsx)(ad.P,{})},t)),[t]);return e?(0,r.jsx)("div",{children:v}):0===f.length&&a.length>0?(0,r.jsx)(al.c,{moduleName:ew.Qt.MESSAGES}):(0,r.jsx)(UnifiedSearchInteractiveList,{module:ew.Qt.MESSAGES,page:d,ariaLabel:rp.t("Message results, page {page} of {pageCount}",{page:d,pageCount:o}),items:b,renderItem:j})};MessagesList.displayName="MessagesList";let MessageResults=({scrollToTop:e,tabIndex:t,isConversationalSearchView:a=!1,inlineSearchSummary:s,currentRequestQuery:i})=>{let{windowId:l}=(0,c.ox)(),{page:o,pageCount:d,visibleResults:u,onPageSelect:m,isLoading:h,isSuccessful:p,isEmpty:S}=(0,tf.i)({moduleName:ew.Qt.MESSAGES,searchApiContext:"desktop_messages_tab",isConversationalSearchView:a,windowId:l}),g=(0,n.useMemo)(()=>isSemanticOnlyPage(u),[u]);return useSearchModuleRenderTiming({module:"messages",isLoading:h}),(0,n.useEffect)(()=>{e()},[h,o,e]),(0,r.jsxs)("div",{className:"margin_top_50",children:[p&&g&&(0,r.jsx)(SemanticOnlyBanner,{moduleName:ew.Qt.MESSAGES}),(p||h)&&(0,r.jsx)(MessagesList,{isLoading:h,messages:u,tabIndex:t,page:o,pageCount:d,inlineSearchSummary:s,currentRequestQuery:i}),S&&(0,r.jsx)(al.c,{moduleName:ew.Qt.MESSAGES}),(d??0)>1?(0,r.jsx)("div",{className:"margin_top_100 margin_bottom_100",children:(0,r.jsx)(tk.A,{onPageSelect:m,page:o,totalPageCount:d??0})}):null]})};MessageResults.displayName="MessageResults";var rA=a("TRg4"),r_=a("uS1K"),rx=a("K2bt");let rC=new ey.Ay("search"),PeopleGrid=({users:e,tabIndex:t})=>{let a=(0,s.wA)(),i=e.map(e=>e.id),l=(0,n.useCallback)((t,{key:a})=>{let n=e?.findIndex(e=>e.id===a),s=e?.[n],i=s?.profile.display_name??void 0;return(0,r.jsx)("div",{className:"profileCard__KRk6t",children:(0,r.jsx)(r_.H,{memberId:a,isUnifiedPeopleResult:!0,highlightedDisplayName:i})},a)},[e]),o=(0,n.useCallback)(()=>({hasNoPadding:!0}),[]),c=(0,n.useCallback)(r=>{let{key:n}=r,s=e.findIndex(e=>e.id===n),i=e[s];a((0,tO.o)((0,aD.Fo)({memberId:n}))),a((0,rx.h)({type:t4.s7.people,userId:n,position:s,iid:i.iid,extras:{tab_position:t}})),a((0,rx.e)({iid:i.iid,position:s,userId:n,subtargetType:t4.s7.resultBody}))},[a,t,e]);return(0,r.jsx)("div",{className:"display_flex",children:(0,r.jsx)(rA.A,{"aria-label":rC.t("Relevant people"),keys:i,cellRenderer:l,getPropsForCell:o,gridGap:20,cellHeight:174,cellWidth:250,minColumns:1,onCellClick:c,shouldStretchCell:!0,includeScrollbar:!1})})};PeopleGrid.displayName="PeopleGrid";var rb=a("+V3v");let rj={small:"30%",medium:"50%",large:"100%"},MemberCardSkeleton=()=>{let e=[rb.o.Small,rb.o.Small],t=(0,i.d4)(e=>!(0,v.ty)(e,"a11y_animations"));return(0,r.jsx)("div",{className:"cardSkeletonContainer__SerYA",children:(0,r.jsxs)("div",{className:(0,o.A)("memberCardSkeletonLoading__dmmKh",{memberCardSkeletonLoadingNoAnimation__EOwN9:t}),children:[(0,r.jsxs)("div",{className:"memberCardSkeletonLoadingTitle__vwINL",children:[(0,r.jsx)(tC.S,{size:72}),(0,r.jsxs)("div",{className:"memberCardSkeletonLoadingTitleTexts__aSngN",children:[(0,r.jsx)(eB.A,{size:rb.o.Medium}),(0,r.jsx)(eB.A,{size:rb.o.Small})]})]}),(0,r.jsx)("div",{className:"memberCardSkeletonLoadingContent__EwOdZ",children:e.map((e,t)=>(0,r.jsx)(eB.A,{size:e,sizes:rj,className:"memberCardSkeletonLoadingContentText__NYEwp"},
 emoji_names.7ca6c15: bulb
 emoji_names.7cac02e: flag-ai
 emoji_names.7cacb75: corn
@@ -15901,7 +15903,6 @@ file.2fce269: See original
 file.304b14b: Remove file
 file.310efbc: Ask Slackbot
 file.3112895: Edit {fileTitle} in new window
-file.3469666: Take over editing
 file.3503818: Remove from Saved
 file.3595584: Add to an existing channel
 file.35f1b1d: Failed to copy image
@@ -15912,7 +15913,6 @@ file.39eb5cd: View thread
 file.3bc2662: Remove as tab
 file.3be626d: Remove to-do
 file.3cb1db5: Clear download
-file.3d4f830: Add text below
 file.3d68284: Created on {time}
 file.3dd6697: Remove canvas
 file.3e18361: Add a comment
@@ -15997,7 +15997,6 @@ file.a75732d: Open in new window
 file.a7cf7b2: Replace
 file.a7e1276: Move to folder
 file.a93e22e: Change translation language
-file.acb3738: {memberName} is currently editing
 file.acd24e8: View canvas details
 file.ae7b279: Edit link
 file.ae9e5f6: Remove from bookmarks
@@ -18791,6 +18790,7 @@ ia4.5193d67: Admin security advisor
 ia4.52612f9: Easily jump into DMs and catch up on your notifications.
 ia4.52bfb42: Invite people to {teamDisplayName}
 ia4.5305b92: Control strip
+ia4.53b11f5: Organization settings – {teamDisplayName}
 ia4.5477033: Create new
 ia4.54af3eb: Salesforce MCP servers
 ia4.55d3a1f: Admin tools and settings have moved. You can now access them directly from the sidebar.
@@ -20773,7 +20773,6 @@ meeting-assistant.892d10a: Still recording
 meeting-assistant.9fbb94b: Slackbot
 meeting-assistant.a1e34f9: More actions
 meeting-assistant.a75732d: Open in new window
-meeting-assistant.c875bc8: Failed to create the meeting notes canvas. The recording could not be processed.
 meeting-assistant.cba9cda: Hide Slackbot
 meeting-assistant.ec642da: Recording in progress
 meeting-assistant.fcbba3a: Keep Recording
@@ -21826,14 +21825,14 @@ message_kit.de406b5: (resolved)
 message_pane_foreword.011aa5b: Loading how your team uses this agent
 message_pane_foreword.02cd084: You created this channel {date}. This is the very beginning of {name}.
 message_pane_foreword.0323bf6: Invite teammates
-message_pane_foreword.072a1db: Add Context with Slackbot
+message_pane_foreword.0420d4a: Set Up with Slackbot
 message_pane_foreword.0b098b2: If you have any questions or require support from Slack Security, you can visit the {help_center}
+message_pane_foreword.0c4b2ba: Add context to your channel with Slackbot
 message_pane_foreword.0d2e8dd: Isometric Slack interface featuring diverse productivity apps icons
 message_pane_foreword.0dbe529: social
 message_pane_foreword.0df7338: Add People to Channel
 message_pane_foreword.0ee9eb0: What would you like to work on?
 message_pane_foreword.1101582: Help Center
-message_pane_foreword.12ac0e4: Let Slackbot add context to your channel
 message_pane_foreword.164ccfa: Bring your work into Slack
 message_pane_foreword.1aeab0f: Illustration of a sales deal tracking template
 message_pane_foreword.1c4bf5f: This is the very beginning of your direct message history with {names}. Only the {number} of you are in this conversation. <a>Learn more</a>
@@ -25015,6 +25014,7 @@ productivity_emojis.77973d4: pray
 productivity_emojis.79884cc: Let others know you’re looking into this with "{emoji}"
 productivity_emojis.7a85f47: ok
 productivity_emojis.7b389d5: Express excitement or interest with "{emoji}"
+productivity_emojis.7ca6c15: ,children:(0,r.jsx)("p",{className:"bannerText__X85q_",children:h})})}SemanticOnlyBanner.displayName="SemanticOnlyBanner";var ri=a("dEMJ");let rl=new ey.Ay("search"),ro="ai-summary-inline",AiSummaryListItem=({inlineSearchSummary:e,currentRequestQuery:t})=>{if(!(0,i.d4)(t=>(0,eX.li)(t,e)))return null;let a=rl.t("Ai Summary");return(0,r.jsx)(e7.A,{id:ro,"aria-label":a,className:"margin_top_50 margin_bottom_50",children:(0,r.jsx)(AiGradientBorderContainer,{fadeDirection:"top-to-bottom",children:(0,r.jsx)(e1.P,{searchSummary:e,topicIndex:0,currentRequestQuery:t,useInlineStyle:!0})})},ro)};AiSummaryListItem.displayName="AiSummaryListItem";var rc=a("co2i"),rd=a("63cR"),ru=a("Ak7A"),rm=a("Z7Mk");let rh=20,rp=new ey.Ay("search"),renderBold=({text:e})=>(0,r.jsx)("strong",{children:e}),rS="message",rg="ai-summary",ry="related-results-divider",rf="no-keyword-results",canonicalBaseEmojiName=(e,t,a)=>(0,ru.I9)(e,{text:t,teamId:a})?.split("::")[0]??null,MessagesList=({isLoading:e,loadingSkeletonCount:t=rh,messages:a,tabIndex:l,pageCount:o,page:d,inlineSearchSummary:u,currentRequestQuery:m=""})=>{let{windowId:h}=(0,c.ox)(),p=(0,i.d4)(e=>(0,F.Rr)(e,h)),S=(0,i.d4)(au.WR),g=(0,i.d4)(H.ZT),{getState:y}=(0,s.Pj)(),f=(0,n.useMemo)(()=>{var e;let t;return p.length>0&&S&&g?(e=y(),0===(t=p.map(t=>canonicalBaseEmojiName(e,t,g)).filter(e=>!!e)).length?a:a.filter(a=>{let r=a.messages?.[0]?.ts,n=a.channel?.id;if(!r||!n)return!0;let s=(0,rm.bk)(e,(0,rd.B)("message",r,n));return!s||t.every(t=>s.some(a=>!!a.users.includes(S)&&(canonicalBaseEmojiName(e,a.baseName,g)??a.baseName)===t))})):a},[a,p,S,g,y]),A=(0,n.useMemo)(()=>{let e=new Map;return a.forEach((t,a)=>e.set(t.iid,a)),e},[a]),_=(0,i.d4)(e=>(0,eX.li)(e,u)?u:void 0),x=(0,i.d4)(e=>(0,N.WJ)(e,h)),C=(0,i.d4)(e=>(0,z.ag)(e,ew.Qt.MESSAGES,h))||x===G.kK.recentMessages||x===G.kK.oldest,b=(0,n.useMemo)(()=>{let e=[],t=[];if(C)for(let a=0;a<f.length;a++){let r=f[a],n=r.messages[0],s=A.get(r.iid)??a;n?.is_semantic_highlight?t.push({msg:r,index:s}):e.push({msg:r,index:s})}if(!(C&&t.length>0)){if(!_)return f.map((e,t)=>({...e,id:e.iid,itemType:rS,originalIndex:A.get(e.iid)??t}));let e=[],t=Math.min(3,f.length);for(let a=0;a<f.length;a++){a===t&&e.push({id:"ai-summary-inline",itemType:rg,inlineSearchSummary:_});let r=f[a];e.push({...r,id:r.iid,itemType:rS,originalIndex:A.get(r.iid)??a})}return e}let a=[];if(0===e.length)a.push({id:"no-keyword-results",itemType:rf});else{let t=Math.min(3,e.length);for(let r=0;r<e.length;r++)_&&r===t&&a.push({id:"ai-summary-inline",itemType:rg,inlineSearchSummary:_}),a.push({...e[r].msg,id:e[r].msg.iid,itemType:rS,originalIndex:e[r].index})}for(let{msg:e,index:r}of(a.push({id:"related-results-divider",itemType:ry}),t))a.push({...e,id:e.iid,itemType:rS,originalIndex:r});return a},[C,f,A,_]),j=(0,n.useCallback)(e=>e.itemType===rg?(0,r.jsx)(AiSummaryListItem,{inlineSearchSummary:e.inlineSearchSummary,currentRequestQuery:m}):e.itemType===ry?(0,r.jsx)(e7.c,{id:"related-results-divider","aria-label":rp.t("Other related matches"),children:(0,r.jsx)("div",{className:"divider__7t8hy",children:(0,r.jsx)("span",{className:"label__VZHgL",children:rp.t("Other related matches")})})}):e.itemType===rf?(0,r.jsx)(e7.c,{id:"no-keyword-results","aria-label":rp.t("No message results found, Try other related matches"),children:(0,r.jsxs)("div",{className:"noResults__VxXP0",children:[(0,r.jsx)("img",{src:ri,width:60,alt:""}),(0,r.jsx)("p",{className:"noResultsText__OAuxp",children:rp.rt("No message results found, Try <bold>other related matches:</bold>",{"<bold>":renderBold})})]})}):(0,r.jsx)(rc.V,{index:e.originalIndex??-1,result:e,tabIndex:l}),[l,m]),v=(0,n.useMemo)(()=>[...Array(t)].map((e,t)=>(0,r.jsx)("div",{className:"margin_top_50 margin_bottom_50",children:(0,r.jsx)(ad.P,{})},t)),[t]);return e?(0,r.jsx)("div",{children:v}):0===f.length&&a.length>0?(0,r.jsx)(al.c,{moduleName:ew.Qt.MESSAGES}):(0,r.jsx)(UnifiedSearchInteractiveList,{module:ew.Qt.MESSAGES,page:d,ariaLabel:rp.t("Message results, page {page} of {pageCount}",{page:d,pageCount:o}),items:b,renderItem:j})};MessagesList.displayName="MessagesList";let MessageResults=({scrollToTop:e,tabIndex:t,isConversationalSearchView:a=!1,inlineSearchSummary:s,currentRequestQuery:i})=>{let{windowId:l}=(0,c.ox)(),{page:o,pageCount:d,visibleResults:u,onPageSelect:m,isLoading:h,isSuccessful:p,isEmpty:S}=(0,tf.i)({moduleName:ew.Qt.MESSAGES,searchApiContext:"desktop_messages_tab",isConversationalSearchView:a,windowId:l}),g=(0,n.useMemo)(()=>isSemanticOnlyPage(u),[u]);return useSearchModuleRenderTiming({module:"messages",isLoading:h}),(0,n.useEffect)(()=>{e()},[h,o,e]),(0,r.jsxs)("div",{className:"margin_top_50",children:[p&&g&&(0,r.jsx)(SemanticOnlyBanner,{moduleName:ew.Qt.MESSAGES}),(p||h)&&(0,r.jsx)(MessagesList,{isLoading:h,messages:u,tabIndex:t,page:o,pageCount:d,inlineSearchSummary:s,currentRequestQuery:i}),S&&(0,r.jsx)(al.c,{moduleName:ew.Qt.MESSAGES}),(d??0)>1?(0,r.jsx)("div",{className:"margin_top_100 margin_bottom_100",children:(0,r.jsx)(tk.A,{onPageSelect:m,page:o,totalPageCount:d??0})}):null]})};MessageResults.displayName="MessageResults";var rA=a("TRg4"),r_=a("uS1K"),rx=a("K2bt");let rC=new ey.Ay("search"),PeopleGrid=({users:e,tabIndex:t})=>{let a=(0,s.wA)(),i=e.map(e=>e.id),l=(0,n.useCallback)((t,{key:a})=>{let n=e?.findIndex(e=>e.id===a),s=e?.[n],i=s?.profile.display_name??void 0;return(0,r.jsx)("div",{className:"profileCard__KRk6t",children:(0,r.jsx)(r_.H,{memberId:a,isUnifiedPeopleResult:!0,highlightedDisplayName:i})},a)},[e]),o=(0,n.useCallback)(()=>({hasNoPadding:!0}),[]),c=(0,n.useCallback)(r=>{let{key:n}=r,s=e.findIndex(e=>e.id===n),i=e[s];a((0,tO.o)((0,aD.Fo)({memberId:n}))),a((0,rx.h)({type:t4.s7.people,userId:n,position:s,iid:i.iid,extras:{tab_position:t}})),a((0,rx.e)({iid:i.iid,position:s,userId:n,subtargetType:t4.s7.resultBody}))},[a,t,e]);return(0,r.jsx)("div",{className:"display_flex",children:(0,r.jsx)(rA.A,{"aria-label":rC.t("Relevant people"),keys:i,cellRenderer:l,getPropsForCell:o,gridGap:20,cellHeight:174,cellWidth:250,minColumns:1,onCellClick:c,shouldStretchCell:!0,includeScrollbar:!1})})};PeopleGrid.displayName="PeopleGrid";var rb=a("+V3v");let rj={small:"30%",medium:"50%",large:"100%"},MemberCardSkeleton=()=>{let e=[rb.o.Small,rb.o.Small],t=(0,i.d4)(e=>!(0,v.ty)(e,"a11y_animations"));return(0,r.jsx)("div",{className:"cardSkeletonContainer__SerYA",children:(0,r.jsxs)("div",{className:(0,o.A)("memberCardSkeletonLoading__dmmKh",{memberCardSkeletonLoadingNoAnimation__EOwN9:t}),children:[(0,r.jsxs)("div",{className:"memberCardSkeletonLoadingTitle__vwINL",children:[(0,r.jsx)(tC.S,{size:72}),(0,r.jsxs)("div",{className:"memberCardSkeletonLoadingTitleTexts__aSngN",children:[(0,r.jsx)(eB.A,{size:rb.o.Medium}),(0,r.jsx)(eB.A,{size:rb.o.Small})]})]}),(0,r.jsx)("div",{className:"memberCardSkeletonLoadingContent__EwOdZ",children:e.map((e,t)=>(0,r.jsx)(eB.A,{size:e,sizes:rj,className:"memberCardSkeletonLoadingContentText__NYEwp"},
 productivity_emojis.7ca6c15: bulb
 productivity_emojis.7d4a3de: Love it
 productivity_emojis.857ab59: Vote for option 2
@@ -25817,7 +25817,6 @@ quip_collab.5cd4da8: Find something in document
 quip_collab.5e69dfc: salesforce data
 quip_collab.5f19299: Blue70
 quip_collab.5f1b1a8: Add an Image
-quip_collab.5ff5d33: create a list
 quip_collab.6026a5a: Title view
 quip_collab.60f7720: Orange10
 quip_collab.61607a0: Comments cannot span multiple sections.
@@ -29602,6 +29601,8 @@ singer-window-conversation.da93ad6: Undo didn’t run. That attempt changed noth
 singer-window-conversation.e858861: Undo didn’t run. Allow Accessibility for Slack in System Settings, then try Undo Edit again.
 singer-window-conversation.f036c3f: Approval isn’t available for this edit. No changes were made.
 singer-window-conversation.f5b75cc: Review the proposed edit before applying it.
+singer.0007299: Checks running · {passed} of {total} passed
+singer.000d3ec: Or a table, a board or a tracker. Just name it.
 singer.001094f: This version of Slack can’t attach to your meeting window.
 singer.001c341: Marking as read…
 singer.00544f7: Bad response
@@ -29619,7 +29620,9 @@ singer.02c7b60: Want help in meetings and other apps?
 singer.0312266: Looking for your note in the chat…
 singer.03342db: Balanced
 singer.0371c15: Call disconnected
+singer.03b5717: Pull request {pr}
 singer.03cd6f5: {count, plural, =1 {# member} other {# members}}
+singer.040ce1b: Show my meetings today
 singer.042c862: Try again
 singer.044a38a: View files
 singer.0488529: Some audio didn’t transcribe. Live answers may have gaps.
@@ -29630,11 +29633,10 @@ singer.052b8ee: Couldn’t send. Try again.
 singer.05315c0: Remove screenshot
 singer.0549682: {count, plural, one {# more} other {# more}}
 singer.054ef1f: Leave Channel
+singer.05778fe: No update since {time}
 singer.0595fcd: Code task started. Your other tasks can keep working.
 singer.05a3b9f: DM
-singer.05da6fd: Next answer
 singer.05dc73d: Use Draft
-singer.064b81f: You asked: {words}
 singer.0652de1: Your earlier task started, so this one wasn’t sent.
 singer.0671514: Open Thread
 singer.069b0a3: Waiting for confirmation
@@ -29643,6 +29645,8 @@ singer.07ac6a0: Browser tasks aren’t set up for this workspace yet.
 singer.07b032b: Unread
 singer.07bc36f: Speck’s answers
 singer.07c59b4: Conversations
+singer.07d294e: Answer ready
+singer.0829f4d: Ask for a chart
 singer.083d406: Sample desktop
 singer.0850196: Slackbot Mini is recording this meeting
 singer.085724b: A duck
@@ -29650,16 +29654,17 @@ singer.08625d5: Summarize my pipeline by stage
 singer.089661a: Approved, go ahead.
 singer.08e906b: {task} shipped.
 singer.090ec5f: Tasks
-singer.097a41c: Previous answer
 singer.098eddc: Checking for your note…
 singer.09a22c2: {minutes} min
 singer.09a52d3: Soft and thoughtful.
 singer.09b2882: Let’s Go
 singer.09e8d85: Allow Window Access
 singer.09fef5d: Failed
+singer.0a0bf86: You stopped Speck at {time}.
 singer.0a35045: Refresh this with the latest data
 singer.0a35ecd: Actions for {name}
 singer.0ab6291: Wait until the message editor is ready to quote a message.
+singer.0ad5ed8: {count, plural, =1 {in # file so far} other {in # files so far}}
 singer.0b22d3c: Video clip
 singer.0b92124: Checks failing
 singer.0bc07cf: The PR changed while you looked, so nothing merged.
@@ -29674,6 +29679,8 @@ singer.0d8c0b8: Your tasks will appear here.
 singer.0d9b55d: Loading your day…
 singer.0d9d0df: Needs you
 singer.0dcd858: Hearing your mic and computer audio
+singer.0e59e33: Bring Singer home
+singer.0e89d35: If an app isn’t connected yet, Singer asks first.
 singer.0e8e35d: DMs
 singer.0ea56c0: Buckle up, pilot.
 singer.0eb6323: New activity will show up here.
@@ -29685,6 +29692,8 @@ singer.0f82e1f: Clean sweep.
 singer.0fb1dab: Notes won’t include people on the call.
 singer.0ff3d64: Needs your OK
 singer.100ed08: Meeting controls
+singer.105328b: Approve plan
+singer.1055d1b: Hand coding tasks to Speck
 singer.1061786: There wasn’t enough speech to summarize. Your captured transcript is saved in a Slack canvas.
 singer.1097d8d: Move to next display
 singer.10a9e46: Find a conversation or file
@@ -29724,26 +29733,32 @@ singer.17b2b83: New task
 singer.17dc9a8: Meeting
 singer.17f2210: Press Space or click to resume.
 singer.181b32c: Your transcript is saved
+singer.18be32b: {n} of {m}
 singer.18c121c: Reply to Speck…
 singer.18e03e2: Channels
 singer.18f46b2: Join Channel
 singer.192715c: Unread Slack activity
 singer.1939fc6: Return to the notch when idle
+singer.1942d89: Answers wait until you reconnect.
 singer.1948bf2: Tomorrow
 singer.199afe0: Nothing moves until you do.
 singer.19a532c: Modified
 singer.19ba82e: Astro Singer
 singer.1a04629: Meeting thread
 singer.1a066ec: Just the venue. Dates and budget are set.
+singer.1a3056e: It also adds {name} to #{channel}, where they can read all of it.
 singer.1ac6b9e: Remind me about this
 singer.1afff01: Attach
+singer.1b1d125: Merge #{pr} into {base}?
 singer.1b6d8c9: Loading preview…
 singer.1b7ad74: Natural scrolling
 singer.1b83163: Mark all as read
+singer.1b8a9b0: Stop request expired. Say <b>“{phrase}”</b> to ask again.
 singer.1bafc07: Check your earlier messages in Slack before sending more. Your draft is saved here.
 singer.1bb7985: Asked
 singer.1bd4be0: Couldn’t continue yet. Wait a moment, then try again.
 singer.1c18173: Clear skies ahead.
+singer.1c942a7: New lines below
 singer.1cc0805: Task output
 singer.1cea5fc: Well, well, well. Look who it is.
 singer.1d2b5b2: Checks running
@@ -29757,11 +29772,14 @@ singer.1e7571c: Transcribing…
 singer.1e7a4ac: Calm over here.
 singer.1ed2e7b: New message
 singer.1ede08d: Ask Singer a follow-up about {title}
+singer.1efcfee: Couldn’t reach the agent. Try again.
 singer.1f20b7d: Show activity in the island
 singer.1f217b7: What did I miss in Slack?
 singer.1f7a4f9: Esc
 singer.1f8d362: {count, plural, =0 {No matching activity loaded.} one {# matching activity item loaded.} other {# matching activity items loaded.}}
 singer.1ff89af: Request stopped
+singer.1ffd482: Already answered
+singer.2009385: You added the {server} MCP server.
 singer.2046e49: 2 hours
 singer.205451c: Ask Speck for a follow-up…
 singer.2076205: Open reply
@@ -29776,12 +29794,15 @@ singer.233ecea: Open voice details
 singer.237dfa0: Private
 singer.239dce6: Customize
 singer.23a3804: Slackbot couldn’t write a draft. Your message is still here.
+singer.23b48be: Ask {name}
 singer.23d33e2: Draft
+singer.23d3c1a: Jira
 singer.2428053: Microphone
 singer.24345a1: Today
 singer.244c20e: Start a conversation
 singer.24897bc: Share…
 singer.24a3adc: Name hidden
+singer.24c1968: Finish in your browser. Singer picks up from there.
 singer.24d6da6: Couldn’t request a retry.
 singer.251d073: View Browser
 singer.253275f: Recording computer audio. Your mic is unavailable.
@@ -29800,6 +29821,7 @@ singer.2798aac: Finish dictating before leaving this message.
 singer.27aab1c: Your note is in the meeting chat. Start Listening is ready.
 singer.27ace61: Clear your status
 singer.2828959: A private code channel, just you and Speck
+singer.2855bc7: Waiting on {name}’s review
 singer.288e5bd: Notes are ready.
 singer.28abc03: Search by name
 singer.28bb3d0: You’ve got this
@@ -29808,6 +29830,7 @@ singer.29ddc4d: Coding agent
 singer.29f9bf5: Asking
 singer.2a1eb2a: Hand this off to Slackbot: {url}
 singer.2a49050: Tuck into the task notification
+singer.2a6b619: Stop task?
 singer.2a70e2a: Here’s a pony.
 singer.2a7a995: Activity has nothing for you right now.
 singer.2a7e4be: Card stack
@@ -29829,30 +29852,35 @@ singer.2ced57f: Chat
 singer.2d1a58d: Now paste it in the meeting chat and press Send.
 singer.2d428bf: Back to Message
 singer.2d6407d: Saving audio.
+singer.2d7e1d7: Merged into {base} · {time} · by {name}
 singer.2dac81d: tomorrow
 singer.2e02623: Continue
 singer.2e0db25: Join huddle
 singer.2e1878c: Search Slackbot conversations
 singer.2e1ef6e: Couldn’t load message previews.
-singer.2e8597c: Answered in a new card
 singer.2e9dcf1: Pause Singer notices. Slack still delivers everything.
 singer.2eb56be: Sources
 singer.2eba6a0: Unpin
 singer.2eee0bb: All tasks
+singer.2f0d5ac: You’re offline, so this is the task as of {time}.
 singer.2f6df5f: Notes go to a new Slack canvas.
 singer.2f84eea: Copy link
 singer.2f9a86c: {count, plural, =1 {# person} other {# people}}
 singer.2fa7dca: Dismiss call
 singer.2fbfec3: Default agent
+singer.2fd5b61: {count, plural, =1 {Private · # person} other {Private · # people}}
 singer.2fe784d: All caught up here.
 singer.2ffeefd: Drag Singer onto the meeting window if this isn’t correct
 singer.303faad: Remove {title} from island
 singer.3091c84: Voice
+singer.3097054: Checks passed
 singer.309d88e: Send to {recipient}
+singer.30c00a1: {check} failed on #{pr}. Please fix it.
 singer.30d006c: Or tell Speck what to change…
 singer.310efbc: Ask Slackbot
 singer.31bbe88: 30 minutes
 singer.31f2ce0: Tell me about this window.
+singer.32537ce: Couldn’t send your answer. Try again.
 singer.3276836: Make smaller
 singer.3298bd1: Nothing new needs you right now.
 singer.32c30b7: Draft added. Review it before sending.
@@ -29909,12 +29937,11 @@ singer.3b4556f: Allow Slack in System Settings, then try again.
 singer.3b4dfc9: Working
 singer.3b65e3e: A new look and voice, same answers. Tap a voice to hear it.
 singer.3bab488: {total, plural, one {Done and done. This update is read.} =2 {Done and done. Both updates are read.} other {Done and done. All # updates are read.}}
-singer.3baf1a9: {index} of {count}
 singer.3bb3465: Use a Screenshot Instead
 singer.3bbfb55: New personal best.
 singer.3bc880e: Bring Slackbot to your meetings
 singer.3c23a67: Guests
-singer.3c8f470: Show {title}
+singer.3cb7ea0: New file
 singer.3d1eb4c: You can’t view this file here.
 singer.3d533df: Dismiss {task}
 singer.3d6910b: Chatty
@@ -29941,6 +29968,7 @@ singer.418d250: Stopped listening. Creating notes.
 singer.41b81eb: Approved
 singer.41f901c: No code tasks yet
 singer.430b38b: Slack
+singer.4317ce6: Couldn’t archive #{channel}. Try again.
 singer.4321629: Marked done
 singer.43d2f8c: Start typing from the shortcut
 singer.43ff311: Not on Slack
@@ -29960,10 +29988,13 @@ singer.4747e10: Slackbot hasn’t finished. These stay unread.
 singer.476e0b4: Ask Singer instead
 singer.4792db3: Stellar flying.
 singer.4798363: fn + right ⌘
+singer.47a234c: The key change, in {file}
 singer.47c1162: Singer can’t reach a full-screen window. Exit full screen in your meeting app first.
 singer.47f0c5a: Dictate a message
 singer.482959d: Forward message
 singer.4855132: Back to Messages
+singer.48616e1: <b>{name}</b> approved
+singer.48664bc: At {sha}, with your GitHub account. Branch protection still applies.
 singer.48702ba: Send Note to Huddle
 singer.48cd636: PR blocked
 singer.48dbde1: Couldn’t confirm that change. Check the current status and try again.
@@ -29971,6 +30002,7 @@ singer.48f88ac: Something else
 singer.49298da: Press Shift+Enter to preview the message.
 singer.49419b4: Let VIPs speak up in Quiet
 singer.4973f4c: Win
+singer.497965d: Plan · {time}
 singer.497d69b: Replace Draft
 singer.49fa43e: Recording paused.
 singer.4a35db6: Ways to ask again
@@ -30004,12 +30036,12 @@ singer.4f936b7: Check Tasks
 singer.4fae892: Away
 singer.4fb3393: Search activity
 singer.4ffa9bb: Catch-up stopped. These stay unread.
-singer.5012a04: Waiting for files…
 singer.502b0d6: Search skills
 singer.50bfe6f: Speck’s own button
 singer.50e19fd: Image
 singer.517b3bf: Couldn’t open that item. Try again.
 singer.5185fa4: All clear here.
+singer.51bd948: {count, plural, =1 {Speck has been quiet for # minute.} other {Speck has been quiet for # minutes.}}
 singer.51bdbdb: Singer suggests these first. Change them anytime in Settings.
 singer.51ce7f3: Or answer in your own words…
 singer.51e9111: Stopped
@@ -30025,6 +30057,7 @@ singer.538d223: Your mic · {device}
 singer.5397e05: Yes
 singer.53b991c: Your private conversation is ready
 singer.541f836: Your skills
+singer.5434201: You asked
 singer.547d686: To attach the window in front without dragging, press A.
 singer.54a2cf5: Browser
 singer.54a5817: Approve Plan
@@ -30067,7 +30100,6 @@ singer.5a25103: Dates — Oct 14–15
 singer.5a35be6: Your message is still sending. Check the conversation before trying again.
 singer.5a78c9d: Move to task stack
 singer.5a99577: Open in Slackbot
-singer.5aa2e08: Jump to latest
 singer.5b0f71c: Hidden while you’re in control
 singer.5b1c8a4: Activity dismissed. Messages stay unread.
 singer.5b96dbc: Say “start the task” to go ahead
@@ -30079,11 +30111,13 @@ singer.5ce2e6f: Agent
 singer.5cf20eb: Checks passing
 singer.5d398ce: image__WDpA8
 singer.5d3bb50: Did {title} end? Stopping in {countdown}.
+singer.5d66712: {name} added you to this task.
 singer.5d9c3c7: Keep in island
 singer.5dca88b: Speck’s question
 singer.5e59500: Open canvas
 singer.5f0c084: Draft a reply for this Slack conversation: {link}\n\nReturn only the message draft. Do not send any messages.
 singer.5f11525: Venue — To be decided
+singer.5f4b3e9: Salesforce
 singer.5fadac7: In 20 minutes
 singer.5fd7559: Who answers
 singer.600ee44: Warm and steady.
@@ -30096,6 +30130,7 @@ singer.612e12d: Results
 singer.6132487: Read any good books lately?
 singer.6146165: Nothing to see. Yet.
 singer.6151056: Go ahead with this plan.
+singer.6171298: #{pr} is ready to merge.
 singer.618bdc3: Slack can’t use your mic.
 singer.618e5cf: Device Control and Data Access: so Slack can confirm you sent the recording note.
 singer.61abb0c: Computer audio is unavailable. Recording your mic only.
@@ -30115,6 +30150,7 @@ singer.63a677e: Your note isn’t sent yet. Press Send in the meeting chat.
 singer.63bde5f: No access
 singer.63e219d: Singer can’t confirm the recording
 singer.6403f2b: New
+singer.64292b1: group
 singer.646e5ca: Add to Merge Queue
 singer.6481492: Review your message in Slack to finish sending.
 singer.64a9fa4: Live meeting
@@ -30143,16 +30179,20 @@ singer.6814f22: Computer audio
 singer.685ed0a: View Profile
 singer.6883961: Activity’s all done.
 singer.68a76b5: Stop response
+singer.68ac607: Chart my open pipeline by stage
 singer.68f4145: Message
+singer.6902b08: Keep going
 singer.6915f76: Pausing…
 singer.6950351: DHTML Duck
 singer.696c021: Ask for review
+singer.69aba24: Checks failed
 singer.69c0bf0: Recording in Slackbot Mini
 singer.6a3b6a2: Merge conflicts
 singer.6a59987: Queued
 singer.6a72085: All
 singer.6a94b2a: Your note is in this screenshot. Confirm and Start Listening is ready.
 singer.6ac4a1e: Create a canvas
+singer.6ad7577: Make a kanban of my Jira issues
 singer.6b6ac35: Allow Slack in System Settings › Privacy & Security › Device Control and Data Access.
 singer.6b96c81: Follow up on activity from {name}
 singer.6bccbf1: No audio
@@ -30193,6 +30233,7 @@ singer.72cad85: Choose Attach to use this window.
 singer.72f0f48: Stopped listening. Creating notes
 singer.72f8b6d: This request failed.
 singer.732a2d8: Activity will fill in as things arrive.
+singer.7333c59: Speck’s question changed before it went.
 singer.7335ba7: {count, plural, =1 {# meeting} other {# meetings}} · {duration} booked
 singer.73528f7: Can’t show the browser right now. The task isn’t affected.
 singer.7379d87: Couldn’t load activity.
@@ -30222,6 +30263,7 @@ singer.76d65b1: Screen & System Audio Recording
 singer.76e2986: Summarize with Slackbot
 singer.76eec76: Recent
 singer.77064d5: Phone
+singer.770ae31: You shipped #{pr}.
 singer.771699f: {count, plural, one {Catching you up on # update…} other {Catching you up on # updates…}}
 singer.7725e05: Starting
 singer.77522ab: Draft a reply to {name}
@@ -30233,8 +30275,10 @@ singer.7858ac3: Post
 singer.7863f75: Thread
 singer.788afb5: Activity has nothing left for you.
 singer.78aaebc: Copy member ID
+singer.78cc443: Merged into {base} · {time} · by you
 singer.794d8bc: Your mic is in use
 singer.797dfd0: {time} local time
+singer.79c7e53: Singer needs your OK to continue
 singer.7a01937: Step {step, number} of {total, number}
 singer.7a19ab3: Singer lives up top
 singer.7a5ce8e: All set here.
@@ -30246,7 +30290,6 @@ singer.7ada587: Your chat, recap and notes go to a thread in your DM with Slackb
 singer.7b2c7f1: Approve
 singer.7b45734: Browser on {host}. You’re in control. Shift+Escape returns to Singer.
 singer.7b479a8: Confirm archive
-singer.7b4b42e: Singer couldn’t answer that
 singer.7b72883: This week
 singer.7b90c3f: You’re offline. Slackbot is still recording. Live answers pause until you’re back.
 singer.7b9ff83: All Tasks
@@ -30255,6 +30298,7 @@ singer.7bf27f8: To take meeting notes and read a window you drop Singer on, Slac
 singer.7bf745a: So Slackbot can hear the call.
 singer.7c798d5: Talk to Singer
 singer.7c858af: As of {time}
+singer.7cadb87: Sending “{option}” as you
 singer.7cd8853: {count, plural, =0 {No tasks found} one {# task found} other {# tasks found}}
 singer.7cee71f: You’ve earned a snack.
 singer.7d09a73: Meeting thread with Slackbot
@@ -30263,11 +30307,13 @@ singer.7d740fb: Keep holding to play Astro Singer, or press Shift+Space.
 singer.7d87346: Recording your mic and computer audio.
 singer.7d9d4ab: Couldn’t load
 singer.7e13bd1: Topic
+singer.7e1eeba: Start with “Have Speck…” and it works in a private channel.
 singer.7e3520a: Leave
 singer.7e966cf: Huddle transcript
 singer.7f16c8d: Reply in thread
 singer.7f36d18: Start recording to turn this meeting into notes.
 singer.7f3e3b7: Saved · edited by you just now
+singer.7f56473: Waiting for <b>“{phrase}”</b>
 singer.7f59a1f: Decision
 singer.7f7de99: Couldn’t mark as read.
 singer.7ff5a6d: Sections
@@ -30299,9 +30345,11 @@ singer.84e7338: Draft with Slackbot
 singer.858c9f7: Continue in Slack
 singer.85da834: Your recording has stopped. Slack is transcribing the audio and preparing your canvas.
 singer.85e12bc: Mentions
+singer.8610e3e: Charts
 singer.862bdf2: {total, plural, one {Slackbot didn’t confirm it covered this update.} other {Slackbot didn’t confirm what it covered.}}
 singer.8655be2: Confirm the press
 singer.868881e: Look Further Back
+singer.86a9120: {check} failed on #{pr} at {at}: {message}. Please fix it.
 singer.86a9586: Review requested
 singer.86d6db3: Status cleared
 singer.8703a74: Catch up
@@ -30330,7 +30378,6 @@ singer.8a182eb: Let go, then choose Attach.
 singer.8a5f985: No message preview available
 singer.8a69751: Sending to Slackbot…
 singer.8a6ac33: {task}, {state}.
-singer.8a8a538: Couldn’t send
 singer.8a8b956: Reconnecting…
 singer.8aa431a: Your microphone is muted in system settings. Open voice details to unmute it.
 singer.8aa95f1: Audio unavailable
@@ -30341,6 +30388,7 @@ singer.8b02f3d: Not connected
 singer.8b41273: Talk to Slackbot is using your mic.
 singer.8bf95ea: Log
 singer.8c2d9db: Ready for review
+singer.8c6cb28: {total, plural, =1 {Checks passing} other {Checks passing · all #}}
 singer.8c9f5ff: Couldn’t finish meeting notes
 singer.8cc6463: Singer is typing…
 singer.8d3026c: {timeRange} · {provider}
@@ -30371,11 +30419,13 @@ singer.91a2988: Fly with the Left and Right arrow keys. Press Space to blast, P 
 singer.91ebb55: PR open
 singer.920453c: Working on your request
 singer.9239ee2: General
+singer.9261057: {task}, Speck’s task
 singer.92df56b: Open in Singer.
 singer.9309e68: Open thread
 singer.93217db: Move Singer onto a window, then choose Attach to ask about it.
 singer.9359a2b: In this channel
 singer.941e5c7: Fresh as a daisy.
+singer.9421ba7: {count, plural, =1 {in # file} other {in # files}}
 singer.944b88d: VIP
 singer.949184b: Message actions
 singer.94e0fd8: Open {task}
@@ -30394,6 +30444,7 @@ singer.96f608c: Pending
 singer.9723544: Thread actions
 singer.9741429: Browser task
 singer.97ac1ab: Edit your reply
+singer.97ecbe8: <hl>{check} failed</hl> on #{pr}.
 singer.98598b6: Hide from companion
 singer.98a8d2b: {head} → {base}
 singer.99613c7: Blocked
@@ -30433,12 +30484,14 @@ singer.9d8d380: System default
 singer.9db046b: A draft for {name}
 singer.9db6d76: Couldn’t finish notes. The recording didn’t upload.
 singer.9dce5fd: What’s this channel about?
+singer.9df26dc: Slackbot couldn’t finish this reply. Try again is available.
 singer.9e20b19: Couldn’t open this reply. Dismiss the update to get back to Slackbot.
 singer.9e21872: Getting your mic and computer audio ready. If macOS asks, allow Slack.
 singer.9e25347: Stop
 singer.9e8a752: React with eyes
 singer.9ecc5ed: Drop, paste or choose a screenshot
 singer.9ecde87: Load More
+singer.9ed5316: <hl>Speck asks:</hl> {question}
 singer.9ee66f5: Huddle notes on
 singer.9ef6078: Open message in Singer
 singer.9f3e795: Dismiss {title}
@@ -30468,6 +30521,7 @@ singer.a24c12b: All done here.
 singer.a25d647: Open as chat
 singer.a2c41f9: {count, plural, one {# change since {time}} other {# changes since {time}}}
 singer.a2d32f8: Remove attached window
+singer.a31f11c: You stopped this reply.
 singer.a3495d5: Loading tasks…
 singer.a3b4254: Needs approval
 singer.a3b9990: Couldn’t open this conversation
@@ -30476,6 +30530,7 @@ singer.a3f80b8: Canvas
 singer.a4328b4: Thread in {name}
 singer.a479c9c: Download
 singer.a48ad17: Now that’s a run.
+singer.a599c65: Try it with your apps
 singer.a5a109e: Attached files
 singer.a5aa418: Turn On
 singer.a60d9c9: Thinking…
@@ -30485,6 +30540,7 @@ singer.a70ff38: Open in Salesforce
 singer.a733b80: Active
 singer.a74f16c: Reviewer
 singer.a75f4e1: Allow Slack in System Settings › Privacy & Security › Accessibility.
+singer.a7db825: Checks passed and {approver} approved it.
 singer.a7ea830: {hours}h {minutes}m
 singer.a7f8e7c: just now
 singer.a82b2d5: Show More Skills
@@ -30502,14 +30558,17 @@ singer.aa16061: APP
 singer.aa1cc5a: Only these captured updates will be marked read. Newer messages stay unread.
 singer.aa837cb: All quiet.
 singer.aab801d: Activity’s all set.
+singer.aae507a: Singer is asking: {title}
 singer.ab027dc: Needs your okay
 singer.ab0bec1: Resuming…
 singer.ab23fbe: Mark All as Read
 singer.ab45f5e: All clear.
 singer.aba7bad: Message previews
+singer.abcb26b: You answered “{option}”.
 singer.ac09f16: Answered by {name}
 singer.ac3c7fb: All code channels in Slack
 singer.ac64a95: Open in calendar
+singer.ac7281a: You said <b>“{words}”</b>
 singer.ac78691: See in Slackbot
 singer.ac84b51: Loading task output…
 singer.ac8f6a8: Countdown’s up to you.
@@ -30533,7 +30592,6 @@ singer.ae9ecc1: Ask Singer to fix or change some code, and its progress shows up
 singer.aebb592: More channel actions
 singer.aef3650: In
 singer.af3ffa1: See Full Day
-singer.af5da64: Singer needs you in the chat
 singer.af74f7c: Copy
 singer.af99741: No audio is coming through
 singer.afe14d1: Pull request merged
@@ -30546,11 +30604,11 @@ singer.b0d2ef9: Step {step} of {total}
 singer.b0e652c: You’re in control
 singer.b1001b0: Ask before actions
 singer.b104384: Here, take this: :apple:
-singer.b12fced: Answers
 singer.b136609: Invite
 singer.b1603e9: {minutes}m
 singer.b1e2cdb: 10 minutes before
 singer.b1e5359: Not Now
+singer.b217612: You merged #{pr} into {base}.
 singer.b21e139: Add People
 singer.b2337a8: Follow up with Slackbot
 singer.b23a193: Meetings
@@ -30560,6 +30618,7 @@ singer.b2df8a0: Resume notifications
 singer.b2feb2b: Good response
 singer.b314ec7: So notes include your voice.
 singer.b333445: Fresh and clear here.
+singer.b342edd: {failed, plural, =1 {<b># check failed</b>, {passed} passed} other {<b># checks failed</b>, {passed} passed}}
 singer.b34f96d: {count, number} more in Activity
 singer.b35e277: This browser session has closed.
 singer.b36457c: Retry requested
@@ -30585,6 +30644,7 @@ singer.b6da09e: (edited)
 singer.b6fffc5: Start again
 singer.b700dc9: Ask before editing
 singer.b715234: Size
+singer.b750554: Checks {done} of {total}
 singer.b75e1f6: Use This Huddle
 singer.b82b40b: chart
 singer.b8550d2: Singer intro
@@ -30597,10 +30657,12 @@ singer.b9fc893: Copy a note for the meeting chat
 singer.ba47256: Handed to Slackbot
 singer.ba4e722: Forward
 singer.bab2d26: Create Canvas
+singer.bb10da8: Answers as you in #{channel}
 singer.bb12e8a: Threads
 singer.bb1a479: Forget…
 singer.bb8b721: Meeting link
 singer.bba47e1: No conversations match. Try a different name or phrase.
+singer.bbbc008: Stopped. What was written stays.
 singer.bbfa773: Close
 singer.bc17c1f: Video
 singer.bc6b225: While you were quiet
@@ -30614,6 +30676,7 @@ singer.bd51187: {score, plural, one {# point} other {# points}}
 singer.bd8efdc: Connect an account to continue
 singer.bdd42e5: Ask about this window
 singer.be25a54: Ready when you are.
+singer.be2b11b: {count, plural, =1 {The step is done} other {All # steps done}}
 singer.be34b2e: Record more?
 singer.be52fba: Slackbot is finishing your answer…
 singer.be73626: Replay intro
@@ -30635,7 +30698,9 @@ singer.c1ee860: Mark as read
 singer.c1f34eb: Fold the input when idle
 singer.c2e9847: Link copied
 singer.c2f9b7b: Connected
+singer.c312696: Slack still sends its own notifications.
 singer.c31cb28: Couldn’t move Singer. Check that another display is connected and try again.
+singer.c34d6e7: Slackbot couldn’t finish this reply.
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
 singer.c3b74cf: Press Space or click to launch.
 singer.c3d6666: Close Astro Singer
@@ -30648,6 +30713,7 @@ singer.c566964: Loading thread…
 singer.c56c4ce: Prep My Day
 singer.c5ae6ab: Couldn’t run that command. Your draft is saved here.
 singer.c631089: Send this note in the meeting chat, then add a screenshot of the chat.
+singer.c638bc3: Asks {name} to review #{pr} on GitHub, as you.
 singer.c63907a: Couldn’t hide Singer. Try again.
 singer.c67a89d: Nothing turned up
 singer.c6c7248: Singer sees only the window you choose. macOS may ask for permission first.
@@ -30659,6 +30725,8 @@ singer.c7a8ead: Your calendar couldn’t load.
 singer.c7dfb6f: Paused
 singer.c7f73bb: Settings
 singer.c80fdcc: Answers you pin will appear here.
+singer.c81ffaf: {agent} is working. Singer stays quiet until you ask.
+singer.c838ea1: Needs your answer
 singer.c8a103c: Replies
 singer.c8d7e2d: Singer moving onto a sample meeting window
 singer.c8de761: End call
@@ -30672,6 +30740,7 @@ singer.c9bc849: now
 singer.c9d1bde: Loading browser settings…
 singer.c9deb2b: {check} failed on {task}.
 singer.c9f2042: Panel width
+singer.ca29f29: someone
 singer.ca62995: Try a reaction.
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
 singer.cb02233: Nothing to see here
@@ -30690,6 +30759,7 @@ singer.ccdc6ae: Check your microphone
 singer.ccf3a5a: Mark as Read
 singer.cd0311c: That’s that.
 singer.cd25a75: A private code channel, just you and {agent}
+singer.cd4667f: The other checks passed.
 singer.cd4a349: Listening, go ahead
 singer.cd78b1d: Close quick switcher
 singer.cd8476c: Comment posted
@@ -30699,6 +30769,7 @@ singer.cdde4f2: Steps
 singer.ce07618: {total} passed
 singer.ce08c9a: Dismiss notice
 singer.ce16d90: Handle activity from {name}
+singer.ce1e90d: Continuing…
 singer.ce3ffd5: This message was deleted.
 singer.ce771bb: Marked as read.
 singer.cef2fe0: Try Again
@@ -30710,6 +30781,7 @@ singer.cf9b770: Open
 singer.cfb699b: Recent threads aren’t available right now.
 singer.d084684: Garden Party
 singer.d08d8da: Thinking
+singer.d09646d: Merged into {base} · {time}
 singer.d0a73e1: Full personality
 singer.d0d2bcf: Create a list
 singer.d0f9169: Drag one out by its title. Live data stays current.
@@ -30741,10 +30813,12 @@ singer.d49825d: Review and edit before sending
 singer.d4c473f: Let Slack check the meeting chat
 singer.d4df57f: Couldn’t open that conversation. Try again.
 singer.d50b996: Couldn’t confirm that the browser closed. Anything already changed stays changed.
+singer.d560471: Answer to: {words}
 singer.d56662b: Thread replies
 singer.d591a93: Some files couldn’t be attached. Check the message and try again.
 singer.d613d88: PDF
 singer.d61cb30: {check} failed
+singer.d63130d: It’s past its working deadline.
 singer.d660049: Accessibility
 singer.d6e07cb: Not looking
 singer.d71010d: Start a code task
@@ -30758,6 +30832,7 @@ singer.d7a4841: Workflow
 singer.d7d6d9c: Draft a reply
 singer.d80c1e4: Merging…
 singer.d86289d: View Tasks
+singer.d86b493: Required checks failing · {failed} of {total}
 singer.d87874b: Notes aren’t ready
 singer.d882158: Save for later
 singer.d8dd14f: {name}: {value}
@@ -30766,6 +30841,7 @@ singer.d92b74e: Couldn’t save · open the canvas to edit
 singer.d97d1ee: Show
 singer.d98add1: Invite people to your huddle
 singer.d999aeb: Resolved
+singer.d9a3685: Apps
 singer.da24830: Yesterday
 singer.da4257c: It’s been quiet for 5 minutes. Still in the meeting?
 singer.da61d4b: {count, plural, one {# other} other {# others}}
@@ -30776,7 +30852,9 @@ singer.dac1daf: Don’t forget to breathe
 singer.dac507a: Check your Slackbot conversation. If your question isn’t there, try again.
 singer.dad1837: Nothing is recorded or saved.
 singer.dada5c7: Drop Singer right on the window.
+singer.dae8247: Steps Slackbot took
 singer.db2022c: Ta-da!
+singer.db2c45d: Not started
 singer.db5c797: Later duration
 singer.db929b8: Connecting to the browser…
 singer.db96103: Let everyone know by sending this note to the huddle thread.
@@ -30788,6 +30866,7 @@ singer.dc424dd: Speck’s plan
 singer.dc5eb70: Public
 singer.dcb413e: Check needed
 singer.dcd1737: Summarize my Jira issues by status
+singer.dcdbc90: Press “{label}” in #{channel}, as you?
 singer.dcf2f8f: Listening details
 singer.dcfabac: Private channel
 singer.dda6ac2: Verify
@@ -30802,6 +30881,7 @@ singer.df1b5c0: Make private
 singer.df33b80: Stop Speck?
 singer.df7a666: Allow Slack to use the microphone in System Settings, then try again.
 singer.df978d0: Space was a little rude.
+singer.dffd698: Speck is working again.
 singer.e0049a6: On
 singer.e01fa71: Offline
 singer.e040db2: Motion
@@ -30839,6 +30919,7 @@ singer.e4cc33d: New Meeting
 singer.e5005d6: Slackbot couldn’t finish this catch-up. These stay unread.
 singer.e505acd: Open Browser
 singer.e51f426: Needs your attention
+singer.e5300c8: {time} · in #{channel}
 singer.e553892: {count, plural, =1 {# other} other {# others}}
 singer.e5ad1c6: Renamed
 singer.e5bcc3c: Tuck away
@@ -30848,10 +30929,12 @@ singer.e61561a: Starred
 singer.e62299e: “{words}”
 singer.e63fde4: Send to Speck
 singer.e64ed52: Slackbot records your mic and computer audio until you press Stop, even when Singer is folded or hidden.
+singer.e6aeb06: Sends as you in #{channel}
 singer.e727da6: It may still be on.
 singer.e7596a0: Direct messages
 singer.e7ca373: Out of this world.
 singer.e820952: fn + left ⌘
+singer.e87f150: · step {n} of {m}
 singer.e892255: Nothing here yet
 singer.e8b1394: Ask a question about your work in Slack.
 singer.e8c986e: Sweet potato!
@@ -30880,9 +30963,11 @@ singer.ec89bb5: Open pull request
 singer.ecb6b1b: Join Huddle
 singer.ecb7e36: Make panel larger
 singer.ecdda59: Item
+singer.ed143f0: Answer {index} of {count}
 singer.ed36041: What can speak up
 singer.ed441ab: Open channel
 singer.ed50270: Task filters
+singer.ed61432: Marks #{pr} ready for review and asks {name} on GitHub, as you.
 singer.eda5d05: Ask Slackbot…
 singer.eddc813: Archived
 singer.edde538: Reply in chat to continue.
@@ -30898,6 +30983,7 @@ singer.efc007a: Save
 singer.f030c3d: 1 hour
 singer.f03a88b: Manage in huddle
 singer.f03e2d0: Go Back
+singer.f05e44a: Copy reply
 singer.f06013c: the agent
 singer.f07d19f: Slackbot is drafting a reply…
 singer.f105e74: Drink some water
@@ -30928,7 +31014,6 @@ singer.f71edd8: Lovely!
 singer.f72baf4: Press Shift+F10 to view your calendar.
 singer.f759728: No more meetings today
 singer.f776ba3: {name}, {when}: {text}
-singer.f79cb58: Ask by voice
 singer.f7a0f9a: In the merge queue
 singer.f7b0ca1: Back to catch up
 singer.f7b6ca5: Start a huddle
@@ -30954,7 +31039,6 @@ singer.fa370e2: Check Audio
 singer.fa67a39: Settings…
 singer.fa7f141: Resume recording
 singer.fa9311c: Done for now
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.fae2b75: Couldn’t reach the agent. Your draft is saved here.
 singer.faf501e: Hide Singer and stop recording?
 singer.faffc0f: Transcript is ready.
@@ -30972,6 +31056,7 @@ singer.fc5040b: Sign in, then choose Continue. Slackbot can’t see this page.
 singer.fc7f864: Direct message
 singer.fcbba3a: Keep Recording
 singer.fcddb96: No coding agent is available in this workspace. Your task is saved in the input.
+singer.fd05506: Speck wants your OK on its plan.
 singer.fd14281: Deletes Slackbot’s saved browser profile, including sign-ins and site data for every site.
 singer.fd3e796: Connecting…
 singer.fd71a50: Close Browser
@@ -30979,6 +31064,7 @@ singer.fda222b: Mic in use by voice call
 singer.fda423c: A failed check
 singer.fdc6966: {count} new
 singer.fdea8ac: PR #{number}
+singer.fdee0b0: Open for review
 singer.fe06eb6: Tab
 singer.fe0710a: Wrap-ups
 singer.fe3f4c7: Hide Singer
@@ -31068,7 +31154,6 @@ slack-docs.27dd423: {placeholderTypeName} placeholder
 slack-docs.2883f19: Object
 slack-docs.28890de: AI Summary
 slack-docs.2941c5c: See all
-slack-docs.2969ff5: Add variable
 slack-docs.2a152d9: Anyone with access to the Sales tab in {teamName} can view
 slack-docs.2a1cd03: View file details
 slack-docs.2ac598c: Activity history has been disabled for this canvas
@@ -31090,14 +31175,12 @@ slack-docs.379e1e1: Placeholder names can’t be duplicated.
 slack-docs.3845c89: Resolve threads that aren’t needed anymore. Once you do, they’ll end up right here.
 slack-docs.38b62be: list
 slack-docs.38bd55c: Salesforce record
-slack-docs.39179cd: Variable name
 slack-docs.399bf72: Delete template
 slack-docs.3a41f6f: Placeholder options
 slack-docs.3a55dfc: If the problem persists, please <a>drop us a line.</a>
 slack-docs.3b81e60: Changes here will apply to all new {templateTypePlural} created from this template.
 slack-docs.3b9ba1a: Editing
 slack-docs.3be626d: Remove to-do
-slack-docs.3d5b44d: Give your variables a descriptive name that will let your team know what information to enter. 
 slack-docs.3ea0e04: Guide for converting canvas to template
 slack-docs.3f4cf16: People with access to the <strong>Sales tab</strong> will no longer be able to see it.
 slack-docs.41d8a72: At the request of your administrator, file uploads have been disabled on this workspace.
@@ -31268,7 +31351,6 @@ slack-docs.b533b2b: Go to variables
 slack-docs.b8ce40d: Variables are placeholders that let you pull content into your canvas from workflows or apps outside of Slack. Use them to insert @mentions, dates, channel names, or text.
 slack-docs.b93d279: Record was deleted
 slack-docs.ba36951: You’re editing a template.
-slack-docs.ba48613: Each variable can have only one type. You can revisit and edit existing variables types anytime.
 slack-docs.bab1116: This workflow will use variables to:
 slack-docs.bbd335e: Cover image
 slack-docs.bbfa773: Close
@@ -31286,10 +31368,8 @@ slack-docs.c3328c3: Text
 slack-docs.c462b3b: See Upgrade Options
 slack-docs.c510d6c: See more
 slack-docs.c551b66: Report to Slack
-slack-docs.c5d846b: Variable type
 slack-docs.c67a89d: Nothing turned up
 slack-docs.c69955f: Request Edit Access
-slack-docs.c6cfbaa: View all variables
 slack-docs.c831f61: This list was deleted.
 slack-docs.c8c03de: To make changes, ask editors for edit access.
 slack-docs.cb55fa3: You only have permission to view.
