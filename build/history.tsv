@@ -171,11 +171,13 @@ ai-enums	SLACK_AI_THREAD_SUMMARY=slack_ai_thread_summary	2026-10-21
 ai-enums	SLACK_AI_TOGGLE=slack_ai_toggle	2026-10-21		
 ai-enums	SLACK_AI_TRANSLATIONS_BAR_MENU=slack_ai_translations_bar_menu	2026-10-21		
 ai-enums	SLACK_AI_TRIAL_AWARENESS_SIDEBAR_BADGE_MODAL=slack_ai_trial_awareness_sidebar_badge_modal	2026-10-21		
+ai-features	a2a_agent_already_installed	2026-12-08		
 ai-features	a2a_agent_credential	2026-11-28	2026-12-01	2026-12-02
 ai-features	a2a_agent_oauth	2026-11-28	2026-12-01	2026-12-02
 ai-features	a2a_agent_slack_access	2026-11-28		
 ai-features	a2a_agent_slack_access_events	2026-11-28		
 ai-features	a2a_agent_slack_access_scopes	2026-11-28		
+ai-features	a2a_installed_agent_change_unsupported	2026-12-08		
 ai-features	about_ai_app	2026-11-10		
 ai-features	about_page_assistant_description	2026-11-10		
 ai-features	about_page_features_assistant	2026-11-10		
@@ -259,6 +261,7 @@ ai-features	agent_apps_tab	2026-11-10
 ai-features	agent_auto_thread_opening	2026-11-10		
 ai-features	agent_automation_fe	2026-11-10		
 ai-features	agent_badge	2026-11-10		
+ai-features	agent_binding_changed	2026-12-08		
 ai-features	agent_binding_contains_credential	2026-11-28		
 ai-features	agent_binding_credential_not_allowed	2026-11-28		
 ai-features	agent_binding_credential_required	2026-11-28		
@@ -266,6 +269,9 @@ ai-features	agent_binding_empty_reply	2026-11-28
 ai-features	agent_binding_invalid	2026-11-28		
 ai-features	agent_binding_invalid_history	2026-11-28		
 ai-features	agent_binding_line_too_large	2026-11-28		
+ai-features	agent_binding_update_incomplete	2026-12-08		
+ai-features	agent_binding_update_key_only	2026-12-08		
+ai-features	agent_binding_update_not_allowed	2026-12-08		
 ai-features	agent_browser	2026-11-20		
 ai-features	agent_browser_message_sent	2026-11-10		
 ai-features	agent_browser_open_dm	2026-11-10		
@@ -427,6 +433,7 @@ ai-features	agent_not_found	2026-11-10
 ai-features	agent_observability	2026-11-10		
 ai-features	agent_observability__access	2026-11-10		
 ai-features	agent_peek_view	2026-11-10		
+ai-features	agent_pending_approval	2026-12-08		
 ai-features	agent_permissions_card	2026-11-10		
 ai-features	agent_permissions_card_block	2026-11-10		
 ai-features	agent_picker	2026-11-10		
@@ -448,6 +455,7 @@ ai-features	agent_reinstall	2026-11-10
 ai-features	agent_remove_failed	2026-11-11		
 ai-features	agent_response	2026-11-10		
 ai-features	agent_response_rich_text	2026-11-13		
+ai-features	agent_sandbox_org	2026-12-08		
 ai-features	agent_sandboxes	2026-11-10		
 ai-features	agent_send_overlay	2026-11-10		
 ai-features	agent_send_overlay_active	2026-11-10		
@@ -507,6 +515,7 @@ ai-features	agent_type	2026-11-10
 ai-features	agent_type_picker	2026-11-24		
 ai-features	agent_ui_loading_state	2026-11-10		
 ai-features	agent_unavailable	2026-11-10		
+ai-features	agent_update_in_progress	2026-12-08		
 ai-features	agent_url_not_within	2026-11-13		
 ai-features	agent_url_shared_domain	2026-11-30		
 ai-features	agent_urls	2026-11-11		
@@ -599,6 +608,7 @@ ai-features	agentic_ia_slackbot	2026-11-10
 ai-features	agentic_ia_slackbot_history_secondary	2026-12-02		
 ai-features	agentic_ia_slackbot_jellyfish	2026-11-10		
 ai-features	agentic_ia_slackbot_jellyfish_composer	2026-11-10		
+ai-features	agentic_ia_slackbot_jellyfish_hover_ux	2026-12-08		
 ai-features	agentic_ia_slackbot_jellyfish_keep_chatting	2026-11-10		
 ai-features	agentic_ia_slackbot_jellyfish_open_slackbot	2026-11-10		
 ai-features	agentic_ia_slackbot_jellyfish_prompt_sent	2026-11-10		
@@ -1606,6 +1616,7 @@ ai-features	no_agent	2026-11-20
 ai-features	no_agent_urls_condition	2026-11-13		
 ai-features	no_slackbot_access	2026-12-04		
 ai-features	no_slackbot_dm	2026-12-04		
+ai-features	not_a_binding_agent	2026-12-08		
 ai-features	not_a_skill	2026-11-10		
 ai-features	not_agent_app	2026-11-10		
 ai-features	not_agent_channel	2026-11-20		
@@ -8500,7 +8511,7 @@ analytics-events	entry_point: business_plus_saml_sso_admin_menu_trigger	2026-11-
 analytics-events	entry_point: business_plus_sidebar_header_trigger	2026-11-10		
 analytics-events	entry_point: business_plus_workspace_menu_trigger	2026-11-10		
 analytics-events	entry_point: button	2026-12-02		
-analytics-events	entry_point: calendar_modifier	2026-12-05		
+analytics-events	entry_point: calendar_modifier	2026-12-05	2026-12-08	2026-12-08
 analytics-events	entry_point: call-upgrade-modal	2026-11-10		
 analytics-events	entry_point: calls-admin-workspace-settings	2026-11-10		
 analytics-events	entry_point: calls-shortcut-modal	2026-11-10		
@@ -8549,6 +8560,7 @@ analytics-events	entry_point: channel_sidebar_slack_connect_options	2026-11-10
 analytics-events	entry_point: channel_sidebar_slack_connect_right_click	2026-11-10		
 analytics-events	entry_point: channel_sidebar_slackbot_conversation_click	2026-11-24		
 analytics-events	entry_point: chat	2026-11-10		
+analytics-events	entry_point: click	2026-12-08		
 analytics-events	entry_point: cmd_click	2026-11-10		
 analytics-events	entry_point: cmd_f	2026-12-01		
 analytics-events	entry_point: code_tab_peek	2026-11-10		
@@ -8558,6 +8570,7 @@ analytics-events	entry_point: compose-escape-hatch	2026-11-10
 analytics-events	entry_point: composer	2026-11-10		
 analytics-events	entry_point: composer_destination_mpdm_alert	2026-11-10		
 analytics-events	entry_point: composer_page	2026-11-10		
+analytics-events	entry_point: composer_slash	2026-12-08		
 analytics-events	entry_point: connected_section	2026-11-10		
 analytics-events	entry_point: connectors_section	2026-11-10		
 analytics-events	entry_point: context_menu	2026-11-10		
@@ -8606,6 +8619,9 @@ analytics-events	entry_point: embedded_message_header	2026-11-10
 analytics-events	entry_point: emoji_picker	2026-11-10		
 analytics-events	entry_point: empty_drop_zone	2026-11-10		
 analytics-events	entry_point: eoy_biz_plus_gift_trial_tasklist	2026-11-25		
+analytics-events	entry_point: eoy_eot_modal	2026-12-08		
+analytics-events	entry_point: eoy_eot_recommender_coachmark	2026-12-08		
+analytics-events	entry_point: eoy_eot_recommender_compare_plans_modal	2026-12-08		
 analytics-events	entry_point: error	2026-12-05		
 analytics-events	entry_point: esc	2026-12-05		
 analytics-events	entry_point: expanded_window	2026-11-10		
@@ -11431,6 +11447,9 @@ api-methods	agents.a2a.request	2026-11-28
 api-methods	agents.bindings.add	2026-11-25		
 api-methods	agents.bindings.detect	2026-11-28		
 api-methods	agents.bindings.draft	2026-11-25		
+api-methods	agents.bindings.get	2026-12-08		
+api-methods	agents.bindings.list	2026-12-08		
+api-methods	agents.bindings.remove	2026-12-08		
 api-methods	agents.bindings.request	2026-11-28		
 api-methods	agents.bindings.test	2026-11-25		
 api-methods	agents.bindings.update	2026-12-08		
@@ -13200,6 +13219,9 @@ api-methods-upstream	agents.a2a.request	2026-11-28
 api-methods-upstream	agents.bindings.add	2026-11-25		
 api-methods-upstream	agents.bindings.detect	2026-11-28		
 api-methods-upstream	agents.bindings.draft	2026-11-25		
+api-methods-upstream	agents.bindings.get	2026-12-08		
+api-methods-upstream	agents.bindings.list	2026-12-08		
+api-methods-upstream	agents.bindings.remove	2026-12-08		
 api-methods-upstream	agents.bindings.request	2026-11-28		
 api-methods-upstream	agents.bindings.test	2026-11-25		
 api-methods-upstream	agents.bindings.update	2026-12-08		
@@ -14977,7 +14999,7 @@ assets	calendar_apps.svg	2026-11-10
 assets	canvas-ai-modal-header.png	2026-11-10	2026-12-03	2026-12-04
 assets	canvas-controller-0db2424d13af4563.css	2026-11-12	2026-11-12	2026-11-12
 assets	canvas-controller-127416889b620990.css	2026-11-11	2026-11-11	2026-11-12
-assets	canvas-controller-2895edb63854a27a.css	2026-12-08		
+assets	canvas-controller-2895edb63854a27a.css	2026-12-08	2026-12-08	2026-12-08
 assets	canvas-controller-28a676f9f570c338.css	2026-11-11	2026-11-11	2026-11-11
 assets	canvas-controller-2a88bfec92e3059f.css	2026-11-12	2026-11-13	2026-11-13
 assets	canvas-controller-302bdc966061d3f7.css	2026-11-24	2026-11-24	2026-11-24
@@ -14991,9 +15013,11 @@ assets	canvas-controller-68f2a813c9f78046.css	2026-11-24	2026-11-24	2026-11-24
 assets	canvas-controller-6c007628d4959dbb.css	2026-12-05	2026-12-07	2026-12-08
 assets	canvas-controller-6ec811f9f2625da0.css	2026-11-24	2026-12-01	2026-12-02
 assets	canvas-controller-7098746421f7d662.css	2026-12-03	2026-12-03	2026-12-04
+assets	canvas-controller-711294b4335a7df1.css	2026-12-08		
 assets	canvas-controller-746985594041e774.css	2026-11-12	2026-11-13	2026-11-13
-assets	canvas-controller-8fe160d1cb9b2b57.css	2026-12-08		
+assets	canvas-controller-8fe160d1cb9b2b57.css	2026-12-08	2026-12-08	2026-12-08
 assets	canvas-controller-91ac742ed5f2b7d6.css	2026-11-13	2026-11-13	2026-11-13
+assets	canvas-controller-962a68378d975e17.css	2026-12-08		
 assets	canvas-controller-9f809e92b27e230d.css	2026-11-11	2026-11-11	2026-11-11
 assets	canvas-controller-a76064f61eadb9fc.css	2026-11-13	2026-11-14	2026-11-14
 assets	canvas-controller-ab9ce818afdbad71.css	2026-11-20	2026-11-23	2026-11-24
@@ -15098,7 +15122,7 @@ assets	crawl.svg	2026-11-10
 assets	create_canvas-dark.gif	2026-11-10		
 assets	create_slack_connect-dark.gif	2026-11-10		
 assets	critical-apps-card.png	2026-11-10		
-assets	crmImg.png	2026-11-10		
+assets	crmImg.png	2026-11-10	2026-12-08	2026-12-08
 assets	crmModal.png	2026-11-10		
 assets	crmModalLocales.png	2026-11-10		
 assets	crown.svg	2026-11-10		
@@ -15745,6 +15769,7 @@ assets	slackbot-banner-image-small.png	2026-11-10
 assets	slackbot-banner-image.png	2026-11-10		
 assets	slackbot-celebrate-dark.gif	2026-11-10		
 assets	slackbot-celebrate-light.gif	2026-11-10		
+assets	slackbot-color@2x.png	2026-12-08		
 assets	slackbot-in-channels-coachmark-hero.png	2026-11-10		
 assets	slackbot-tasks-dark.gif	2026-11-10		
 assets	slackbot.png	2026-11-10		
@@ -36684,6 +36709,7 @@ enums	ZOOM_IN_NUMPAD=menuitem-zoom-in-numpad	2026-10-23
 enums	ZOOM_OUT=menuitem-zoom-out	2026-10-23		
 enums	ZOOM_OUT_NUMPAD=menuitem-zoom-out-numpad	2026-10-23		
 enums	ZOOM_RESET=menuitem-zoom-reset	2026-10-23		
+error-codes	a2a_agent_already_installed	2026-12-08		
 error-codes	a2a_card_auth_failed	2026-11-28		
 error-codes	a2a_card_fetch_failed	2026-11-28		
 error-codes	a2a_card_missing_endpoint	2026-11-28		
@@ -36692,10 +36718,13 @@ error-codes	a2a_card_supply_not_allowed	2026-11-28
 error-codes	a2a_card_unsupported	2026-11-28		
 error-codes	a2a_credential_incomplete	2026-11-28		
 error-codes	a2a_credential_invalid	2026-11-28		
+error-codes	a2a_installed_agent_change_unsupported	2026-12-08		
 error-codes	a2a_invalid_url	2026-11-28		
 error-codes	a2a_salesforce_not_authed	2026-11-28		
 error-codes	a2a_salesforce_org_ambiguous	2026-11-28		
 error-codes	a2a_salesforce_org_not_connected	2026-11-28		
+error-codes	a2a_static_auth_store_failed	2026-12-08		
+error-codes	a2a_static_auth_unavailable	2026-12-08		
 error-codes	a2a_url_not_https	2026-11-28		
 error-codes	accept_not_allowed	2026-11-10		
 error-codes	accepter_email_not_verified	2026-11-10		
@@ -36714,14 +36743,24 @@ error-codes	admin_unavailable	2026-11-10
 error-codes	agent_actions_not_found	2026-11-10		
 error-codes	agent_already_in_huddle	2026-11-20		
 error-codes	agent_app_not_found	2026-11-10		
+error-codes	agent_binding_changed	2026-12-08		
+error-codes	agent_binding_contains_credential	2026-12-08		
+error-codes	agent_binding_credential_not_allowed	2026-12-08		
+error-codes	agent_binding_credential_required	2026-12-08		
+error-codes	agent_binding_invalid	2026-12-08		
+error-codes	agent_binding_update_incomplete	2026-12-08		
+error-codes	agent_binding_update_key_only	2026-12-08		
+error-codes	agent_binding_update_not_allowed	2026-12-08		
 error-codes	agent_disabled	2026-11-10		
 error-codes	agent_is_not_cka	2026-11-10		
 error-codes	agent_not_found	2026-11-10		
+error-codes	agent_pending_approval	2026-12-08		
 error-codes	agent_session_not_found	2026-11-10		
 error-codes	agent_skill_limit_reached	2026-12-02		
 error-codes	agent_state_invalid_type	2026-11-10		
 error-codes	agent_state_not_found	2026-11-10		
 error-codes	agent_unavailable	2026-11-10		
+error-codes	agent_update_in_progress	2026-12-08		
 error-codes	agentforce_payload_update_failed	2026-11-10		
 error-codes	all_invites_failed	2026-11-10		
 error-codes	already_answered	2026-11-20		
@@ -37504,6 +37543,7 @@ error-codes	no_valid_report_ids	2026-11-10
 error-codes	no_valid_role_scopes	2026-11-10		
 error-codes	no_valid_scopes	2026-11-10		
 error-codes	no_valid_users	2026-11-10		
+error-codes	not_a_binding_agent	2026-12-08		
 error-codes	not_a_sidekick	2026-11-30		
 error-codes	not_a_skill	2026-11-10		
 error-codes	not_a_valid_https_url	2026-11-10		
@@ -38002,6 +38042,7 @@ errors	agent_actions_not_found	2026-10-23
 errors	agent_binding_credential_not_allowed	2026-11-28		
 errors	agent_binding_credential_required	2026-11-28		
 errors	agent_binding_invalid	2026-11-28		
+errors	agent_binding_update_not_allowed	2026-12-08		
 errors	agent_hover_card_access_check_failed	2026-11-04		
 errors	agent_mention_redirect_file	2026-10-21		
 errors	agent_not_found	2026-10-23		
@@ -38165,6 +38206,7 @@ errors	channel_purpose	2026-10-21
 errors	channel_resources	2026-10-21		
 errors	channel_revoke	2026-10-27		
 errors	channel_section	2026-10-21		
+errors	channel_settings_icon_emoji	2026-12-08		
 errors	channel_setup_invite_people	2026-12-01		
 errors	channel_shared_with_nonapproved_team	2026-10-21		
 errors	channel_summaries_viewed_count	2026-10-23		
@@ -38222,6 +38264,7 @@ errors	convert_to_private	2026-10-23
 errors	convert_to_public	2026-10-23		
 errors	could_not_insert_file	2026-10-21		
 errors	create_beta_app	2026-10-23		
+errors	create_channel_modal_icon_emoji	2026-12-08		
 errors	create_channel_modal_speedbump	2026-10-23		
 errors	create_failed	2026-10-23		
 errors	create_gdoc_dialog	2026-10-22		
@@ -38940,12 +38983,14 @@ errors	terms_of_service	2026-10-23
 errors	thread_footer	2026-10-23		
 errors	thumbnail_load_failure	2026-10-21		
 errors	today_email_highlights_connect	2026-10-23		
+errors	today_external_highlights_connect	2026-12-08		
 errors	today_focus_rate_limited	2026-10-23		
 errors	todos_page_salesforce_task_todos	2026-10-21		
 errors	toggle_link_enabled_column_false	2026-10-23		
 errors	toggle_link_enabled_column_true	2026-10-23		
 errors	token_not_found	2026-10-21		
 errors	too_large	2026-10-27		
+errors	too_many	2026-12-08		
 errors	too_many_bookmarks	2026-10-23		
 errors	too_many_emoji	2026-10-21		
 errors	too_many_exclusions	2026-10-23		
@@ -39001,6 +39046,7 @@ errors	update_huddle_calendar_invite_preference	2026-10-23
 errors	update_user_profile	2026-10-23		
 errors	upfront_segmentation_answered	2026-10-23	2026-10-29	2026-10-29
 errors	upgrade_modal	2026-10-23		
+errors	uploads_off	2026-12-08		
 errors	upstream_connect_failed	2026-10-21		
 errors	url_too_long	2026-12-04		
 errors	use_auth_url	2026-10-22		
@@ -39191,6 +39237,7 @@ experiments	agentic_ia_search_unified_browsers	2026-10-23	2026-11-04	2026-11-04
 experiments	agentic_ia_sidebar_filter	2026-10-23		
 experiments	agentic_ia_slackbot_history_secondary	2026-12-02		
 experiments	agentic_ia_slackbot_jellyfish	2026-11-04		
+experiments	agentic_ia_slackbot_jellyfish_hover_ux	2026-12-08		
 experiments	agentic_ia_slackbot_rev2	2026-11-03		
 experiments	agentic_ia_slackbot_sessions_in_slackbot	2026-10-23		
 experiments	agentic_ia_slackbot_split_label	2026-11-20		
@@ -39722,6 +39769,7 @@ experiments	free_pro_sampling_big_mode_bug_fixes	2026-10-23	2026-11-25	2026-11-2
 experiments	free_pro_sampling_big_mode_fast_follows	2026-10-23	2026-11-25	2026-11-25
 experiments	free_team_data_deletion_notifications	2026-10-23	2026-11-07	2026-11-07
 experiments	friendly_channel_names	2026-10-23		
+experiments	friendly_channel_names_icon_emoji	2026-12-08		
 experiments	frontline_translations_fast_follow	2026-11-13	2026-11-20	2026-11-20
 experiments	frontline_users	2026-10-23		
 experiments	frontline_users_csv_upload_skipped_users	2026-10-30	2026-11-03	2026-11-03
@@ -41033,6 +41081,7 @@ experiments-upstream	agentic_ia_quiet_badging	2026-11-10
 experiments-upstream	agentic_ia_sidebar_filter: bottom_synth, top_list	2026-11-10		
 experiments-upstream	agentic_ia_slackbot_history_secondary: on	2026-12-02		
 experiments-upstream	agentic_ia_slackbot_jellyfish: on	2026-11-10		
+experiments-upstream	agentic_ia_slackbot_jellyfish_hover_ux: on	2026-12-08		
 experiments-upstream	agentic_ia_slackbot_rev2: on	2026-11-10		
 experiments-upstream	agentic_ia_slackbot_sessions_in_slackbot: on	2026-11-10		
 experiments-upstream	agentic_ia_slackbot_split_label: on	2026-11-20		
@@ -41528,6 +41577,7 @@ experiments-upstream	free_pro_sampling_big_mode_bug_fixes: on	2026-11-10	2026-11
 experiments-upstream	free_pro_sampling_big_mode_fast_follows: on	2026-11-10	2026-11-25	2026-11-25
 experiments-upstream	free_team_data_deletion_notifications: on	2026-11-10		
 experiments-upstream	friendly_channel_names: on	2026-11-10		
+experiments-upstream	friendly_channel_names_icon_emoji: on	2026-12-08		
 experiments-upstream	frontline_translations_fast_follow: on	2026-11-12	2026-11-20	2026-11-20
 experiments-upstream	frontline_users: on	2026-11-10		
 experiments-upstream	gantry_manage_agentforce_v2: on	2026-11-20		
@@ -44782,8 +44832,8 @@ lottie-animations	lottie-legacy-modern-components-upgrades-assets-slack-connect.
 lottie-animations	lottie-legacy-modern-components-upgrades-assets-templates.json	2026-11-10		
 lottie-animations	lottie-legacy-modern-components-upgrades-assets-{locale}-message_history-{locale}.json	2026-11-10		
 lottie-animations	lottie-legacy-modern-components-upgrades-assets-{locale}-slack_connect-{locale}.json	2026-11-10		
-lottie-animations	lottie-legacy-modern-components-upgrades-crm-upsell-animations-localized-{locale}-slackbot-crm.json	2026-11-10		
-lottie-animations	lottie-legacy-modern-components-upgrades-crm-upsell-animations-slackbot-crm.json	2026-11-10		
+lottie-animations	lottie-legacy-modern-components-upgrades-crm-upsell-animations-localized-{locale}-slackbot-crm.json	2026-11-10	2026-12-08	2026-12-08
+lottie-animations	lottie-legacy-modern-components-upgrades-crm-upsell-animations-slackbot-crm.json	2026-11-10	2026-12-08	2026-12-08
 lottie-animations	lottie-legacy-modern-components-upgrades-dunning-notify-owner-lottie.json	2026-11-10		
 lottie-animations	lottie-legacy-modern-components-upgrades-dunning-payment-failed-lottie.json	2026-11-10		
 lottie-animations	lottie-legacy-modern-components-upgrades-free-pro-pocket-guide-v3-assets-workflow-builder-modal-header-animation.json	2026-11-10		
@@ -48535,6 +48585,7 @@ prefs	onboarding: team_industry	2026-11-10
 prefs	onboarding: tractor_channel_name	2026-11-10		
 prefs	onboarding: user_onboarding_team_size_category	2026-11-10		
 prefs	org: admin_customized_quick_reactions	2026-11-10		
+prefs	org: agent_sandbox_org	2026-12-08		
 prefs	org: ai_apps_settings	2026-11-10		
 prefs	org: all	2026-11-10		
 prefs	org: allow_account_type_edit_channel_workspaces_override	2026-11-10		

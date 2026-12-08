@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "coverage": {"web":{"apiMethods":1713,"featureFlags":1886},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":602},"ios":{"apiMethods":null,"featureFlags":null}},
+ "coverage": {"web":{"apiMethods":1716,"featureFlags":1888},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":602},"ios":{"apiMethods":null,"featureFlags":null}},
  "notes": {
    "web": "api-methods.txt; flags: feature-flags.txt (prefix dropped) and experiments.txt",
    "desktop": "only the Electron shell's own API calls; the app runs the web client for everything else, which is not repeated here. No flag list is mined.",
    "android": "api-methods.txt; flags: android_* feature flags and the web flag names the app also reads (shared-flags.txt)",
    "ios": "not mined: App Store binaries are FairPlay-encrypted, only store metadata is available. Absent from a row means unknown, not missing."
  },
- "summary": {"apiMethods":{"web":1181,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1861,"android":577,"web+android":25}},
+ "summary": {"apiMethods":{"web":1184,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1863,"android":577,"web+android":25}},
  "apiMethods": {
   "activity.archive": ["web","android"],
   "activity.badgeCounts": ["android"],
@@ -194,6 +194,9 @@
   "agents.bindings.add": ["web"],
   "agents.bindings.detect": ["web"],
   "agents.bindings.draft": ["web"],
+  "agents.bindings.get": ["web"],
+  "agents.bindings.list": ["web"],
+  "agents.bindings.remove": ["web"],
   "agents.bindings.request": ["web"],
   "agents.bindings.test": ["web"],
   "agents.bindings.update": ["web"],
@@ -1976,6 +1979,7 @@
   "agentic_ia_sidebar_filter": ["web"],
   "agentic_ia_slackbot_history_secondary": ["web"],
   "agentic_ia_slackbot_jellyfish": ["web"],
+  "agentic_ia_slackbot_jellyfish_hover_ux": ["web"],
   "agentic_ia_slackbot_rev2": ["web"],
   "agentic_ia_slackbot_sessions_in_slackbot": ["web"],
   "agentic_ia_slackbot_split_label": ["web"],
@@ -3111,6 +3115,7 @@
   "forwarding_save_as_draft": ["web"],
   "fragment_collection_limit_15000": ["web"],
   "friendly_channel_names": ["web"],
+  "friendly_channel_names_icon_emoji": ["web"],
   "frontline_users": ["web"],
   "gantry_manage_channels": ["web"],
   "gantry_manage_email_domains_v2": ["web"],

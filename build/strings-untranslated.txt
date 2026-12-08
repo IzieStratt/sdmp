@@ -139,6 +139,7 @@ Allow automatic AI notes
 Allow automation unfurls to show record details too
 Allow for all objects except excluded ones
 Allow only for some objects
+Allow people to choose
 Allow requests from members
 Allow these people to access this source in AI search
 Allowed IP ranges
@@ -159,6 +160,7 @@ Allows the app to read the profile of signed-in users. It also allows the app to
 Already assigned
 Also reset password
 Also sign user out of Slack
+Always prompt users to add alt text when attaching images
 An email address is required to reactivate this user
 Any change in visibility is forward looking only.
 Any custom setting
@@ -202,6 +204,7 @@ Are you sure you want to restrict this for everyone?
 Assign Organizations Wide Role
 Assign role
 Authenticate another way
+Authorization
 Auto
 Automatic acceptance
 Automatic user account mapping
@@ -236,6 +239,7 @@ C#
 C++
 CSS
 CUSTOMIZED
+Calendar huddle privacy
 Callback IDs can’t be longer than {num} characters.
 Can access channel names/metadata
 Can access files
@@ -259,6 +263,8 @@ Cancel this app request?
 Cannot add any more members
 Cannot add yourself to private channels
 Cannot remove yourself from the workspace.
+Canvas Retention
+Canvas and List Retention
 Can’t connect to {serverName}
 Can’t have spaces
 Can’t have special characters (e.g. @, $, %, =) or emojis
@@ -385,6 +391,7 @@ Create records
 Creation date
 Crystal
 Currently in {numPrivateChannels, plural, =1 {a private channel} other {# private channels}}
+Customer acknowledgement required
 Cypher
 D
 Darn, that name is already taken. Try another one?
@@ -445,6 +452,7 @@ Directly to everyone who can manage Slack Connect
 Disable 2FA
 Disable two-factor authentication
 Disable two-factor authentication?
+Disabling Member Overrides will remove all overrides currently in place on DMs, MPDMs and channels. When disabled they will default to the Org wide policy (or Workspace policy). Verify the customer has been informed and the appropriate actions have been taken. The customer can run a channel audit export to review all current member overrides.
 Disallowed objects
 Discard entered ranges?
 Disclaimer: Generative AI can produce inaccurate or harmful responses. Make sure people review the output for accuracy and safety. They assume responsibility for how the outcomes of this agent are applied.
@@ -536,6 +544,7 @@ Error report:
 Everyone except specific people
 Everyone except {counts}
 Everyone in the organization
+Everyone must request to join a calendar huddle, including people in your org. All calendar huddles will have this setting.
 Everyone with server access
 Everyone with server access, except specific people or groups
 Everyone, except guests (default)
@@ -578,6 +587,7 @@ Failed to save settings. Please try again later.
 Failed to update Slackbot setting. Please try again.
 Failed to update integration. Before changing Salesforce organizations, a Sales Admin needs to disconnect this integration in Sales settings.
 Failed to update setting. Please try again later.
+File Retention
 File download settings updated
 File uploads
 Filter by channel owner
@@ -668,6 +678,7 @@ In another workspace
 In order to use our services, you must agree to all the Terms of Services and to collection and use of your personal information.
 In workspace
 Inactive ({count})
+Include a link to your organization’s alt text policy
 Includes external people, guests, and your coworkers
 Install an app
 Install the App on GitHub
@@ -712,7 +723,6 @@ JavaScript
 Join {teamName} ({memberCount, plural, =1 {# member} other {# members}})
 Joining external workspaces
 Julia
-Keep Request
 Keep Requests
 Keep messages forever
 Keep the current limit set by your organization
@@ -730,6 +740,7 @@ Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
 Limited access group updated
 Lisp
+List Retention
 Literate Haskell
 Loading channels…
 Log users out every {duration} {units}
@@ -776,8 +787,6 @@ Manage domain restrictions
 Manage domains and authentication
 Manage external content domains
 Manage your MCP servers connected to Slack and control how your tools are used.
-Manage your customers and enhance your efficiency with Business+'s premium features.
-Manage your customers and enhance your efficiency with Business+'s premium features. Try it with a {trialDurationInDays}-day trial.
 Manage your team better with enhanced control and work faster with advanced AI and automations.
 Manager App ID
 Mandatory mobile browser disabled
@@ -804,6 +813,7 @@ Members using this domain can only accept Slack Connect invites from {orgName}
 Membership limit updated
 Menu actions for 
 Menu actions for {name}
+Message Retention
 Message history settings updated
 Messages can’t be more than 4000 characters
 Messages from my app are free of typos and grammatical errors.
@@ -986,6 +996,7 @@ Pending invitations
 Pending verification
 People and groups
 People and groups for {objectLabel}
+People with their email address
 Perl
 Permanently delete {possessiveTargetName} profile?
 Permission updated.
@@ -1006,7 +1017,9 @@ Please enter a valid App ID.
 Please enter an App ID.
 Please enter at least one letter for your Workspace URL.
 Please enter up to 21 characters for your Workspace URL.
+Please enter your full name
 Please fill in a username.
+Please include information about who is requesting this update, and your name.
 Please select a list.
 Please select a rating
 Policies
@@ -1099,6 +1112,7 @@ Renew to the new Enterprise+ to get access to enterprise search and AI search no
 Reorder Automation Rules
 Reorder list
 Reorder table menu actions for {rule}
+Request Submitted
 Request for {appName} resolved and removed from the list
 Request type
 Request was not {invalidApprovalsText}
@@ -1115,6 +1129,7 @@ Reset Password
 Reset Password & Sign Out
 Reset Search
 Resolution
+Respect user-level preferences for alt text reminders
 Restrict AI use of this channel’s content 
 Restrict Access
 Restrict Slackbot edits to assigned layouts
@@ -1409,6 +1424,7 @@ The MCP server is not active. Please enable it in Salesforce before trying again
 The Slack verification record for {recordName} doesn’t match. Change it to the value from the previous step, then check again.
 The TXT record for {recordName} hasn’t appeared yet. DNS changes can take up to 24 hours, so check again later.
 The categories of personal information that Slack collects from you to create a Workspace account include:
+The customer has acknowledged that enabling this option will disable their current file retention settings. Files with no active shares will be deleted after a 30-day grace period.
 The email that was associated with this deactivated account will be available. When this account is reactivated, the user will need to verify the updated email address.
 The following {count, plural, =1 {member} other {members}} could not be removed from {channelName}:
 The list of teams you can join is no longer available because the session has expired.
@@ -1543,7 +1559,6 @@ Transfer the ownership of {name}’s {fileType, select, quip {canvases} other {l
 Transfer {fileType, select, quip {canvas} other {lists}} ownership
 Transform your work with Business+ advanced AI and security
 Transform your work with Business+ advanced AI and security.
-Transform your work with Slack CRM and advanced AI.
 Try a Different Email
 Try a different email
 Two-Factor (2FA)
@@ -1671,6 +1686,7 @@ When a member requests an app to install, you’ll see their requests here.
 When a member sends a Slack Connect invitation, you’ll see it here.
 When a member sends or receives a Slack Connect invitation, you’ll see it here.
 When an organization installs the Slack Code app, it shows up here for you to approve. Already installed it? Enter the organization’s name below.
+When creating a calendar huddle, people can choose between “Only people in your org“ and “By request only“ for the privacy setting. If a huddle is set to “Only people in your org“, people from your organization can join instantly.
 When enabled, Slackbot can access and use data from this Salesforce organization when generating Al responses.
 When enabled, Slackbot can create new records and update existing records in this Salesforce organization. Requires data access to be enabled.
 When enabled, Slackbot can create, update, and delete records in this Salesforce organization. Requires data access to be enabled.
