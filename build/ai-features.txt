@@ -330,6 +330,7 @@ agent_view_tab_peek
 agent_whisper
 agent_whisper_attachment
 agent_whispers
+agent_whispers_pilot_rollout
 agentforce
 agentforce_access_cache_stale
 agentforce_admin_slackbot_fe
@@ -367,6 +368,7 @@ agentic_ia_browse_files_sections_prototype
 agentic_ia_browse_toolbar_search
 agentic_ia_day_glance
 agentic_ia_day_glance_calendar_icon
+agentic_ia_drafts_and_sent
 agentic_ia_experimental
 agentic_ia_experimental_override_toggle
 agentic_ia_feedback
@@ -378,6 +380,7 @@ agentic_ia_nav_activity_notification_count
 agentic_ia_nav_activity_todo_count
 agentic_ia_nav_agenda_drafts_count
 agentic_ia_nav_agenda_todo_count
+agentic_ia_nav_count_badge
 agentic_ia_nav_divider
 agentic_ia_nav_sidebar_filter
 agentic_ia_opt_in
@@ -391,6 +394,7 @@ agentic_ia_quiet_badging
 agentic_ia_sidebar_admin_requests
 agentic_ia_sidebar_agenda
 agentic_ia_sidebar_browse
+agentic_ia_sidebar_drafts_sent
 agentic_ia_sidebar_filter
 agentic_ia_sidebar_inbox
 agentic_ia_sidebar_nav
@@ -545,7 +549,6 @@ ai_attached_message_translation_ready
 ai_automatic_huddle_notes_error
 ai_business_plus_offer_modal
 ai_calendar_prep_created
-ai_channel_exclusions
 ai_channel_join_reason
 ai_channel_join_reason_completed
 ai_channel_summary
@@ -829,6 +832,7 @@ call_member_agent_sandbox_signin_link
 call_member_agent_sandboxes_create
 call_member_agent_sandboxes_list
 cant_invite_agent
+canvas_agent_version_history_slackbot
 canvas_ai
 canvas_ai_a11y_preview
 canvas_ai_agent_task
@@ -1005,6 +1009,7 @@ email_draft_ai
 email_draft_ai_prompt_bar
 email_unlimited_slackbot_promo_q1fy27
 empty_state_create_with_slackbot
+enable_agent_sessions_view
 enable_recap_view
 enable_slackbot_form_toggle
 enable_slackbot_view
@@ -1014,6 +1019,7 @@ end_user_no_ai
 end_user_with_ai
 enterprise_search_settings_ai_addon_admins
 enterprise_search_settings_ai_addon_fallback
+eot_recommender_slackbot_response
 example_prompt
 exclude_from_ai
 exclude_from_slack_ai
@@ -1094,6 +1100,7 @@ gpt_live_call_rating_toast_not_helpful
 gpt_live_call_switch_workspace_confirm
 gpt_live_call_workspace
 gpt_live_microphone_option
+gpt_live_microphone_settings
 gpt_live_prompt_card
 gpt_live_prompt_card_collapsed
 gpt_live_prompt_card_hide
@@ -1149,9 +1156,18 @@ hide_slackbot_task_bot_dms_in_sidebar
 honesty_prompt
 huddle_agents
 huddle_ai_notes
-huddle_invite_agent_button
+huddle_floating_ask_slackbot_docked_button
+huddle_floating_ask_slackbot_entry
+huddle_floating_ask_slackbot_input
+huddle_floating_ask_slackbot_send
+huddle_floating_composer_card_prompt
+huddle_floating_composer_card_prompts
+huddle_floating_slackbot_dock
+huddle_floating_slackbot_panel
+huddle_floating_slackbot_panel_dock_button
+huddle_floating_slackbot_panel_minimize_button
+huddle_invite_agent_consent
 huddle_invite_agent_error
-huddle_invite_agents_section
 huddle_meeting_assistant_menu_item
 huddle_participant_agent_badge
 huddle_slackbot
@@ -1224,6 +1240,7 @@ llm_task_stream_updated
 load_skill
 load_skills_library_hero_banner
 local_agent_sessions
+local_agent_sessions_
 local_agents
 manage_agent
 manage_ai_permissions
@@ -1468,7 +1485,6 @@ prompt_has_connector_step
 prompt_input
 prompt_is_slash_command
 prompt_not_found
-prompt_padding__x7cyx
 prompt_share_dialog
 prompt_share_dialog_copy_prompt_link_speed_bump
 prompt_share_dialog_header
@@ -1484,7 +1500,6 @@ prompt_suggestion
 prompt_text
 prompt_too_long
 prompts
-prompts__iafcz
 provisioned_agent_is_not_cka
 quip_permissions_request_slackbot
 real_time_recap
@@ -1534,10 +1549,12 @@ redeem_ai_workspace_trial
 reinstall_agent
 rename_agent_thread
 request_biz_plus_slackbot
+request_skill_reactivation_modal
 request_to_purchase_biz_plus_feature_trial_slackbot_message
 request_to_purchase_biz_plus_slackbot_message
 request_to_purchase_upvote_slackbot_message
 requests_destination_slackbot
+reset_slackbot_rules_dialog
 restore_ai_response
 restructure_ai_feedback_modal
 resurrected_user_welcome_ai_channel_section
@@ -1718,6 +1735,7 @@ skill_support_disabled
 skill_unpublish_from_catalog_failed
 skills
 skills_announcement_day_one_redirect
+skills_button
 skills_command_autocomplete_menu_header
 skills_create_menu
 skills_installed
@@ -1867,7 +1885,6 @@ slack_mcp_server
 slack_system_user_slackbot_banner
 slackbot
 slackbot_3p_handoff
-slackbot__k6a5r
 slackbot_add_server_ux_revamp
 slackbot_admin_enablement
 slackbot_admin_nav
@@ -2304,6 +2321,9 @@ slackbot_request_plus_purchase_modal_callback_id
 slackbot_response
 slackbot_responses_disabled
 slackbot_routed
+slackbot_rules_kept_alert
+slackbot_rules_kept_alert_dismissed
+slackbot_rules_reset
 slackbot_rules_save_failed
 slackbot_rules_unavailable
 slackbot_rules_version_conflict

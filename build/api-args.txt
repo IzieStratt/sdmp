@@ -66,6 +66,7 @@ agents.bindings.detect: url
 agents.bindings.draft: mode, url
 agents.bindings.request: binding, is_personal
 agents.bindings.test: binding, message
+agents.bindings.update: app_id
 agents.mcp.settings.list: agent_app_id
 agents.mcp.settings.listTools: agent_app_id, cursor, server_id
 agents.mcp.settings.setServerEnabled: agent_app_id, is_enabled, server_id
@@ -139,7 +140,7 @@ ai.alpha.slackbot.skills.listRecommended: types
 ai.alpha.slackbot.skills.publishToCatalog: category, skill_file_id
 ai.alpha.slackbot.skills.recordView: file_id
 ai.alpha.slackbot.skills.removeFromLibrary: skill_id
-ai.alpha.slackbot.skills.requestReactivation: skill_file_id
+ai.alpha.slackbot.skills.requestReactivation: message, skill_file_id
 ai.alpha.slackbot.skills.resolveBuiltinReferences: builtin_skill_ids
 ai.alpha.slackbot.skills.revokeShareLinks: skill_file_id
 ai.alpha.slackbot.skills.setAutoEnabled: permission_type, skill_file_id, usergroup_ids
@@ -214,7 +215,7 @@ apps.datasources.external.schema.objects.list: datasource_id, schema_object_id
 apps.datasources.external.schema.resync: datasource_id
 apps.home.open: app_id, app_installed_team_id
 apps.index.filters.list: team_id
-apps.index.list: category, cursor, filter, is_app_launcher, limit, team_id
+apps.index.list: category, cursor, filter, is_app_launcher, limit, sort, team_id
 apps.index.search: category, cursor, filter, is_app_launcher, limit, query, team_id
 apps.onboarding.list: source
 apps.profile.check: bot_user_ids
@@ -275,7 +276,7 @@ chat.postMessage: blocks, channel, text, thread_ts
 chat.refreshUnfurl: attachment_id, channel, entity_id, ts
 chat.removeFile: channel, file, ts
 chat.removeUnfurlLink: url
-chat.shareMessage: blocks, channel, client_msg_id, pending_slug_urls, share_channel, skip_dlp_user_warning, text, timestamp
+chat.shareMessage: blocks, channel, client_msg_id, file_ids, pending_slug_urls, share_channel, skip_dlp_user_warning, text, timestamp
 chat.slugifyUrl: channel, skip_simple_array_serialization_in_get_form_data, urls
 chat.unfurlContact: contact_user_id
 chat.update: channel, reply_broadcast, ts
@@ -307,13 +308,7 @@ client.counts: _x_reason, channel_ids, include_all_unreads, include_file_channel
 client.dms: count, cursor, include_channel, include_closed, priority_mode
 client.tbd.codeChannels.open: purpose
 client.tbd.facts.flag: action, fact_id, note
-client.tbd.facts.forMarking: cursor, limit
 client.tbd.facts.list: channel_id, message_ts, with_links
-client.tbd.facts.mark: fact_id, mark, note, source_id
-client.tbd.wiki.find: limit, name
-client.tbd.wiki.list: cursor, kind, limit, per_kind
-client.tbd.wiki.read: page_id
-client.tbd.wiki.unjoin: other_id, page_id
 connectInvites.list: channel, direction, include_invite_requests, invite_ids, invite_types, limit, only_pending_invites
 contacts.add: contact_card_id
 conversations.acceptSharedInvite: channel_name, free_trial_accepted, invite_id, is_private, sig
@@ -328,11 +323,10 @@ conversations.bulkRejoin: timestamp
 conversations.canCreateSharedInvite: channel_id
 conversations.canSetProperties: channel_id, props
 conversations.channelPrefixes.list: team_id
-conversations.close: channel, team
+conversations.close: channel
 conversations.convertToPrivate: channel, name, user_ids, workspace
-conversations.convertToPublic: action_type, channel, resource_id, resource_type, team
-conversations.create: resource_id, resource_type, team
-conversations.createChild: action_id, app_id, channel, client_token, include_primary_owner, include_profile_fields, message_ts, migrate_history_end_ts, migrate_history_start_ts, type, user_ids
+conversations.convertToPublic: channel, include_primary_owner, include_profile_fields
+conversations.createChild: channel, migrate_history_end_ts, migrate_history_start_ts, user_ids
 conversations.createFromDmMpdm: is_private, migrate_history_start_ts, name, source_channel_id, team_id, user_ids
 conversations.delete: channel
 conversations.emailaddresses.create: conversation_id
@@ -343,13 +337,11 @@ conversations.export: channel
 conversations.genericInfo: channels, updated_channels
 conversations.getRetention: channel
 conversations.history: channel, ignore_replies_and_broadcasts, inclusive, limit, oldest, slackbot_filter
-conversations.info: channel, display_counts, no_members, return_app_home, timezone_count
+conversations.info: channel, display_counts, return_app_home, timezone_count
 conversations.inviteShared: channel, external_limited, tracking_id
 conversations.join: channel, request_in_background
 conversations.joinConnectedShared: invite_id, sig
 conversations.joinPendingShared: invite_id, sig
-conversations.joinRequests.approveAll: channel_id, run_in_background, until
-conversations.joinRequests.denyAll: channel_id, run_in_background, until
 conversations.joinRequests.list: channel_id, cursor, limit
 conversations.kick: channel, user
 conversations.leave.recommendations: max_ts
@@ -413,7 +405,7 @@ emoji.collections.list: installed_only
 emoji.getInfo: name
 emoji.removeCollection: collection_id
 enterprise.apps.search: limit, query
-enterprise.channels.admin.listDefault: filename, limit, mime_type, open_edit, service_stub
+enterprise.channels.admin.listDefault: limit
 enterprise.channels.admin.removeDefault: channel
 enterprise.channels.admin.removeMandatory: channel, prefs
 enterprise.channels.admin.setDefault: channel, prefs
@@ -423,7 +415,6 @@ enterprise.migrations.getHistory: status
 enterprise.migrations.getStatus: include_enterprise_info, include_team_info, migration_id
 enterprise.prefs.setAndLock: prefs
 enterprise.teams.creationrequests.create: enterprise_token, name, reason
-enterprise.teams.info: client_req_id, count, cursor, search_session_id, view
 enterprise.teams.join: team
 enterprise.teams.joinrequests.create: team
 enterprise.teams.leave: team
@@ -594,7 +585,7 @@ lists.records.delete: id, list_id
 lists.records.deleteMultiple: ids, list_id
 lists.records.info: exclude_deprecated_values, id, include_is_subscribed, list_id
 lists.records.infoBatch: exclude_deprecated_values, ids, include_is_subscribed, list_id
-lists.records.list: archived, exclude_deprecated_values, include_subtasks, include_suggested, list_id
+lists.records.list: archived, exclude_deprecated_values, include_is_subscribed, include_subtasks, include_suggested, list_id
 lists.records.open: id, list_id
 lists.records.subscriptions.add: id, list_id
 lists.records.subscriptions.get: id, list_id
@@ -715,7 +706,7 @@ search.modules.channels: browse, channel_type, count, cursor, exclude_my_channel
 search.modules.external: app_id, client_req_id, cursor, highlight, query, query_rewrite_disabled, search_app_args
 search.modules.files: canvas_template_type_filter, count, exclude_org_visible, file_title_only, filters, module, only_org_visible, page, query, search_exclude_bots, skip_excluding_canned_templates, sort, sort_dir
 search.modules.workObjects: client_req_id, highlight, query, query_rewrite_disabled, search_only_my_channels, sort, sort_dir
-search.save: slackbot_thread_ts, terms, type
+search.save: channel_section_id, slackbot_thread_ts, terms, type
 search.team: query
 sfdc.activities.list: item_types, next_limit, owned_by_me, page_key, past_limit, record_id, relative_date_range, salesforce_org_id
 sfdc.activities.listForUser: include_completed, limit, salesforce_org_id
@@ -805,6 +796,7 @@ sharedInvites.revoke: id
 signin.confirmCode: code, email, intent, token
 signup.confirmEmail: confirmation_type, email, entry_point, intent, locale
 slackAi.permissions.getForUser: permissions
+slackbot.artifacts.list: cursor
 slackbot.mcp.callTool: arguments, executor_id, service_type, tool_name
 slackbot.mcp.discover: server_url
 slackbot.mcp.getToolResult: channel_id, message_ts, tool_use_id
@@ -845,7 +837,7 @@ stocks.earnings.info: symbol
 stocks.history.info: symbol
 stocks.metrics.info: symbol
 stocks.quotes.lookup: symbols
-subscriptions.thread.getTimestamps: cursor, fetch_threads_state, limit, mode, priority_mode
+subscriptions.thread.getTimestamps: cursor, fetch_threads_state, limit, mode, order_by, priority_mode
 subteams.info: usergroups
 subteams.validateHandle: handle, target_team
 subteams.validateName: name, target_team

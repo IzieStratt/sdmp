@@ -145,6 +145,7 @@ component: button
 component: calendar_empty_state
 component: calendar_error_state
 component: calendar_selector
+component: canvas_comment_hovercard
 component: canvas_create_menu
 component: canvas_edit_variables_modal
 component: canvas_empty_state_ai_footer
@@ -293,6 +294,7 @@ component: home_tab_nudge_animation
 component: home_tab_nudge_coachmark
 component: hover_card
 component: huddle_files_view_menu
+component: huddle_floating_card_composer
 component: huddle_invite_modal_free_banner
 component: huddle_invite_modal_trial_banner
 component: huddle_language_modal
@@ -1041,6 +1043,7 @@ element: UseBlank
 element: UseTemplate
 element: about_button
 element: accept
+element: accept_after_email_verification
 element: accept_all
 element: account_switcher_button
 element: action_item_card_click
@@ -3502,7 +3505,6 @@ element: workflow_publish_success
 element: workflow_result
 element: workflow_status_toast_close_button
 element: workflow_status_toast_expand_button
-element: workflow_template_create_scratch
 element: workflow_template_result
 element: workflows
 element: workflows_peek_item_click
@@ -3688,7 +3690,6 @@ entry_point: download_toast
 entry_point: downmarket_crm_admin_promo_banner
 entry_point: downmarket_crm_handraise_banner
 entry_point: downmarket_crm_tenured_upgrade_banner
-entry_point: draft_menu
 entry_point: drag
 entry_point: email_link_menu
 entry_point: email_object
@@ -3728,6 +3729,7 @@ entry_point: get-activity-item-menu-template
 entry_point: get-non-channel-activity-item-menu-template
 entry_point: get_started_app
 entry_point: get_started_main_view
+entry_point: gift_modal_manage_plan
 entry_point: global_create_menu
 entry_point: golden_gate_plus_trial_tasklist
 entry_point: guided_trials_peek_upgrade_cta
@@ -3832,6 +3834,7 @@ entry_point: pause_notification
 entry_point: paywall_preview_find_something
 entry_point: paywall_preview_meeting_prep
 entry_point: paywall_preview_needs_attention
+entry_point: pending-file
 entry_point: pending_dm
 entry_point: permalink
 entry_point: picker
@@ -3903,6 +3906,7 @@ entry_point: sidebar_link
 entry_point: sidebar_section_menu
 entry_point: signin
 entry_point: skill-overflow-actions
+entry_point: skills_button
 entry_point: slack-connect-hub
 entry_point: slack_ai_opt_out_client_footer
 entry_point: slack_connect_channel_modal
@@ -3954,6 +3958,7 @@ entry_point: swipe
 entry_point: tab_rail
 entry_point: task_detail_copy
 entry_point: task_history
+entry_point: team_creation_accept
 entry_point: team_creation_invite
 entry_point: team_menu
 entry_point: team_menu_trial_info
@@ -4345,6 +4350,7 @@ step: get_started_apple_hidden_email_confirm
 step: get_started_creator_landing_with_no_workspaces
 step: get_started_creator_landing_with_workspaces
 step: get_started_workspace_actions
+step: gift_animation
 step: global_trial_entry_point
 step: global_trial_start_modal
 step: hc_help_link
@@ -4569,6 +4575,7 @@ step: straight_to_paid_workspace_menu_secondary
 step: straight_to_paid_workspace_menu_secondary_upgrade_cta
 step: sync_option_viewed
 step: tabs_reveal_coachmark
+step: tasklist
 step: team_channel_name_validation
 step: team_name_validation
 step: team_site_workspace_members
@@ -4692,7 +4699,6 @@ step_variant: skipped
 step_variant: slack_connect_accept_errors
 step_variant: slack_connect_guidelines_link_intermediary_modal
 step_variant: slack_connect_list
-step_variant: slack_first_crm
 step_variant: slackbot
 step_variant: slackbot_dm
 step_variant: social
