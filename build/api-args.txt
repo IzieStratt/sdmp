@@ -281,6 +281,7 @@ chat.shareMessage: blocks, channel, client_msg_id, file_ids, pending_slug_urls, 
 chat.slugifyUrl: channel, skip_simple_array_serialization_in_get_form_data, urls
 chat.unfurlContact: contact_user_id
 chat.update: channel, reply_broadcast, ts
+client.apps.ui.actions.invoke: action_id, container, idempotency_key, payload
 client.codeChannels.action: action_key, channel_id, client_token
 client.codeChannels.addReviewComment: line, path, pending, pr_url, revision, side, text, thread_root_id
 client.codeChannels.browse: agent_user_id, archive_state, cursor, initiator_user_id, limit, origin_channel_id, query
@@ -346,7 +347,7 @@ conversations.joinPendingShared: invite_id, sig
 conversations.joinRequests.list: channel_id, cursor, limit
 conversations.kick: channel, user
 conversations.leave.recommendations: max_ts
-conversations.leave: channel
+conversations.leave: channel, file_id, key, scope
 conversations.list: exclude_archived, limit, types
 conversations.listPrefs: channel
 conversations.mark: channel, reason, ts
@@ -473,7 +474,7 @@ files.generateThumbnails: id, offset_ms
 files.getContentHtml: file_id
 files.getMetadata: file_id, limit, offset, type
 files.getProviderPreviewUrlForFileStore: file_url, provider_token
-files.getShares: file_id
+files.getShares: file_id, limit, share_type
 files.getUploadURL: alt_txt, client_context_team_id, context, filename, length, snippet_type, subtype
 files.getUploadURLForFileStore: files, filestore
 files.getViewerCounts: file_id
@@ -721,7 +722,6 @@ sfdc.approvals.getApprovalProgress: record_id, salesforce_org_id
 sfdc.autoStarter.integration.admin.addMembers: profile, salesforce_org_id, users
 sfdc.autoStarter.integration.admin.getLicensedMembers: salesforce_org_id
 sfdc.autoStarter.integration.admin.updateMemberProfile: profile, salesforce_org_id, user_id
-sfdc.checkListViewStaleness: date_last_fetched, record_ids, salesforce_org_id, sobject_api_name, step
 sfdc.checkUiApiCompatibility: as_integration_user, salesforce_org_id, sobject_api_name
 sfdc.eacConfigs.disconnect: salesforce_org_id
 sfdc.emailToCaseConfigs.delete: salesforce_org_id
@@ -770,6 +770,8 @@ sfdc.licenses.approval.request: salesforce_org_id
 sfdc.licenses.approval.review: action, profile, request_id, salesforce_org_id
 sfdc.listViews.loadPreferences: list_view_id, salesforce_org_id
 sfdc.listViews.savePreferences: list_view_id, preferences, salesforce_org_id
+sfdc.objectLabels.rename: object_api_name, plural_label, salesforce_org_id, singular_label, starts_with
+sfdc.objectLabels.reset: object_api_name, salesforce_org_id
 sfdc.objects.list: filters, salesforce_org_id
 sfdc.provisionOrg: skip_workspace_scan
 sfdc.records.changeOwner: current_owner_id, include_fields, last_fetch_date, new_owner_id, notify_new_owner, record_id, salesforce_org_id, sobject_api_name
@@ -838,6 +840,7 @@ stocks.earnings.info: symbol
 stocks.history.info: symbol
 stocks.metrics.info: symbol
 stocks.quotes.lookup: symbols
+stocks.symbols.lookup: symbols
 subscriptions.thread.getTimestamps: cursor, fetch_threads_state, limit, mode, order_by, priority_mode
 subteams.info: usergroups
 subteams.validateHandle: handle, target_team

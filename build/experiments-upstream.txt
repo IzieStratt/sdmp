@@ -98,6 +98,7 @@ agentic_ia_native_feedback_form: on
 agentic_ia_opt_in: on
 agentic_ia_opt_out: on
 agentic_ia_quiet_badging
+agentic_ia_sales_page: on
 agentic_ia_sidebar_filter: bottom_synth, top_list
 agentic_ia_slackbot_history_secondary: on
 agentic_ia_slackbot_jellyfish: on
@@ -111,7 +112,6 @@ agentic_ia_translations: on
 agentic_ia_visual_refresh: on
 agentic_ia_you_page: on
 agentic_ux_i18n: on
-agents_dms_header_status: on
 agents_in_channels_improvements: on
 agents_in_dm_sidebar: on
 agents_in_dm_sidebar_pref: on
@@ -152,6 +152,7 @@ app_dynamic_autocomplete_pilot_rollout: on
 app_fetch_do_not_overwrite_full_profile: on
 app_fetch_skip_refetch_on_thin_upsert: on
 app_history_badge: on
+app_home_html: on
 app_home_no_home_redirect: on
 app_launcher_pagination: on
 app_mention_add_to_dm_mpdm_ephemeral: on
@@ -354,6 +355,7 @@ code_channels_html_only: on
 code_channels_i18n: on
 code_channels_in_parent_channel: on
 code_channels_internal: on
+code_channels_needs_attention_reviews: on
 code_channels_open_in_huddle: on
 code_channels_owner_hover: on
 code_channels_pr_comment_mentions: on
@@ -388,7 +390,6 @@ convert_expired_bespoke_to_ss: control, treatment
 convert_md_to_canvas: on
 copy_messages_as_markdown: on
 crm_pulse: on
-crm_upsell_modal: control, treatment
 cuddles_unset_property: on
 cust_acq_customer_mgmt: on
 custom_file_sections_collapsed_persist: on
@@ -426,7 +427,6 @@ drafts_scheduled_action_menu_tweak: on
 dsa_content_restriction: on
 dsa_report_to_slack_profile_confirmation: on
 dual_badging_in_home_sidebar: on
-dwa_email_domain_mismatch_error: on
 dynamic_gif_picker: on
 eager_apply_user_change: on
 easy_dev_builds_in_client: on
@@ -499,6 +499,7 @@ file_picker_app_install_states: on
 file_share_limit: on
 file_trash_updates: on
 files_and_artifacts_from_meetings: on
+files_getshares_pagination: on
 files_info_pane_count_style: on
 files_suggestions_api: on
 filter_dormant_channels: on
@@ -524,6 +525,7 @@ friendly_channel_names: on
 friendly_channel_names_icon_emoji: on
 frontline_users: on
 gantry_manage_agentforce_v2: on
+gantry_manage_app_deprecations_v2: on
 gantry_manage_channels: on
 gantry_manage_email_domains_v2: on
 gantry_manage_enterprise_search_v2: on
@@ -571,6 +573,7 @@ huddle_section_indicator: on
 huddles_alone_timeout: on
 huddles_alone_timeout_prompt: on
 huddles_arch_v2: on
+huddles_audio_context_resume: on
 huddles_av_button_permission_handling: on
 huddles_awareness_timestamp: on
 huddles_big_video: on
@@ -725,6 +728,7 @@ managed_app_profile_metadata: on
 mcp_message_badging: on
 mcp_reload_button: on
 mcp_router: on
+mcp_safe_link_domains_admin: on
 mcp_send_message_as_bot_rollout: on
 mcp_servers_admin: on
 media_viewer_file_details_tab: treatment
@@ -736,6 +740,7 @@ meeting_channel_i18n: on
 meeting_channel_lifecycle: on
 meeting_details_flexpane: on
 meeting_details_flexpane_split: on
+meeting_details_hidden_guests_translations: on
 meeting_entity: on
 meeting_objects_drops_switcher: on
 meetings_associate_channel: on
@@ -750,6 +755,7 @@ message_sound_debounce: on
 message_stash: treatment
 message_unfurl_interleaving: on
 messaging_max_width: on
+messaging_max_width_list_pages: on
 meta_huddle_events_consent: on
 ml_autocomplete_ignore_file_fuzzy_score: treatment
 ml_autocomplete_nav_query_history: treatment
@@ -779,6 +785,7 @@ ncea_allow_external_channels: on
 ncea_allow_only_external_channel_usage: on
 ncea_custom_prompt_instructions: on
 ncea_progressive_updates_in_response: on
+nengajo_2027_delight: on
 nested_dynamic_inputs_timestamp: on
 nested_secondary_animation: on
 nested_secondary_view: on
@@ -813,7 +820,7 @@ pilot_feedback_collector_strings: on
 plan_block_coding_enhancements: on
 plan_block_sidebar: on
 platform_tech_arch_slackbot_mcp_client_ema: on
-preadd_channels_to_channel_invites: control, treatment
+preadd_channels_to_channel_invites: control, treatment, treatment_ephemeral
 prefill_dm_canvas_removal: control, treatment
 prefs_schema_rendering: on
 presence_status_aria_label_strings: on
@@ -919,7 +926,6 @@ search_autocomplete_promote_conversation_members
 search_autocomplete_promote_exact_name_matches
 search_entity_id_lookup: on
 search_feedback_buttons_style: treatment
-search_file_channel_messages: on
 search_huddle_summary_ux: on
 search_in_product_survey_v2: on
 search_in_product_survey_v2_info_fail_disabled: on
@@ -1040,6 +1046,7 @@ slack_dev_identity_workspace_banner: on
 slack_first_crm_e2c_w2l_banners: on
 slack_first_crm_ga: on
 slack_idp: on
+slack_kit_table_focus_fixes: on
 slack_kit_v2_button: on
 slack_seasonal_delight: on
 slack_system_user_slackbot_banner: on
@@ -1073,6 +1080,7 @@ slackbot_ai_grace_period_admin: on
 slackbot_ai_live_voice_coachmark: on
 slackbot_ai_mcp_suggestion_card: treatment
 slackbot_ai_model_override_button: on
+slackbot_ai_org_instructions: on
 slackbot_ai_projects: on
 slackbot_ai_queued_messages: on
 slackbot_ai_session_until_eod: on
@@ -1179,6 +1187,7 @@ slackbot_unread_v2: on
 slackbot_zero_state_next: on
 slackcrm_onboarding_translations: on
 slackforce_a11y_translations: on
+slackforce_admin_analytics_dashboard: on
 slackforce_allow_update_actions: on
 slackforce_auth_frontline_user_support: on
 slackforce_auto_starter_sys_admin_label_update: on
@@ -1187,7 +1196,6 @@ slackforce_channel_activity_logging: on
 slackforce_channel_activity_logging_ai_summary: on
 slackforce_channel_non_member_perm_check: on
 slackforce_connected_app_deprecation_use_org_jwt: on
-slackforce_event_attendees: on
 slackforce_list_view_authoritative_editability: on
 slackforce_list_view_filter_by_text: on
 slackforce_muting_salesforce_notifications: on
@@ -1243,9 +1251,11 @@ suggested_sections_auto_sort_v2: on
 sui_perf_instrumentation: on
 sui_stable_streaming_mount: on
 support_lots_of_agents: on
+surface_auto_refresh: on
 surface_card_comments: on
 surface_direct_actions: on
 surface_links: on
+surface_opaque_view: on
 surface_skill_links: on
 surface_source_i18n: on
 surfaces_skills_unipicker: on
@@ -1395,6 +1405,7 @@ wfb_ai_step_translations: on
 wfb_ai_test_run_mcp_tester_creds: on
 wfb_ambient_agent: on
 wfb_ambient_agent_cost_optimizations: on
+wfb_ambient_agent_trigger_ui: on
 wfb_auto_hitl: on
 wfb_automations_tab_in_channel: on
 wfb_back_to_basics_muhallebi_release: on

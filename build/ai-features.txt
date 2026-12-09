@@ -154,7 +154,6 @@ agent_dm_foreword
 agent_dm_header_icon
 agent_dm_history
 agent_dm_history_button
-agent_dm_sessions_indicator
 agent_dm_sessions_missing_roots_fetch
 agent_dm_sessions_section
 agent_dm_sessions_section_empty
@@ -221,6 +220,10 @@ agent_feedback_negative
 agent_feedback_positive
 agent_fwd_opens_split_view
 agent_governance
+agent_governance__access
+agent_governance_idle_apps__view
+agent_governance_private_channels__view
+agent_governance_sensitive_scopes__view
 agent_helper_channel_hint
 agent_home
 agent_home_channel_error
@@ -400,6 +403,7 @@ agentic_ia_opted_out
 agentic_ia_product_demo_mode_active_everywhere
 agentic_ia_product_demo_mode_turned_on_privacy_mode
 agentic_ia_quiet_badging
+agentic_ia_sales_page
 agentic_ia_sidebar_admin_requests
 agentic_ia_sidebar_agenda
 agentic_ia_sidebar_browse
@@ -407,6 +411,7 @@ agentic_ia_sidebar_drafts_sent
 agentic_ia_sidebar_filter
 agentic_ia_sidebar_inbox
 agentic_ia_sidebar_nav
+agentic_ia_sidebar_sales
 agentic_ia_slackbot
 agentic_ia_slackbot_history_secondary
 agentic_ia_slackbot_jellyfish
@@ -425,6 +430,7 @@ agentic_ia_visual_refresh
 agentic_ia_you_page
 agentic_profile_area
 agentic_profile_help_dot
+agentic_sales_page
 agentic_show_sidebar_button
 agentic_sidebar_agent_row
 agentic_sidebar_agent_row_collapse
@@ -451,7 +457,6 @@ agents_and_tools_peek_view
 agents_apps
 agents_apps_in_channel_header_key
 agents_button
-agents_dms_header_status
 agents_dms_nux_header_name_glow
 agents_dms_nux_thread_invite_button_glow
 agents_featured_grid
@@ -763,7 +768,6 @@ ai_workspace_list_banner
 ai_workspace_resource_tab_coachmark
 ai_workspace_setup
 ai_workspace_setup_refetch_channels
-ai_workspace_utils
 ai_writing_in_canvas
 allow_external_skill_sharing
 allow_mcp_actions
@@ -937,6 +941,7 @@ checkout_purchase_completion_slack_ai_upsell
 child_window_slackbot_jellyfish
 cka_agent_app_cleanup_error
 cka_switch_org_fetch_agent_app_error
+classifier_prompt
 code_channel_composer_skills
 code_channel_response_mode_more_agents
 coding_agent
@@ -1065,6 +1070,7 @@ force_ai_permissions
 force_slackbot_ai_next
 forward_prompt_action
 from_llm
+from_mcp
 frontline_user_ai_workflow
 gantry_manage_agentforce_v2
 gantry_manage_salesforce_mcp_servers
@@ -1288,6 +1294,8 @@ mcp_installed_count_90d
 mcp_message_badging
 mcp_reload_button
 mcp_router
+mcp_safe_link_domains
+mcp_safe_link_domains_admin
 mcp_send_message_as_bot_rollout
 mcp_server
 mcp_server_acl_restricted_pool_failed
@@ -1373,6 +1381,7 @@ not_a_skill
 not_agent_app
 not_agent_channel
 not_an_agent
+not_slackbot_task
 not_thread_agent_session
 notification_banner_first_prompt_ia4
 notification_banner_second_prompt_ia4
@@ -1556,7 +1565,6 @@ recent_prompt_empty_state
 recent_prompt_task_list
 recent_prompts
 redact_ai_response
-redeem_ai_workspace_trial
 reinstall_agent
 rename_agent_thread
 request_biz_plus_slackbot
@@ -1665,6 +1673,8 @@ show_ai_apps
 show_as_agent
 show_slackbot_nav
 sidebar_arrange_discard_prompt
+sidebar_arrange_slackbot_held
+sidebar_arrange_slackbot_suggested
 sidebar_create_agent_chat
 sidebar_create_slackbot_chat
 sidebar_management_agent
@@ -1936,6 +1946,7 @@ slackbot_ai_data_write
 slackbot_ai_deep_thoughts__access
 slackbot_ai_delete_conversation
 slackbot_ai_dictation
+slackbot_ai_disabled
 slackbot_ai_disclaimer
 slackbot_ai_dm
 slackbot_ai_dm_composer_header
@@ -1944,6 +1955,7 @@ slackbot_ai_dm_thread_header
 slackbot_ai_dm_upgrade_banner
 slackbot_ai_email_attachments
 slackbot_ai_email_draft_without_connector
+slackbot_ai_emergency_stop_enabled
 slackbot_ai_estop
 slackbot_ai_fedramp_web_search_consented
 slackbot_ai_fedramp_web_search_enabled
@@ -2143,6 +2155,7 @@ slackbot_deep_thoughts
 slackbot_desktop_context
 slackbot_dive_deeper
 slackbot_dm
+slackbot_dm_not_found
 slackbot_dm_nudge
 slackbot_dm_only
 slackbot_dm_sent
@@ -2174,6 +2187,7 @@ slackbot_in_channels_nudges
 slackbot_in_channels_settings_modal
 slackbot_in_channels_team_awareness
 slackbot_inline_file_context
+slackbot_instructions_after_change
 slackbot_invitation
 slackbot_joiner_onboarding_eligible
 slackbot_joiner_onboarding_prompts_used
@@ -2578,6 +2592,7 @@ wfb_ai_test_run_mcp_tester_creds
 wfb_allow_third_party_ai_writes
 wfb_ambient_agent
 wfb_ambient_agent_cost_optimizations
+wfb_ambient_agent_trigger_ui
 wfb_enforce_slackbot_tasks_limit_in_dev
 wfb_move_ai_builder
 wfb_open_3p_agent_conversation_handoff
