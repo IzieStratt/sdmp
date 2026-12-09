@@ -347,7 +347,7 @@ conversations.joinPendingShared: invite_id, sig
 conversations.joinRequests.list: channel_id, cursor, limit
 conversations.kick: channel, user
 conversations.leave.recommendations: max_ts
-conversations.leave: channel, file_id, key, scope
+conversations.leave: channel
 conversations.list: exclude_archived, limit, types
 conversations.listPrefs: channel
 conversations.mark: channel, reason, ts
@@ -722,6 +722,7 @@ sfdc.approvals.getApprovalProgress: record_id, salesforce_org_id
 sfdc.autoStarter.integration.admin.addMembers: profile, salesforce_org_id, users
 sfdc.autoStarter.integration.admin.getLicensedMembers: salesforce_org_id
 sfdc.autoStarter.integration.admin.updateMemberProfile: profile, salesforce_org_id, user_id
+sfdc.checkListViewStaleness: date_last_fetched, record_ids, salesforce_org_id, sobject_api_name, step
 sfdc.checkUiApiCompatibility: as_integration_user, salesforce_org_id, sobject_api_name
 sfdc.eacConfigs.disconnect: salesforce_org_id
 sfdc.emailToCaseConfigs.delete: salesforce_org_id
@@ -811,6 +812,7 @@ slackbot.mcp.readResource: executor_id, service_type, uri
 slackbot.mcp.sendMessage: app_id, channel_id, content, executor_id, server_name, service_type, thread_ts
 slackbot.mcp.servers.add: auth_type, name, url
 slackbot.mcp.servers.installOrRequest: app_id
+slackbot.mcp.servers.lookupOauthConfig: url
 slackbot.mcp.updateModelContext: channel_id, thread_ts, tool_use_id
 slackbot.memories.create: content, name, type
 slackbot.memories.delete: memory_id

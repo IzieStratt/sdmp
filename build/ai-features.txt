@@ -24,6 +24,7 @@ add_custom_mcp
 add_custom_mcp_connect
 add_custom_mcp_discover_probe
 add_custom_mcp_fetch_tools
+add_custom_mcp_lookup_oauth_config
 add_custom_mcp_match
 add_custom_mcp_submit
 add_mcp_server_catalogue
@@ -154,6 +155,7 @@ agent_dm_foreword
 agent_dm_header_icon
 agent_dm_history
 agent_dm_history_button
+agent_dm_sessions_indicator
 agent_dm_sessions_missing_roots_fetch
 agent_dm_sessions_section
 agent_dm_sessions_section_empty
@@ -392,8 +394,12 @@ agentic_ia_nav_activity_notification_count
 agentic_ia_nav_activity_todo_count
 agentic_ia_nav_agenda_drafts_count
 agentic_ia_nav_agenda_todo_count
+agentic_ia_nav_agent_dock_toggle
 agentic_ia_nav_count_badge
 agentic_ia_nav_divider
+agentic_ia_nav_dock_agent
+agentic_ia_nav_dock_agent_avatar
+agentic_ia_nav_dock_agent_option
 agentic_ia_nav_sidebar_filter
 agentic_ia_opt_in
 agentic_ia_opt_in_menu
@@ -407,6 +413,7 @@ agentic_ia_sales_page
 agentic_ia_sidebar_admin_requests
 agentic_ia_sidebar_agenda
 agentic_ia_sidebar_browse
+agentic_ia_sidebar_dock_agent
 agentic_ia_sidebar_drafts_sent
 agentic_ia_sidebar_filter
 agentic_ia_sidebar_inbox
@@ -457,6 +464,7 @@ agents_and_tools_peek_view
 agents_apps
 agents_apps_in_channel_header_key
 agents_button
+agents_dms_header_status
 agents_dms_nux_header_name_glow
 agents_dms_nux_thread_invite_button_glow
 agents_featured_grid
@@ -742,6 +750,7 @@ ai_today_item_errored
 ai_today_item_state_changed
 ai_today_item_updated
 ai_tool_status
+ai_tools
 ai_topic_suggestion
 ai_translate_change_language
 ai_translate_message
@@ -768,6 +777,7 @@ ai_workspace_list_banner
 ai_workspace_resource_tab_coachmark
 ai_workspace_setup
 ai_workspace_setup_refetch_channels
+ai_workspace_utils
 ai_writing_in_canvas
 allow_external_skill_sharing
 allow_mcp_actions
@@ -994,6 +1004,7 @@ dismiss_skills_library_hero_banner
 dismissed_app_launcher_ai_agents_promo
 dismissed_banner_download_ssb_prompt
 dismissed_fullscreen_download_ssb_prompt
+docked_agents
 docs_to_ai
 download_app_banner_first_prompt
 download_app_banner_second_prompt
@@ -1565,6 +1576,7 @@ recent_prompt_empty_state
 recent_prompt_task_list
 recent_prompts
 redact_ai_response
+redeem_ai_workspace_trial
 reinstall_agent
 rename_agent_thread
 request_biz_plus_slackbot
@@ -1675,6 +1687,7 @@ show_slackbot_nav
 sidebar_arrange_discard_prompt
 sidebar_arrange_slackbot_held
 sidebar_arrange_slackbot_suggested
+sidebar_channel_dock_agent
 sidebar_create_agent_chat
 sidebar_create_slackbot_chat
 sidebar_management_agent
@@ -1984,6 +1997,7 @@ slackbot_ai_mcp_connector_suggestions
 slackbot_ai_mcp_context_bar_cta
 slackbot_ai_mcp_suggestion_card
 slackbot_ai_meet_slackbot
+slackbot_ai_memory_enabled
 slackbot_ai_memory_nux
 slackbot_ai_mini_nux
 slackbot_ai_minimal_composer
@@ -2359,6 +2373,7 @@ slackbot_sampling_awareness_footer_banner
 slackbot_sampling_opt_out_modal_container
 slackbot_sampling_search_thread_roadblock
 slackbot_sampling_upgrade_nudge_on_all_surfaces
+slackbot_sampling_upgrade_nudge_on_all_surfaces_experiment
 slackbot_save_file_to_external_provider
 slackbot_screenhero
 slackbot_search_accept
@@ -2379,6 +2394,7 @@ slackbot_skill_detail
 slackbot_skill_details_v2
 slackbot_skill_edit_groups_modal
 slackbot_skill_set_admin_page
+slackbot_skill_sets_slack_connect_canvas_pref
 slackbot_skill_share_dialog_v2
 slackbot_skill_usage_count
 slackbot_skills_admin_edit_access
