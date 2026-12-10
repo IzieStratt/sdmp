@@ -155,7 +155,6 @@ agent_dm_foreword
 agent_dm_header_icon
 agent_dm_history
 agent_dm_history_button
-agent_dm_sessions_indicator
 agent_dm_sessions_missing_roots_fetch
 agent_dm_sessions_section
 agent_dm_sessions_section_empty
@@ -239,6 +238,7 @@ agent_identity_overrides
 agent_ids
 agent_install__select_workspaces__data_table
 agent_install__select_workspaces__table_header
+agent_invite_failed
 agent_is_not_cka
 agent_joined
 agent_landing_page_translations
@@ -255,6 +255,7 @@ agent_multiplayer_pilot_rollout
 agent_not_found
 agent_observability
 agent_observability__access
+agent_observability_standalone__access
 agent_peek_view
 agent_pending_approval
 agent_permissions_card
@@ -382,6 +383,7 @@ agentic_ia_browse_files_sections_prototype
 agentic_ia_browse_toolbar_search
 agentic_ia_day_glance
 agentic_ia_day_glance_calendar_icon
+agentic_ia_dock_agent
 agentic_ia_drafts_and_sent
 agentic_ia_experimental
 agentic_ia_experimental_override_toggle
@@ -395,10 +397,12 @@ agentic_ia_nav_activity_todo_count
 agentic_ia_nav_agenda_drafts_count
 agentic_ia_nav_agenda_todo_count
 agentic_ia_nav_agent_dock_toggle
+agentic_ia_nav_agent_swap
 agentic_ia_nav_count_badge
 agentic_ia_nav_divider
 agentic_ia_nav_dock_agent
 agentic_ia_nav_dock_agent_avatar
+agentic_ia_nav_dock_agent_find_more
 agentic_ia_nav_dock_agent_option
 agentic_ia_nav_sidebar_filter
 agentic_ia_opt_in
@@ -440,7 +444,6 @@ agentic_profile_help_dot
 agentic_sales_page
 agentic_show_sidebar_button
 agentic_sidebar_agent_row
-agentic_sidebar_agent_row_collapse
 agentic_sidebar_agent_row_menu
 agentic_sidebar_header
 agentic_sidebar_header_actions
@@ -464,9 +467,9 @@ agents_and_tools_peek_view
 agents_apps
 agents_apps_in_channel_header_key
 agents_button
-agents_dms_header_status
 agents_dms_nux_header_name_glow
 agents_dms_nux_thread_invite_button_glow
+agents_dms_tab_rail_coachmark
 agents_featured_grid
 agents_filters
 agents_in_channel_banner_hidden
@@ -496,6 +499,7 @@ agents_tabs
 agents_tools_coachmark
 agents_view
 agents_with_access
+ai_action_item
 ai_action_items
 ai_alt_text
 ai_analytics_all
@@ -649,6 +653,7 @@ ai_off
 ai_off_for_you
 ai_opt_out_modal_subtitle_ai_snack
 ai_opt_out_modal_subtitle_all_features
+ai_priority_action_item
 ai_profile_summary
 ai_provision_changed
 ai_recap
@@ -777,7 +782,6 @@ ai_workspace_list_banner
 ai_workspace_resource_tab_coachmark
 ai_workspace_setup
 ai_workspace_setup_refetch_channels
-ai_workspace_utils
 ai_writing_in_canvas
 allow_external_skill_sharing
 allow_mcp_actions
@@ -820,6 +824,7 @@ auth_prompt_deny
 auth_prompt_deny_permanently
 auth_prompt_text
 autocomplete_agents
+automate_skill
 automatic_ai_huddle_notes_disabled
 automatic_ai_huddle_notes_enabled
 automatic_ai_notes_enabled
@@ -855,6 +860,7 @@ calendar_meeting_assistant
 call_member_agent_sandbox_signin_link
 call_member_agent_sandboxes_create
 call_member_agent_sandboxes_list
+cannot_share_skill_folder
 cant_invite_agent
 canvas_agent_version_history_slackbot
 canvas_ai
@@ -909,6 +915,7 @@ channel_agent_sessions
 channel_agent_sessions_tab
 channel_agent_who_can_enable_proactive_replies
 channel_canvas_update_ai_message_copy_change
+channel_ctx_menu_agent_dm_settings
 channel_ctx_menu_agent_dm_tasks
 channel_ctx_menu_agents_in_dm_list
 channel_details_agent_app_add
@@ -953,6 +960,7 @@ cka_agent_app_cleanup_error
 cka_switch_org_fetch_agent_app_error
 classifier_prompt
 code_channel_composer_skills
+code_channel_prompt
 code_channel_response_mode_more_agents
 coding_agent
 compose_flow_ask_ai_button_clicked
@@ -1345,6 +1353,7 @@ meet_slackbot_pocket_guide_heading
 meeting_assistant
 meeting_assistant_auto_play_consent
 meeting_assistant_button_click
+meeting_assistant_keep_transcript
 meeting_assistant_open
 meeting_assistant_record_button
 meeting_assistant_send_failed
@@ -1412,6 +1421,7 @@ onboarding_tasks_get_started_with_slackbot_button
 open_3p_agent_conversation
 open_3p_agent_conversation_not_last_step
 open_agent_conversation
+open_agent_dm_settings
 open_agent_dm_tasks
 open_channel_agents_tab
 open_in_slackbot
@@ -1576,7 +1586,6 @@ recent_prompt_empty_state
 recent_prompt_task_list
 recent_prompts
 redact_ai_response
-redeem_ai_workspace_trial
 reinstall_agent
 rename_agent_thread
 request_biz_plus_slackbot
@@ -1685,6 +1694,7 @@ show_ai_apps
 show_as_agent
 show_slackbot_nav
 sidebar_arrange_discard_prompt
+sidebar_arrange_leave_prompt
 sidebar_arrange_slackbot_held
 sidebar_arrange_slackbot_suggested
 sidebar_channel_dock_agent
@@ -1705,6 +1715,7 @@ skill_admin_reactivate_failed
 skill_author_role
 skill_auto_enable_modal
 skill_auto_enable_usergroups
+skill_auto_enable_usergroups_search_failed
 skill_canvas
 skill_description
 skill_detail
@@ -1940,6 +1951,7 @@ slackbot_ai_better_skills_browsing
 slackbot_ai_big_mode_i18n
 slackbot_ai_block_kit_suggested_prompt
 slackbot_ai_button
+slackbot_ai_calendar_tools_enabled
 slackbot_ai_canvas_write_enabled
 slackbot_ai_channel
 slackbot_ai_channel_settings_access
@@ -2062,6 +2074,7 @@ slackbot_ai_skills_bulk_import
 slackbot_ai_slackbot_sampling_opt_out_modal
 slackbot_ai_steering
 slackbot_ai_sunroof_cta
+slackbot_ai_surface_comment_pins
 slackbot_ai_surface_edits
 slackbot_ai_surface_rename
 slackbot_ai_switchboard_transcribe
@@ -2431,7 +2444,6 @@ slackbot_tasks
 slackbot_tasks_colleague_adoption
 slackbot_tasks_colleague_adoption_summary
 slackbot_tasks_modal
-slackbot_tasks_social_proof
 slackbot_teaser
 slackbot_thread
 slackbot_thread_conversion
@@ -2619,6 +2631,7 @@ work_object_unfurl_ask_slackbot
 work_object_unfurl_ask_slackbot_button
 work_objects_ask_slackbot
 work_objects_ask_slackbot_all_apps
+work_team_ai_agents
 workflow_ai_answer_feedback
 workflow_ai_builder
 workflow_ai_prompt_suggestions

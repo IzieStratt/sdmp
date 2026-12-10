@@ -154,6 +154,7 @@ ai.alpha.slackbotNuxCarousel.addMemory: content
 ai.alpha.summarize.channelUnreads: channel, channel_summary_type, end_ts, last_unread_ts, prompt_variants, start_ts
 ai.alpha.summarize.feedback: additional_feedback, canvas_id, channel_digest_id, file_id, include_message_content, rating, summary_channel, summary_id, summary_type
 ai.alpha.summarize.thread: channel, initiated_by, latest_ts, thread_ts, variant
+ai.alpha.surfaces.addCommentPin: card_id, card_title, cx, cy, file_id, max_attempts
 ai.alpha.surfaces.deleteVersion: file_id, version_id
 ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
 ai.alpha.surfaces.getContent: file_id, version_id
@@ -161,6 +162,7 @@ ai.alpha.surfaces.getData: file_id, source
 ai.alpha.surfaces.getDraft: thread_ts, version
 ai.alpha.surfaces.listVersions: file_id
 ai.alpha.surfaces.openCardComment: card_id, card_title, file_id
+ai.alpha.surfaces.removeCommentPin: file_id, pin_id
 ai.alpha.surfaces.rename: file_id, title
 ai.alpha.surfaces.restoreVersion: file_id, version_id
 ai.alpha.surfaces.storageGet: file_id, key, scope
@@ -286,7 +288,7 @@ client.codeChannels.action: action_key, channel_id, client_token
 client.codeChannels.addReviewComment: line, path, pending, pr_url, revision, side, text, thread_root_id
 client.codeChannels.browse: agent_user_id, archive_state, cursor, initiator_user_id, limit, origin_channel_id, query
 client.codeChannels.convertThread: channel_id, invitees, name, thread_ts
-client.codeChannels.create: app_id, blocks, entrypoint, is_private, name, origin_channel_id, origin_message_ts, team_id
+client.codeChannels.create: app_id, blocks, entrypoint, file_ids, is_private, name, origin_channel_id, origin_message_ts, team_id
 client.codeChannels.createAndStart: app_id, blocks, entrypoint, is_private, team_id
 client.codeChannels.deleteComment: comment_node_id, pr_url
 client.codeChannels.editComment: comment_node_id, pr_url, text
@@ -330,6 +332,7 @@ conversations.convertToPrivate: channel, name, user_ids, workspace
 conversations.convertToPublic: channel, include_primary_owner, include_profile_fields
 conversations.createChild: channel, migrate_history_end_ts, migrate_history_start_ts, user_ids
 conversations.createFromDmMpdm: is_private, migrate_history_start_ts, name, source_channel_id, team_id, user_ids
+conversations.createFromMessage: channel, name, ts
 conversations.delete: channel
 conversations.emailaddresses.create: conversation_id
 conversations.emailaddresses.delete: address, conversation_id
@@ -465,6 +468,7 @@ files.external.checkPermission: app_id, channel_id, file_id, trigger_id
 files.external.getOrCreate: app_id, external_url, target_team_id
 files.external.getProviders: query_source
 files.external.getReadiness: needs_file_create, provider_key, query_source, target_team_id
+files.external.getViewerPreview: channel, ts, url
 files.external.preview: app_id, file_id
 files.external.searchConnector: app_id, query, search_app_args
 files.favorites.add: collection_id, file_id
@@ -474,6 +478,7 @@ files.generateThumbnails: id, offset_ms
 files.getContentHtml: file_id
 files.getMetadata: file_id, limit, offset, type
 files.getProviderPreviewUrlForFileStore: file_url, provider_token
+files.getShareCounts: file_id
 files.getShares: file_id, limit, share_type
 files.getUploadURL: alt_txt, client_context_team_id, context, filename, length, snippet_type, subtype
 files.getUploadURLForFileStore: files, filestore
@@ -549,7 +554,7 @@ huddles.external.kick: channel_id, user_id
 huddles.external.linkInfo: channel_id
 huddles.external.listExternalParticipants: channel_id, include_is_invitable
 huddles.external.new: duration, scheduled_time
-huddles.get: huddle_id
+huddles.get: huddle_id, include_thread_artifacts
 huddles.history: channels, cursor, limit, missed_huddles_only, scope_to
 huddles.knock: channel_id
 huddles.knockResponse: huddle_id, response, user_id
@@ -694,7 +699,6 @@ saved.markCompleted: filter
 saved.update: date_due, description, item_detail, item_id, item_type, mark, todo_state, ts
 schemaless.getClientLock: unique_id, unique_id_type
 screenhero.rooms.info: room
-screenhero.rooms.join: regions, room, use_room_scoped_token
 screenhero.rooms.rename: room, room_name
 search.autocomplete.files: include_shares, query
 search.autocomplete.tags: element_id, query
@@ -722,7 +726,6 @@ sfdc.approvals.getApprovalProgress: record_id, salesforce_org_id
 sfdc.autoStarter.integration.admin.addMembers: profile, salesforce_org_id, users
 sfdc.autoStarter.integration.admin.getLicensedMembers: salesforce_org_id
 sfdc.autoStarter.integration.admin.updateMemberProfile: profile, salesforce_org_id, user_id
-sfdc.checkListViewStaleness: date_last_fetched, record_ids, salesforce_org_id, sobject_api_name, step
 sfdc.checkUiApiCompatibility: as_integration_user, salesforce_org_id, sobject_api_name
 sfdc.eacConfigs.disconnect: salesforce_org_id
 sfdc.emailToCaseConfigs.delete: salesforce_org_id
@@ -912,6 +915,7 @@ users.customStatus.schedule: custom_status_id, date_expire, date_scheduled, dura
 users.delegates.list: role
 users.info: custom_fields_mode, self, team, user, users
 users.inviteRequests.create: channels, requests, restricted, source, team_id, ultra_restricted
+users.invites.lookup: invites
 users.list: limit
 users.listOutgoingInvites: limit
 users.markAllRead: undo_ts

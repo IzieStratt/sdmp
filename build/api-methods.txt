@@ -314,6 +314,7 @@ ai.alpha.summarize.channelUnreads
 ai.alpha.summarize.feedback
 ai.alpha.summarize.thread
 ai.alpha.summarize.unreadsSnapshot
+ai.alpha.surfaces.addCommentPin
 ai.alpha.surfaces.deleteVersion
 ai.alpha.surfaces.generateActionDraft
 ai.alpha.surfaces.getContent
@@ -322,6 +323,7 @@ ai.alpha.surfaces.getDraft
 ai.alpha.surfaces.getSourcesShared
 ai.alpha.surfaces.listVersions
 ai.alpha.surfaces.openCardComment
+ai.alpha.surfaces.removeCommentPin
 ai.alpha.surfaces.rename
 ai.alpha.surfaces.reportDraftRender
 ai.alpha.surfaces.restoreVersion
@@ -602,6 +604,7 @@ conversations.coreProdAIPrototype
 conversations.create
 conversations.createChild
 conversations.createFromDmMpdm
+conversations.createFromMessage
 conversations.delete
 conversations.disconnectShared
 conversations.disconnectSharedTeam
@@ -876,6 +879,7 @@ files.external.checkPermission
 files.external.getOrCreate
 files.external.getProviders
 files.external.getReadiness
+files.external.getViewerPreview
 files.external.preview
 files.external.searchConnector
 files.favorites.add
@@ -887,6 +891,7 @@ files.getContentHtml
 files.getMetadata
 files.getOverview
 files.getProviderPreviewUrlForFileStore
+files.getShareCounts
 files.getShares
 files.getUploadURL
 files.getUploadURLForFileStore
@@ -962,6 +967,7 @@ functions.workflows.update
 gif.featured
 gif.search
 google.directory.groups.list
+help.fin.startSession
 help.issues.create
 help.issues.ticketStats
 help.productHelpCard.list
@@ -1218,7 +1224,6 @@ saved.list
 saved.markCompleted
 saved.update
 schemaless.getClientLock
-screenhero.rooms.create
 screenhero.rooms.info
 screenhero.rooms.invite
 screenhero.rooms.join
@@ -1300,7 +1305,6 @@ sfdc.autoStarter.integration.admin.removeMembers
 sfdc.autoStarter.integration.admin.updateMemberProfile
 sfdc.captchaKeys.create
 sfdc.captchaKeys.list
-sfdc.checkListViewStaleness
 sfdc.checkUiApiCompatibility
 sfdc.domainVerification.activate
 sfdc.domainVerification.create
@@ -1631,6 +1635,7 @@ users.info
 users.interactions.list
 users.interactions.set
 users.inviteRequests.create
+users.invites.lookup
 users.length
 users.list
 users.listIgnoredUsers

@@ -78,6 +78,7 @@ api_disabled
 app_access_restricted
 app_creation_failed
 app_dir_only_fail
+app_does_not_support_code_channels
 app_edit_disabled
 app_error
 app_id_mismatch
@@ -88,6 +89,7 @@ app_not_agent
 app_not_available_in_channel
 app_not_found
 app_not_installed
+app_not_installed_on_team
 app_not_subscribed
 app_not_supported
 app_restricted_by_admin
@@ -144,6 +146,7 @@ cannot_share_channel_space
 cannot_share_cross_workspace_channel
 cannot_share_file_uploads_disabled
 cannot_share_mandatory_channel
+cannot_share_skill_folder
 cannot_share_user_tasks
 cannot_trip_non_workflow_function
 cannot_update_filters_for_default_view
@@ -183,6 +186,7 @@ channel_not_enabled
 channel_not_found
 channel_not_org_wide_shared
 channel_not_supported
+channel_not_viewable
 channel_posting_permissions_failed
 channel_restriction_managed_by_admin
 channel_restriction_requires_app_access
@@ -208,6 +212,7 @@ client_update_required
 code_request_limit_reached
 collision_detected
 comment_required
+comments_not_enabled
 communication_disabled
 composer_suggestions_not_enabled
 compute_failed
@@ -232,6 +237,7 @@ contact_card_not_found
 contacts_and_leads_not_enabled
 content_document_not_found
 content_unavailable
+conversion_in_progress
 corrections_paused
 could_not_insert_file
 could_not_move_slack_connect_channel
@@ -310,6 +316,7 @@ edit_role_scope_api_error
 edit_stale
 edit_unavailable
 edit_window_closed
+ema_connect_failed
 email_does_not_match
 email_domain_mismatch
 email_in_message
@@ -388,6 +395,7 @@ failed_to_fetch_event_start_date
 failed_to_fetch_file
 failed_to_fetch_record_from_salesforce
 failed_to_fetch_records_from_salesforce
+failed_to_fetch_salesforce_org
 failed_to_fetch_salesforce_org_config
 failed_to_fetch_shared_activities_status_from_salesforce
 failed_to_fetch_shares
@@ -491,6 +499,7 @@ headers_not_supported
 hidden_by_limit
 host_unresolvable
 huddle_at_max_participants
+huddle_channel_not_found
 huddle_channels_not_enabled
 huddle_ended
 huddle_not_found
@@ -531,6 +540,7 @@ invalid_block_id
 invalid_blocks
 invalid_blocks_format
 invalid_bookmark_type
+invalid_card_id
 invalid_category
 invalid_channel
 invalid_channel_esc
@@ -602,10 +612,12 @@ invalid_oauth_config
 invalid_operations
 invalid_option_id
 invalid_option_type
+invalid_origin_link
 invalid_parameters
 invalid_parent_type
 invalid_permission_type
 invalid_pin
+invalid_position
 invalid_pr_url
 invalid_preferences
 invalid_prefs
@@ -746,7 +758,9 @@ message_is_not_in_expected_handoff_state
 message_limit_exceeded
 message_not_found
 message_post_error
+message_streaming
 message_too_long
+message_type_not_movable
 message_user_is_not_channel_agent
 message_user_not_found
 messages_tab_disabled
@@ -775,6 +789,7 @@ missing_scope
 missing_summary_id
 missing_team_id
 missing_tenant_id
+move_failed
 ms_user_email_not_found
 msg_blocks_too_long
 msg_too_large
@@ -847,6 +862,7 @@ not_authenticated_to_server
 not_authorized
 not_authorized_reviewer
 not_bot_user
+not_channel_manager
 not_connected
 not_draft_owner
 not_enabled
@@ -864,6 +880,7 @@ not_opted_into_overages
 not_owner
 not_paid
 not_permitted
+not_pin_creator
 not_pinnable
 not_pinned
 not_redacted
@@ -884,6 +901,7 @@ object_not_found
 object_not_renamable
 object_rename_not_enabled
 onboarding_in_progress
+open_failed
 opportunity_has_opportunity_line_item
 opportunity_stages_below_minimum
 opportunity_stages_case_only_rename
@@ -906,6 +924,12 @@ org_not_found
 org_not_verified
 org_resolution_required
 orgs_severed
+origin_already_has_code_channel
+origin_channel_externally_shared
+origin_channel_is_file_channel
+origin_channel_restricted_by_admin
+origin_channel_restricts_sharing
+origin_not_allowed
 over_column_maximum
 over_list_file_maximum
 over_row_maximum
@@ -925,6 +949,10 @@ passkey_admin_not_enabled
 pending
 permission_denied
 permissions_failed_to_update
+pin_has_replies
+pin_limit_reached
+pin_not_found
+pin_remove_failed
 planner_not_found
 post_error
 post_failed
@@ -990,6 +1018,8 @@ regional_routing_preflight_failed
 related_object_field
 remote_service_call_failed
 removal_in_progress
+reply_check_failed
+reply_streaming
 request_already_resolved
 request_failed
 request_id_or_app_id_is_required
@@ -1036,6 +1066,7 @@ schema_translation_missing_primary_column
 scope_group_not_found
 search_failed
 section_not_found
+seed_failed
 server_connection_failed
 server_not_enabled
 server_not_found
@@ -1090,6 +1121,7 @@ state_update_failed
 status_update_not_valid
 step_function_could_not_be_found
 streaming_state_conflict
+subteam_not_found
 summary_failed
 summary_not_found
 supervisor_template_not_allowed
@@ -1118,6 +1150,8 @@ template_not_found
 template_not_visible
 test_connection_already_exists
 tester_tokens_not_allowed_on_enterprise
+thread_artifacts_unavailable
+thread_create_failed
 thread_not_found
 time_in_past
 time_too_far

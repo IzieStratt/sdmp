@@ -70,9 +70,11 @@ agentforce_message
 agents
 agents_tools_coachmark
 ai
+ai_action_item
 ai_answer
 ai_notes_and_transcription
 ai_notes_only
+ai_priority_action_item
 ai_search_push_sampling_summary_banner
 ai_steps_in_workflow_builder
 ai_summary_details
@@ -121,9 +123,11 @@ app_conversation_join
 app_conversation_leave
 app_dm_header
 app_dm_header_more_menu
+app_does_not_support_code_channels
 app_flexpane
 app_home
 app_id
+app_not_installed_on_team
 app_not_supported
 app_notification_subscription_configuration
 app_profile
@@ -223,6 +227,8 @@ black_square
 blank_state_button
 block_id
 blocked_by_admin
+blocked_file_type
+blocked_from_channel
 blockquote
 blue
 blue_car
@@ -251,6 +257,8 @@ bounce
 bounds
 bowl_with_spoon
 bowtie
+boxcanvas
+boxnote
 br
 branch
 bread
@@ -336,6 +344,7 @@ channel_convert_to_linked_private_read
 channel_convert_to_linked_private_transfer
 channel_convert_to_private
 channel_convert_to_public
+channel_creation_failed
 channel_deleted
 channel_info
 channel_is_limited_access
@@ -363,7 +372,6 @@ chat_with_team
 checkbox
 checkboxes
 checked
-checklist
 checklist_items
 checkout_success
 cheese_wedge
@@ -586,6 +594,7 @@ divide
 divider
 dl
 dlp_tombstone
+dlp_user_warning
 dm
 dm_approved
 dm_cancelled
@@ -727,7 +736,6 @@ failed
 failure
 falafel
 fallback
-fallback_canary
 false
 family
 fatal_error
@@ -739,6 +747,7 @@ ferry
 fetch
 fight_cloud
 file
+file_annotation
 file_change
 file_comment
 file_created
@@ -847,6 +856,7 @@ globalcreatekeyboardshortcut
 globe_with_meridians
 gong
 gongg
+google_drive
 google_meet
 gov_slack
 gpres
@@ -994,23 +1004,30 @@ internal_error
 internal_files
 intro
 invalid
+invalid_app
 invalid_app_id
 invalid_args
 invalid_arguments
 invalid_auth
+invalid_blocks
 invalid_channel_id
 invalid_cursor
 invalid_email
+invalid_name
+invalid_origin_link
 invalid_pr_url
 invalid_revision
+invalid_team
 invalid_timestamp
 invite
 invite_coachmark
+invite_failed
 invite_not_found
 invite_user_to_channel
 is
 is_app_unfurl
 is_archived
+is_auto_send
 is_channel
 is_group
 is_im
@@ -1102,6 +1119,8 @@ list_approval_request
 list_approval_reviewed
 list_bullet
 list_edit
+list_id
+list_id_value
 list_mention
 list_not_found
 list_numbered
@@ -1205,6 +1224,7 @@ mine
 minibus
 minutes
 mips
+miro
 missing
 missing_scope
 mjs
@@ -1300,10 +1320,14 @@ not_a_skill
 not_agent_app
 not_albert_message
 not_allowed
+not_auth_required
 not_authed
 not_bot_user
+not_connected
 not_found
 not_in_channel
+not_on_message
+not_sharable
 not_text
 notice
 notification_prefs
@@ -1345,6 +1369,7 @@ ooo_auto_reply
 opacity
 open
 open_3p_agent_conversation
+open_failed
 open_form
 open_in
 open_in_new_window
@@ -1360,6 +1385,11 @@ org_login_required
 org_owner
 organizations
 organize_coachmark
+origin_channel_externally_shared
+origin_channel_is_file_channel
+origin_channel_restricted_by_admin
+origin_channel_restricts_sharing
+origin_not_allowed
 osmenu
 other
 other_unreads
@@ -1375,6 +1405,8 @@ pageup
 paid_campaign
 paint
 pancakes
+paper
+papert
 paprika
 para
 parachute
@@ -1489,6 +1521,7 @@ profile_field_options
 profplace
 properties
 protobuf
+provider_unavailable
 ps
 ps1
 psd
@@ -1556,6 +1589,7 @@ regex
 regular
 reject
 rel
+related_automation_decorator
 remind
 remind_minutes_before
 reminder
@@ -1626,6 +1660,7 @@ row_id
 rowgroup
 rowheader
 rs
+rtf
 rtl
 running
 s_close
@@ -1869,6 +1904,7 @@ submit
 subscribe
 substring
 subteam_deleted
+subteam_not_found
 subtitle
 subtype
 success
@@ -1927,7 +1963,9 @@ team_added_to_org
 team_creation_invite_step
 team_disabled
 team_id
+team_id_required
 team_joiner_invite
+team_not_found
 team_rename
 team_site_admin
 team_site_invites
@@ -1955,6 +1993,7 @@ thread_broadcast
 thread_hidden
 thread_name
 thread_share
+thread_title
 thread_ts
 thread_v2
 threads
