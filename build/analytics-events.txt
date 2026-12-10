@@ -57,6 +57,7 @@ component: add_profile_placeholder
 component: add_salesforce_list_modal_nux_banner
 component: add_solution_to_channel
 component: add_workspaces_picker_modal
+component: add_workspaces_to_ssb_modal
 component: admin_advisor_archive_setting_modal
 component: admin_advisor_settings_card
 component: admin_bulk_remove_modal
@@ -91,6 +92,7 @@ component: ai_search_push_sampling_day_one_coachmark
 component: ai_search_push_sampling_omniswitcher_banner
 component: ai_search_push_sampling_summary_banner
 component: ai_search_sample_slackbot_message
+component: all_company_name_templates_cards
 component: app_connections_modal
 component: app_flexpane
 component: app_install_limit_banner
@@ -399,12 +401,15 @@ component: new_team_launchpad_join_channels_modal
 component: new_team_launchpad_logo_upload_modal
 component: new_team_launchpad_offer_modal
 component: new_team_launchpad_page
+component: new_team_launchpad_setup_space_sidebar_menu
 component: new_team_launchpad_stp_floating_banner
 component: no_pm_admin_banner
 component: no_pm_notify_owner_modal
 component: no_pm_owner_billing_contact_banner
 component: no_recent_msgs_divider
+component: notifications_everything_global_forced_downgrade_banner
 component: notifications_everything_global_forced_downgrade_modal
+component: notifications_everything_global_suggested_downgrade_banner
 component: notifications_everything_global_suggested_downgrade_modal
 component: open_in_new_window_button
 component: pagination
@@ -658,6 +663,7 @@ component: slackforce_sales_tracker_sidebar
 component: slackiversary_speedbump_modal
 component: slash_commands_autocomplete_menu
 component: slash_commands_autocomplete_menu_composer_button
+component: social_templates_card
 component: solutions_error_state
 component: solutions_loading_state
 component: solutions_onboarding_canvas_banner
@@ -890,6 +896,7 @@ component_variant: missing_context
 component_variant: modern_page
 component_variant: multi
 component_variant: new_team_launchpad_default_on_nux
+component_variant: new_team_launchpad_setup_space_sidebar_menu
 component_variant: nope
 component_variant: not_truncated
 component_variant: open_in_detached_window
@@ -1053,6 +1060,7 @@ element: activity_save_for_later
 element: add
 element: add-variable
 element: add_a_tab_or_pin_button
+element: add_another
 element: add_as_channel_tab
 element: add_bookmark_button
 element: add_branch
@@ -1062,6 +1070,7 @@ element: add_channel
 element: add_column
 element: add_contacts
 element: add_custom_emoji_dialog
+element: add_email_input
 element: add_emoji_button
 element: add_featured_button
 element: add_from_google_contacts
@@ -1094,6 +1103,7 @@ element: add_to_folder_menu
 element: add_to_template
 element: add_users
 element: add_view
+element: add_workspaces_to_ssb_button
 element: admin_advisor_active_tab
 element: admin_advisor_archive_tab
 element: admin_billing_methods
@@ -1371,6 +1381,7 @@ element: cancel_unsend_cmd_z_button
 element: cancel_verification
 element: canvas_ai_overlay_view
 element: canvas_ask_slackbot_button
+element: canvas_cta
 element: canvas_ephemeral_notif_close_button
 element: canvas_join
 element: canvas_leave
@@ -1447,6 +1458,8 @@ element: close
 element: close-window
 element: closeButtonClean
 element: closeButtonDirty
+element: close_add_workspaces_to_ssb_email_confirmation_modal
+element: close_add_workspaces_to_ssb_modal
 element: close_button
 element: close_channel_sections_modal
 element: close_checklist_panel
@@ -1463,6 +1476,7 @@ element: closed_caption_lazy_generation
 element: cn_hk_macao_compliance_banner_admin_menu_update_billing_link
 element: cn_hk_macao_compliance_banner_client_footer_update_billing_link
 element: code_pane
+element: coffee_break_card_cta
 element: collapsed_cta_link
 element: column_header_menu
 element: column_header_menu_filter
@@ -1808,6 +1822,7 @@ element: email_linkify_dm_email
 element: email_linkify_open_email
 element: email_linkify_start_invite
 element: email_linkify_start_invite_to_workspace
+element: email_multi_input_field
 element: email_to_case_section
 element: email_verified_success
 element: embed_attribution_info
@@ -2163,6 +2178,7 @@ element: invalid-approvals-list-expanded
 element: invitation_sent
 element: invitations
 element: invite
+element: invite_card_cta
 element: invite_card_open_teams_in_channel_modal
 element: invite_custom_message
 element: invite_join
@@ -2416,6 +2432,7 @@ element: new_code_channel_sidebar_button
 element: new_edits_pill
 element: new_list
 element: new_surface
+element: new_team_launchpad_setup_space_sidebar_menu
 element: new_window
 element: new_workflow_sidebar_button
 element: next
@@ -2864,9 +2881,11 @@ element: select_outlook
 element: select_recaptcha_pane
 element: select_salesforce_org_pane
 element: select_teammate
+element: select_workspaces
 element: send
 element: send_button
 element: send_feedback
+element: send_gif_card_cta
 element: send_invitations
 element: send_later
 element: send_message
@@ -2953,6 +2972,8 @@ element: sidebar_create_workflow
 element: sidebar_entity_section_selector_button
 element: sidebar_invite_section
 element: sidebar_invite_teammates_cta
+element: sidebar_menu_offer_claim_deal
+element: sidebar_menu_offer_modal
 element: sidebar_new_slack_doc_button
 element: sidebar_trial_badge_paid_benfits_btn
 element: sidebar_trial_badge_see_upgrade_options_btn
@@ -3419,6 +3440,7 @@ element: verify_domain_started
 element: verify_email
 element: verify_email_link
 element: verify_email_pane
+element: video_clip_cta
 element: video_clips_miniplayer_button
 element: video_composer_button
 element: video_modal
@@ -4073,11 +4095,14 @@ step: add_custom_emoji
 step: add_more_apps
 step: add_people_modal
 step: add_teammates
+step: add_workspaces_to_ssb_email_confirmation_modal
+step: add_workspaces_to_ssb_modal
 step: admin_analytics_apps_tab_click
 step: admin_analytics_chart
 step: admin_analytics_chart_click_tab
 step: admin_analytics_chart_select_time_interval
 step: admin_analytics_csv_export
+step: admin_analytics_explore_confirm_modal
 step: admin_analytics_explore_context_create
 step: admin_analytics_explore_deep_link
 step: admin_analytics_explore_with_slackbot
@@ -4361,6 +4386,7 @@ step: message_pane
 step: mobile_social_proof_banner
 step: mpdm_rename_edit_button
 step: mpim_add_people_history_modal
+step: new_team_launchpad_setup_space_sidebar_menu
 step: not_completed
 step: notification_banner_open_preferences
 step: notifications
@@ -4439,6 +4465,7 @@ step: sent_message
 step: sent_view_open
 step: setup_data_residency
 step: setup_invites_contacts_modal
+step: setup_invites_multi_input
 step: setup_invites_sent
 step: setup_invites_skip_modal
 step: setup_invites_skip_optimized_modal
@@ -4651,6 +4678,7 @@ step_variant: reconnect_banner
 step_variant: record_channel
 step_variant: retry-fetch-workflows
 step_variant: reveal_tab_bar
+step_variant: root
 step_variant: saved_mark_incomplete
 step_variant: saved_more_actions_menu_open
 step_variant: saved_remind_menu_open
@@ -4676,6 +4704,7 @@ step_variant: straight_to_paid_sidebar_menu_header_compare_plans_modal
 step_variant: synthetic_view
 step_variant: table
 step_variant: team_site
+step_variant: thread_reply
 step_variant: trigger_1
 step_variant: trigger_2
 step_variant: upgrade_required

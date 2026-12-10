@@ -16,6 +16,8 @@
 0 invitations
 0 requests to review
 0 sent invitations to review
+10 days after download
+10 days after each download
 2-factor authentication required by your admins
 A member of the Slack support team will contact you shortly. Please check out our <a href="{link}" target="_blank">Help Center article</a> for more information.
 A new tab will be opened for you to complete the installation process.
@@ -31,6 +33,9 @@ Accept an invitation
 Accepting Slack Connect invites
 Access
 Access Type
+Access logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download archival data before {deletionDate}.
+Access logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download yearly access log exports before {deletionDate}.
+Access logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download your workspace’s archival data now.
 Access type
 Access {appName}’s AI Assistant with one click
 Accessing Slack from a Tor exit node
@@ -195,6 +200,8 @@ Apps can’t use the same name for multiple shortcuts.
 Archive Recommendation
 Archive recommendation
 Archive this recommendation?
+Archived access logs
+Archived audit logs
 Archived channels
 Are you sure that address is typed correctly? If there are no mistakes, carry on!
 Are you sure you want to allow this for everyone?
@@ -202,6 +209,10 @@ Are you sure you want to make {newOwnerName} the new owner of {originalOwnerName
 Are you sure you want to restrict this for everyone?
 Assign Organizations Wide Role
 Assign role
+Audit and access logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download your organization’s archival data now.
+Audit logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download archival data before {deletionDate}.
+Audit logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download yearly audit log exports before {deletionDate}.
+Audit logs — {year} archive
 Authenticate another way
 Authorization
 Auto
@@ -223,7 +234,6 @@ Block file downloads and file previews
 Block file downloads on mobile apps
 Block members using this domain to join external workspaces
 Bot scopes requested
-Built By
 Built by
 Business+ allows you to manage your team better with enhanced control and work faster with advanced AI and automations.
 By continuing, you agree to:
@@ -418,6 +428,7 @@ Delete selected servers?
 Delete this integration?
 Delete unavailable servers from {orgCount, plural, =1 {{orgName1}} =2 {{orgName1} and {orgName2}} other {# orgs}}?
 Delete {serverName}?
+Delete {typeLabel}
 Denied by
 Denied by automation
 Denied {login}.
@@ -458,8 +469,11 @@ Domain Verification Success
 Domain search
 Done loading
 Don’t see your organization? Enter its name
+Download {linkLabel}
+Download {yearLabel}
 Drag and drop CSV file here or click to upload
 Drop your CSV file here.
+Each file expires 10 days after download
 Each guest needs to be in at least one channel.
 Edit Agent Profile
 Edit about
@@ -552,6 +566,12 @@ Excluded users and groups for {anomaly}
 Excluding a channel only stops Slackbot from responding there. To keep its content out of Slackbot answers everywhere, restrict the channel from AI use in Channel management.
 Executive summary is available to potential customers upon request
 Expiration date
+Expires 10 days after download
+Expires {date}
+Export archival access logs
+Export archival audit logs
+Export failed
+Export {yearLabel}
 External Huddle Guest
 External People
 External access blocked 
@@ -605,6 +625,7 @@ Frontline Members
 Generally, no one is under a statutory or contractual obligation to provide any Customer Data or Other Information. However, certain Information is collected automatically and, if some Information is not provided, the functionality of the Services may be limited.
 Generate a different password
 Generate a temporary password
+Generating…
 Get a quick view of people from external orgs
 Get notified about new servers
 Get started on Slack
@@ -617,6 +638,8 @@ GitHub organization name
 GitHub organizations
 Give people a quick start to chatting with the agent. Keep them short and sweet.
 Go
+Go to Data exports
+Go to Exports
 Good to go
 Graph showing viewers by department
 Graph showing viewers over time
@@ -732,6 +755,8 @@ Lisp
 List Retention
 Literate Haskell
 Loading channels…
+Loading files…
+Loading years…
 Looking for an existing workspace?
 Looks like you belong to a few workspaces. To sign into one of these, you’ll need to download the app.
 Looks like you’re new to Slack! Start by creating a new workspace for your organization. 
@@ -848,7 +873,6 @@ Names can’t be longer than {num} characters.
 Names can’t start with the @ sign — that’s how your coworkers will mention you in conversation.
 Need to fix a duplicate account? There’s no need to delete this profile. 
 Need to keep specific apps or integrations up and running? We're happy to help. No users or apps will be disabled in the meantime.
-Needs Review
 New channel created
 New servers will use these settings by default. Already connected servers keep their current settings.
 New! Custom settings for external organizations
@@ -892,6 +916,7 @@ Not a member of this workspace
 Not a valid email
 Not allowed
 Not configured
+Not in any channels yet
 Not seeing your workspace?
 Not sent invitations
 Not sent to
@@ -963,6 +988,7 @@ Other tools access
 Other tools default access
 Overall status
 PHP
+Part {partNumber} of {partCount}
 Pascal
 Passkey authentication failed.
 Passkey authentication failed. Please try logging in using a different method.
@@ -1376,6 +1402,7 @@ Spoofed user agents
 Stale or unexpected session cookies
 Start a new workspace
 Start by creating a new workspace for your organization. 
+Starting export
 Sure!
 Suspended in GitHub
 Swift
@@ -1421,6 +1448,7 @@ The user will receive an email to verify and must confirm the updated email addr
 Their full and display name will appear as @deactivateduser
 There are errors preventing you from saving changes.
 There are no integrations available.
+There are no logs available to export yet.
 There was a problem loading excluded channels. Give it another try in a few minutes.
 There was a problem loading the automation rules. Give it another try in a few minutes.
 There was a problem loading the scope ratings. Give it another try in a few minutes.
@@ -1456,6 +1484,7 @@ This conversation includes people from another workspace.
 This doesn’t seem like an email address. Sorry!
 This domain has already been added by a different organization. If this doesn’t seem right, contact us.
 This email is pending verification. If you change the email address, any verification emails will be canceled.
+This export is split into {count, plural, one {# file} other {# files}}. Each file expires 10 days after you download it.
 This feature requires Slackbot to be enabled for your workspace. The content is generated with AI and sent by Slackbot. As a reminder, content generated by AI can be inaccurate.
 This field can’t be less than {minlength, plural, =1{# character}other{# characters}}
 This field can’t be more than 250 characters.
@@ -1508,6 +1537,7 @@ To comply with our legal obligations;
 To connect with this org again, contact Slack
 To develop and provide search, learning and productivity tools and additional features;
 To develop and provide search, learning, and productivity tools and additional features;
+To get them again, delete this export in Downloads, then export the year again.
 To investigate and help prevent security abuse
 To provide, update, maintain and protect our Services, Websites and business;
 To provide, update, maintain, and protect our Services and business;
@@ -1518,6 +1548,8 @@ To share information with others including law enforcement and to respond to leg
 To use Asana, you must have a paid account (Starter or above) to use the Asana search integration.
 Toggle tools for {server}
 Too expensive
+Too many exports are in progress. Try again when one finishes.
+Too many exports were started recently. Try again later.
 Tool access
 Tool access settings are only available on Enterprise Grid.
 Tool access settings aren’t available for this organization yet.
@@ -1584,6 +1616,7 @@ Usage access
 Use a different email instead of
 Use description from Agentforce Builder
 User Avatar
+User access logs — {year} archive
 User scopes requested
 Username is set by the organization and can’t be changed.
 Usernames cannot be longer than 21 characters.
@@ -1609,6 +1642,7 @@ View a summary of Confluence page content
 View all workspaces (opens in a new tab)
 View and download all your Google Drive files
 View details regarding spaces and their associated properties
+View files for {label}
 View our help article
 View user details
 View user information in Jira that the user has access to, including usernames, email addresses, and avatars.
@@ -1624,6 +1658,9 @@ Want to use Slack with a different team?
 We couldn’t confirm your changes were saved. Close and check the current settings before trying again.
 We couldn’t connect to Agentforce Builder to get the description. Try saving again. 
 We couldn’t disable two-factor authentication for {memberName}.
+We couldn’t load the files. Try again later.
+We couldn’t load the years to export. Try again in a minute.
+We couldn’t load your existing exports. Find them in Downloads.
 We couldn’t make {memberName} a Full Member.
 We couldn’t make {memberName} a Multi-Channel Guest.
 We couldn’t make {memberName} a member.
@@ -1635,6 +1672,7 @@ We couldn’t reactivate {memberName}.
 We couldn’t resume access for {memberName}.
 We couldn’t save the changes. Please try again later.
 We couldn’t send {memberName} an SSO rebind email.
+We couldn’t start exporting {yearLabel}. Try again.
 We couldn’t verify that passkey. It may have been removed from your account. Try another passkey or sign in another way.
 We found the verification record on {bareDomain}, but for a wildcard domain it needs to be on {recordName}. Move the record there, then check again.
 We had trouble verifying that email domain. Please try again later.
@@ -1755,6 +1793,7 @@ You might want to try adjusting your filters.
 Your changes weren’t saved. Try again.
 Your current IP isn’t in the allowed ranges. Add your IP address to avoid being locked out.
 Your current IP {ip_address} isn’t in the allowed ranges. Add your IP address to avoid being locked out.
+Your data export is processing…
 Your member
 Your members will be notified of any updates.
 Your network does not have access to this workspace
@@ -1770,6 +1809,7 @@ You’re approving:
 You’re denying {numberOfApprovals} invitation requests. Members of your organization will be notified that their requests have been denied.
 You’re denying:
 You’re leaving this page to install {name}
+You’ve already requested this export. Find it in Downloads.
 You’ve been invited to join
 You’ve exceeded the maximum of {maxEmailDomains} email domains.
 You’ve exceeded the maximum of {maxUrlDomains} URL domains.
@@ -1794,7 +1834,6 @@ name@{example_com}
 of the following conditions are met:
 org
 received by
-requested agents table
 restricted
 scope_ratings
 sent by
@@ -1817,6 +1856,7 @@ you@{example_com}
 {agentName} switched to {orgName}. It may take a few minutes for it to load in Slack.
 {agentName} unavailable
 {agent_name} isn’t installed. It’s required to perform Slack actions.
+{allExpired, select, true {These files are no longer available} other {Some files are no longer available}}, because they expired 10 days after they were downloaded.
 {appName} Domain: {domain}
 {appName} Domains: {domain}
 {appName} Organization: {domain}
@@ -1863,6 +1903,7 @@ you@{example_com}
 {count, plural, one {Select members who can use this server.} other {Select members who can use these servers.}}
 {count} ({privateCount} private)
 {date}
+{detail} · {expires}
 {directConversationCount, plural, =0 {No direct message conversations} =1 {# direct message conversation} other {# direct message conversations}}
 {domainsToShowText} and {numAdditionalDomains, plural, =1 {# other domain} other {# other domains}}.
 {fileName} (uploading)
@@ -1897,12 +1938,12 @@ you@{example_com}
 {numPrivateChannels, plural, =1 {The private channel you’re not a member of doesn’t allow guests. Uncheck the box below to continue.} other {At least one of the private channels you’re not a member of doesn’t allow guests. Uncheck the box below to continue.}}
 {numPrivateChannels, plural, =1 {You can’t see this channel, so it isn’t listed. If you leave this unchecked, {targetName} will be removed from it.} other {You can’t see these channels, so they aren’t listed. If you leave this unchecked, {targetName} will be removed from them.}}
 {numWorkspaces} workspaces
-{numberOfAgents, plural, one { # request } other { # requests }}
 {numberOfInvites, plural, =1 {Revoke invitation} other {Revoke invitations}}
 {numberOfOrgs, plural, one { # organization } other { # organizations }}
 {numberOfServers, plural, one {# server} other {# servers}}
 {orgName} details | Slack Admin
 {orgsCount, plural, =1 {# Organization} other {# Organizations}}
+{partLabel} ({fileSize})
 {pendingEmail} (pending)
 {permissionCount, plural, =1 {# filtered result} other {# filtered results}}
 {permissionCount} permissions
@@ -1923,10 +1964,16 @@ you@{example_com}
 {teamName} — we couldn’t verify that passkey. It may have been removed from your account. Try another passkey or sign in another way.
 {totalApprovalCount, plural, =1 {# invitation} other {# invitations}}
 {totalCount, plural, =0 {No channels} =1 {# channel} other {# channels}}
+{typeLabel}: download expired
+{typeLabel}: export failed
+{typeLabel}: generating
 {userCount, plural, one {# member} other {# members}} already excluded from this server.
 {userCount, plural, one {# member} other {# members}}, {usergroupCount, plural, one {# group} other {# groups}} already excluded from this server.
 {usergroupCount, plural, one {# group} other {# groups}} already excluded from this server.
 {validApprovalsCount, plural, =1 {# request {invalidApprovalsText}} other {# requests {invalidApprovalsText}}}
 {validApprovalsCount} of {selectedApprovalsCount} requests {invalidApprovalsText}
 {value} doesn’t appear to be a valid date. Sorry!
+{yearLabel} ({fileSize})
+{year} access logs
+{year} audit logs
 …more

@@ -8,6 +8,7 @@ activity.views.delete: view_id
 activity.views.hide: view_type
 activity.views.unhide: view_type
 admin.advisor.recommendations.list: list_type, locale
+admin.agents.a2a.list: app_id
 admin.analytics.channels.modal.export: channel_id, current_member_count, relative_date_range
 admin.apps.approve: app_id, enterprise_id, team_id
 admin.apps.approved.list: legacy_integrations, limit
@@ -699,6 +700,7 @@ saved.markCompleted: filter
 saved.update: date_due, description, item_detail, item_id, item_type, mark, todo_state, ts
 schemaless.getClientLock: unique_id, unique_id_type
 screenhero.rooms.info: room
+screenhero.rooms.join: regions, room, use_room_scoped_token
 screenhero.rooms.rename: room, room_name
 search.autocomplete.files: include_shares, query
 search.autocomplete.tags: element_id, query
