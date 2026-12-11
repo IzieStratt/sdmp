@@ -81,6 +81,7 @@ ai.agents.channelAgent.configure: channel_id, custom_instructions, include_all_f
 ai.agents.channelAgent.getConfiguration: channel_id
 ai.alpha.agents.channels.list: cursor, include_closed, limit
 ai.alpha.agents.diveDeeper: channel, message_ts, thread_ts
+ai.alpha.agents.sessions.list: limit
 ai.alpha.agents.sessions.listForChannel: channel_id, cursor, limit
 ai.alpha.agents.stop: channel, message_ts, thread_ts
 ai.alpha.agents.threads.list: include_types, type
@@ -207,7 +208,7 @@ apps.certified.install: app_id
 apps.certified.list: app_ids
 apps.channelGrants.list: channel_id
 apps.channelGrants.remove: bot_user_id, channel_id
-apps.channelGrants.v2.list: channel_id
+apps.channelGrants.v2.list: channel_id, cursor
 apps.channelGrants.v2.remove: bot_user_id, channel_id
 apps.context.changed: bot_user_id, context, team_id
 apps.datasources.external.delete: datasource_id
@@ -256,7 +257,7 @@ calendar.setNotificationPrefs: cal_app_type, calendar_notification_preferences
 calendar.user.info: app_type
 calendar.user.toggleOooStatusSync: calapp_user_id, enable
 calendar.user.toggleStatusSync: calapp_user_id, enable
-calls.reject: app_id, channel_id, id
+calls.reject: action_key, app_id, channel_id, client_token, file_id, id, key, scope, value
 calls.request: app, channel, phone_number, type
 canvases.agents.markRead: canvas_id
 canvases.drafts.get: canvas_id, draft_id
@@ -348,7 +349,7 @@ conversations.inviteShared: channel, external_limited, tracking_id
 conversations.join: channel, request_in_background
 conversations.joinConnectedShared: invite_id, sig
 conversations.joinPendingShared: invite_id, sig
-conversations.joinRequests.list: channel_id, cursor, limit
+conversations.joinRequests.list: channel_id, cursor, limit, request_ids
 conversations.kick: channel, user
 conversations.leave.recommendations: max_ts
 conversations.leave: channel
@@ -397,7 +398,6 @@ dnd.teamInfo: users
 drafts.bulkDelete: client_last_updated_ts, is_select_all
 drafts.create: attachments, blocks, client_msg_id, date_scheduled, date_stashed, destinations, file_ids, file_permissions, is_from_composer, skip_simple_array_serialization_in_get_form_data, unfurl
 drafts.delete: client_last_updated_ts, draft_id, skip_file_deletion
-drafts.info: draft_id
 drafts.list: is_active, limit
 drafts.listActive: limit, next_ts
 drafts.update: attachments, blocks, client_last_updated_ts, date_scheduled, date_stashed, destinations, draft_id, file_ids, file_permissions, is_from_composer, skip_simple_array_serialization_in_get_form_data, unfurl
@@ -481,7 +481,7 @@ files.getMetadata: file_id, limit, offset, type
 files.getProviderPreviewUrlForFileStore: file_url, provider_token
 files.getShareCounts: file_id
 files.getShares: file_id, limit, share_type
-files.getUploadURL: alt_txt, client_context_team_id, context, filename, length, snippet_type, subtype
+files.getUploadURL: alt_txt, client_context_team_id, filename, length, snippet_type, subtype
 files.getUploadURLForFileStore: files, filestore
 files.getViewerCounts: file_id
 files.hasShares: channel_id, exclude_channel_tab_shares, file_id
@@ -489,7 +489,7 @@ files.ignorePermissionRequest: file_id, message_ts, requestor_id
 files.importFromExternalURL: channel, external_url, service_app_id
 files.isAccessRequestedByUser: file_id
 files.list: channel, count, files
-files.markRead: file_id, timestamp
+files.markRead: file_id, is_content_time, timestamp
 files.open: file_id, last_updated, supports_read_only_check
 files.ping: file_id, is_focused
 files.readStatus: file_ids
@@ -667,7 +667,7 @@ rooms.inviteResponse: channel_id, response, room_id
 rooms.join: multidevice, regions
 rooms.leave: attendee_id, call_id, channel_id, reason
 rooms.notifyMember: channel_id, user_id
-rooms.request: app, channel, room, room_name
+rooms.request: app, channel
 rooms.startTranscription: call_id
 rooms.stopTranscription: call_id
 salesHome.admin.addMembers: salesforce_org_id, users
@@ -700,7 +700,6 @@ saved.markCompleted: filter
 saved.update: date_due, description, item_detail, item_id, item_type, mark, todo_state, ts
 schemaless.getClientLock: unique_id, unique_id_type
 screenhero.rooms.info: room
-screenhero.rooms.join: regions, room, use_room_scoped_token
 screenhero.rooms.rename: room, room_name
 search.autocomplete.files: include_shares, query
 search.autocomplete.tags: element_id, query
@@ -917,6 +916,7 @@ users.customStatus.schedule: custom_status_id, date_expire, date_scheduled, dura
 users.delegates.list: role
 users.info: custom_fields_mode, self, team, user, users
 users.inviteRequests.create: channels, requests, restricted, source, team_id, ultra_restricted
+users.invites.addToChannelBulk: channels, invites
 users.invites.lookup: invites
 users.list: limit
 users.listOutgoingInvites: limit

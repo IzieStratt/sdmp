@@ -20,6 +20,7 @@ add_agent_sidebar_menu_item
 add_agent_to_channel
 add_agent_to_channel_view
 add_agents_to_channel_flow
+add_ai_nudge_to_todos
 add_custom_mcp
 add_custom_mcp_connect
 add_custom_mcp_discover_probe
@@ -274,6 +275,7 @@ agent_profile_flexpane
 agent_profile_redirect
 agent_profile_restricted_view
 agent_profiles
+agent_prompt_confirm_modal
 agent_real_name
 agent_reinstall
 agent_remove_failed
@@ -411,6 +413,9 @@ agentic_ia_opt_in_menu
 agentic_ia_opt_out
 agentic_ia_opt_out_banner
 agentic_ia_opted_out
+agentic_ia_phase_1
+agentic_ia_phase_2
+agentic_ia_phase_3
 agentic_ia_product_demo_mode_active_everywhere
 agentic_ia_product_demo_mode_turned_on_privacy_mode
 agentic_ia_quiet_badging
@@ -503,6 +508,13 @@ agents_view
 agents_with_access
 ai_action_item
 ai_action_items
+ai_activity_topics_add_topic_button
+ai_activity_topics_collapse_expand_button
+ai_activity_topics_delete_topic_button
+ai_activity_topics_manage_topics_button
+ai_activity_topics_save_topic_button
+ai_activity_topics_suggest_topics_button
+ai_activity_topics_unreads_toggle_button
 ai_alt_text
 ai_analytics_all
 ai_analytics_all_search
@@ -608,6 +620,7 @@ ai_explain_header
 ai_explain_highlight_text
 ai_explain_message_action
 ai_explain_message_copy_content
+ai_explain_message_overflow
 ai_explain_message_refresh
 ai_explain_message_share
 ai_explain_message_view
@@ -619,6 +632,7 @@ ai_feature_default_setting
 ai_features
 ai_feedback_button_group
 ai_feedback_button_negative
+ai_feedback_button_no_rating
 ai_feedback_button_positive
 ai_file_summary
 ai_file_summary_details
@@ -644,19 +658,23 @@ ai_inference_region
 ai_interactive_widget
 ai_language_translations
 ai_menu
+ai_menu_action
 ai_message_explanations
 ai_message_translation
 ai_message_translation_ready
+ai_multi_channel_summary_navigate
 ai_multi_channel_unreads
 ai_notes_and_transcription
 ai_notes_only
 ai_notes_settings_restricted
+ai_nudge_dismiss
 ai_off
 ai_off_for_you
 ai_opt_out_modal_subtitle_ai_snack
 ai_opt_out_modal_subtitle_all_features
 ai_priority_action_item
 ai_profile_summary
+ai_profile_summary_action
 ai_provision_changed
 ai_recap
 ai_recap_count_90d
@@ -727,9 +745,11 @@ ai_streaming_processing
 ai_streaming_response
 ai_streaming_time_to_first_status
 ai_suggested_header
+ai_suggested_topics
 ai_summaries
 ai_summaries_count_90d
 ai_summarize_thread
+ai_summarize_thread_action
 ai_summary
 ai_summary__content
 ai_summary__details_view
@@ -769,18 +789,17 @@ ai_translations
 ai_usage_count
 ai_visibility_checkbox
 ai_visibility_label
+ai_work_object_summary_error_state_view
+ai_work_object_summary_view
 ai_workflow_builder
 ai_workflow_request
 ai_workflow_resource_access
 ai_workflows
-ai_workspace_banner
-ai_workspace_canvas_banner
 ai_workspace_cards
 ai_workspace_channel_foreword
 ai_workspace_channel_info
 ai_workspace_creation
 ai_workspace_data
-ai_workspace_list_banner
 ai_workspace_resource_tab_coachmark
 ai_workspace_setup
 ai_workspace_setup_refetch_channels
@@ -801,6 +820,7 @@ app_agent_reply_nugget
 app_not_agent
 app_profile_suggested_prompt
 app_requests_agentic_ia_browse
+app_ui_agent_view_state_changed
 app_update_button_mcp_connect
 approval_prompt_text
 archive_stale_agent_channel
@@ -837,6 +857,7 @@ big_mode_skills_browse_recommended_click
 big_mode_skills_welcome_mat_impression
 bizplus_upgrade_dm_prompt_cta
 blade_ai_agents
+block_kit_agent_prompt_confirm
 bot_agent_fields_changed
 browse_agents_and_apps_add_custom_mcp
 browse_skills
@@ -967,6 +988,7 @@ code_channel_composer_skills
 code_channel_prompt
 code_channel_response_mode_more_agents
 coding_agent
+compose_flow_ask_ai_button
 compose_flow_ask_ai_button_clicked
 composer_control_simplifications_formatting_toolbar_slackbot
 composer_control_simplifications_mention_menu_slackbot
@@ -1010,6 +1032,7 @@ default_channel_knowledge_agent
 delete_agent_thread_modal
 delete_mcp_server_modal
 delete_member_agent_sandbox
+digest_onboarding_banner_turn_on_recaps
 digest_overflow_menu_manage_recap
 disconnect_salesforce_org_slackbot_rules
 dismiss_skills_library_hero_banner
@@ -1078,6 +1101,7 @@ fe_activity_agent_sessions_tab
 feat_agent_sessions
 feat_agents_dms
 feat_agents_dms_pilot_rollout
+feat_agents_dms_tab_restore
 file_image_ai_generated_badge
 file_summary_ask_slackbot_popover
 file_summary_slackbot_preview_message
@@ -1314,9 +1338,11 @@ mcp_connector_auth
 mcp_connector_manage_modal
 mcp_initialization_failed
 mcp_installed_count_90d
+mcp_link_dont_warn_again
 mcp_link_trusted_hosts
 mcp_link_trusted_hosts_pref
 mcp_link_user_trusted_hosts
+mcp_link_user_trusted_hosts_enabled
 mcp_message_badging
 mcp_reload_button
 mcp_router
@@ -1346,8 +1372,6 @@ mcp_slack_connect_allowlist
 mcp_status_check_failed
 mcp_suggest_turn_on_
 mcp_suggest_turn_on_deny
-mcp_suggestion_connect
-mcp_suggestion_dismiss
 mcp_task_
 mcp_tool_blocked_change_prefs
 mcp_tool_details_modal
@@ -1468,7 +1492,6 @@ plans_page_slack_ai_promo_banner
 platform_ai
 platform_ai_apps_data_access_consent_alert
 platform_ai_apps_data_access_consent_banner
-platform_forward_message_shareable_prompts_coachmark
 platform_tech_arch_slackbot_mcp_client_ema
 plus_purchase_ai_search
 plus_purchase_recaps
@@ -1570,7 +1593,11 @@ recap_manage_channels_submit_button
 recap_manage_settings_button
 recap_mark_as_read_button
 recap_marked_read
+recap_onboarding_abort_modal
+recap_onboarding_abort_modal_complete_setup
+recap_onboarding_abort_modal_skip
 recap_onboarding_banner
+recap_onboarding_banner_close
 recap_onboarding_banner_complete_setup
 recap_onboarding_manual_empty_state
 recap_onboarding_manual_paused_state
@@ -1594,6 +1621,7 @@ recent_prompt_task_list
 recent_prompts
 redact_ai_response
 reinstall_agent
+remove_ai_nudge_from_todos
 rename_agent_thread
 request_biz_plus_slackbot
 request_skill_reactivation_modal
@@ -1692,7 +1720,6 @@ share_skill_canvas_unfurl
 share_skill_message_unfurl
 shareable_prompt
 shareable_prompt_coachmark
-shareable_prompts
 shared_prompt
 shared_prompt_link
 shorter_reverse_gift_trials_slackbot_hero
@@ -1700,6 +1727,7 @@ show_agentforce_feedback
 show_ai_apps
 show_as_agent
 show_slackbot_nav
+sidebar_agent_sessions_edit_panel
 sidebar_arrange_discard_prompt
 sidebar_arrange_leave_prompt
 sidebar_arrange_slackbot_held
@@ -1872,6 +1900,7 @@ slack_ai_opt_out_slackbot_sampling_client_footer
 slack_ai_other_day_banner
 slack_ai_persistent_sidebar_nfx_banner
 slack_ai_persistent_sidebar_nfx_coachmark
+slack_ai_pilot_nux_coachmark
 slack_ai_pnp_nux_education_mobile
 slack_ai_profile_summary_cta
 slack_ai_profile_summary_empty_im
@@ -1922,7 +1951,12 @@ slack_ai_translation_target_excluded_languages
 slack_ai_translation_target_language
 slack_ai_translations_bar_menu
 slack_ai_trial
+slack_ai_trial_awareness_in_trial_sidebar_badge
+slack_ai_trial_awareness_in_trial_sidebar_badge_close_btn
+slack_ai_trial_awareness_in_trial_tour
 slack_ai_trial_awareness_sidebar_badge_modal
+slack_ai_trial_awareness_start_tour
+slack_ai_trial_offer_start_trial
 slack_ai_trial_purchase
 slack_ai_trial_start
 slack_ai_web_search_disabled
@@ -1959,6 +1993,7 @@ slackbot_ai_big_mode_i18n
 slackbot_ai_block_kit_suggested_prompt
 slackbot_ai_button
 slackbot_ai_calendar_tools_enabled
+slackbot_ai_canvas_selection_context
 slackbot_ai_canvas_write_enabled
 slackbot_ai_channel
 slackbot_ai_channel_settings_access
@@ -2014,7 +2049,6 @@ slackbot_ai_live_voice_button_shown
 slackbot_ai_live_voice_coachmark
 slackbot_ai_mcp_connector_suggestions
 slackbot_ai_mcp_context_bar_cta
-slackbot_ai_mcp_suggestion_card
 slackbot_ai_meet_slackbot
 slackbot_ai_memory_enabled
 slackbot_ai_memory_nux
@@ -2078,6 +2112,7 @@ slackbot_ai_skill_slot_2
 slackbot_ai_skills
 slackbot_ai_skills_browser_v2
 slackbot_ai_skills_bulk_import
+slackbot_ai_skills_i18n_wave8
 slackbot_ai_slackbot_sampling_opt_out_modal
 slackbot_ai_steering
 slackbot_ai_sunroof_cta
@@ -2116,6 +2151,7 @@ slackbot_answer_comparison_neutral_notice
 slackbot_answer_shown
 slackbot_apps
 slackbot_apps_modal
+slackbot_apps_section_revamp
 slackbot_apps_view
 slackbot_apps_view_add_custom_mcp
 slackbot_apps_view_browse_apps
@@ -2156,6 +2192,9 @@ slackbot_bypass_page_layout
 slackbot_bypass_page_layout_updated
 slackbot_calendar_recurring_meetings
 slackbot_canvas_auto_open
+slackbot_canvas_selection_banner
+slackbot_canvas_selection_banner_clear
+slackbot_canvas_selection_banner_toggle
 slackbot_canvas_update_highlight
 slackbot_canvas_view_diffs
 slackbot_channel
@@ -2452,7 +2491,6 @@ slackbot_tasks
 slackbot_tasks_colleague_adoption
 slackbot_tasks_colleague_adoption_summary
 slackbot_tasks_modal
-slackbot_tasks_social_proof
 slackbot_teaser
 slackbot_thread
 slackbot_thread_conversion

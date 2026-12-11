@@ -57,7 +57,6 @@ component: add_profile_placeholder
 component: add_salesforce_list_modal_nux_banner
 component: add_solution_to_channel
 component: add_workspaces_picker_modal
-component: add_workspaces_to_ssb_modal
 component: admin_advisor_archive_setting_modal
 component: admin_advisor_settings_card
 component: admin_bulk_remove_modal
@@ -92,7 +91,6 @@ component: ai_search_push_sampling_day_one_coachmark
 component: ai_search_push_sampling_omniswitcher_banner
 component: ai_search_push_sampling_summary_banner
 component: ai_search_sample_slackbot_message
-component: all_company_name_templates_cards
 component: app_connections_modal
 component: app_flexpane
 component: app_install_limit_banner
@@ -141,7 +139,6 @@ component: calendar_empty_state
 component: calendar_error_state
 component: calendar_selector
 component: canvas_comment_hovercard
-component: canvas_create_menu
 component: canvas_edit_variables_modal
 component: canvas_empty_state_ai_footer
 component: canvas_formatting_toolbar_menu
@@ -181,7 +178,6 @@ component: confirm_leave_channels_modal
 component: connectable_contacts_dm_invite_modal
 component: connectable_contacts_profile_flexpane
 component: contact_information_profile_section
-component: convert_expired_bespoke_to_ss_admin_billing_header_banner
 component: convert_expired_bespoke_to_ss_admin_menu_banner
 component: convert_expired_bespoke_to_ss_client_footer_banner
 component: convert_expired_bespoke_to_ss_sidebar_banner
@@ -210,8 +206,6 @@ component: domain_match_signup_opt_out
 component: downmarket_confirm_license_approval_modal
 component: downmarket_crm_admin_org_empty_state
 component: downmarket_crm_admin_promo_banner
-component: downmarket_crm_case_record_flexpane_footer_email_to_case_banner
-component: downmarket_crm_email_modal_header_email_to_case_banner
 component: downmarket_crm_handraise_banner
 component: downmarket_crm_handraise_slackbot
 component: downmarket_crm_list_template_preview
@@ -232,7 +226,6 @@ component: edit_member_access_modal
 component: edit_profile_field
 component: edit_tool_access_modal
 component: edit_view_menu
-component: education_share_channel_section_coachmark
 component: email_attachment_gallery
 component: email_draft_ai_prompt_bar
 component: email_file_details
@@ -407,10 +400,7 @@ component: no_pm_admin_banner
 component: no_pm_notify_owner_modal
 component: no_pm_owner_billing_contact_banner
 component: no_recent_msgs_divider
-component: notifications_everything_global_forced_downgrade_banner
 component: notifications_everything_global_forced_downgrade_modal
-component: notifications_everything_global_suggested_downgrade_banner
-component: notifications_everything_global_suggested_downgrade_modal
 component: open_in_new_window_button
 component: pagination
 component: paid_benefits_header
@@ -663,10 +653,8 @@ component: slackforce_sales_tracker_sidebar
 component: slackiversary_speedbump_modal
 component: slash_commands_autocomplete_menu
 component: slash_commands_autocomplete_menu_composer_button
-component: social_templates_card
 component: solutions_error_state
 component: solutions_loading_state
-component: solutions_onboarding_canvas_banner
 component: solutions_onboarding_lists_banner
 component: solutions_template_browser_modal
 component: sponsored_connections_channel_details_banner
@@ -692,10 +680,6 @@ component: team_creation_form
 component: team_site_nav_search_enterprise_workspaces_modal
 component: team_site_top_nav
 component: template_cards
-component: tenured_solution_external_connection_pocket_guide
-component: tenured_solution_ofc_policy_pocket_guide
-component: tenured_solution_org_size_pocket_guide
-component: tenured_team_solutions_guide
 component: text_selection_context_menu
 component: texty_link_context_menu
 component: texty_slug_context_menu
@@ -983,7 +967,6 @@ component_variant: truncated
 component_variant: unarchive_comment
 component_variant: unbold
 component_variant: unified_files_create_menu
-component_variant: unified_files_empty_state_all_files
 component_variant: unified_files_empty_state_canvas
 component_variant: unified_files_templates_module
 component_variant: unreads_and_activity
@@ -1030,6 +1013,7 @@ element: SLACKBOT_AI_CTA
 element: SLASH_COMMAND
 element: SUGGESTED_TILE_START_HUDDLE_BUTTON
 element: TenuredSurvey
+element: TryTemplate
 element: UNIVERSAL_SETTINGS_MENU_ITEM_BTN
 element: UseBlank
 element: UseTemplate
@@ -1044,15 +1028,19 @@ element: action_item_row_clear_button
 element: action_item_row_click
 element: action_items_empty_state_slackbot_button
 element: action_library_collections
+element: action_library_collections_expand_section_btn
+element: action_library_collections_see_all_btn
 element: action_library_search_btn
 element: action_library_search_shortcut
 element: activity-inbox-add-tab-modal
 element: activity_actions
 element: activity_button
 element: activity_channels
+element: activity_clear
 element: activity_copy_link
 element: activity_dms
 element: activity_history_version
+element: activity_mark_as_complete
 element: activity_mark_as_read
 element: activity_mark_as_unread
 element: activity_reminders
@@ -1060,17 +1048,14 @@ element: activity_save_for_later
 element: add
 element: add-variable
 element: add_a_tab_or_pin_button
-element: add_another
 element: add_as_channel_tab
 element: add_bookmark_button
 element: add_branch
 element: add_button
-element: add_canvas_tab_coachmark
 element: add_channel
 element: add_column
 element: add_contacts
 element: add_custom_emoji_dialog
-element: add_email_input
 element: add_emoji_button
 element: add_featured_button
 element: add_from_google_contacts
@@ -1103,7 +1088,6 @@ element: add_to_folder_menu
 element: add_to_template
 element: add_users
 element: add_view
-element: add_workspaces_to_ssb_button
 element: admin_advisor_active_tab
 element: admin_advisor_archive_tab
 element: admin_billing_methods
@@ -1185,8 +1169,6 @@ element: ai_step_prompt_examples
 element: ai_step_prompt_tools_menu
 element: ai_step_prompt_writer
 element: ai_step_test_run
-element: ai_workspace_canvas_banner
-element: ai_workspace_list_banner
 element: all
 element: all_view
 element: allow
@@ -1216,7 +1198,6 @@ element: archive_setting_confirm_button
 element: article-feedback-negative
 element: article-feedback-positive
 element: article-negative-reason
-element: article_link
 element: ask_agentforce
 element: ask_slackbot
 element: ask_slackbot_for_stage_customization
@@ -1345,7 +1326,6 @@ element: business_plus_compare_plans
 element: business_plus_compare_plans_modal
 element: business_plus_saml_sso_admin_menu_trigger
 element: calendar_event_join_button
-element: calendar_jit_be_there_soon_failed
 element: calendar_jit_dismissed_clicked
 element: calendar_jit_join_clicked
 element: calendar_jit_join_failed
@@ -1381,7 +1361,6 @@ element: cancel_unsend_cmd_z_button
 element: cancel_verification
 element: canvas_ai_overlay_view
 element: canvas_ask_slackbot_button
-element: canvas_cta
 element: canvas_ephemeral_notif_close_button
 element: canvas_join
 element: canvas_leave
@@ -1458,8 +1437,6 @@ element: close
 element: close-window
 element: closeButtonClean
 element: closeButtonDirty
-element: close_add_workspaces_to_ssb_email_confirmation_modal
-element: close_add_workspaces_to_ssb_modal
 element: close_button
 element: close_channel_sections_modal
 element: close_checklist_panel
@@ -1476,7 +1453,6 @@ element: closed_caption_lazy_generation
 element: cn_hk_macao_compliance_banner_admin_menu_update_billing_link
 element: cn_hk_macao_compliance_banner_client_footer_update_billing_link
 element: code_pane
-element: coffee_break_card_cta
 element: collapsed_cta_link
 element: column_header_menu
 element: column_header_menu_filter
@@ -1742,8 +1718,6 @@ element: download_slack
 element: downmarket_crm_handraise
 element: downmarket_crm_handraise_button
 element: downmarket_crm_handraise_open_modal
-element: downmarket_crm_onboarding_contact_flexpane_nux
-element: downmarket_crm_onboarding_contact_flexpane_nux_outside_close
 element: downmarket_crm_provision_button
 element: draft_preview
 element: drag_tab_to_folder
@@ -1756,10 +1730,8 @@ element: duplicate_step
 element: duration_preset
 element: dwa_nudge_v3_cta
 element: dwa_nudge_v3_cta_dwa_status
-element: eac_banner
 element: eac_incomplete_warning
 element: eac_prefs_section
-element: eac_secondary_view_banner
 element: edit
 element: edit-variable-cancel
 element: edit-variable-submit
@@ -1822,7 +1794,6 @@ element: email_linkify_dm_email
 element: email_linkify_open_email
 element: email_linkify_start_invite
 element: email_linkify_start_invite_to_workspace
-element: email_multi_input_field
 element: email_to_case_section
 element: email_verified_success
 element: embed_attribution_info
@@ -2150,9 +2121,6 @@ element: ignore
 element: ignore_request
 element: im_foreword_suggested_prompt
 element: image
-element: image-carousel-next
-element: image-carousel-play
-element: image-carousel-prev
 element: import-hex-button
 element: import_csv
 element: import_list
@@ -2178,7 +2146,6 @@ element: invalid-approvals-list-expanded
 element: invitation_sent
 element: invitations
 element: invite
-element: invite_card_cta
 element: invite_card_open_teams_in_channel_modal
 element: invite_custom_message
 element: invite_join
@@ -2445,7 +2412,6 @@ element: no_payment_method_notify_owner_share
 element: no_thanks
 element: not-now-trial
 element: not_now_btn
-element: not_now_button
 element: note_input
 element: notification-preferences-icon
 element: notification_activity
@@ -2625,7 +2591,6 @@ element: provisioning_success
 element: psci_team_notice
 element: publish
 element: publish_menu
-element: question_close_cta
 element: quick_action_menu_item
 element: quick_actions
 element: quick_reactions_tip_cta
@@ -2692,7 +2657,6 @@ element: related_threads
 element: reload
 element: reload_data
 element: reload_slack_button
-element: remind_me_later_button
 element: reminder
 element: remove
 element: remove-button
@@ -2789,7 +2753,6 @@ element: save_error_try_again
 element: save_error_view_details
 element: save_for_later
 element: save_new_workflow_trigger
-element: save_preferences_button
 element: save_sidekick_button
 element: save_stages
 element: save_template
@@ -2814,6 +2777,8 @@ element: sc_trial_workspace_email_domain_checkbox
 element: sc_trial_workspace_name_input
 element: sc_trial_workspace_name_step
 element: sc_trial_workspace_next
+element: scdm_education_coachmark
+element: scdm_education_coachmark_learn_more
 element: scdm_education_launcher
 element: scg_to_mcg_invitation_add_people_remove_guest_and_add_people
 element: scg_to_mcg_invitation_add_people_send_upgrade_request
@@ -2881,11 +2846,9 @@ element: select_outlook
 element: select_recaptcha_pane
 element: select_salesforce_org_pane
 element: select_teammate
-element: select_workspaces
 element: send
 element: send_button
 element: send_feedback
-element: send_gif_card_cta
 element: send_invitations
 element: send_later
 element: send_message
@@ -3113,11 +3076,7 @@ element: slackiversary_speedbump_share_btn
 element: slash_command_autocomplete
 element: slash_commands_autocomplete_menu_composer_button
 element: slash_commands_education_coachmark
-element: solution_close_cta
-element: solution_guide_page_app_install
-element: solution_guide_page_card_button
 element: solution_guide_page_use_template
-element: solution_page_cta
 element: solutions_gallery_canvas_modal
 element: solutions_gallery_list_modal
 element: solutions_gallery_start_trial_coachmark
@@ -3247,8 +3206,6 @@ element: template_detail_item
 element: template_edit_swtich_coachmark
 element: template_overflow_menu
 element: template_preview
-element: tenured_solutions_guide_page_card_button
-element: tenured_team_solutions_card_learn_more
 element: terms_and_conditions
 element: theme-color-mode-radio
 element: theme-preset-radio
@@ -3261,7 +3218,6 @@ element: thread_setting
 element: thread_unread_banner
 element: threads_you_follow
 element: timeout_try_again_action
-element: tips_link
 element: title
 element: title_button
 element: today_add_section_to_list
@@ -3440,7 +3396,6 @@ element: verify_domain_started
 element: verify_email
 element: verify_email_link
 element: verify_email_pane
-element: video_clip_cta
 element: video_clips_miniplayer_button
 element: video_composer_button
 element: video_modal
@@ -3555,6 +3510,7 @@ entry_point: ai_search_push_sampling_summary_banner
 entry_point: ai_summary_trial_awareness_banner
 entry_point: analytics_messages_and_files_timeseries
 entry_point: analytics_table_upsell_banner
+entry_point: app-install-limit-banner
 entry_point: app_launcher_banner
 entry_point: app_limit_meter
 entry_point: app_menu
@@ -3929,7 +3885,6 @@ entry_point: slackbot_sampling_awareness_footer_banner
 entry_point: slash_command
 entry_point: smart_invites_channel_suggestion
 entry_point: smart_invites_v2
-entry_point: solution_guide
 entry_point: solution_template_custom_modal
 entry_point: solution_template_gallery_header
 entry_point: solutions_gallery_upgrade_modal
@@ -3977,7 +3932,6 @@ entry_point: tray_menu
 entry_point: trial_expiration_discount_end_modal
 entry_point: trial_start_cta
 entry_point: try_again_button
-entry_point: unified-files-browser-hero-banner
 entry_point: unified_files_sidebar
 entry_point: unknown
 entry_point: unread_threads_popover
@@ -4095,8 +4049,6 @@ step: add_custom_emoji
 step: add_more_apps
 step: add_people_modal
 step: add_teammates
-step: add_workspaces_to_ssb_email_confirmation_modal
-step: add_workspaces_to_ssb_modal
 step: admin_analytics_apps_tab_click
 step: admin_analytics_chart
 step: admin_analytics_chart_click_tab
@@ -4292,18 +4244,14 @@ step: domain_validation_pane
 step: download_ssb_banner
 step: download_ssb_banner_modal
 step: download_ssb_fullscreen_modal
-step: downmarket_crm_onboarding_contact_flexpane_nux_add_existing_contacts
-step: downmarket_crm_onboarding_contact_flexpane_nux_flexpane_overview
-step: downmarket_crm_onboarding_contact_flexpane_nux_footer_actions
-step: downmarket_crm_onboarding_contact_flexpane_nux_slackbot_section
 step: downmarket_early_survey_submit
 step: downmarket_tenured_survey_submit
 step: eac_manage_connection
 step: eac_onboarding_connect_pane
-step: eac_onboarding_secondary_view_banner
 step: eac_onboarding_syncing_data_pane
 step: edit_approval_settings
 step: edit_message
+step: edit_thumbnail
 step: editor
 step: education_promotion_workspace_menu
 step: email_code_confirmed
@@ -4465,7 +4413,6 @@ step: sent_message
 step: sent_view_open
 step: setup_data_residency
 step: setup_invites_contacts_modal
-step: setup_invites_multi_input
 step: setup_invites_sent
 step: setup_invites_skip_modal
 step: setup_invites_skip_optimized_modal
@@ -4576,9 +4523,6 @@ step: team_channel_name_validation
 step: team_name_validation
 step: team_site_workspace_members
 step: team_stats_overview
-step: tenured_team_question
-step: tenured_team_solution
-step: tenured_team_solution_guide_page
 step: terms_of_service
 step: tip_component
 step: tractor_channel_about_modal_opened

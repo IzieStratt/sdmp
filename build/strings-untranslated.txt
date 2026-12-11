@@ -75,6 +75,7 @@ Add each URL domain on a different line.
 Add each domain on a different line.
 Add each email domain on a different line.
 Add members to {workspaceName}
+Add people to {workspaceName}
 Add to Workspaces
 Add to more workspaces
 Add to workspaces
@@ -87,6 +88,7 @@ Add {appName} to workspaces
 Add {appName} to {count, plural, =1 {# workspace} other {# workspaces}}?
 Add {guestName} to additional channels, or remove them from channels they don’t need to access anymore.
 Add {serverName}
+Added {login}.
 Additional information provided to Slack.
 Address is incorrectly formatted
 Address not allowed
@@ -112,6 +114,7 @@ Agentforce agent
 Agentforce tabs
 Agents required for Slack actions
 Agree to continue
+All Settings
 All admins, via Slackbot
 All available workspaces
 All channel owners
@@ -333,6 +336,7 @@ Close Without Saving
 Closure Stylesheets (GSS)
 CoffeeScript
 ColdFusion
+Comments, {count, plural, =1 {# unread} other {# unread}}
 Condition item {index}
 Configured
 Connect Salesforce Org
@@ -356,6 +360,7 @@ Continue With Apple
 Continue With Email
 Continue With Google
 Continue With Microsoft
+Continue to New Workspace
 Continue to new workspace
 Continue with Apple
 Continue your installation from the Slack Marketplace
@@ -372,6 +377,7 @@ Copying messages on mobile devices disabled
 Copying messages on mobile devices enabled
 Copying messages on mobile devices updated
 Couldn't load results.
+Couldn’t add the GitHub organization. Try again.
 Couldn’t assign role.
 Couldn’t delete profile for {possessiveTargetName} account
 Couldn’t load GitHub organizations.
@@ -632,7 +638,9 @@ Get started on Slack
 Get started on {plan}
 Get started with Slack CRM by creating a new workspace.
 Get started with your Slack template
+Get the app to view and send messages.
 Get the simplicity of Slack with the power of Salesforce. Enter the email you use for work to sign up for Slack CRM.
+Get your messages in the app
 Gherkin
 GitHub organization name
 GitHub organizations
@@ -742,10 +750,12 @@ Kick things off by creating a workspace for your team.
 Kotlin
 LaTeX/sTeX
 Last activity
+Launch {workspaceName}
 Learn how to get started
 Learn more about managing apps
 Learn more about permissions
 Learn more about unfurl settings
+Learn more.
 Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
 Limit sharing so only canvas owners can share their canvases with other people and channels.
@@ -757,6 +767,7 @@ Literate Haskell
 Loading channels…
 Loading files…
 Loading years…
+Log in with the app
 Looking for an existing workspace?
 Looks like you belong to a few workspaces. To sign into one of these, you’ll need to download the app.
 Looks like you’re new to Slack! Start by creating a new workspace for your organization. 
@@ -916,7 +927,6 @@ Not a member of this workspace
 Not a valid email
 Not allowed
 Not configured
-Not in any channels yet
 Not seeing your workspace?
 Not sent invitations
 Not sent to
@@ -966,6 +976,7 @@ Open {workspaceName}
 Open {workspaceName} ({memberCount, plural, =1 {# member} other {# members}})
 Opportunity for improvement
 Or choose another way to sign in.
+Or create new
 Or sign into a new workspace here
 Org Admin
 Org Admins
@@ -1289,6 +1300,7 @@ Setting applied
 Settings categories
 Settings saved
 Setup {providerName}
+Share Invite Link
 Shell
 Show all record details for these objects
 Show all servers
@@ -1320,6 +1332,7 @@ Slack Connect Open Requests table
 Slack Connect Requests & Invitations table
 Slack Connect Sent Invitations table
 Slack collects and uses these categories of personal information to operate our Services and business, including:
+Slack gives your team a home – a place where they can talk and work together. To create a new workspace, review and agree to terms below.
 Slack gives your team a home — a place where they can talk and work together. To create a new workspace, click the button below.
 Slack had a problem loading requests. If it keeps happening, contact Slack support.
 Slack has been disconnected from {orgName}. Contact Salesforce admin to get help or switch to another Salesforce org.
@@ -1341,8 +1354,8 @@ Slackbot can create, update and delete only these objects
 Slackbot can delete records
 Slackbot can delete records for all objects
 Slackbot can delete records for all objects except the ones you select
-Slackbot can edit fields if the user has permission.
-Slackbot can edit fields if they appear on the assigned layout and the user has permission.
+Slackbot can edit any field a user has permission to edit.
+Slackbot can edit fields only if the fields appear on the assigned layout and a user has permission to edit those fields.
 Slackbot can manage all objects
 Slackbot can manage all objects except ones you have excluded.
 Slackbot can manage all objects except the ones you exclude
@@ -1607,6 +1620,7 @@ Update required
 Update status
 Updated channel visibility
 Updating workspaces…
+Upgrade your Plan
 Upload CSV
 Upload CSV view
 Upload a maximum of 1,000 IP ranges in CSV format. The following is required and must be the first column of your file:
@@ -1681,6 +1695,7 @@ We ran into a problem loading its tools.
 We suggest sharing your email
 We weren’t able to save changes.
 Welcome back!
+We’ll add the workspaces you choose to your desktop app.
 We’ll get you back to the app in just a minute.
 We’ll pass your feedback along to the team. Thanks for taking the time to share it with us.
 We’re having trouble installing the agent right now. Wait a few minutes, and then try again.
@@ -1809,6 +1824,7 @@ You’re approving:
 You’re denying {numberOfApprovals} invitation requests. Members of your organization will be notified that their requests have been denied.
 You’re denying:
 You’re leaving this page to install {name}
+You’re on the {planName} version of Slack.
 You’ve already requested this export. Find it in Downloads.
 You’ve been invited to join
 You’ve exceeded the maximum of {maxEmailDomains} email domains.
@@ -1818,6 +1834,7 @@ You’ve selected a large number workspaces. Please make sure you want to make t
 You’ve selected all workspaces that match this search
 You’ve selected all {selectedWorkspaces} workspaces.
 You’ve selected {selectedWorkspaces} workspaces.
+a different email.
 agent creator
 an internal app
 any
@@ -1902,6 +1919,7 @@ you@{example_com}
 {count, plural, one {Edit access for # tool} other {Edit access for # tools}}
 {count, plural, one {Select members who can use this server.} other {Select members who can use these servers.}}
 {count} ({privateCount} private)
+{count} members
 {date}
 {detail} · {expires}
 {directConversationCount, plural, =0 {No direct message conversations} =1 {# direct message conversation} other {# direct message conversations}}
