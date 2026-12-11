@@ -266,6 +266,10 @@ const EXTRACTORS = [
       const { E } = index(vals);
       return uniq(vals.filter((v) => !isRef(v) || v.startsWith('~P|')).map((v) => { const [t, k, c] = cut(v); return t === '~P' ? `${E.get(k) || '?'} ${c}` : v; }));
     } },
+  // Literal /admin and /manage page paths in the client bundles (not ROUTE_* constants, which the routes extractor reads).
+  { key: 'webAdminRoutes', file: 'admin-routes.txt',
+    run: (js, a) => { for (const m of js.matchAll(/["'](\/(?:admin|manage)(?:\/[A-Za-z0-9_:\/#.-]{0,120})?)["']/g)) a(m[1]); },
+    post: (vals) => [...new Set(vals)].sort() },
   { key: 'deepLinks', file: 'deep-links.txt', run: feed({ deepLinks: 0 }) },
   { key: 'internalUrls', file: 'internal-urls.txt', run: feed({ internalUrls: 0 }) },
   { key: 'slashCommands', file: 'slash-commands.txt',
