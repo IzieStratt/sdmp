@@ -696,6 +696,7 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 :void 0,subHeadingClassName:tJ,titleImage:tX,className:tf?
 :void 0,wrapperClassName:t6?
 :void 0,wrapperClassName:tz?
+:void 0:e.header?
 :wave: Hello, all!
 :wave: Hello, team!
 :wave: Hi everyone!
@@ -757,9 +758,10 @@ $130K ARR with no owner, and 9 days since anyone touched it.
 <{googleSheetUrl}|Open in Google Sheets>
 <{listUrl}|Open in Slack lists>
 ?a:void 0)?
-?t.header:void 0)??e?.header??ad,keyPrefix:t?.prefix??e?.prefix??
-?t.header:void 0)??e?.header??nR,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??ac,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??nF,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
+?void 0:v.observedStatus)??h??v?.observedStatus??(v?.summaryDone?
 @ symbol illustration
 @-mention
 @Slackbot
@@ -1601,6 +1603,7 @@ Add a delegate
 Add a description
 Add a description about what your rule does
 Add a facet value
+Add a few words for the task, then send.
 Add a file
 Add a file to a collection
 Add a form for this step
@@ -2216,6 +2219,7 @@ Adds a step to a workflow
 Adds an array of slash commands from the server
 Adds an item to your list from a [[column_ids_to_add_to_form]]
 Adds an item to your list when from a form
+Adds extra security to sign-in
 Adds item to folder and shows success toast
 Adds membership values to unchanged channels
 Adds membership values to updated flannel channels
@@ -2407,6 +2411,7 @@ Agents and apps
 Agents and apps in channel
 Agents and apps in this channel
 Agents and apps may be able to access this channel\u2019s history
+Agents and people
 Agents and tools
 Agents are here to help
 Agents aren\u2019t available to you
@@ -5396,6 +5401,7 @@ Change tone
 Change translation language
 Change view
 Change visibility
+Change where the key goes
 Change who it\u2019s waiting on
 Change workspaces to accept this invitation
 Change your preferences
@@ -6161,7 +6167,6 @@ Click the star on any canvas or list to add it here for later
 Click the star on any file to add it here for later
 Click this
 Click to collapse
-Click to comment
 Click to copy the test result to your clipboard.
 Click to disable Lite mode
 Click to disable audio only mode
@@ -6502,6 +6507,7 @@ Comment
 Comment added
 Comment added to your message draft in Messages
 Comment deleted
+Comment filters
 Comment from {name}
 Comment on #{number}
 Comment on GitHub\u2026
@@ -6521,10 +6527,10 @@ Comment toolbar visible
 Comment updated
 Comment {pinNumber}
 Comment {pinNumber} by {authorName}
-Comment {pinNumber} by {authorName}, no replies yet
-Comment {pinNumber} by {authorName}, {replyCount, plural, =1 {# reply} other {# replies}}
-Comment {pinNumber}, no replies yet
-Comment {pinNumber}, {replyCount, plural, =1 {# reply} other {# replies}}
+Comment {pinNumber} by {authorName} and {otherCount, plural, =1 {# other} other {# others}}
+Comment {pinNumber} by {authorName} and {otherCount, plural, =1 {# other} other {# others}}, unread
+Comment {pinNumber} by {authorName}, unread
+Comment {pinNumber}, unread
 Comments
 Comments added to canvases
 Comments added to lists
@@ -7831,6 +7837,7 @@ Couldn\u2019t split these pages. Try again.
 Couldn\u2019t start a task with Speck. Your request is still here.
 Couldn\u2019t start connecting to GitHub Enterprise. Try again later.
 Couldn\u2019t start recording. Please try again.
+Couldn\u2019t start that task. Your request is still here.
 Couldn\u2019t start the camera. Please try again.
 Couldn\u2019t start the task. Check the agent, then try again.
 Couldn\u2019t start the task. Try again.
@@ -7845,6 +7852,7 @@ Couldn\u2019t summarize unreads
 Couldn\u2019t swap multiple stage names at once. Try again by renaming only one stage at a time.
 Couldn\u2019t sync to {orgName}. Try sync again
 Couldn\u2019t sync your comment to {productName}. Please try again.
+Couldn\u2019t take a screenshot. Try again.
 Couldn\u2019t undo that.
 Couldn\u2019t undo the move. Try again.
 Couldn\u2019t update channels. Showing previous results.
@@ -9723,6 +9731,7 @@ Each person signs in the first time they use the agent. To try it now, paste an 
 Each person signs in to the agent
 Each person signs in to the agent\u2019s provider with their own account, and the agent acts as them.
 Each person signs in with their own account
+Each person signs in with their own account.
 Each stage needs its own name. Rename the highlighted stages to continue.
 Each task gets a private code channel. Write your task in the input; the agent will ask if it needs you.
 Each user signs in (OAuth 2.0)
@@ -10013,7 +10022,6 @@ Edit {setting}
 Edit {stepTitle}
 Edit {stepTitle} step
 Edit {title}
-Edit, {name}
 Edited
 Edited by {memberName} {date}
 Edited {date} at {time}, 
@@ -10200,7 +10208,6 @@ Enable Group
 Enable IP allowlist for this organization
 Enable MPDM to private channel changes
 Enable Notifications
-Enable PKCE for enhanced security during the authorization code flow.
 Enable Slack Connect to work with other companies
 Enable Slackbot now?
 Enable and Assign Roles
@@ -11393,6 +11400,7 @@ Failed to read device selection history from local storage
 Failed to read focused window
 Failed to read large IndexedDB value
 Failed to read varint, encoding is invalid.
+Failed to read window app icons
 Failed to record Slackbot mini as opened
 Failed to refetch ACL after failed exclude save
 Failed to refetch DND info after entering DND
@@ -12202,8 +12210,6 @@ Finish setup so you can make the most of Slack.
 Finish signing in from your browser
 Finish signing into {teamName}
 Finish template set up
-Finish the year strong with a boost for your team.
-Finish the year strong with a boost for your team. Offer ends {offerEndDate}.
 Finish this request or draft, then attach again.
 Finish this request or draft, then try Attach again.
 Finish this request or draft, then try again.
@@ -12804,6 +12810,8 @@ Get a daily digest of what\u2019s happening across your teams.
 Get a deep dive on the latest about a record, sourced from inside Slack and beyond.
 Get a detailed agenda, talking points and more.
 Get a dynamic view of the metrics, trends, and insights that matter to you \u2014 Slackbot can create a custom report with just a prompt.
+Get a head start on the new year with a boost for your team.
+Get a head start on the new year with a boost for your team. Offer ends {offerEndDate}.
 Get a head start on tomorrow, {firstName}?
 Get a new verification code.
 Get a notification in Activity when items change
@@ -12949,6 +12957,7 @@ Get up to speed in a flash
 Get up to speed in any channel or thread with one click
 Get up to speed in any channel or thread with one click.
 Get up to speed on your team\u2019s activity.
+Get up to {discountPercent}% off {discountDuration, plural, =1 {# month} other {# months}}
 Get up to {upToDiscountPercent}% off all plans
 Get up to {upToDiscountPercent}% off paid plans
 Get user groups
@@ -15071,11 +15080,10 @@ Issue shared channel invites through the add people modal
 It all starts here
 It already knows you and your company.
 It also adds {name} to #{channel}, where they can read all of it.
-It answers at /chat/completions or /responses, as most model servers and AI gateways do.
 It appears you haven\u2019t authenticated {providerName} for Slack yet.
 It didn\u2019t start. Your words are still here.
 It felt slower or more buggy
-It has an Agent Card, usually at /.well-known/agent-card.json.
+It has an Agent Card.
 It has an OpenAPI document, which Slack drafts the setup from.
 It keeps the branch and its commits. Anyone in the channel sees who stopped it.
 It leaves everyone\u2019s sidebar. You can unarchive it in Slack.
@@ -15110,7 +15118,7 @@ It may have started. Check your Speck tasks before you start another.
 It may still be on.
 It may take a few minutes for Channel Expert to load in Slack. Once loaded, people with permission to use this agent can add it to channels.
 It opens in Slack\u2019s editor.
-It publishes how Slack should talk to it, at /.well-known/slack-agent.json.
+It publishes how Slack should talk to it.
 It seems like we\u2019re not able to import OneNote notebooks.
 It should contain only emails for each person to be added, separated by commas.
 It signs in as you, so only you can message or mention it.
@@ -17915,6 +17923,7 @@ Messages in threads
 Messages in threads and from apps & workflows are always excluded when a classifier prompt decides whether to run this workflow.
 Messages must be kept for at least 1 day.
 Messages not available
+Messages older than {days} days are visible during your trial
 Messages posted
 Messages posted by members
 Messages posted in channels
@@ -18249,6 +18258,7 @@ Morocco
 Most JS is disabled
 Most Popular
 Most members
+Most model servers and AI gateways offer this kind of API.
 Most popular
 Most recent
 Most recent messages
@@ -18915,6 +18925,7 @@ New week, {firstName}. Where do we start?
 New window
 New words
 New workflow
+New year offer
 New {account} record
 New {agent} task
 New {contact} record
@@ -21075,6 +21086,7 @@ Other tools access
 Other tools default access
 Other unreads
 Other users are editing this section. They must finish before you can make changes.
+Other ways to sign in
 Other workspaces
 Other workspaces have new messages
 Other\u2026
@@ -21133,7 +21145,6 @@ Overdue, due {date}
 Overdue: {date}
 Overflow: input needs wider integers to process
 Overlay clickable dots on instrumented UI to inspect clog payloads.
-Overlay not created: no display under cursor
 Overlay ready
 Overlay shown
 Overlay torn down
@@ -23654,7 +23665,6 @@ Replace All ({match_count})
 Replace Client Secret
 Replace Draft
 Replace Key
-Replace Key, {name}
 Replace Password
 Replace Stages
 Replace complete
@@ -24691,7 +24701,6 @@ Save time with workflows and automate some of the most common everyday tasks.
 Save to drafts
 Save to {appName}
 Save up to {discountPct}% on paid plans
-Save up to {discountPct}% on paid plans through {offerEndDate}
 Save up to {maxDiscountPercent}% on paid plans
 Save up to {upToDiscountPercent}% for the first {discountDuration, plural, =1 {month} other {# months}}.
 Save up to {upToDiscountPercent}% for the first {discountDuration, plural, =1 {month} other {# months}}. {daysLeft, plural, =1 {This offer ends today.} other {Offer ends in # days.}}
@@ -25734,7 +25743,6 @@ Send an invitation to connect
 Send as a direct message
 Send as a group direct message
 Send as a message to channel
-Send client credentials in an HTTP Basic auth header instead of the POST body.
 Send comment
 Send email without any content?
 Send email without leaving Slack
@@ -25857,6 +25865,7 @@ Sends as you to Speck, with a link to the message
 Sends as you to Speck, with your file
 Sends as you to Speck, with your screenshot
 Sends as you to Speck, with your {count} files
+Sends client credentials in the request header
 Sends messages to
 Sends the SSO Rebind Email
 Sends the invitation email to a target member
@@ -27426,9 +27435,16 @@ Slack selected the wrong microphone/speaker, or couldn\u2019t find my device
 Slack sends messages to this URL. To connect to the agent at another domain, remove it and add it again.
 Slack sends messages to {path}.
 Slack sends messages without a key. Choose this only for an agent anyone can use.
+Slack sends messages without signing in.
 Slack sends only the new message
 Slack sends requests to the agent without a credential.
 Slack sends the earlier messages each time
+Slack sends the key as a bearer token, in the Authorization header.
+Slack sends the key in a header.
+Slack sends the key in the URL, as the {name} parameter.
+Slack sends the key in the URL.
+Slack sends the key in the {header} header, with {prefix} before it.
+Slack sends the key in the {header} header.
 Slack sends the same key with every message, so the agent sees one account.
 Slack sent a first message to check that it can reach {name} and read its replies. Nothing is added yet.
 Slack sent the earlier messages with a follow-up
@@ -27436,7 +27452,10 @@ Slack sent the same conversation ID with a follow-up
 Slack setup is complete!
 Slack signed you out. Sign back in, then try again.
 Slack signs in as an app
+Slack signs in as an app, with a client ID and secret.
 Slack signs in as one account for everyone.
+Slack signs in with a key or token.
+Slack signs in with a username and password.
 Slack still sends its own notifications.
 Slack supports member provisioning with the System for Cross-domain Identity Management (SCIM) standard. To use provisioning, you\u2019ll need to use a connector app alongside a supported identity provider.
 Slack supports member provisioning with this standard to allow Workpace Owners and Admins to manage members more efficiently.
@@ -29299,6 +29318,8 @@ Take notes with AI
 Take over editing
 Take the work out of work with Slackbot
 Take these steps to restore access for the users who weren\u2019t migrated.
+Take up to {discountPct}% off paid plans
+Take up to {discountPct}% off paid plans through {offerEndDate}
 Takes a deleted message out of its code channel session
 Takes a deleted top-level message out of a channel session
 Taking a little longer\u2026
@@ -29938,6 +29959,7 @@ The results are helpful
 The results are out of order
 The routing address already exists.
 The rule \u201C{ruleTitle}\u201D can\u2019t approve A2A agents. To approve agents like this one, add an approve rule with an Agent URLs condition.
+The rule \u201C{ruleTitle}\u201D didn\u2019t approve this agent because a credential was sent with the request.
 The rule \u201C{ruleTitle}\u201D didn\u2019t approve this agent because it has no Agent URLs condition.
 The rule \u201C{ruleTitle}\u201D didn\u2019t approve this agent because its Agent URLs condition couldn\u2019t be read.
 The rule \u201C{ruleTitle}\u201D didn\u2019t approve this agent because its Agent URLs condition doesn\u2019t cover all of the agent\u2019s URLs.
@@ -31479,6 +31501,7 @@ To view this {displayType} in Slack, you need to set up multifactor authenticati
 To view this {displayType} in Slack, you need to update your Tableau Next password to connect to {salesforceOrgName}.
 To view this {displayType} in Slack, you need to update your Tableau Next password.
 To work with
+To {agent}
 To {destinationText}
 To {recipients} at {time}: {message}
 To {recipients} {date} at {time}: {message}
@@ -31591,7 +31614,6 @@ Toggle {workflowTitle} notifications
 Togo
 Tokelau
 Token URL
-Token request URL
 Token states (Butter Chicken)
 Tokyo Sight
 Tomato
@@ -33155,7 +33177,7 @@ Use Insert a variable to add a field\u2019s value. Each lead\u2019s values fill 
 Use Insert a variable to add a field\u2019s value. The values for each {lead} record fill in when the message posts.
 Use Microphone
 Use My Mic Only
-Use PKCE (Proof Key for Code Exchange)
+Use PKCE
 Use Slack AI
 Use Slack AI recaps to focus in \u2014 without missing out
 Use Slack Connect for channels and loop everyone in to the conversation, no matter where they work. Give it a try while your team is on a trial.
@@ -34729,6 +34751,7 @@ Where can new channels live when MPDMs are changed to a private channel?
 Where can new channels live when invitations are automatically accepted?
 Where can this app be used?
 Where conversations happen
+Where do I find the authentication details?
 Where editor save blocked: entity-based app has no members
 Where is my pipeline coming from?
 Where it can be used
@@ -35234,7 +35257,6 @@ YYYY-MM-DD HH:mm
 YYYY-MM-DD HH:mm:ss
 YYYY-MM-DD HH:mm:ss.SSS
 Yandex Browser
-Year end offer
 Yearly on {date} at {time} {timezone}
 Yearly on {date} between {startTime} and {endTime} {timezone}
 Years
@@ -36868,7 +36890,7 @@ ZoomAudioDevice (Virtual)
 \xd7
 \xd7{multiplier, number}
 \xf7
-]:void 0)??(t?E[e??
+]:void 0)??(t?P[e??
 ]:void 0)??(t?eg[e??
 ]:void 0)??(z?eU[H??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
