@@ -7,6 +7,7 @@ a11y_underline_button_link
 a11y_updated_activity_labels
 a2a_admin_app_pages
 a2a_client_entrypoint_fe
+a2a_member_entrypoint_fe
 a2a_publish
 a2a_slack_extensions
 aaa_admin_decision_reason
@@ -56,13 +57,11 @@ agent_channel_header
 agent_channel_thread_naming
 agent_channel_welcome
 agent_command_center
-agent_dm_attenuated_tokens
-agent_dm_thread_conversion
+agent_dm_thread_conversion_pilot_rollout
 agent_dm_thread_naming
 agent_fwd_opens_split_view
 agent_governance
 agent_hover_card_social_proof
-agent_identity_overrides
 agent_landing_page_translations
 agent_member_channel_count
 agent_mention_dm_user_token
@@ -96,6 +95,7 @@ agentforce_surface_status
 agentforce_tab_feedback_button
 agentic_ia
 agentic_ia_3_modes
+agentic_ia_activity
 agentic_ia_activity_conversations
 agentic_ia_agent_dm_peek
 agentic_ia_agent_dm_sessions_tab
@@ -179,6 +179,7 @@ app_update_button_mcp_connect
 appapprovals_activation_metrics_logging
 approvals_in_todos
 apps_connection_status
+apps_partner_gate_error_copy
 apps_store_isolate_other_org_installs
 apps_trial_banner_nux_order_last_day
 aria_application_usage
@@ -252,6 +253,7 @@ canvas_ai_source_notation
 canvas_ask_slackbot_button
 canvas_autocomplete_document
 canvas_autoopen_in_dm_huddle
+canvas_cache_unencrypted
 canvas_chunk_appends_in_order
 canvas_cloud_export_onedrive
 canvas_comment_gutter_hovercard
@@ -488,6 +490,7 @@ external_file_unread_badge
 external_huddles
 external_huddles_experiment
 external_huddles_guest_feedback_screen
+external_sensitivity_labels
 fe_block_sharing_file_types
 fe_enhance_remind_menu_hover_action
 fe_nav_first_apply_post_processing_rules
@@ -526,6 +529,7 @@ fin_help_sidebar_messenger_ui
 fin_help_sidebar_poc
 find_in_thread
 find_in_thread_resolve_mentions
+firefox_linux_huddle_support
 first_login_loader_copy
 fix_firefox_huddles
 flag_custom_mpdm_names
@@ -577,6 +581,7 @@ hermes_template_admin_permission
 hermes_template_builder_role
 hide_add_canvas_tab_after_tab_creation
 hide_file_retention_banner
+hide_hidden_sender
 hide_slackbot_task_bot_dms_in_sidebar
 hide_suggested_huddles
 huddle_agents
@@ -644,6 +649,7 @@ huddles_sending_audio_recovery
 huddles_serial_guard_settle_superseded
 huddles_share_button_glow
 huddles_skip_unchanged_device_reapply
+huddles_snowball_throw
 huddles_spooktober
 huddles_status_ultra
 huddles_survey_screenshare_option
@@ -680,6 +686,7 @@ jira_cloud_multi_domain_enabled
 jit_meeting_details_view
 joiner_mobile_task_fix_v2_translation
 jp_creator_pocket_guide_v2
+jp_segmentation_workspace_creator
 keyboard_shortcuts_search
 knock_to_enter
 korea_consent_required_label
@@ -691,6 +698,7 @@ later_todos_immediate_clear
 later_todos_translations
 lato_v3_hinted_fonts
 lato_v3_mono
+lato_v3_opt_in
 lato_v3_ss09
 legacy_role_text_translation
 legal_holds_standalone_workspace
@@ -780,6 +788,7 @@ messaging_max_width_list_pages
 meta_huddle_events_consent
 ml_autocomplete_ignore_file_fuzzy_score
 ml_autocomplete_nav_query_history
+ml_autocomplete_personal_candidates
 ml_autocomplete_search_filter_self_boost
 ml_autocomplete_top_users_by_name
 ml_message_eisenhower_labeling
@@ -900,8 +909,8 @@ record_channel_generic_info_skip_sf_access_check
 record_channels_copy_translations
 reduce_sign_in_workflow_steps
 relative_time_difference
-remove_browser_session_if_ssb
 remove_fromnow_translations
+remove_response_for_apps
 remove_suggest_message_tip
 reorder_stp
 replybar_unread_reliability_fix
@@ -920,7 +929,6 @@ rich_text_headers_and_dividers
 rimeto_profile_show_default_phone_webapp
 rollback_external_huddles_experiment
 rtl_support
-rtm_member_count_deltas
 rtp_modal
 sales_home_recent_updates
 sales_home_surface_widget
@@ -966,6 +974,7 @@ search_in_product_survey_v2_info_fail_disabled
 search_in_product_survey_v2_info_success_disabled
 search_in_product_survey_v2_nav_fail_disabled
 search_in_product_survey_v2_nav_success_disabled
+search_inline_slackbot
 search_normalize_visible_external_users
 search_slackbot_keyword_routing_top_results
 search_slackbot_no_results_handoff
@@ -1048,6 +1057,7 @@ slack_connect_grid_migration_blocker
 slack_crm_csv_import_slackbot_cta
 slack_crm_custom_list_view_persistence
 slack_crm_delete_custom_field
+slack_crm_discovery_tips
 slack_crm_email_activity_capture
 slack_crm_email_activity_capture_outlook
 slack_crm_email_composer_manual_to
@@ -1118,6 +1128,7 @@ slackbot_ai_gpt_live_view_context
 slackbot_ai_grace_period_admin
 slackbot_ai_image_generation_admin_setting
 slackbot_ai_live_voice_coachmark
+slackbot_ai_memory_v3_read
 slackbot_ai_model_override_button
 slackbot_ai_org_instructions
 slackbot_ai_projects
@@ -1228,6 +1239,7 @@ slackbot_unread_v2
 slackbot_zero_state_next
 slackcrm_frontdoor_onboarding
 slackcrm_onboarding_translations
+slackcrm_sales_tracker_empty_state_tour
 slackforce_a11y_translations
 slackforce_admin_analytics_dashboard
 slackforce_allow_update_actions
@@ -1246,7 +1258,6 @@ slackforce_list_view_authoritative_editability
 slackforce_list_view_filter_by_text
 slackforce_muting_salesforce_notifications
 slackforce_muting_salesforce_notifications_channel
-slackforce_org_jwt_invalid_client_translations
 slackforce_pnp_huddles
 slackforce_pnp_wfb
 slackforce_record_context_menu_unification
@@ -1273,6 +1284,7 @@ slash_feedback_in_modal
 slash_feedback_modal_warning
 slides
 slides_editor
+slugify_3p_links_after_send
 smaller_secondary_headers
 smart_invites_v3
 snake_case_view_apis
@@ -1300,6 +1312,7 @@ support_lots_of_agents
 surface_auto_refresh
 surface_card_comments
 surface_direct_actions
+surface_external_links
 surface_links
 surface_opaque_view
 surface_skill_links
@@ -1459,6 +1472,7 @@ wfb_conditional_branching_increase_max_step_count
 wfb_conditional_branching_new_types
 wfb_create_code_channel_step
 wfb_custom_step_after_form
+wfb_draft_wo_reject_action
 wfb_enforce_slackbot_tasks_limit_in_dev
 wfb_ergo_builder_whats_new_section
 wfb_error_messaging_ux_improvements
@@ -1481,6 +1495,7 @@ wfb_single_fire_emoji_reaction_trigger
 wfb_start_huddle_step
 wfb_structured_outputs_debug_mode
 wfb_task_details_pane_redesign
+wfb_tasks_autoapprove
 wfb_types_defaults
 wfb_variable_list_field_mapping
 wfb_webhook_to_fifty

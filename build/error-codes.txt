@@ -7,13 +7,16 @@ a2a_card_supply_not_allowed
 a2a_card_unsupported
 a2a_credential_incomplete
 a2a_credential_invalid
+a2a_delete_failed
 a2a_installed_agent_change_unsupported
 a2a_invalid_url
 a2a_salesforce_not_authed
 a2a_salesforce_org_ambiguous
 a2a_salesforce_org_not_connected
+a2a_scrub_failed
 a2a_static_auth_store_failed
 a2a_static_auth_unavailable
+a2a_uninstall_failed
 a2a_url_not_https
 accept_not_allowed
 accepter_email_not_verified
@@ -38,9 +41,13 @@ agent_binding_contains_credential
 agent_binding_credential_not_allowed
 agent_binding_credential_required
 agent_binding_invalid
+agent_binding_remove_not_allowed
+agent_binding_share_requires_admin
 agent_binding_update_incomplete
 agent_binding_update_key_only
 agent_binding_update_not_allowed
+agent_binding_visibility_changed
+agent_binding_visibility_not_allowed
 agent_disabled
 agent_is_not_cka
 agent_not_found
@@ -119,6 +126,7 @@ bot_user_not_found
 both_blocks_and_text_provided
 both_user_ids_and_channel_id_provided_in_destination
 button_already_clicked
+cache_unset_failed
 calendar_event_creation_failed
 calendar_not_connected
 cannot_add_contact_card
@@ -153,15 +161,22 @@ cannot_update_filters_for_default_view
 cannot_use_default_view_name
 cant_broadcast_message
 cant_invite_agent
+cant_move_message
+cant_move_thread_root
+cant_move_to_self
 cant_update_message
 canvas_ai_disabled_for_user
+canvas_ai_excluded
 canvas_disabled_file_team
 canvas_disabled_user_team
 canvas_globally_disabled
 canvas_header_image_unsupported_file_type
+canvas_locked
+canvas_mismatch
 canvas_not_found
 canvas_sharing_from_external_workspace_blocked
 canvas_sharing_to_external_workspace_blocked
+canvas_too_large
 captcha_empty
 captcha_failed
 category_inactive
@@ -412,6 +427,7 @@ failed_to_start_trial
 failed_to_upsert_salesforce_org
 failed_to_validate_field_api_name
 failed_to_verify_email
+fatal_error
 feature_disabled
 feature_disabled_for_lite_sandbox
 feature_not_available
@@ -557,6 +573,7 @@ invalid_cursor
 invalid_date_due
 invalid_days_arg
 invalid_delegation_token
+invalid_denial_reason
 invalid_destinations_count
 invalid_device_id
 invalid_domain
@@ -642,6 +659,7 @@ invalid_schema
 invalid_scope
 invalid_scopes
 invalid_search_channel_type
+invalid_sections
 invalid_service_id
 invalid_service_team_id
 invalid_shortcut_type
@@ -658,6 +676,7 @@ invalid_team
 invalid_team_id
 invalid_template
 invalid_template_args
+invalid_thread_position
 invalid_thread_ts
 invalid_time
 invalid_time_range
@@ -732,6 +751,7 @@ magic_login_failed
 malformed_response
 malware_detected
 managed_package_field
+manager_scopes_not_allowed_on_distributed_app
 markdown_text_conflict
 max_attachments_exceeded
 max_external_invites_exceeded
@@ -749,6 +769,7 @@ mcp_server_not_found
 mcp_server_unavailable
 mcp_status_check_failed
 mcp_tools_fetch_failed
+mcp_use_app_not_eligible
 meeting_not_found
 member_limit_exceeded
 memory_not_found
@@ -823,6 +844,7 @@ no_item_specified
 no_messages_found
 no_pending_request
 no_permission
+no_permissions_discovery
 no_perms
 no_pin
 no_recent_login
@@ -843,6 +865,7 @@ no_valid_role_scopes
 no_valid_scopes
 no_valid_users
 not_a_binding_agent
+not_a_canvas_edit
 not_a_sidekick
 not_a_skill
 not_a_valid_https_url
@@ -936,6 +959,7 @@ over_row_maximum
 over_title_length_maximum
 page_block_not_enabled
 page_content_missing
+page_layout_not_assigned
 paid_teams_only
 param_required_item_detail
 param_required_item_id
@@ -1064,6 +1088,7 @@ scheduled_time_too_far
 scheduling_huddle_in_past
 schema_translation_missing_primary_column
 scope_group_not_found
+scopes_not_allowed_on_managed_app
 search_failed
 section_not_found
 seed_failed
@@ -1174,6 +1199,7 @@ too_many_emoji
 too_many_event_attendees
 too_many_exclusions
 too_many_external_accounts
+too_many_followers
 too_many_frames
 too_many_frontline_channels
 too_many_global_actions
@@ -1181,7 +1207,6 @@ too_many_ids_provided
 too_many_invitees
 too_many_lists
 too_many_mcp_servers
-too_many_members
 too_many_message_actions
 too_many_named_entities
 too_many_opt_outs
@@ -1288,6 +1313,7 @@ user_needs_to_accept_custom_tos
 user_not_authorized
 user_not_found
 user_not_visible
+user_pin_limit_reached
 user_removed_from_team
 user_required_to_accept_as_private_but_cannot
 user_wrong_team

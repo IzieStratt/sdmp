@@ -38,7 +38,6 @@ Access logs older than {retentionYears, plural, =1 {# year} other {# years}} wil
 Access logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download your workspace’s archival data now.
 Access type
 Access {appName}’s AI Assistant with one click
-Accessing Slack from a Tor exit node
 Account Type
 Account Types
 Account type permission table
@@ -388,6 +387,7 @@ Couldn’t load the Slackbot record settings. Refresh the page to try again.
 Couldn’t load this server
 Couldn’t make {targetMemberName} a Single-Channel Guest. You’ve reached your limit for the number of Single-Channel Guests you can invite. You must invite more paid members before you can add more Single-Channel Guests.
 Couldn’t refresh the GitHub organizations. Reload the page to see the new organization.
+Couldn’t save this setting. Try again in a moment.
 Couldn’t update the GitHub organization. Try again.
 Create Another Workspace
 Create New Salesforce Org
@@ -408,7 +408,6 @@ D
 Darn, that name is already taken. Try another one?
 Dart
 Data Retention
-Data scraping
 Date of latest pen test
 Date requested
 Deactivate Account
@@ -565,9 +564,7 @@ Ex. acme-corp.com
 Ex. example.acme.com
 Example Channel Management Table
 Exceptions
-Excessive downloads
 Exclude from Slackbot
-Excluded users and groups for {anomaly}
 Excluding a channel only stops Slackbot from responding there. To keep its content out of Slackbot answers everywhere, restrict the channel from AI use in Channel management.
 Executive summary is available to potential customers upon request
 Expiration date
@@ -712,7 +709,6 @@ Invitation request approved
 Invitation requests approved
 Invitation search
 Invitation type
-Invitations can only be accepted from external people at verified organizations.
 Invite no longer exists:
 Invited Frontline
 Invites awaiting your approval
@@ -755,6 +751,7 @@ Learn more about managing apps
 Learn more about permissions
 Learn more about unfurl settings
 Learn more.
+Let Slackbot search {appName} when it answers in channels. It only shares files that everyone in the channel can already open.
 Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
 Limit sharing so only canvas owners can share their canvases with other people and channels.
@@ -960,7 +957,6 @@ Only specific members or groups
 Only specific people
 Only specific people or groups can use this server.
 Only specific people or groups with server access
-Only teams on paid plans can start direct messages with Slack Connect.
 Only the organization that hosts #{channelName} can change Slackbot access for it.
 Only the uppercase and lowercase letters differ. The value is case-sensitive, so copy it exactly.
 Oops! You have unsaved changes. Do you want to discard those changes?
@@ -1044,7 +1040,6 @@ Please select a rating
 Policies
 Policies (opens in new tab)
 Posting permissions updated
-Potential spam activity
 PowerShell
 Preview contains static sample data
 Preview:
@@ -1259,7 +1254,6 @@ Select the workspaces that can access new servers.
 Select the workspaces that can access this server.
 Select up to {selectAllLimit} invitations at a time.
 Select up to {selectAllLimit} requests at a time.
-Select users and user groups…
 Select workspace
 Select {channelName}
 Select {ssoProviderName} groups
@@ -1375,6 +1369,8 @@ Slackbot cannot create, update, or delete records from this organization.
 Slackbot cannot create, update, or delete these objects
 Slackbot cannot manage any objects
 Slackbot excluded from #{channelName}
+Slackbot in channels
+Slackbot in channels is off. Turn on this connector for everyone to turn it back on.
 Slackbot permissions to create and update records
 Slackbot permissions to create, update, and delete records
 Slackbot won’t respond in an excluded channel, even when mentioned. Members can still use Slackbot elsewhere.
@@ -1412,8 +1408,6 @@ Specify domains below to restrict external content to only those domains.
 Specify who can use Slackbot to create records for certain objects
 Specify who can use Slackbot to delete records for certain objects
 Specify who can use Slackbot to update records for certain objects
-Spoofed user agents
-Stale or unexpected session cookies
 Start a new workspace
 Start by creating a new workspace for your organization. 
 Starting export
@@ -1544,7 +1538,6 @@ This will permanently remove the server, and its tools will no longer be availab
 This will permanently remove the unavailable servers.
 This will revoke all registered passkeys for all other members of {teamName}, except Primary Owners. Your passkeys and sessions will not be affected.
 Three coworkers work together, sharing files, and sending messages back and forth.
-To accept this invitation, you’ll need to sign into your workspace.
 To accept your Slack Connect invitation, you need to be a member of this workspace. Contact a workspace admin to be added.
 To approve A2A agents, this rule also needs an Agent URLs condition.
 To comply with our legal obligations;
@@ -1582,6 +1575,7 @@ Transform your work with Business+ advanced AI and security
 Transform your work with Business+ advanced AI and security.
 Try a Different Email
 Try a different email
+Turn on this connector for everyone first
 Two-Factor (2FA)
 TypeScript
 URL: {url}
@@ -1606,8 +1600,6 @@ Unable to verify MCP server status. Please try again later.
 Unapprove
 Unarchive recommendation
 Uncheck to remove this setting. Your selection will be saved when the last step is complete.
-Unexpected API call volume
-Unexpected user agents
 Unfortunately, names can’t be longer than {maxlength} characters.
 Unfurl settings
 Uninstall Agent
@@ -1648,7 +1640,6 @@ Velocity
 Verification
 Verification expired. Please check the checkbox again.
 Verify your GitHub identity
-Verify your email address to accept invitations with this account.
 Verify your email address, then try again.
 Verilog
 View Agent in Slack
@@ -1801,7 +1792,6 @@ You do not have permission to manage this type of channel
 You do not have the permissions to remove this user.
 You don’t have permission to add domains.
 You don’t have permission to revoke passkeys.
-You don’t have permission to start direct messages with Slack Connect.
 You haven’t added any domains yet
 You may refuse to consent to the collection of this personal information by declining to provide it. If you refuse, you will not be able to use the Services.
 You might want to try adjusting your filters.

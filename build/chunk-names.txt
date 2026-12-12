@@ -273,6 +273,7 @@ client-skill-details-view
 client-skill-set-details-view
 client-slack-connect-channels-view
 client-slack-connect-view
+client-slack-crm-tips-view
 client-slackbot-ai-app-details-view
 client-slackbot-ai-apps-view
 client-slackbot-ai-history-view
@@ -435,6 +436,7 @@ js_projects_salesforce-records_components_record-activities_hooks_use-is-file-do
 js_quip-src_collab_common_docs_ts-js_quip-src_core_diagnostics-dom-outline_ts-js_quip-src_edi-e1269c
 js_quip-src_collab_controller_embedded-ui_embedded-ui-provider_ts-js_modern_components_canvas-30b76e
 js_quip-src_parts_debug_id-overlay_tsx-js_quip-src_parts_form_form_tsx-js_quip-src_parts_form-955779
+jszip
 layout-debug-overlay
 lazy-view-preloads
 lead-form-setup-modal
@@ -965,6 +967,7 @@ megaphone-journeys-internal-dummy-tip
 megaphone-jp-pocket-guide-sidebar-menu-link
 megaphone-just-reached-msg-limit-banner
 megaphone-later-todos-page-nux-banner
+megaphone-lato-v3-opt-in-banner
 megaphone-launch-market-segmentation-modal
 megaphone-launch-modal-promo-cta
 megaphone-launch-solution-template-modal
@@ -1022,6 +1025,7 @@ megaphone-request-biz-plus-search-results-banner
 megaphone-request-biz-plus-sidebar-cta
 megaphone-request-biz-plus-workspace-menu
 megaphone-resurrected-user-welcome-entry-cta
+megaphone-sales-tracker-empty-state-tour
 megaphone-sales-tracker-onboarding-refresh-welcome-modal
 megaphone-sales-tracker-pipeline-update-banner
 megaphone-sales-tracker-trial-banner
@@ -1209,6 +1213,7 @@ ms-xlsx-preview
 multi-select-language-v1-preview
 multi-select-language-v2-preview
 multi-select-v2-preview
+nengajo-composer-modal
 new-channel-task-modal
 new-year-promo-27-admin-billing-banner
 no-payment-method-notify-owner-modal
@@ -1500,7 +1505,6 @@ shared-js_modern_components_WIP_tabbed-channels_hooks_use-files-and-links-rows_t
 shared-js_modern_components_WIP_tabbed-channels_hooks_use-media-rows_tsx
 shared-js_modern_components_WIP_tabbed-channels_hooks_use-slackbot-skills-tab-new-badge_ts-js-536960
 shared-js_modern_components_WIP_tabbed-channels_hooks_use-tab-view_ts
-shared-js_modern_components_WIP_tabbed-channels_tabbed-channel_tsx
 shared-js_modern_components_WIP_tabbed-channels_thunks_handle-tab-change_ts-js_modern_compone-fe5881
 shared-js_modern_components_WIP_tabbed-channels_views_channel-tab-view_tsx
 shared-js_modern_components_WIP_tabbed-channels_views_external-files-tab-view_external-file-t-e7d75a
@@ -1508,6 +1512,7 @@ shared-js_modern_components_WIP_todos-split-view_get-todo-row-text_ts-js_modern_
 shared-js_modern_components_WIP_todos-split-view_use-todo-rows-move-animation_ts-js_modern_co-5bb718
 shared-js_modern_components_WIP_todos-split-view_use-todo-rows-move-animation_ts-js_modern_co-cd850c
 shared-js_modern_components_WIP_todos-split-view_use-todos-list_ts-js_modern_components_WIP_t-ff33d5
+shared-js_modern_components_WIP_unified-global-triage_outgoing-page-row_tsx
 shared-js_modern_components_WIP_unified-global-triage_todos-page_tsx
 shared-js_modern_components_WIP_unified-global-triage_unified-global-triage-tab-content_tsx
 shared-js_modern_components_WIP_work-objects_components_full-size-preview_work-object-full-si-79c25f
@@ -1518,7 +1523,7 @@ shared-js_modern_components_albert_onboarding_onboarding-art_tsx-js_modern_compo
 shared-js_modern_components_app-space_app-space-permissions_tsx
 shared-js_modern_components_block-kit_blocks_data-visualization_data-visualization-chart_tsx
 shared-js_modern_components_block-kit_blocks_prototype_widget_widget-block_tsx
-shared-js_modern_components_browse-pages_browse-page-components_entities_channel_browse-page--8ff3e3
+shared-js_modern_components_browse-pages_browse-page-components_grid_grid_tsx
 shared-js_modern_components_channel-details-modals_admin-channel-modal_tsx
 shared-js_modern_components_channel-details-modals_agents-tab_agents-apps-tab_tsx
 shared-js_modern_components_channel-details-modals_apps-in-channel-modal_apps-in-channel-moda-50fbe5
@@ -1540,9 +1545,7 @@ shared-js_modern_components_flexpane_help_help-flexpane_tsx
 shared-js_modern_components_flexpane_user-groups_user-group-edit-create-dialog_tsx
 shared-js_modern_components_folders-v2_folder-detail-view_tsx
 shared-js_modern_components_growth-kit_compare-plans_components_discount-emphasized-text_tsx--b61e04
-shared-js_modern_components_growth-kit_hooks_use-get-features_use-free-to-plus-get-feature-ac-fde6d6
-shared-js_modern_components_growth-kit_sidebar-menu-header_sidebar-menu-header_tsx-js_modern_-f93f7a
-shared-js_modern_components_growth-kit_sidebar-menu-header_trial-sidebar-menu-header_tsx-js_m-beff8d
+shared-js_modern_components_growth-kit_hooks_use-get-features_use-free-to-plus-get-feature-ac-3d6d8d
 shared-js_modern_components_help-home_product-release-card_product-release-card_tsx-js_modern-f3495b
 shared-js_modern_components_huddle_page_calendar-view_hooks_use-get-meeting-details-event_ts--2dd2f1
 shared-js_modern_components_huddle_page_filters_filter-huddle-type_tsx-js_modern_components_h-33581f
@@ -1559,8 +1562,6 @@ shared-js_modern_components_media_stream-manager_canvas-utils_ts-js_projects_cli
 shared-js_modern_components_megaphone_dispatcher_dispatcher-modal_tsx
 shared-js_modern_components_megaphone_space-configs_todos-top-page-header-desktop_ts-js_moder-8b2730
 shared-js_modern_components_message-attachment_custom-attachments_mcp-app_mcp-app-tool-result-18cdda
-shared-js_modern_components_message-kit_responsive-max-width_module_less-js_modern_components-11ffb3
-shared-js_modern_components_message-kit_responsive-max-width_module_less-js_modern_components-f86fb9
 shared-js_modern_components_message-list_day-divider_tsx-js_modern_components_message-pane-in-ba6fbc
 shared-js_modern_components_message-pane-input_message-pane-input-channel-join-banner_channel-6b39ef
 shared-js_modern_components_message-pane-input_message-pane-input-disabled_tsx
@@ -1586,6 +1587,7 @@ shared-js_modern_components_setup-page_setup-creation_new-team-launchpad_sidebar
 shared-js_modern_components_setup-page_setup-creation_new-team-launchpad_stp-floating-banner_-89ed13
 shared-js_modern_components_setup-page_setup-creation_new-team-launchpad_straight-to-paid-pla-9b82e2
 shared-js_modern_components_setup-page_setup-creation_step-profile_profile-image-preview_prof-2abe3a
+shared-js_modern_components_setup-page_setup-creation_straight-to-paid_notifications_use-stra-29f71b
 shared-js_modern_components_setup-page_setup-creation_straight-to-paid_step-plans-compare-con-6d0beb
 shared-js_modern_components_setup-page_setup-page_tsx
 shared-js_modern_components_share-dialogs_canvas_canvas-share-dialog_tsx
@@ -1595,7 +1597,6 @@ shared-js_modern_components_slack-ai_summaries_ai-summary-details_ai-summary-det
 shared-js_modern_components_slack-connect-hub_components_slack-connect-manage-menu_can-user-s-765f91
 shared-js_modern_components_slack-connect-hub_invites_slack-connect-page_tsx-js_projects_clie-9d4bf0
 shared-js_modern_components_slack-connect-hub_invites_slack-connect-received-channel-invite_t-7a0e7f
-shared-js_modern_components_slackbot-ai_agent-tasks_create-task-modal_tsx
 shared-js_modern_components_slackbot-ai_agent-tasks_task-template-prompts_tsx-js_modern_compo-36e0ed
 shared-js_modern_components_slackbot-ai_completers_use-draft-safe-skill-completer_ts-js_proje-889c8c
 shared-js_modern_components_slackbot-ai_components_paywall_slackbot-ai-upgrade-paywall_tsx
@@ -1607,25 +1608,31 @@ shared-js_modern_components_slackbot-ai_views_slackbot-ai-history-tab-view_tsx
 shared-js_modern_components_slackbot-ai_views_slackbot-ai-skills-tab-view_tsx
 shared-js_modern_components_tasks-v2_task-v2-status_ts-js_modern_components_tasks-v2_use-clos-4f68f8
 shared-js_modern_components_threads-view_utility_get-default-minimum-visible-ts_ts-js_modern_-c47b80
+shared-js_modern_components_unreads-view_catchup_catchup-list_tsx
 shared-js_modern_components_unreads-view_catchup_hooks_use-catchup-activity-feed_ts-js_modern-28a78c
 shared-js_modern_components_upgrades_sf-embed_explore-paid-features_explore-paid-features-mod-748fb9
 shared-js_modern_components_upgrades_sf-embed_explore-paid-features_paid-features-config-hooks_ts
 shared-js_modern_components_upgrades_trials_accordion-feature-list-modal_tsx
 shared-js_modern_components_upgrades_trials_guided-trials_plans-at-glance_trials-plans-at-gla-b2b743
 shared-js_modern_components_upgrades_trials_navigate-to-active-trial-page_ts-js_modern_compon-e935c9
+shared-js_modern_components_upgrades_upgrades-kit_components_trials_trials-peek-menu_trials-p-7a5eb4
 shared-js_modern_components_view-header_view-header-channel-section-selector_tsx
+shared-js_modern_desktop_singer-meeting-host_tsx
 shared-js_modern_generated_types_api_methods_ai_alpha_slackbot_skillCategories_list_ts-js_mod-e69c42
-shared-js_modern_generated_types_api_methods_apps_datasources_external_fieldreferences_list_t-8bef12
+shared-js_modern_generated_types_api_methods_apps_datasources_external_fieldreferences_list_t-20a059
+shared-js_modern_generated_types_api_methods_blocks_page_get-content_ts-js_modern_generated_t-e0ef43
+shared-js_modern_generated_types_api_methods_files_external_check-for-updates_ts-js_modern_co-c8d260
 shared-js_modern_generated_types_api_methods_usergroups_create_ts-js_projects_client-v2_compo-c98f65
-shared-js_modern_hooks_use-report-app-link_ts-js_modern_components_WIP_tabbed-channels_views_-ec1d5d
 shared-js_modern_redux_actions_help-actions_ts-js_modern_components_flexpane_help-article_hel-5f77c4
 shared-js_modern_redux_actions_open-apps-browser-modal_ts
 shared-js_modern_redux_actions_universal-search_search-prefs-changed_ts
+shared-js_modern_redux_stores_a2a-agents-admin-store_thunks_fetch-agents_ts-js_modern_compone-aae08a
 shared-js_modern_redux_stores_apps-about-info-store_selectors_ts-js_modern_components_app-spa-79aa4d
 shared-js_modern_redux_stores_bookmarks-store_thunks_ensure-bookmarks-are-present_ts-js_moder-15f107
 shared-js_modern_redux_stores_modern-selling-store_thunks_open-edit-workflow_ts-js_projects_s-bdf161
 shared-js_modern_redux_stores_slack-connect-prefs-store_selectors_ts
 shared-js_modern_redux_stores_tasks-v2-store_thunks_ts
+shared-js_modern_redux_stores_workflows-store_thunks_slackbot-tasks_handle-create_ts
 shared-js_modern_utility_snippet-file-types_ts
 shared-js_modern_utility_video-effects_segmentation-effect-pipeline_ts
 shared-js_projects_client-v2_components_agentic-ia_browse-and-find_panes_automations-browser--f4a826
@@ -1642,7 +1649,7 @@ shared-js_projects_client-v2_components_ia4_views_browse-people-view_tsx
 shared-js_projects_client-v2_components_ia4_views_external-file-view_tsx
 shared-js_projects_client-v2_components_ia4_views_hooks_use-files-from-meetings-explorer_tsx
 shared-js_projects_client-v2_components_ia4_views_work-object-view_tsx
-shared-js_projects_client-v2_components_ia4_views_workflow_editor_view_module_less-js_modern_-1df0f2
+shared-js_projects_client-v2_components_ia4_views_workflow_editor_view_module_less-js_modern_-e64b21
 shared-js_projects_client-v2_components_meeting-assistant_hooks_use-meeting-audio_ts-js_proje-928493
 shared-js_projects_sales-home_components_bulk-grid_bulk-grid-list-view_tsx
 shared-js_projects_sales-home_components_dashboard_dashboard-header_tsx-js_projects_sales-hom-7f399a
@@ -1721,8 +1728,10 @@ unified-global-triage-tabs
 unified-global-triage-todos-tab-actions
 user-feedback-modal
 vendors-js_modern_generated_block-kit-types_ts_clog-enum-tables-js_modern_generated_clog-type-23d977
+vendors-js_modern_generated_types_api_methods_admin_agents_a2a_list_ts-js_modern_generated_ty-624039
 vendors-js_modern_generated_types_api_methods_admin_agents_a2a_list_ts-js_modern_generated_ty-d49282
 vendors-js_modern_generated_types_api_methods_admin_enterpriseSearch_connectors_delete-config-585a33
+vendors-js_modern_generated_types_api_methods_ai_alpha_singer_browsers_control_ts-js_modern_g-e1bea7
 vendors-js_modern_generated_types_api_methods_apps_datasources_external_fieldreferences_list_-3355a8
 vendors-js_modern_generated_types_api_methods_conversations_joinRequests_approve-all_ts-js_mo-29ef92
 vendors-js_modern_generated_types_api_methods_slackbot_mcp_call-tool_ts-js_modern_generated_t-360065
@@ -1750,6 +1759,7 @@ vendors-legacy-node_modules_formik_dist_formik_esm_js
 vendors-legacy-node_modules_framer-motion_dist_es_animation_animate_index_mjs-node_modules_fr-9cd4bb
 vendors-legacy-node_modules_grapheme-splitter_index_js
 vendors-legacy-node_modules_hls_js_dist_hls_mjs-node_modules_hls_js_dist_hls_worker_js
+vendors-legacy-node_modules_jszip_dist_jszip_min_js
 vendors-legacy-node_modules_lottie-web_build_player_lottie_js
 vendors-legacy-node_modules_markdown-it_index_mjs
 vendors-legacy-node_modules_mediapipe_tasks-vision_vision_bundle_mjs
@@ -1905,7 +1915,7 @@ vendors-node_modules_d3-path_src_path_js-node_modules_d3-scale_src_index_js
 vendors-node_modules_dagre-d3-es_src_dagre_index_js
 vendors-node_modules_echarts_core_js-node_modules_echarts_lib_chart_bar_install_js-node_modul-26c1b4
 vendors-node_modules_es-toolkit_dist_compat_array_uniqBy_mjs
-vendors-node_modules_es-toolkit_dist_predicate_isNil_mjs-js_modern_generated_types_api_method-23b2d6
+vendors-node_modules_es-toolkit_dist_predicate_isNil_mjs-js_modern_generated_types_api_method-a0700f
 vendors-node_modules_fflate_esm_browser_js-_dafb1
 vendors-node_modules_formik_dist_formik_esm_js
 vendors-node_modules_framer-motion_dist_es_animation_animate_index_mjs-node_modules_framer-mo-d96d0e

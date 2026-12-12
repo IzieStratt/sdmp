@@ -184,6 +184,7 @@ agents.bindings.get
 agents.bindings.list
 agents.bindings.remove
 agents.bindings.request
+agents.bindings.setVisibility
 agents.bindings.test
 agents.bindings.update
 agents.mcp.settings.list
@@ -343,6 +344,7 @@ ai.crm.draftEmail
 ai.crm.records.create
 ai.crmPulse.feed.info
 ai.crmPulse.feed.markDone
+ai.crmPulse.feed.markUndone
 ai.crmPulse.feed.scan
 ai.crmPulse.header.info
 ai.feedback.request
@@ -447,7 +449,6 @@ auth.signin
 auth.signout
 auth.sso
 auth.test
-auth.twofactor.slackbotMessage
 avatars.crop
 avatars.upload
 blocks.actions
@@ -1173,7 +1174,6 @@ records.getTeamMembers
 records.previewShare
 records.share
 reminders.addFromMessage
-retail.cost
 retail.getAvailablePlans
 retail.plans
 rooms.appOptions.list
@@ -1702,6 +1702,7 @@ workflows.notificationOptOut.list
 workflows.notificationOptOut.set
 workflows.taskRuns.list
 workflows.taskRuns.start
+workflows.taskToolApprovals.revoke
 workflows.templates.collaborators.add
 workflows.templates.collaborators.remove
 workflows.templates.create

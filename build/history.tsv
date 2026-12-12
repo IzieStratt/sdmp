@@ -396,9 +396,13 @@ ai-features	agent_binding_empty_reply	2026-11-28
 ai-features	agent_binding_invalid	2026-11-28		
 ai-features	agent_binding_invalid_history	2026-11-28		
 ai-features	agent_binding_line_too_large	2026-11-28		
+ai-features	agent_binding_remove_not_allowed	2026-12-12		
+ai-features	agent_binding_share_requires_admin	2026-12-12		
 ai-features	agent_binding_update_incomplete	2026-12-08		
 ai-features	agent_binding_update_key_only	2026-12-08		
 ai-features	agent_binding_update_not_allowed	2026-12-08		
+ai-features	agent_binding_visibility_changed	2026-12-12		
+ai-features	agent_binding_visibility_not_allowed	2026-12-12		
 ai-features	agent_browser	2026-11-20		
 ai-features	agent_browser_message_sent	2026-11-10		
 ai-features	agent_browser_open_dm	2026-11-10		
@@ -427,6 +431,7 @@ ai-features	agent_display_name	2026-11-10
 ai-features	agent_dm	2026-11-10		
 ai-features	agent_dm_alignment_chat	2026-11-10		
 ai-features	agent_dm_attenuated_tokens	2026-11-30		
+ai-features	agent_dm_attenuated_tokens_pilot_rollout	2026-12-12		
 ai-features	agent_dm_conversation	2026-11-10		
 ai-features	agent_dm_details	2026-11-10		
 ai-features	agent_dm_details_about	2026-11-10		
@@ -441,10 +446,10 @@ ai-features	agent_dm_details_header_description_toggle	2026-11-10
 ai-features	agent_dm_details_header_mention	2026-11-10		
 ai-features	agent_dm_details_header_mention_tag	2026-11-10		
 ai-features	agent_dm_details_header_message	2026-11-10		
-ai-features	agent_dm_details_header_presence	2026-11-10		
+ai-features	agent_dm_details_header_presence	2026-11-10	2026-12-11	2026-12-12
 ai-features	agent_dm_details_header_social_proof	2026-11-20		
 ai-features	agent_dm_details_header_social_proof_loading	2026-11-20		
-ai-features	agent_dm_details_header_status	2026-11-10		
+ai-features	agent_dm_details_header_status	2026-11-10	2026-12-11	2026-12-12
 ai-features	agent_dm_details_settings	2026-11-10		
 ai-features	agent_dm_details_settings_empty	2026-11-10		
 ai-features	agent_dm_details_settings_shown_in_conversation	2026-11-10		
@@ -516,6 +521,7 @@ ai-features	agent_dm_team_usage_used_by	2026-11-10
 ai-features	agent_dm_team_usage_used_by_tip_title	2026-11-12		
 ai-features	agent_dm_team_usage_used_by_wrapper	2026-11-12		
 ai-features	agent_dm_thread_conversion	2026-11-10		
+ai-features	agent_dm_thread_conversion_pilot_rollout	2026-12-12		
 ai-features	agent_dm_thread_naming	2026-11-10		
 ai-features	agent_dm_welcome_header	2026-11-10		
 ai-features	agent_dm_welcome_header_avatar_button	2026-11-10		
@@ -543,7 +549,7 @@ ai-features	agent_hover_card_access_check_failed	2026-11-10
 ai-features	agent_hover_card_join_to_view	2026-11-10		
 ai-features	agent_hover_card_social_proof	2026-11-14		
 ai-features	agent_id	2026-11-10		
-ai-features	agent_identity_overrides	2026-11-10		
+ai-features	agent_identity_overrides	2026-11-10	2026-12-11	2026-12-12
 ai-features	agent_ids	2026-11-10		
 ai-features	agent_install__select_workspaces__data_table	2026-11-10		
 ai-features	agent_install__select_workspaces__table_header	2026-11-10		
@@ -699,6 +705,7 @@ ai-features	agentic_help_button	2026-11-10	2026-11-20	2026-11-20
 ai-features	agentic_help_button_notification_dot	2026-11-10	2026-11-20	2026-11-20
 ai-features	agentic_ia	2026-11-10		
 ai-features	agentic_ia_3_modes	2026-12-05		
+ai-features	agentic_ia_activity	2026-12-12		
 ai-features	agentic_ia_activity_conversations	2026-11-10		
 ai-features	agentic_ia_agenda	2026-11-10		
 ai-features	agentic_ia_agenda_peek	2026-11-10		
@@ -710,6 +717,8 @@ ai-features	agentic_ia_browse_files_sections_prototype	2026-12-05
 ai-features	agentic_ia_browse_toolbar_search	2026-11-11		
 ai-features	agentic_ia_day_glance	2026-11-10		
 ai-features	agentic_ia_day_glance_calendar_icon	2026-11-10		
+ai-features	agentic_ia_day_glance_nudge	2026-12-12		
+ai-features	agentic_ia_day_glance_nudge_space	2026-12-12		
 ai-features	agentic_ia_dock_agent	2026-12-10		
 ai-features	agentic_ia_drafts_and_sent	2026-12-08		
 ai-features	agentic_ia_experimental	2026-11-10		
@@ -1245,6 +1254,7 @@ ai-features	canvas_ai_disabled_for_user	2026-11-10
 ai-features	canvas_ai_discard_button	2026-11-10		
 ai-features	canvas_ai_disclaimer	2026-11-10		
 ai-features	canvas_ai_error_alert	2026-11-10		
+ai-features	canvas_ai_excluded	2026-12-12		
 ai-features	canvas_ai_formatting_toolbar_button	2026-11-10		
 ai-features	canvas_ai_intro_modal	2026-11-10	2026-12-03	2026-12-04
 ai-features	canvas_ai_intro_nux	2026-11-10	2026-12-03	2026-12-04
@@ -1385,6 +1395,7 @@ ai-features	day_glance_open_pocket_agent	2026-11-12
 ai-features	deactivate_skill_modal	2026-11-10		
 ai-features	default_ai_item	2026-11-10		
 ai-features	default_channel_knowledge_agent	2026-11-10		
+ai-features	default_prompt	2026-12-12		
 ai-features	delete_agent_thread_modal	2026-11-10		
 ai-features	delete_mcp_server_modal	2026-11-10		
 ai-features	delete_member_agent_sandbox	2026-11-24		
@@ -1436,6 +1447,7 @@ ai-features	end_of_day_recap	2026-11-20	2026-11-30	2026-12-01
 ai-features	end_of_trial_plan_recommender_slackbot_plans_comparison	2026-11-10		
 ai-features	end_user_no_ai	2026-11-10		
 ai-features	end_user_with_ai	2026-11-10		
+ai-features	enterprise_search_connector_slackbot_in_channels	2026-12-12		
 ai-features	enterprise_search_settings_ai_addon_admins	2026-11-10		
 ai-features	enterprise_search_settings_ai_addon_fallback	2026-11-10		
 ai-features	eot_recommender_slackbot_response	2026-12-08		
@@ -1628,6 +1640,7 @@ ai-features	ia_slackbot_survey_sent	2026-11-10
 ai-features	ia_slackbot_survey_timestamp_48h	2026-11-10		
 ai-features	ia_slackbot_survey_timestamp_7d	2026-11-10		
 ai-features	idlexbr_assistant	2026-11-10		
+ai-features	im_foreword_default_prompt	2026-12-12		
 ai-features	im_foreword_suggested_prompt	2026-11-10		
 ai-features	im_foreword_suggested_prompts_grid	2026-11-10	2026-11-24	2026-11-24
 ai-features	include_slack_ai	2026-11-10		
@@ -2072,6 +2085,7 @@ ai-features	search_answer_ask_slackbot_btn	2026-11-10	2026-11-24	2026-11-24
 ai-features	search_answer_ask_slackbot_button	2026-11-10	2026-11-24	2026-11-24
 ai-features	search_answer_ask_slackbot_followup_btn	2026-11-10	2026-11-24	2026-11-24
 ai-features	search_answers_slackbot_handoff_next	2026-11-10		
+ai-features	search_inline_slackbot	2026-12-12		
 ai-features	search_omniswitcher_slackbot_mode_nux_modal	2026-11-10		
 ai-features	search_omniswitcher_slackbot_mode_switch_hint	2026-11-10		
 ai-features	search_omniswitcher_slackbot_mode_toggle_glow	2026-11-10		
@@ -2470,6 +2484,7 @@ ai-features	slackbot_ai_mcp_suggestion_card	2026-12-02	2026-12-11	2026-12-11
 ai-features	slackbot_ai_meet_slackbot	2026-11-10		
 ai-features	slackbot_ai_memory_enabled	2026-12-09		
 ai-features	slackbot_ai_memory_nux	2026-11-10		
+ai-features	slackbot_ai_memory_v3_read	2026-12-12		
 ai-features	slackbot_ai_mini_nux	2026-11-10		
 ai-features	slackbot_ai_minimal_composer	2026-11-10		
 ai-features	slackbot_ai_mobile_paywall_approaching_limit	2026-11-10		
@@ -6740,7 +6755,7 @@ analytics-events	element: creator_guided_setup_canvas_banner	2026-11-10
 analytics-events	element: creator_guided_setup_invitation_coachmark	2026-11-10		
 analytics-events	element: creator_guided_setup_list_banner	2026-11-10		
 analytics-events	element: creator_guided_setup_list_tab_coachmark	2026-11-10		
-analytics-events	element: creator_guided_setup_see_all_templates_button	2026-11-10		
+analytics-events	element: creator_guided_setup_see_all_templates_button	2026-11-10	2026-12-11	2026-12-12
 analytics-events	element: creator_guided_setup_welcome_modal	2026-11-10		
 analytics-events	element: creator_guided_setup_welcome_modal_next_button	2026-11-10		
 analytics-events	element: creator_guided_setup_welcome_modal_previous_button	2026-11-10		
@@ -7271,6 +7286,7 @@ analytics-events	element: huddles_video_background_selected	2026-11-10
 analytics-events	element: icon_button	2026-11-10		
 analytics-events	element: ignore	2026-11-10		
 analytics-events	element: ignore_request	2026-11-10		
+analytics-events	element: im_foreword_default_prompt	2026-12-12		
 analytics-events	element: im_foreword_suggested_prompt	2026-11-10		
 analytics-events	element: image	2026-11-10		
 analytics-events	element: image-carousel-next	2026-11-10	2026-12-11	2026-12-11
@@ -9670,6 +9686,7 @@ analytics-events	step: segmentation_edu_educator_use	2026-11-10
 analytics-events	step: segmentation_edu_role	2026-11-10		
 analytics-events	step: segmentation_edu_student_use	2026-11-10		
 analytics-events	step: segmentation_jp_current_tools	2026-11-10	2026-11-20	2026-11-20
+analytics-events	step: segmentation_jp_role	2026-12-12		
 analytics-events	step: segmentation_jp_use_case	2026-11-10		
 analytics-events	step: segmentation_social_other_use	2026-11-10		
 analytics-events	step: segmentation_social_use	2026-11-10		
@@ -9850,9 +9867,9 @@ analytics-events	step_variant: couldnt_accept_private_channel_not_member	2026-11
 analytics-events	step_variant: couldnt_accept_unauth	2026-11-10		
 analytics-events	step_variant: couldnt_create_channel	2026-11-10		
 analytics-events	step_variant: coworker	2026-11-10		
-analytics-events	step_variant: creator_guided_setup	2026-11-10		
+analytics-events	step_variant: creator_guided_setup	2026-11-10	2026-12-11	2026-12-12
 analytics-events	step_variant: creator_landing_create_team_error	2026-11-10		
-analytics-events	step_variant: deeplink_creator_onboarding	2026-11-10		
+analytics-events	step_variant: deeplink_creator_onboarding	2026-11-10	2026-12-11	2026-12-12
 analytics-events	step_variant: desktop_ia4_new_teams_v3__treatment_home_more	2026-11-10		
 analytics-events	step_variant: details_modal	2026-11-10		
 analytics-events	step_variant: disabled-slack-connect-copy	2026-11-10		
@@ -11726,6 +11743,7 @@ api-methods	agents.bindings.get	2026-12-08
 api-methods	agents.bindings.list	2026-12-08		
 api-methods	agents.bindings.remove	2026-12-08		
 api-methods	agents.bindings.request	2026-11-28		
+api-methods	agents.bindings.setVisibility	2026-12-12		
 api-methods	agents.bindings.test	2026-11-25		
 api-methods	agents.bindings.update	2026-12-08		
 api-methods	agents.mcp.settings.list	2026-10-19		
@@ -11891,6 +11909,7 @@ api-methods	ai.crm.draftEmail	2026-10-19
 api-methods	ai.crm.records.create	2026-10-23		
 api-methods	ai.crmPulse.feed.info	2026-12-05		
 api-methods	ai.crmPulse.feed.markDone	2026-12-09		
+api-methods	ai.crmPulse.feed.markUndone	2026-12-12		
 api-methods	ai.crmPulse.feed.scan	2026-12-09		
 api-methods	ai.crmPulse.header.info	2026-12-04		
 api-methods	ai.feedback.request	2026-10-19		
@@ -12007,7 +12026,7 @@ api-methods	auth.signin	2026-10-23
 api-methods	auth.signout	2026-10-23		
 api-methods	auth.sso	2026-10-23		
 api-methods	auth.test	2026-10-23		
-api-methods	auth.twofactor.slackbotMessage	2026-10-23		
+api-methods	auth.twofactor.slackbotMessage	2026-10-23	2026-12-11	2026-12-12
 api-methods	avatars.crop	2026-10-19		
 api-methods	avatars.upload	2026-10-19		
 api-methods	blocks.actions	2026-10-19		
@@ -12761,7 +12780,7 @@ api-methods	records.getTeamMembers	2026-10-19
 api-methods	records.previewShare	2026-10-19		
 api-methods	records.share	2026-10-23		
 api-methods	reminders.addFromMessage	2026-10-19		
-api-methods	retail.cost	2026-10-19		
+api-methods	retail.cost	2026-10-19	2026-12-11	2026-12-12
 api-methods	retail.getAvailablePlans	2026-10-19		
 api-methods	retail.plans	2026-10-19		
 api-methods	rooms.appOptions.list	2026-10-19		
@@ -13302,6 +13321,7 @@ api-methods	workflows.notificationOptOut.list	2026-10-19
 api-methods	workflows.notificationOptOut.set	2026-10-19		
 api-methods	workflows.taskRuns.list	2026-10-19		
 api-methods	workflows.taskRuns.start	2026-11-04		
+api-methods	workflows.taskToolApprovals.revoke	2026-12-12		
 api-methods	workflows.templates.collaborators.add	2026-10-19		
 api-methods	workflows.templates.collaborators.remove	2026-10-19		
 api-methods	workflows.templates.create	2026-10-19		
@@ -13518,6 +13538,7 @@ api-methods-upstream	agents.bindings.get	2026-12-08
 api-methods-upstream	agents.bindings.list	2026-12-08		
 api-methods-upstream	agents.bindings.remove	2026-12-08		
 api-methods-upstream	agents.bindings.request	2026-11-28		
+api-methods-upstream	agents.bindings.setVisibility	2026-12-12		
 api-methods-upstream	agents.bindings.test	2026-11-25		
 api-methods-upstream	agents.bindings.update	2026-12-08		
 api-methods-upstream	agents.mcp.settings.list	2026-11-10		
@@ -13681,6 +13702,7 @@ api-methods-upstream	ai.crm.draftEmail	2026-11-10
 api-methods-upstream	ai.crm.records.create	2026-11-10		
 api-methods-upstream	ai.crmPulse.feed.info	2026-12-05		
 api-methods-upstream	ai.crmPulse.feed.markDone	2026-12-09		
+api-methods-upstream	ai.crmPulse.feed.markUndone	2026-12-12		
 api-methods-upstream	ai.crmPulse.feed.scan	2026-12-09		
 api-methods-upstream	ai.crmPulse.header.info	2026-12-04		
 api-methods-upstream	ai.feedback.request	2026-11-10		
@@ -14486,7 +14508,7 @@ api-methods-upstream	records.getTeamMembers	2026-11-10
 api-methods-upstream	records.previewShare	2026-11-10		
 api-methods-upstream	records.share	2026-11-10		
 api-methods-upstream	reminders.addFromMessage	2026-11-10		
-api-methods-upstream	retail.cost	2026-11-10		
+api-methods-upstream	retail.cost	2026-11-10	2026-12-11	2026-12-12
 api-methods-upstream	retail.getAvailablePlans	2026-11-10		
 api-methods-upstream	retail.plans	2026-11-10		
 api-methods-upstream	rooms.appOptions.list	2026-11-10		
@@ -15031,6 +15053,7 @@ api-methods-upstream	workflows.notificationOptOut.list	2026-11-10
 api-methods-upstream	workflows.notificationOptOut.set	2026-11-10		
 api-methods-upstream	workflows.taskRuns.list	2026-11-10		
 api-methods-upstream	workflows.taskRuns.start	2026-11-10		
+api-methods-upstream	workflows.taskToolApprovals.revoke	2026-12-12		
 api-methods-upstream	workflows.templates.collaborators.add	2026-11-10		
 api-methods-upstream	workflows.templates.collaborators.remove	2026-11-10		
 api-methods-upstream	workflows.templates.create	2026-11-10		
@@ -15316,11 +15339,12 @@ assets	canvas-controller-078e523b17d086ba.css	2026-12-09	2026-12-11	2026-12-11
 assets	canvas-controller-0db2424d13af4563.css	2026-11-12	2026-11-12	2026-11-12
 assets	canvas-controller-127416889b620990.css	2026-11-11	2026-11-11	2026-11-12
 assets	canvas-controller-134c297cc38ed44e.css	2026-12-10	2026-12-10	2026-12-10
-assets	canvas-controller-1de7ce65d07ef2fe.css	2026-12-11		
+assets	canvas-controller-1de7ce65d07ef2fe.css	2026-12-11	2026-12-11	2026-12-12
 assets	canvas-controller-2895edb63854a27a.css	2026-12-08	2026-12-08	2026-12-08
 assets	canvas-controller-28a676f9f570c338.css	2026-11-11	2026-11-11	2026-11-11
 assets	canvas-controller-2a88bfec92e3059f.css	2026-11-12	2026-11-13	2026-11-13
 assets	canvas-controller-302bdc966061d3f7.css	2026-11-24	2026-11-24	2026-11-24
+assets	canvas-controller-311735f41f330290.css	2026-12-12		
 assets	canvas-controller-38ec40d36ea15f05.css	2026-12-10	2026-12-11	2026-12-11
 assets	canvas-controller-4982926c85368b20.css	2026-11-14	2026-11-20	2026-11-20
 assets	canvas-controller-4b3157211b5c63bc.css	2026-11-11	2026-11-11	2026-11-11
@@ -15350,9 +15374,10 @@ assets	canvas-controller-cc5148aae7af6d32.css	2026-11-20	2026-11-23	2026-11-24
 assets	canvas-controller-cca5f573049e3e1c.css	2026-11-24	2026-12-01	2026-12-02
 assets	canvas-controller-d42913e4397a6de3.css	2026-12-10	2026-12-11	2026-12-11
 assets	canvas-controller-d7305fbc97286290.css	2026-12-04	2026-12-04	2026-12-05
+assets	canvas-controller-dbc6779eee92bd75.css	2026-12-12		
 assets	canvas-controller-dc46d5a06aec443d.css	2026-12-02	2026-12-02	2026-12-03
 assets	canvas-controller-e6f713c10572ecbc.css	2026-11-10	2026-11-10	2026-11-11
-assets	canvas-controller-f26eab88706585dd.css	2026-12-11		
+assets	canvas-controller-f26eab88706585dd.css	2026-12-11	2026-12-11	2026-12-12
 assets	canvas-controller-f45b300009e611cb.css	2026-12-03	2026-12-03	2026-12-04
 assets	canvas-controller-f8951c45d3fea68b.css	2026-11-13	2026-11-14	2026-11-14
 assets	canvas-controller-fd48f4094f2f66cf.css	2026-11-13	2026-11-14	2026-11-14
@@ -15462,6 +15487,7 @@ assets	customize-notifications.svg	2026-11-10
 assets	daily-digest-empty-state-static-large@1x.png	2026-11-10		
 assets	daily-digest-empty-state-static-large@2x.png	2026-11-10		
 assets	dark_canvas_intro_illustration.svg	2026-11-10		
+assets	daruma-slackbot.png	2026-12-12		
 assets	data-deletion-bell-notification.png	2026-11-10		
 assets	data-deletion-celebratory-modal.svg	2026-11-10		
 assets	data.svg	2026-11-10		
@@ -15500,6 +15526,7 @@ assets	email-to-case-integration-light.svg	2026-11-10
 assets	email-to-case-onboarding-dark.svg	2026-11-10		
 assets	email-to-case-onboarding-light.svg	2026-11-10		
 assets	emails.svg	2026-11-10		
+assets	emoji-pack-kadomatsu.png	2026-12-12		
 assets	emoji-reaction-notification@2x.png	2026-11-10		
 assets	emoji-sommelier.png	2026-11-10		
 assets	emoji_missing.png	2026-11-10		
@@ -30494,7 +30521,8 @@ design-tokens	--dt_color-base-inv-hgl-2	2026-10-23
 design-tokens	--dt_color-base-inv-hgl-3	2026-10-23		
 design-tokens	--dt_color-base-inv-imp	2026-10-23		
 design-tokens	--dt_color-base-inv-pry	2026-10-23		
-design-tokens	--dt_color-base-modal	2026-10-23		
+design-tokens	--dt_color-base-modal	2026-10-23	2026-12-11	2026-12-12
+design-tokens	--dt_color-base-overlay	2026-12-12		
 design-tokens	--dt_color-base-pry	2026-10-23		
 design-tokens	--dt_color-base-pry-hover	2026-11-20		
 design-tokens	--dt_color-base-sec	2026-10-23		
@@ -31565,6 +31593,7 @@ dev-commands	huddle_jit_window_hours: Extend huddle JIT upcoming meeting window 
 dev-commands	huddles_miles_davis: Override huddles_miles_davis experiment (on/off)	2026-11-10		
 dev-commands	inp_idle_timeout: Override the INP idle timeout in milliseconds	2026-11-10		
 dev-commands	js_path: Load local JS from dev server (js_path=1) or when using a custom port (js_path=localhost:1990)	2026-11-10		
+dev-commands	lato_v3_reset: Lato v3 opt-in: clear the saved opt-in state, so the client uses today’s font again	2026-12-12		
 dev-commands	layout_debug_mode: Show layout debug overlay	2026-11-10		
 dev-commands	log_level: Set logging level	2026-11-10		
 dev-commands	multi_team: Show multi-team view in web browser (like desktop)	2026-11-10		
@@ -32174,7 +32203,7 @@ enums	ATTACH_MEDIA_ERROR=attachMediaError	2026-10-21
 enums	AUDIO=audio	2026-10-21		
 enums	AUDIO=insert-audio	2026-10-23		
 enums	AUDIO_CLIP=audio-clip	2026-10-23		
-enums	AUDIO_LEVEL_ERROR=audio-level-error	2026-10-23		
+enums	AUDIO_LEVEL_ERROR=audio-level-error	2026-10-23	2026-12-11	2026-12-12
 enums	AUDIO_SETTINGS_SEGMENTED_BUTTON=audio_settings_segmented_button	2026-10-21		
 enums	AUDIO_TRACK=audioTrack	2026-10-21		
 enums	AUDIO_TRACKS_UPDATED=hlsAudioTracksUpdated	2026-10-21		
@@ -34841,11 +34870,11 @@ enums	NOTIFICATOIN_BANNER_SECOND_PROMPT=notificatoin_banner_second_prompt	2026-1
 enums	NOT_ALLOWED=notAllowed	2026-12-05	2026-12-07	2026-12-08
 enums	NOT_COMPLETE=not_complete	2026-10-23		
 enums	NOT_FOUND=not_found	2026-11-13		
-enums	NOT_FOUND_ERROR=not-found-error	2026-11-20		
+enums	NOT_FOUND_ERROR=not-found-error	2026-11-20	2026-12-11	2026-12-12
 enums	NOT_IMPLEMENTED=NOT_IMPLEMENTED	2026-10-21		
 enums	NOT_IMPLEMENTED=Not Implemented	2026-10-21		
 enums	NOT_PENDING=notPending	2026-12-05	2026-12-07	2026-12-08
-enums	NOT_READABLE_ERROR=not-readable-error	2026-11-20		
+enums	NOT_READABLE_ERROR=not-readable-error	2026-11-20	2026-12-11	2026-12-12
 enums	NOT_SUPPORTED=NOT_SUPPORTED	2026-10-21		
 enums	NOT_WHITELISTED=not_whitelisted	2026-10-21		
 enums	NO_DRAG_ON_MOUSE_MOVE=data-no-drag-on-mouse-move	2026-10-23	2026-11-05	2026-11-05
@@ -35969,6 +35998,7 @@ enums	SEGMENTATION_EDU_EDUCATOR_USE=segmentation_edu_educator_use	2026-10-21
 enums	SEGMENTATION_EDU_ROLE=segmentation_edu_role	2026-10-21		
 enums	SEGMENTATION_EDU_STUDENT_USE=segmentation_edu_student_use	2026-10-21		
 enums	SEGMENTATION_JP_CURRENT_TOOLS=segmentation_jp_current_tools	2026-10-21		
+enums	SEGMENTATION_JP_ROLE=segmentation_jp_role	2026-12-12		
 enums	SEGMENTATION_JP_USE_CASE=segmentation_jp_use_case	2026-10-21		
 enums	SEGMENTATION_SOCIAL_OTHER_USE=segmentation_social_other_use	2026-10-21		
 enums	SEGMENTATION_SOCIAL_USE=segmentation_social_use	2026-10-21		
@@ -37386,13 +37416,16 @@ error-codes	a2a_card_supply_not_allowed	2026-11-28
 error-codes	a2a_card_unsupported	2026-11-28		
 error-codes	a2a_credential_incomplete	2026-11-28		
 error-codes	a2a_credential_invalid	2026-11-28		
+error-codes	a2a_delete_failed	2026-12-12		
 error-codes	a2a_installed_agent_change_unsupported	2026-12-08		
 error-codes	a2a_invalid_url	2026-11-28		
 error-codes	a2a_salesforce_not_authed	2026-11-28		
 error-codes	a2a_salesforce_org_ambiguous	2026-11-28		
 error-codes	a2a_salesforce_org_not_connected	2026-11-28		
+error-codes	a2a_scrub_failed	2026-12-12		
 error-codes	a2a_static_auth_store_failed	2026-12-08		
 error-codes	a2a_static_auth_unavailable	2026-12-08		
+error-codes	a2a_uninstall_failed	2026-12-12		
 error-codes	a2a_url_not_https	2026-11-28		
 error-codes	accept_not_allowed	2026-11-10		
 error-codes	accepter_email_not_verified	2026-11-10		
@@ -37417,9 +37450,13 @@ error-codes	agent_binding_contains_credential	2026-12-08
 error-codes	agent_binding_credential_not_allowed	2026-12-08		
 error-codes	agent_binding_credential_required	2026-12-08		
 error-codes	agent_binding_invalid	2026-12-08		
+error-codes	agent_binding_remove_not_allowed	2026-12-12		
+error-codes	agent_binding_share_requires_admin	2026-12-12		
 error-codes	agent_binding_update_incomplete	2026-12-08		
 error-codes	agent_binding_update_key_only	2026-12-08		
 error-codes	agent_binding_update_not_allowed	2026-12-08		
+error-codes	agent_binding_visibility_changed	2026-12-12		
+error-codes	agent_binding_visibility_not_allowed	2026-12-12		
 error-codes	agent_disabled	2026-11-10		
 error-codes	agent_is_not_cka	2026-11-10		
 error-codes	agent_not_found	2026-11-10		
@@ -37502,6 +37539,7 @@ error-codes	bot_user_not_found	2026-11-10
 error-codes	both_blocks_and_text_provided	2026-11-10		
 error-codes	both_user_ids_and_channel_id_provided_in_destination	2026-11-10		
 error-codes	button_already_clicked	2026-11-20		
+error-codes	cache_unset_failed	2026-12-12		
 error-codes	calendar_event_creation_failed	2026-11-10		
 error-codes	calendar_not_connected	2026-11-10		
 error-codes	cannot_add_contact_card	2026-11-10		
@@ -37536,15 +37574,22 @@ error-codes	cannot_update_filters_for_default_view	2026-11-10
 error-codes	cannot_use_default_view_name	2026-11-10		
 error-codes	cant_broadcast_message	2026-11-10		
 error-codes	cant_invite_agent	2026-11-10		
+error-codes	cant_move_message	2026-12-12		
+error-codes	cant_move_thread_root	2026-12-12		
+error-codes	cant_move_to_self	2026-12-12		
 error-codes	cant_update_message	2026-11-10		
 error-codes	canvas_ai_disabled_for_user	2026-11-10		
+error-codes	canvas_ai_excluded	2026-12-12		
 error-codes	canvas_disabled_file_team	2026-11-10		
 error-codes	canvas_disabled_user_team	2026-11-10		
 error-codes	canvas_globally_disabled	2026-11-10		
 error-codes	canvas_header_image_unsupported_file_type	2026-11-10		
+error-codes	canvas_locked	2026-12-12		
+error-codes	canvas_mismatch	2026-12-12		
 error-codes	canvas_not_found	2026-11-10		
 error-codes	canvas_sharing_from_external_workspace_blocked	2026-11-10		
 error-codes	canvas_sharing_to_external_workspace_blocked	2026-11-10		
+error-codes	canvas_too_large	2026-12-12		
 error-codes	captcha_empty	2026-11-10		
 error-codes	captcha_failed	2026-11-10		
 error-codes	category_inactive	2026-11-11		
@@ -37799,6 +37844,7 @@ error-codes	failed_to_start_trial	2026-11-10
 error-codes	failed_to_upsert_salesforce_org	2026-11-10		
 error-codes	failed_to_validate_field_api_name	2026-11-10		
 error-codes	failed_to_verify_email	2026-11-10		
+error-codes	fatal_error	2026-12-12		
 error-codes	feature_disabled	2026-11-10		
 error-codes	feature_disabled_for_lite_sandbox	2026-11-10		
 error-codes	feature_not_available	2026-11-10		
@@ -37948,6 +37994,7 @@ error-codes	invalid_cursor	2026-11-10
 error-codes	invalid_date_due	2026-11-10		
 error-codes	invalid_days_arg	2026-11-10		
 error-codes	invalid_delegation_token	2026-11-10		
+error-codes	invalid_denial_reason	2026-12-12		
 error-codes	invalid_destinations_count	2026-11-10		
 error-codes	invalid_device_id	2026-11-10		
 error-codes	invalid_domain	2026-11-10		
@@ -38034,6 +38081,7 @@ error-codes	invalid_schema	2026-11-10
 error-codes	invalid_scope	2026-11-10		
 error-codes	invalid_scopes	2026-11-10		
 error-codes	invalid_search_channel_type	2026-11-10		
+error-codes	invalid_sections	2026-12-12		
 error-codes	invalid_service_id	2026-11-10		
 error-codes	invalid_service_team_id	2026-11-10		
 error-codes	invalid_shortcut_type	2026-11-10		
@@ -38050,6 +38098,7 @@ error-codes	invalid_team	2026-11-10
 error-codes	invalid_team_id	2026-11-10		
 error-codes	invalid_template	2026-11-10		
 error-codes	invalid_template_args	2026-11-10		
+error-codes	invalid_thread_position	2026-12-12		
 error-codes	invalid_thread_ts	2026-11-10		
 error-codes	invalid_time	2026-11-10		
 error-codes	invalid_time_range	2026-11-10		
@@ -38128,6 +38177,7 @@ error-codes	magic_login_failed	2026-11-10
 error-codes	malformed_response	2026-11-10		
 error-codes	malware_detected	2026-11-10		
 error-codes	managed_package_field	2026-11-10		
+error-codes	manager_scopes_not_allowed_on_distributed_app	2026-12-12		
 error-codes	markdown_text_conflict	2026-11-10		
 error-codes	marks_unavailable	2026-11-20	2026-12-07	2026-12-08
 error-codes	max_attachments_exceeded	2026-11-10		
@@ -38146,6 +38196,7 @@ error-codes	mcp_server_not_found	2026-11-10
 error-codes	mcp_server_unavailable	2026-11-10		
 error-codes	mcp_status_check_failed	2026-11-10		
 error-codes	mcp_tools_fetch_failed	2026-11-10		
+error-codes	mcp_use_app_not_eligible	2026-12-12		
 error-codes	meeting_not_found	2026-11-10		
 error-codes	member_limit_exceeded	2026-11-10		
 error-codes	memory_not_found	2026-11-10		
@@ -38221,6 +38272,7 @@ error-codes	no_item_specified	2026-11-10
 error-codes	no_messages_found	2026-11-10		
 error-codes	no_pending_request	2026-11-20		
 error-codes	no_permission	2026-11-10		
+error-codes	no_permissions_discovery	2026-12-12		
 error-codes	no_perms	2026-11-10		
 error-codes	no_pin	2026-11-30		
 error-codes	no_recent_login	2026-11-10		
@@ -38241,6 +38293,7 @@ error-codes	no_valid_role_scopes	2026-11-10
 error-codes	no_valid_scopes	2026-11-10		
 error-codes	no_valid_users	2026-11-10		
 error-codes	not_a_binding_agent	2026-12-08		
+error-codes	not_a_canvas_edit	2026-12-12		
 error-codes	not_a_sidekick	2026-11-30		
 error-codes	not_a_skill	2026-11-10		
 error-codes	not_a_valid_https_url	2026-11-10		
@@ -38336,6 +38389,7 @@ error-codes	over_row_maximum	2026-11-10
 error-codes	over_title_length_maximum	2026-11-10		
 error-codes	page_block_not_enabled	2026-11-10		
 error-codes	page_content_missing	2026-11-10		
+error-codes	page_layout_not_assigned	2026-12-12		
 error-codes	page_not_found	2026-11-20	2026-12-07	2026-12-08
 error-codes	paid_teams_only	2026-11-10		
 error-codes	param_required_item_detail	2026-11-10		
@@ -38467,6 +38521,7 @@ error-codes	scheduled_time_too_far	2026-11-10
 error-codes	scheduling_huddle_in_past	2026-11-10		
 error-codes	schema_translation_missing_primary_column	2026-11-10		
 error-codes	scope_group_not_found	2026-11-10		
+error-codes	scopes_not_allowed_on_managed_app	2026-12-12		
 error-codes	search_failed	2026-11-10		
 error-codes	section_not_found	2026-11-10		
 error-codes	seed_failed	2026-12-10		
@@ -38581,6 +38636,7 @@ error-codes	too_many_emoji	2026-11-10
 error-codes	too_many_event_attendees	2026-11-10		
 error-codes	too_many_exclusions	2026-11-10		
 error-codes	too_many_external_accounts	2026-11-10		
+error-codes	too_many_followers	2026-12-12		
 error-codes	too_many_frames	2026-11-10		
 error-codes	too_many_frontline_channels	2026-11-10		
 error-codes	too_many_global_actions	2026-11-10		
@@ -38588,7 +38644,7 @@ error-codes	too_many_ids_provided	2026-11-10
 error-codes	too_many_invitees	2026-11-10		
 error-codes	too_many_lists	2026-12-01		
 error-codes	too_many_mcp_servers	2026-11-10		
-error-codes	too_many_members	2026-11-10		
+error-codes	too_many_members	2026-11-10	2026-12-11	2026-12-12
 error-codes	too_many_message_actions	2026-11-10		
 error-codes	too_many_named_entities	2026-11-10		
 error-codes	too_many_opt_outs	2026-11-10		
@@ -38697,6 +38753,7 @@ error-codes	user_needs_to_accept_custom_tos	2026-11-10
 error-codes	user_not_authorized	2026-11-10		
 error-codes	user_not_found	2026-11-10		
 error-codes	user_not_visible	2026-11-20		
+error-codes	user_pin_limit_reached	2026-12-12		
 error-codes	user_removed_from_team	2026-11-10		
 error-codes	user_required_to_accept_as_private_but_cannot	2026-11-10		
 error-codes	user_wrong_team	2026-11-10		
@@ -38892,6 +38949,8 @@ errors	cant_invite_self	2026-10-22
 errors	cant_invite_to_managed_channel	2026-10-21		
 errors	cant_leave_general	2026-10-23		
 errors	cant_leave_mandatory_shared_channel	2026-10-23		
+errors	cant_move_message	2026-12-12		
+errors	cant_move_thread_root	2026-12-12		
 errors	canvas_ai_slackbot_thread	2026-10-23	2026-10-31	2026-10-31
 errors	canvas_ai_via_slackbot	2026-10-23	2026-10-31	2026-10-31
 errors	canvas_content_creation	2026-10-23		
@@ -39338,6 +39397,7 @@ errors	missing_thread	2026-10-21
 errors	mobile_stp_trial	2026-10-23		
 errors	more_formal	2026-12-05		
 errors	moved_on	2026-12-01		
+errors	msg_blocks_too_long	2026-12-12		
 errors	name_invalid	2026-12-08		
 errors	name_invalid_name_required	2026-10-23		
 errors	name_not_allowed	2026-10-21	2026-12-07	2026-12-08
@@ -39447,6 +39507,7 @@ errors	prefs_send_on_behalf_remove	2026-10-21
 errors	preview_unavailable	2026-10-21		
 errors	pricing_or_promo_to_checkout_redirect	2026-10-23		
 errors	pricing_to_checkout_redirect	2026-10-23		
+errors	privacy_mode_external_demo_ack	2026-12-12		
 errors	pro_plus_feature_trial_entry	2026-10-21		
 errors	processing_expired	2026-11-13		
 errors	profile_calendar_scheduler	2026-10-23		
@@ -39720,6 +39781,7 @@ errors	template_unavailable	2026-11-10	2026-11-20	2026-11-20
 errors	tenured_team_cta_setup	2026-10-21		
 errors	terms_of_service	2026-10-23		
 errors	thread_footer	2026-10-23		
+errors	thread_not_found	2026-12-12		
 errors	thumbnail_load_failure	2026-10-21		
 errors	today_email_highlights_connect	2026-10-23		
 errors	today_external_highlights_connect	2026-12-08		
@@ -39734,7 +39796,7 @@ errors	too_many_bookmarks	2026-10-23
 errors	too_many_emoji	2026-10-21		
 errors	too_many_exclusions	2026-10-23		
 errors	too_many_global_actions	2026-10-23		
-errors	too_many_members	2026-10-21		
+errors	too_many_members	2026-10-21	2026-12-11	2026-12-12
 errors	too_many_message_actions	2026-10-23		
 errors	too_many_reactions	2026-10-21		
 errors	too_many_requests	2026-12-09		
@@ -39854,6 +39916,7 @@ experiments	a11y_underline_button_link	2026-10-23
 experiments	a11y_updated_activity_labels	2026-10-23		
 experiments	a2a_admin_app_pages	2026-12-04		
 experiments	a2a_client_entrypoint_fe	2026-12-09		
+experiments	a2a_member_entrypoint_fe	2026-12-12		
 experiments	a2a_publish	2026-10-23		
 experiments	a2a_publish_unified_flow	2026-11-28	2026-12-01	2026-12-02
 experiments	a2a_slack_extensions	2026-12-04		
@@ -39914,13 +39977,14 @@ experiments	agent_channel_header	2026-10-23
 experiments	agent_channel_thread_naming	2026-10-23		
 experiments	agent_channel_welcome	2026-10-23		
 experiments	agent_command_center	2026-10-23		
-experiments	agent_dm_attenuated_tokens	2026-11-30		
-experiments	agent_dm_thread_conversion	2026-11-06		
+experiments	agent_dm_attenuated_tokens	2026-11-30	2026-12-11	2026-12-12
+experiments	agent_dm_thread_conversion	2026-11-06	2026-12-11	2026-12-12
+experiments	agent_dm_thread_conversion_pilot_rollout	2026-12-12		
 experiments	agent_dm_thread_naming	2026-10-23		
 experiments	agent_fwd_opens_split_view	2026-10-23		
 experiments	agent_governance	2026-11-01		
 experiments	agent_hover_card_social_proof	2026-11-14		
-experiments	agent_identity_overrides	2026-10-23		
+experiments	agent_identity_overrides	2026-10-23	2026-12-11	2026-12-12
 experiments	agent_landing_page_translations	2026-10-23		
 experiments	agent_member_channel_count	2026-10-23		
 experiments	agent_mention_dm_user_token	2026-11-06		
@@ -39962,6 +40026,7 @@ experiments	agentforce_surface_status	2026-10-23
 experiments	agentforce_tab_feedback_button	2026-10-23		
 experiments	agentic_ia	2026-10-23		
 experiments	agentic_ia_3_modes	2026-12-05		
+experiments	agentic_ia_activity	2026-12-12		
 experiments	agentic_ia_activity_conversations	2026-11-04		
 experiments	agentic_ia_agent_dm_peek	2026-10-23		
 experiments	agentic_ia_agent_dm_sessions_tab	2026-10-23		
@@ -40065,6 +40130,7 @@ experiments	approvals_in_todos	2026-10-23
 experiments	apps_connection_status	2026-10-23		
 experiments	apps_connection_status_translations	2026-10-23	2026-11-03	2026-11-03
 experiments	apps_join_to_view_translations	2026-10-27	2026-11-03	2026-11-04
+experiments	apps_partner_gate_error_copy	2026-12-12		
 experiments	apps_store_isolate_other_org_installs	2026-10-23		
 experiments	apps_trial_banner_nux_order_last_day	2026-11-20		
 experiments	aria_application_usage	2026-10-23		
@@ -40160,6 +40226,7 @@ experiments	canvas_ask_slackbot_button	2026-10-23
 experiments	canvas_autocomplete_document	2026-10-23		
 experiments	canvas_autoopen_in_dm_huddle	2026-10-23		
 experiments	canvas_blockquote_layout	2026-10-23	2026-11-20	2026-11-20
+experiments	canvas_cache_unencrypted	2026-12-12		
 experiments	canvas_chunk_appends_in_order	2026-12-11		
 experiments	canvas_cloud_export	2026-12-01	2026-12-02	2026-12-03
 experiments	canvas_cloud_export_onedrive	2026-12-03		
@@ -40466,6 +40533,7 @@ experiments	external_huddles	2026-10-23
 experiments	external_huddles_experiment	2026-11-21		
 experiments	external_huddles_guest_feedback_screen	2026-12-03		
 experiments	external_huddles_new_badge_expired	2026-10-23	2026-11-30	2026-12-01
+experiments	external_sensitivity_labels	2026-12-12		
 experiments	external_workspaces_add_to_home_v2	2026-10-23	2026-10-27	2026-10-27
 experiments	fail_prov_connect_on_error	2026-10-23	2026-11-12	2026-11-13
 experiments	fe_block_sharing_file_types	2026-10-23		
@@ -40513,6 +40581,7 @@ experiments	fin_help_sidebar_messenger_ui	2026-12-10
 experiments	fin_help_sidebar_poc	2026-12-10		
 experiments	find_in_thread	2026-10-23		
 experiments	find_in_thread_resolve_mentions	2026-11-20		
+experiments	firefox_linux_huddle_support	2026-12-12		
 experiments	first_login_loader_copy	2026-10-23		
 experiments	fix_firefox_huddles	2026-12-10		
 experiments	flag_conversation_details	2026-10-23	2026-10-30	2026-10-30
@@ -40581,6 +40650,7 @@ experiments	hermes_template_builder_role	2026-10-23
 experiments	hermes_wfb_import_export_fe	2026-10-23	2026-11-05	2026-11-05
 experiments	hide_add_canvas_tab_after_tab_creation	2026-10-23		
 experiments	hide_file_retention_banner	2026-10-23		
+experiments	hide_hidden_sender	2026-12-12		
 experiments	hide_slackbot_task_bot_dms_in_sidebar	2026-10-23		
 experiments	hide_suggested_huddles	2026-10-23		
 experiments	huddle_agents	2026-11-11		
@@ -40664,6 +40734,7 @@ experiments	huddles_serial_guard_settle_superseded	2026-10-23
 experiments	huddles_share_button_glow	2026-10-23		
 experiments	huddles_show_bad_quality_survey	2026-10-23	2026-11-05	2026-11-05
 experiments	huddles_skip_unchanged_device_reapply	2026-10-23		
+experiments	huddles_snowball_throw	2026-12-12		
 experiments	huddles_spooktober	2026-10-23		
 experiments	huddles_status_ultra	2026-10-23		
 experiments	huddles_survey_screenshare_option	2026-10-23		
@@ -40712,6 +40783,7 @@ experiments	jp_creator_pocket_guide_v2	2026-11-05
 experiments	jp_pocket_guide_copy_template	2026-10-23	2026-11-20	2026-11-20
 experiments	jp_pocket_guide_megaphone_loop_fix	2026-11-05	2026-12-03	2026-12-04
 experiments	jp_segmentation_questions	2026-10-23	2026-11-20	2026-11-20
+experiments	jp_segmentation_workspace_creator	2026-12-12		
 experiments	keyboard_focus_deferred_visual	2026-10-23	2026-10-29	2026-10-29
 experiments	keyboard_shortcuts_search	2026-10-23		
 experiments	knock_to_enter	2026-11-10		
@@ -40725,6 +40797,7 @@ experiments	later_todos_immediate_clear	2026-11-20
 experiments	later_todos_translations	2026-10-23		
 experiments	lato_v3_hinted_fonts	2026-11-20		
 experiments	lato_v3_mono	2026-11-30		
+experiments	lato_v3_opt_in	2026-12-12		
 experiments	lato_v3_ss09	2026-11-24		
 experiments	legacy_role_text_translation	2026-10-23		
 experiments	legal_holds_standalone_workspace	2026-11-20		
@@ -40831,6 +40904,7 @@ experiments	miles_davis_content_translations	2026-10-23	2026-10-27	2026-10-27
 experiments	miles_davis_themes	2026-10-23	2026-11-25	2026-11-25
 experiments	ml_autocomplete_ignore_file_fuzzy_score	2026-10-23		
 experiments	ml_autocomplete_nav_query_history	2026-10-23		
+experiments	ml_autocomplete_personal_candidates	2026-12-12		
 experiments	ml_autocomplete_search_filter_self_boost	2026-11-14		
 experiments	ml_autocomplete_top_users_by_name	2026-10-29		
 experiments	ml_message_eisenhower_labeling	2026-11-20		
@@ -40985,9 +41059,10 @@ experiments	record_channel_generic_info_skip_sf_access_check	2026-11-20
 experiments	record_channels_copy_translations	2026-10-23		
 experiments	reduce_sign_in_workflow_steps	2026-10-24		
 experiments	relative_time_difference	2026-10-23		
-experiments	remove_browser_session_if_ssb	2026-10-23		
+experiments	remove_browser_session_if_ssb	2026-10-23	2026-12-11	2026-12-12
 experiments	remove_fromnow_translations	2026-10-23		
 experiments	remove_redundant_channel_joined_on_demotion	2026-10-23	2026-11-06	2026-11-06
+experiments	remove_response_for_apps	2026-12-12		
 experiments	remove_suggest_message_tip	2026-12-03		
 experiments	reorder_stp	2026-11-13		
 experiments	reply_history_cache_consistency	2026-10-23	2026-10-29	2026-10-29
@@ -41009,7 +41084,7 @@ experiments	rich_text_headers_and_dividers	2026-10-23
 experiments	rimeto_profile_show_default_phone_webapp	2026-10-23		
 experiments	rollback_external_huddles_experiment	2026-12-08		
 experiments	rtl_support	2026-10-23		
-experiments	rtm_member_count_deltas	2026-12-02		
+experiments	rtm_member_count_deltas	2026-12-02	2026-12-11	2026-12-12
 experiments	rtp_banner	2026-10-23	2026-11-07	2026-11-07
 experiments	rtp_modal	2026-10-23		
 experiments	sales_home_recent_updates	2026-11-20		
@@ -41064,6 +41139,7 @@ experiments	search_in_product_survey_v2_info_fail_disabled	2026-10-24
 experiments	search_in_product_survey_v2_info_success_disabled	2026-10-24		
 experiments	search_in_product_survey_v2_nav_fail_disabled	2026-10-24		
 experiments	search_in_product_survey_v2_nav_success_disabled	2026-10-24		
+experiments	search_inline_slackbot	2026-12-12		
 experiments	search_normalize_visible_external_users	2026-10-23		
 experiments	search_semantic_after_kw_timestamp	2026-10-23	2026-10-29	2026-10-29
 experiments	search_semantic_only_results_banner	2026-10-23	2026-12-07	2026-12-08
@@ -41187,6 +41263,7 @@ experiments	slack_crm_card_error_toast	2026-10-23	2026-11-11	2026-11-11
 experiments	slack_crm_csv_import_slackbot_cta	2026-10-23		
 experiments	slack_crm_custom_list_view_persistence	2026-10-23		
 experiments	slack_crm_delete_custom_field	2026-11-10		
+experiments	slack_crm_discovery_tips	2026-12-12		
 experiments	slack_crm_email_activity_capture	2026-10-23		
 experiments	slack_crm_email_activity_capture_outlook	2026-12-11		
 experiments	slack_crm_email_composer_manual_to	2026-10-23		
@@ -41265,6 +41342,7 @@ experiments	slackbot_ai_grace_period_admin	2026-10-23
 experiments	slackbot_ai_image_generation_admin_setting	2026-10-23		
 experiments	slackbot_ai_live_voice_coachmark	2026-11-20		
 experiments	slackbot_ai_mcp_suggestion_card	2026-12-02	2026-12-11	2026-12-11
+experiments	slackbot_ai_memory_v3_read	2026-12-12		
 experiments	slackbot_ai_model_override_button	2026-10-23		
 experiments	slackbot_ai_org_instructions	2026-11-12		
 experiments	slackbot_ai_paywall_redesign	2026-11-20	2026-12-02	2026-12-03
@@ -41401,6 +41479,7 @@ experiments	slackcrm_frontdoor_onboarding	2026-10-23
 experiments	slackcrm_frontdoor_onboarding_signup_flow_content	2026-10-23	2026-11-14	2026-11-14
 experiments	slackcrm_onboarding_translations	2026-10-23		
 experiments	slackcrm_pipeline_refresh_banner	2026-10-23	2026-11-21	2026-11-21
+experiments	slackcrm_sales_tracker_empty_state_tour	2026-12-12		
 experiments	slackforce_a11y_translations	2026-11-20		
 experiments	slackforce_add_record_composer	2026-10-23	2026-11-11	2026-11-11
 experiments	slackforce_admin_analytics_dashboard	2026-12-09		
@@ -41425,7 +41504,7 @@ experiments	slackforce_list_view_filter_by_text	2026-10-23
 experiments	slackforce_list_view_reference_fields_display_v1	2026-10-23	2026-11-23	2026-11-24
 experiments	slackforce_muting_salesforce_notifications	2026-10-23		
 experiments	slackforce_muting_salesforce_notifications_channel	2026-10-30		
-experiments	slackforce_org_jwt_invalid_client_translations	2026-12-03		
+experiments	slackforce_org_jwt_invalid_client_translations	2026-12-03	2026-12-11	2026-12-12
 experiments	slackforce_pnp_huddles	2026-10-23		
 experiments	slackforce_pnp_wfb	2026-10-23		
 experiments	slackforce_record_context_menu_unification	2026-10-23		
@@ -41454,6 +41533,7 @@ experiments	slash_feedback_in_modal	2026-10-23
 experiments	slash_feedback_modal_warning	2026-10-30		
 experiments	slides	2026-10-23		
 experiments	slides_editor	2026-10-23		
+experiments	slugify_3p_links_after_send	2026-12-12		
 experiments	smaller_secondary_headers	2026-10-23		
 experiments	smart_invites_v2	2026-10-23	2026-11-02	2026-11-03
 experiments	smart_invites_v3	2026-10-23		
@@ -41488,6 +41568,7 @@ experiments	support_lots_of_agents	2026-10-23
 experiments	surface_auto_refresh	2026-12-09		
 experiments	surface_card_comments	2026-10-23		
 experiments	surface_direct_actions	2026-11-20		
+experiments	surface_external_links	2026-12-12		
 experiments	surface_links	2026-10-23		
 experiments	surface_opaque_view	2026-12-09		
 experiments	surface_skill_links	2026-10-23		
@@ -41690,6 +41771,7 @@ experiments	wfb_conditional_branching_increase_max_step_count	2026-10-23
 experiments	wfb_conditional_branching_new_types	2026-10-23		
 experiments	wfb_create_code_channel_step	2026-10-23		
 experiments	wfb_custom_step_after_form	2026-11-11		
+experiments	wfb_draft_wo_reject_action	2026-12-12		
 experiments	wfb_enable_custom_outputs	2026-10-23	2026-12-04	2026-12-05
 experiments	wfb_enforce_slackbot_tasks_limit_in_dev	2026-10-23		
 experiments	wfb_ergo_builder_whats_new_section	2026-12-03		
@@ -41721,6 +41803,7 @@ experiments	wfb_single_fire_emoji_reaction_trigger	2026-10-23
 experiments	wfb_start_huddle_step	2026-10-23		
 experiments	wfb_structured_outputs_debug_mode	2026-10-23		
 experiments	wfb_task_details_pane_redesign	2026-11-04		
+experiments	wfb_tasks_autoapprove	2026-12-12		
 experiments	wfb_tasks_run_now_invokes_task	2026-11-04	2026-11-30	2026-12-01
 experiments	wfb_types_defaults	2026-10-23		
 experiments	wfb_users_discover_simple_automations	2026-10-23	2026-11-21	2026-11-21
@@ -41768,6 +41851,7 @@ experiments-upstream	a11y_message_replay: on	2026-11-10
 experiments-upstream	a11y_underline_button_link: on	2026-11-10		
 experiments-upstream	a11y_updated_activity_labels: on	2026-11-10		
 experiments-upstream	a2a_client_entrypoint_fe: on	2026-12-09		
+experiments-upstream	a2a_member_entrypoint_fe: treatment	2026-12-12		
 experiments-upstream	a2a_publish: on	2026-11-10		
 experiments-upstream	a2a_publish_unified_flow: on	2026-11-28	2026-12-01	2026-12-02
 experiments-upstream	a2a_slack_extensions: on	2026-12-04		
@@ -41818,12 +41902,14 @@ experiments-upstream	agent_channel_thread_naming: on	2026-11-10
 experiments-upstream	agent_channel_welcome: on	2026-11-10		
 experiments-upstream	agent_command_center: on	2026-11-10		
 experiments-upstream	agent_dm_attenuated_tokens: on	2026-11-30		
+experiments-upstream	agent_dm_attenuated_tokens_pilot_rollout: on	2026-12-12		
 experiments-upstream	agent_dm_thread_conversion: on	2026-11-10		
+experiments-upstream	agent_dm_thread_conversion_pilot_rollout: on	2026-12-12		
 experiments-upstream	agent_dm_thread_naming: on	2026-11-10		
 experiments-upstream	agent_fwd_opens_split_view: on	2026-11-10		
 experiments-upstream	agent_governance: on	2026-11-10		
 experiments-upstream	agent_hover_card_social_proof: treatment	2026-11-14		
-experiments-upstream	agent_identity_overrides: on	2026-11-10		
+experiments-upstream	agent_identity_overrides: on	2026-11-10	2026-12-11	2026-12-12
 experiments-upstream	agent_landing_page_translations: on	2026-11-10		
 experiments-upstream	agent_member_channel_count: on	2026-11-10		
 experiments-upstream	agent_mention_dm_user_token: on	2026-11-10		
@@ -41864,6 +41950,7 @@ experiments-upstream	agentforce_surface_status: on	2026-11-10
 experiments-upstream	agentforce_tab_feedback_button: on	2026-11-10		
 experiments-upstream	agentic_ia: on	2026-11-10		
 experiments-upstream	agentic_ia_3_modes: on	2026-12-05		
+experiments-upstream	agentic_ia_activity: on	2026-12-12		
 experiments-upstream	agentic_ia_activity_conversations: on	2026-11-10		
 experiments-upstream	agentic_ia_agent_dm_peek: on	2026-11-10		
 experiments-upstream	agentic_ia_agent_dm_sessions_tab: on	2026-11-10		
@@ -42225,6 +42312,7 @@ experiments-upstream	composer_dictation: on	2026-11-10
 experiments-upstream	composer_smart_symbols: on	2026-11-10	2026-11-21	2026-11-21
 experiments-upstream	composer_type_time_smart_quotes: on	2026-11-10		
 experiments-upstream	composer_unfurl_blocked_link_warning: on	2026-11-13		
+experiments-upstream	connection	2026-12-12		
 experiments-upstream	consolidate_app_profile_fetching: on	2026-11-10	2026-12-01	2026-12-02
 experiments-upstream	contact_sales_modal_refactor: on	2026-11-10	2026-12-02	2026-12-03
 experiments-upstream	content_flagging_standalone_workspace: on	2026-12-10		
@@ -42318,7 +42406,7 @@ experiments-upstream	enterprise_search_onedrive_rebrand: on	2026-11-10	2026-11-2
 experiments-upstream	enterprise_search_rtm_events: on	2026-11-10		
 experiments-upstream	enterprise_search_use_feature_policy: on	2026-11-10	2026-12-02	2026-12-03
 experiments-upstream	eoy_biz_plus_gift_trial: control, treatment	2026-11-25		
-experiments-upstream	eoy_biz_plus_gift_trial_translations: on	2026-11-30	2026-12-07	2026-12-07
+experiments-upstream	eoy_biz_plus_gift_trial_translations: on	2026-11-30		
 experiments-upstream	ep_app_connection_user_flow_fe: on	2026-11-10		
 experiments-upstream	ep_productivity_suite_wfb_es_bulk: on	2026-11-10		
 experiments-upstream	etf_escal_permission_fe_logs: on	2026-11-10		
@@ -42335,6 +42423,7 @@ experiments-upstream	external_huddles: on	2026-11-10
 experiments-upstream	external_huddles_experiment: control	2026-11-21		
 experiments-upstream	external_huddles_guest_feedback_screen: on	2026-12-03		
 experiments-upstream	external_huddles_new_badge_expired: off	2026-11-10	2026-11-30	2026-12-01
+experiments-upstream	external_sensitivity_labels: on	2026-12-12		
 experiments-upstream	fail_prov_connect_on_error: treatment	2026-11-10	2026-11-12	2026-11-13
 experiments-upstream	fe_block_sharing_file_types: on	2026-11-10		
 experiments-upstream	fe_enhance_remind_menu_hover_action: on	2026-11-10		
@@ -42380,6 +42469,7 @@ experiments-upstream	fin_help_sidebar_messenger_ui	2026-12-10
 experiments-upstream	fin_help_sidebar_poc: on	2026-12-10		
 experiments-upstream	find_in_thread: on	2026-11-10		
 experiments-upstream	find_in_thread_resolve_mentions: on	2026-11-20		
+experiments-upstream	firefox_linux_huddle_support: on	2026-12-12		
 experiments-upstream	first_login_loader_copy: control, treatment	2026-11-10		
 experiments-upstream	fix_firefox_huddles: on	2026-12-10		
 experiments-upstream	flag_custom_mpdm_names: on	2026-11-10		
@@ -42447,6 +42537,7 @@ experiments-upstream	hermes_template_admin_permission: on	2026-11-10
 experiments-upstream	hermes_template_builder_role: on	2026-11-10		
 experiments-upstream	hide_add_canvas_tab_after_tab_creation: treatment	2026-11-10		
 experiments-upstream	hide_file_retention_banner: on	2026-11-10		
+experiments-upstream	hide_hidden_sender: on	2026-12-12		
 experiments-upstream	hide_slackbot_task_bot_dms_in_sidebar: on	2026-11-10		
 experiments-upstream	hide_suggested_huddles: on	2026-11-10		
 experiments-upstream	huddle_agents: on	2026-11-11		
@@ -42517,6 +42608,7 @@ experiments-upstream	huddles_sending_audio_recovery: on	2026-11-10
 experiments-upstream	huddles_serial_guard_settle_superseded: on	2026-11-10		
 experiments-upstream	huddles_share_button_glow: on	2026-11-10		
 experiments-upstream	huddles_skip_unchanged_device_reapply: on	2026-11-10		
+experiments-upstream	huddles_snowball_throw: on	2026-12-12		
 experiments-upstream	huddles_spooktober: on	2026-11-10		
 experiments-upstream	huddles_status_ultra: on	2026-11-10		
 experiments-upstream	huddles_survey_screenshare_option: on	2026-11-10		
@@ -42562,6 +42654,7 @@ experiments-upstream	jp_creator_pocket_guide_v2: control, treatment	2026-11-10
 experiments-upstream	jp_pocket_guide_copy_template: on	2026-11-10		
 experiments-upstream	jp_pocket_guide_megaphone_loop_fix: on	2026-11-10	2026-12-03	2026-12-04
 experiments-upstream	jp_segmentation_questions: control	2026-11-10	2026-11-20	2026-11-20
+experiments-upstream	jp_segmentation_workspace_creator: control, treatment	2026-12-12		
 experiments-upstream	keyboard_shortcuts_search: on	2026-11-10		
 experiments-upstream	knock_to_enter: on	2026-11-10		
 experiments-upstream	language_cycler: on	2026-11-10		
@@ -42572,6 +42665,7 @@ experiments-upstream	later_todos_immediate_clear: on	2026-11-20
 experiments-upstream	later_todos_translations: on	2026-11-10		
 experiments-upstream	lato_v3_hinted_fonts: treatment	2026-11-20		
 experiments-upstream	lato_v3_mono: on	2026-11-30		
+experiments-upstream	lato_v3_opt_in: on	2026-12-12		
 experiments-upstream	lato_v3_ss09: on	2026-11-24		
 experiments-upstream	legal_holds_standalone_workspace: on	2026-11-20		
 experiments-upstream	leverage_channel_creation_for_paid_plan_activation: control, treatment	2026-11-10		
@@ -42667,6 +42761,7 @@ experiments-upstream	meta_huddle_events_consent: on	2026-11-21
 experiments-upstream	miles_davis_themes: on	2026-11-10	2026-11-25	2026-11-25
 experiments-upstream	ml_autocomplete_ignore_file_fuzzy_score: treatment	2026-11-10		
 experiments-upstream	ml_autocomplete_nav_query_history: treatment	2026-11-10		
+experiments-upstream	ml_autocomplete_personal_candidates: treatment, wide_cut_6x	2026-12-12		
 experiments-upstream	ml_autocomplete_search_filter_self_boost: treatment	2026-11-14		
 experiments-upstream	ml_autocomplete_top_users_by_name: treatment	2026-11-10		
 experiments-upstream	ml_message_eisenhower_labeling: on	2026-11-20		
@@ -42806,8 +42901,9 @@ experiments-upstream	record_channels_copy_translations: on	2026-11-10
 experiments-upstream	reduce_sign_in_workflow_steps: treatment	2026-11-10		
 experiments-upstream	redux_persistence_unload: on	2026-11-10		
 experiments-upstream	relative_time_difference: on	2026-11-10		
-experiments-upstream	remove_browser_session_if_ssb: on	2026-11-10		
+experiments-upstream	remove_browser_session_if_ssb: on	2026-11-10	2026-12-11	2026-12-12
 experiments-upstream	remove_fromnow_translations: on	2026-11-10		
+experiments-upstream	remove_response_for_apps: on	2026-12-12		
 experiments-upstream	remove_suggest_message_tip: control	2026-12-03		
 experiments-upstream	reorder_stp: control, treatment	2026-11-13		
 experiments-upstream	replybar_unread_reliability_fix: on	2026-11-12		
@@ -42826,7 +42922,7 @@ experiments-upstream	rich_text_headers_and_dividers: on	2026-11-10
 experiments-upstream	rimeto_profile_show_default_phone_webapp: on	2026-11-10		
 experiments-upstream	rollback_external_huddles_experiment: on	2026-12-08		
 experiments-upstream	rtl_support: on	2026-11-10		
-experiments-upstream	rtm_member_count_deltas: on	2026-12-02		
+experiments-upstream	rtm_member_count_deltas: on	2026-12-02	2026-12-11	2026-12-12
 experiments-upstream	rtp_banner: control, treatment	2026-11-10	2026-11-21	2026-11-21
 experiments-upstream	rtp_modal: control, treatment	2026-11-10		
 experiments-upstream	sales_home_recent_updates: on	2026-11-20		
@@ -42873,6 +42969,7 @@ experiments-upstream	search_in_product_survey_v2_info_fail_disabled: on	2026-11-
 experiments-upstream	search_in_product_survey_v2_info_success_disabled: on	2026-11-10		
 experiments-upstream	search_in_product_survey_v2_nav_fail_disabled: on	2026-11-10		
 experiments-upstream	search_in_product_survey_v2_nav_success_disabled: on	2026-11-10		
+experiments-upstream	search_inline_slackbot: on	2026-12-12		
 experiments-upstream	search_normalize_visible_external_users: on	2026-11-10		
 experiments-upstream	search_semantic_only_results_banner: treatment	2026-11-10	2026-12-07	2026-12-08
 experiments-upstream	search_slackbot_keyword_routing_top_results: on	2026-11-10		
@@ -42981,6 +43078,7 @@ experiments-upstream	slack_crm_card_error_toast: on	2026-11-10	2026-11-11	2026-1
 experiments-upstream	slack_crm_csv_import_slackbot_cta: on	2026-11-10		
 experiments-upstream	slack_crm_custom_list_view_persistence: on	2026-11-10		
 experiments-upstream	slack_crm_delete_custom_field: on	2026-11-10		
+experiments-upstream	slack_crm_discovery_tips: on	2026-12-12		
 experiments-upstream	slack_crm_eac_disconnect_notification: on	2026-11-10	2026-11-11	2026-11-12
 experiments-upstream	slack_crm_email_activity_capture: on	2026-11-10		
 experiments-upstream	slack_crm_email_activity_capture_outlook: on	2026-12-11		
@@ -43053,6 +43151,7 @@ experiments-upstream	slackbot_ai_gpt_live_view_context: on	2026-11-20
 experiments-upstream	slackbot_ai_grace_period_admin: on	2026-11-10		
 experiments-upstream	slackbot_ai_live_voice_coachmark: on	2026-11-20		
 experiments-upstream	slackbot_ai_mcp_suggestion_card: treatment	2026-12-02	2026-12-11	2026-12-11
+experiments-upstream	slackbot_ai_memory_v3_read: on	2026-12-12		
 experiments-upstream	slackbot_ai_model_override_button: on	2026-11-10		
 experiments-upstream	slackbot_ai_org_instructions: on	2026-11-20		
 experiments-upstream	slackbot_ai_paywall_redesign: on	2026-11-20	2026-12-02	2026-12-03
@@ -43184,6 +43283,7 @@ experiments-upstream	slackbot_zero_state_next: on	2026-11-10
 experiments-upstream	slackcrm_frontdoor_onboarding_signup_flow_content: on	2026-11-10	2026-11-14	2026-11-14
 experiments-upstream	slackcrm_onboarding_translations: on	2026-11-10		
 experiments-upstream	slackcrm_pipeline_refresh_banner: on	2026-11-10	2026-11-21	2026-11-21
+experiments-upstream	slackcrm_sales_tracker_empty_state_tour: on	2026-12-12		
 experiments-upstream	slackforce_a11y_translations: on	2026-11-20		
 experiments-upstream	slackforce_add_record_composer: on	2026-11-10	2026-11-11	2026-11-11
 experiments-upstream	slackforce_admin_analytics_dashboard: on	2026-12-09		
@@ -43202,7 +43302,7 @@ experiments-upstream	slackforce_list_view_filter_by_text: on	2026-11-10
 experiments-upstream	slackforce_list_view_reference_fields_display_v1: on	2026-11-10	2026-11-23	2026-11-24
 experiments-upstream	slackforce_muting_salesforce_notifications: on	2026-11-10		
 experiments-upstream	slackforce_muting_salesforce_notifications_channel: on	2026-11-10		
-experiments-upstream	slackforce_org_jwt_invalid_client_translations: on	2026-12-03		
+experiments-upstream	slackforce_org_jwt_invalid_client_translations: on	2026-12-03	2026-12-11	2026-12-12
 experiments-upstream	slackforce_pnp_huddles: on	2026-11-10		
 experiments-upstream	slackforce_pnp_wfb: on	2026-11-10		
 experiments-upstream	slackforce_record_context_menu_unification: on	2026-11-10		
@@ -43227,6 +43327,7 @@ experiments-upstream	slash_feedback_in_modal: on	2026-11-10
 experiments-upstream	slash_feedback_modal_warning: on	2026-11-10		
 experiments-upstream	slides: on	2026-11-10		
 experiments-upstream	slides_editor: on	2026-11-10		
+experiments-upstream	slugify_3p_links_after_send: on	2026-12-12		
 experiments-upstream	smaller_secondary_headers: on	2026-11-10		
 experiments-upstream	smart_invites_v3: control, treatment	2026-11-10		
 experiments-upstream	snake_case_blocks_actions_api: on	2026-11-10		
@@ -43259,6 +43360,7 @@ experiments-upstream	support_lots_of_agents: on	2026-11-10
 experiments-upstream	surface_auto_refresh: on	2026-12-09		
 experiments-upstream	surface_card_comments: on	2026-11-10		
 experiments-upstream	surface_direct_actions: on	2026-11-20		
+experiments-upstream	surface_external_links: on	2026-12-12		
 experiments-upstream	surface_links: on	2026-11-10		
 experiments-upstream	surface_opaque_view: on	2026-12-09		
 experiments-upstream	surface_skill_links: on	2026-11-10		
@@ -43451,6 +43553,7 @@ experiments-upstream	wfb_conditional_branching_increase_max_step_count: on	2026-
 experiments-upstream	wfb_conditional_branching_new_types: on	2026-11-10		
 experiments-upstream	wfb_create_code_channel_step: on	2026-11-10		
 experiments-upstream	wfb_custom_step_after_form: on	2026-11-11		
+experiments-upstream	wfb_draft_wo_reject_action: on	2026-12-12		
 experiments-upstream	wfb_enable_custom_outputs: on	2026-11-10	2026-12-04	2026-12-05
 experiments-upstream	wfb_enforce_slackbot_tasks_limit_in_dev: on	2026-11-10		
 experiments-upstream	wfb_ergo_builder_whats_new_section: on	2026-12-03		
@@ -43482,6 +43585,7 @@ experiments-upstream	wfb_single_fire_emoji_reaction_trigger: on	2026-11-10
 experiments-upstream	wfb_start_huddle_step: on	2026-11-10		
 experiments-upstream	wfb_structured_outputs_debug_mode: on	2026-11-10		
 experiments-upstream	wfb_task_details_pane_redesign: on	2026-11-10		
+experiments-upstream	wfb_tasks_autoapprove: on	2026-12-12		
 experiments-upstream	wfb_tasks_run_now_invokes_task: on	2026-11-10	2026-11-30	2026-12-01
 experiments-upstream	wfb_types_defaults: on	2026-11-10		
 experiments-upstream	wfb_users_discover_simple_automations: on	2026-11-10	2026-11-21	2026-11-21
@@ -43557,7 +43661,7 @@ feature-access	content_flagging__access	2026-11-20
 feature-access	discoverable_channels__access	2026-11-10		
 feature-access	discovery_api__access	2026-11-10		
 feature-access	discovery_api_addon__access	2026-11-10		
-feature-access	email_domain_restrictions__access	2026-12-10		
+feature-access	email_domain_restrictions__access	2026-12-10	2026-12-11	2026-12-12
 feature-access	enterprise_admin_roles__access	2026-12-10		
 feature-access	enterprise_channel_properties__access	2026-11-10		
 feature-access	enterprise_managed_auth__access	2026-11-10		
@@ -44227,6 +44331,7 @@ icon-names	ai-workflow	2026-11-10
 icon-names	alert	2026-11-20		
 icon-names	all-files	2026-11-10		
 icon-names	all-files-alt	2026-11-10		
+icon-names	approved	2026-12-12		
 icon-names	apps	2026-11-10		
 icon-names	archive	2026-11-10		
 icon-names	arrow-down	2026-11-10		
@@ -44429,12 +44534,14 @@ icon-names	print	2026-11-10
 icon-names	quick-switch	2026-11-10		
 icon-names	quote-post	2026-11-10		
 icon-names	radio-button	2026-11-10		
+icon-names	record-audio-clip	2026-12-12		
 icon-names	reduce-full	2026-11-20		
 icon-names	refine	2026-11-10		
 icon-names	refresh	2026-11-10		
 icon-names	reminder	2026-11-10		
 icon-names	rocket	2026-11-10		
 icon-names	sales	2026-11-10		
+icon-names	sales-opportunity-list	2026-12-12		
 icon-names	save	2026-11-10		
 icon-names	schedule-send	2026-11-10		
 icon-names	screen	2026-11-10		
@@ -44450,7 +44557,9 @@ icon-names	send	2026-11-10
 icon-names	send-filled	2026-11-20		
 icon-names	settings	2026-11-10		
 icon-names	settings-filled	2026-11-26		
+icon-names	sf-account	2026-12-12		
 icon-names	sf-cloud	2026-11-10		
+icon-names	sf-lead	2026-12-12		
 icon-names	sf-opportunity	2026-11-10		
 icon-names	sf-record	2026-11-10		
 icon-names	sf-record-list	2026-11-10		
@@ -44544,6 +44653,7 @@ icons	alert	2026-10-26
 icons	align-left	2026-10-21		
 icons	all-files	2026-10-23		
 icons	all-files-alt	2026-10-23		
+icons	approved	2026-12-12		
 icons	apps	2026-10-21		
 icons	archive	2026-10-21		
 icons	archive-filled	2026-10-21		
@@ -44772,6 +44882,7 @@ icons	microphone-off	2026-10-21
 icons	microphone-slash	2026-10-23		
 icons	minus	2026-10-21		
 icons	minus-filled	2026-10-21		
+icons	mobile	2026-12-12		
 icons	moon	2026-10-21		
 icons	move-to-main-window	2026-10-21		
 icons	move-to-split-view	2026-10-21		
@@ -44813,6 +44924,7 @@ icons	priority-scoring-custom-model	2026-10-21
 icons	quick-switch	2026-10-21		
 icons	radio-button	2026-10-21		
 icons	reaction	2026-10-21		
+icons	record-audio-clip	2026-12-12		
 icons	reduce-full	2026-11-20		
 icons	reference	2026-10-21		
 icons	refine	2026-10-21		
@@ -44824,6 +44936,7 @@ icons	rocket	2026-10-21
 icons	rotate	2026-10-23		
 icons	sales	2026-10-21		
 icons	sales-filled	2026-10-23		
+icons	sales-opportunity-list	2026-12-12		
 icons	save	2026-10-21		
 icons	schedule-send	2026-10-21		
 icons	screen	2026-10-21		
@@ -44849,6 +44962,7 @@ icons	sf-cloud-error-filled	2026-10-23
 icons	sf-cloud-filled	2026-10-21		
 icons	sf-cloud-sync-filled	2026-10-23		
 icons	sf-contact-filled	2026-10-21		
+icons	sf-lead	2026-12-12		
 icons	sf-lead-filled	2026-10-21		
 icons	sf-opportunity	2026-10-23		
 icons	sf-opportunity-filled	2026-10-21		
@@ -44887,6 +45001,7 @@ icons	star	2026-10-21
 icons	star-filled	2026-10-21		
 icons	status-member-filled	2026-10-21		
 icons	status-mobile-dnd	2026-10-23		
+icons	status-slackbot	2026-12-12		
 icons	stop	2026-10-21		
 icons	stop-filled	2026-10-21		
 icons	string	2026-10-21		
@@ -44984,7 +45099,7 @@ key-bindings	command+z | ctrl+z | command+shift+z | ctrl+shift+z	2026-11-10	2026
 key-bindings	ctrl+H	2026-11-10		
 key-bindings	ctrl+`	2026-11-10		
 key-bindings	ctrl+alt+q	2026-11-10		
-key-bindings	ctrl+m | shift+f10	2026-11-10		
+key-bindings	ctrl+m | shift+f10	2026-11-10	2026-12-11	2026-12-12
 key-bindings	ctrl+pageup | ctrl+pagedown	2026-11-10		
 key-bindings	ctrl+shift+7 | ctrl+shift+8 | ctrl+shift+9	2026-11-10		
 key-bindings	ctrl+shift+`	2026-11-10		
@@ -45097,6 +45212,7 @@ key-bindings	right | shift+right	2026-11-10
 key-bindings	s	2026-11-10		
 key-bindings	shift+enter	2026-11-10		
 key-bindings	shift+esc	2026-11-10		
+key-bindings	shift+f10	2026-12-12		
 key-bindings	shift+option+down	2026-11-10		
 key-bindings	shift+option+up	2026-11-10		
 key-bindings	shift+pagedown	2026-11-10		
@@ -46147,6 +46263,7 @@ megaphones	notification: later_todos_nux_tab_glow_coachmark	2026-11-10
 megaphones	notification: later_todos_page_nux_banner_desktop	2026-11-10		
 megaphones	notification: later_todos_saved_page_banner	2026-11-10		
 megaphones	notification: later_todos_tab_nux_banner_mobile	2026-11-10		
+megaphones	notification: lato_v3_opt_in_banner	2026-12-12		
 megaphones	notification: limited_history_countdown	2026-11-10		
 megaphones	notification: limited_history_counter	2026-11-10		
 megaphones	notification: lists_trial_last_day_notification	2026-11-10		
@@ -46257,6 +46374,8 @@ megaphones	notification: search_quick_filter_button	2026-11-10	2026-11-14	2026-1
 megaphones	notification: search_typeahead_rewrite_reveal	2026-11-10	2026-11-20	2026-11-20
 megaphones	notification: seasonal_delight_client_footer_revert_banner	2026-11-10		
 megaphones	notification: seasonal_delight_halloween_themes_banner	2026-11-10		
+megaphones	notification: seasonal_delight_nengajo_2027_emoji_pack_dot	2026-12-12		
+megaphones	notification: seasonal_delight_nengajo_2027_emoji_pack_icon	2026-12-12		
 megaphones	notification: seasonal_delight_nengajo_2027_sidebar_link	2026-12-09		
 megaphones	notification: seasonal_delight_sidebar_pocket_guide	2026-11-10		
 megaphones	notification: segmented_team_creation_stp_modal	2026-11-10		
@@ -46439,6 +46558,7 @@ megaphones	space: downmarket_crm_email_modal_header	2026-11-10	2026-12-11	2026-1
 megaphones	space: downmarket_lists_details_header	2026-11-10		
 megaphones	space: education_user_group_sections_coachmark	2026-11-10		
 megaphones	space: emoji_drawer	2026-11-10		
+megaphones	space: emoji_pack_entry_point	2026-12-12		
 megaphones	space: enterprise_search_manage_apps_modal_footer	2026-11-10		
 megaphones	space: focus_mode_button	2026-11-10	2026-12-03	2026-12-04
 megaphones	space: generic_new_badge	2026-11-10		
@@ -46858,6 +46978,7 @@ message-subtypes	calendar_not_connected	2026-11-25
 message-subtypes	calendar_upcoming_event	2026-11-10		
 message-subtypes	call_id	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	callout	2026-11-10		
+message-subtypes	campaign	2026-12-12		
 message-subtypes	campfire	2026-11-10		
 message-subtypes	camping	2026-11-10		
 message-subtypes	candy	2026-11-10		
@@ -46960,6 +47081,7 @@ message-subtypes	city_sunset	2026-11-10
 message-subtypes	cityscape	2026-11-10		
 message-subtypes	cjs	2026-11-10		
 message-subtypes	clap	2026-11-10		
+message-subtypes	class	2026-12-12		
 message-subtypes	classical_building	2026-11-10		
 message-subtypes	clean	2026-11-10		
 message-subtypes	clear_cache	2026-11-10		
@@ -47330,6 +47452,7 @@ message-subtypes	face_with_symbols_on_mouth	2026-11-20
 message-subtypes	factory	2026-11-10		
 message-subtypes	fade	2026-11-10		
 message-subtypes	failed	2026-11-10		
+message-subtypes	failed_for_good	2026-12-12		
 message-subtypes	failure	2026-11-10		
 message-subtypes	falafel	2026-11-10		
 message-subtypes	fallback	2026-11-10		
@@ -47757,6 +47880,7 @@ message-subtypes	lit	2026-11-10
 message-subtypes	live_idle_timeout	2026-11-24	2026-12-03	2026-12-04
 message-subtypes	live_session_limit	2026-11-24	2026-12-03	2026-12-04
 message-subtypes	load_sandbox	2026-11-10		
+message-subtypes	loaded	2026-12-12		
 message-subtypes	loading	2026-11-10		
 message-subtypes	locate	2026-11-10		
 message-subtypes	location	2026-11-10		
@@ -48250,6 +48374,7 @@ message-subtypes	remote	2026-11-10
 message-subtypes	remove_broadcast_dialog	2026-11-10		
 message-subtypes	remove_pin	2026-11-10		
 message-subtypes	remove_reaction	2026-11-10		
+message-subtypes	removed	2026-12-12		
 message-subtypes	renamed	2026-12-08		
 message-subtypes	replace	2026-11-10		
 message-subtypes	replies	2026-11-10		
@@ -59138,6 +59263,7 @@ rtm-events	search_frecency	2026-11-10
 rtm-events	search_recents	2026-11-10		
 rtm-events	seasonal_delight_web_push_notification	2026-11-10		
 rtm-events	service_auth_completed	2026-11-10		
+rtm-events	service_auth_removed	2026-12-12		
 rtm-events	sh_room_join	2026-11-10		
 rtm-events	sh_room_leave	2026-11-10		
 rtm-events	sh_room_update	2026-11-10		
@@ -59243,6 +59369,7 @@ session-toggles	autocomplete_demote_flannel_passthrough_rltv_exact_match	2026-11
 session-toggles	basic_select_placeholder_option	2026-11-10		
 session-toggles	bespoke_measure_v2: bespoke, legacy_dom_walk, legacy_no_dom_walk	2026-11-10	2026-12-11	2026-12-11
 session-toggles	bluebird_removal	2026-11-10	2026-11-11	2026-11-12
+session-toggles	boot_state_machines_skip_ineligible	2026-12-12		
 session-toggles	bound_module_collections	2026-11-10		
 session-toggles	canvas_tab_avatar_editor_on_flash	2026-12-10		
 session-toggles	canvas_web_boot_extra	2026-12-01		
@@ -59276,7 +59403,8 @@ session-toggles	log_cdn_request_id	2026-12-04
 session-toggles	lottie_cdn_path	2026-11-10	2026-12-11	2026-12-11
 session-toggles	member_refetch_after_boot_pause	2026-11-20		
 session-toggles	message_pane_deferred_list	2026-12-03		
-session-toggles	ml_fuzzy_match_beyond_word_boundaries_v2	2026-11-10		
+session-toggles	ml_fuzzy_match_beyond_word_boundaries_v2	2026-11-10	2026-12-11	2026-12-12
+session-toggles	ml_fuzzy_match_beyond_word_boundaries_v3	2026-12-12		
 session-toggles	newxp_5379	2026-11-10		
 session-toggles	non_blocking_app_dm_preload	2026-11-10		
 session-toggles	omni_frecency_empty_list_fast_path	2026-11-10		
@@ -59358,7 +59486,7 @@ shortcuts	ctrl+command+down	2026-12-10
 shortcuts	ctrl+command+up	2026-12-10		
 shortcuts	ctrl+enter	2026-10-23		
 shortcuts	ctrl+k	2026-11-20		
-shortcuts	ctrl+m	2026-10-23		
+shortcuts	ctrl+m	2026-10-23	2026-12-11	2026-12-12
 shortcuts	ctrl+o	2026-10-23		
 shortcuts	ctrl+pagedown	2026-10-23		
 shortcuts	ctrl+pageup	2026-10-23		
@@ -59516,7 +59644,7 @@ slack-debug	checkForOldChannelsToClose	2026-11-10	2026-12-04	2026-12-05
 slack-debug	checkForOldCodeChannelsToClose	2026-11-10	2026-12-04	2026-12-05
 slack-debug	childWindowManager	2026-11-10		
 slack-debug	clientMetrics	2026-11-10		
-slack-debug	collabDocEmbeds	2026-11-10		
+slack-debug	collabDocEmbeds	2026-11-10	2026-12-11	2026-12-12
 slack-debug	conditionalFetchManagerChannelHistory	2026-11-10		
 slack-debug	conditionalFetchManagerChannelSections	2026-11-10		
 slack-debug	conditionalFetchManagerChannels	2026-11-10		
@@ -59761,6 +59889,7 @@ slackbot-entry-points	SkillRunLibrary: skill-run-library	2026-11-10
 slackbot-entry-points	SkillRunPermalinkUnfurl: skill-run-permalink-unfurl	2026-11-10		
 slackbot-entry-points	SkillRunShare: skill-run-share	2026-11-10		
 slackbot-entry-points	SkillRunWelcomeMat: skill-run-welcome-mat	2026-11-10		
+slackbot-entry-points	SlackCrmTipsPanel: slack-crm-tips-panel	2026-12-12		
 slackbot-entry-points	SlackbotAiNuxTrigger: slackbot-ai-nux-trigger	2026-11-10		
 slackbot-entry-points	SlackbotAiProjects: slackbot-ai-projects	2026-11-10		
 slackbot-entry-points	SlackbotBigModeNuxModal: slackbot-big-mode-nux-modal	2026-11-10		
@@ -60163,6 +60292,7 @@ trace-spans	span: canvas:embed-render	2026-11-10
 trace-spans	span: canvas:fetch-latest-in-flight-timeout	2026-11-20		
 trace-spans	span: canvas:initialize-client	2026-11-10		
 trace-spans	span: canvas:load-canvas	2026-11-10		
+trace-spans	span: canvas:open-rendered-after-report	2026-12-12		
 trace-spans	span: canvas:print:embed_load	2026-11-10		
 trace-spans	span: canvas:print:resolve_content	2026-11-10		
 trace-spans	span: canvas:print_get_html	2026-11-10		
@@ -60454,6 +60584,7 @@ workflow	channel_details_show_more_workflows	2026-10-21
 workflow	channel_details_uninstall_workflow	2026-10-21		
 workflow	channel_details_view_workflow_details	2026-10-21		
 workflow	channel_details_workflows_upgrade	2026-10-21		
+workflow	channel_setup_button_workflow_create	2026-12-12		
 workflow	channel_tab_workflows	2026-10-23		
 workflow	channel_tabs_list_workflows_section	2026-10-26	2026-11-05	2026-11-06
 workflow	channel_tabs_workflows	2026-10-21		
@@ -60739,6 +60870,7 @@ workflow	wfb_conditional_branching_new_types	2026-10-23
 workflow	wfb_create_code_channel_step	2026-10-23		
 workflow	wfb_custom_step_after_form	2026-11-11		
 workflow	wfb_default_connector_visibility	2026-10-23		
+workflow	wfb_draft_wo_reject_action	2026-12-12		
 workflow	wfb_editor	2026-10-21		
 workflow	wfb_enable_custom_outputs	2026-10-23	2026-12-04	2026-12-05
 workflow	wfb_enforce_slackbot_tasks_limit_in_dev	2026-10-23		
@@ -60782,6 +60914,7 @@ workflow	wfb_single_fire_emoji_reaction_trigger	2026-10-23
 workflow	wfb_start_huddle_step	2026-10-23		
 workflow	wfb_structured_outputs_debug_mode	2026-10-23		
 workflow	wfb_task_details_pane_redesign	2026-11-04		
+workflow	wfb_tasks_autoapprove	2026-12-12		
 workflow	wfb_tasks_run_now_invokes_task	2026-11-04	2026-11-30	2026-12-01
 workflow	wfb_template_editor	2026-10-21		
 workflow	wfb_types_defaults	2026-10-23		

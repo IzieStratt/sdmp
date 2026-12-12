@@ -96,9 +96,13 @@ agent_binding_empty_reply
 agent_binding_invalid
 agent_binding_invalid_history
 agent_binding_line_too_large
+agent_binding_remove_not_allowed
+agent_binding_share_requires_admin
 agent_binding_update_incomplete
 agent_binding_update_key_only
 agent_binding_update_not_allowed
+agent_binding_visibility_changed
+agent_binding_visibility_not_allowed
 agent_browser
 agent_browser_message_sent
 agent_browser_open_dm
@@ -125,6 +129,7 @@ agent_display_name
 agent_dm
 agent_dm_alignment_chat
 agent_dm_attenuated_tokens
+agent_dm_attenuated_tokens_pilot_rollout
 agent_dm_conversation
 agent_dm_details
 agent_dm_details_about
@@ -139,10 +144,8 @@ agent_dm_details_header_description_toggle
 agent_dm_details_header_mention
 agent_dm_details_header_mention_tag
 agent_dm_details_header_message
-agent_dm_details_header_presence
 agent_dm_details_header_social_proof
 agent_dm_details_header_social_proof_loading
-agent_dm_details_header_status
 agent_dm_details_settings
 agent_dm_details_settings_empty
 agent_dm_details_settings_shown_in_conversation
@@ -211,6 +214,7 @@ agent_dm_team_usage_used_by
 agent_dm_team_usage_used_by_tip_title
 agent_dm_team_usage_used_by_wrapper
 agent_dm_thread_conversion
+agent_dm_thread_conversion_pilot_rollout
 agent_dm_thread_naming
 agent_dm_welcome_header
 agent_dm_welcome_header_avatar_button
@@ -237,7 +241,6 @@ agent_hover_card_access_check_failed
 agent_hover_card_join_to_view
 agent_hover_card_social_proof
 agent_id
-agent_identity_overrides
 agent_ids
 agent_install__select_workspaces__data_table
 agent_install__select_workspaces__table_header
@@ -378,6 +381,7 @@ agentic_edge_tab_peek
 agentic_edge_tab_tile
 agentic_ia
 agentic_ia_3_modes
+agentic_ia_activity
 agentic_ia_activity_conversations
 agentic_ia_agenda
 agentic_ia_agenda_peek
@@ -388,6 +392,8 @@ agentic_ia_browse_files_sections_prototype
 agentic_ia_browse_toolbar_search
 agentic_ia_day_glance
 agentic_ia_day_glance_calendar_icon
+agentic_ia_day_glance_nudge
+agentic_ia_day_glance_nudge_space
 agentic_ia_dock_agent
 agentic_ia_drafts_and_sent
 agentic_ia_experimental
@@ -903,6 +909,7 @@ canvas_ai_disabled_for_user
 canvas_ai_discard_button
 canvas_ai_disclaimer
 canvas_ai_error_alert
+canvas_ai_excluded
 canvas_ai_formatting_toolbar_button
 canvas_ai_keep_button
 canvas_ai_menu_button
@@ -1032,6 +1039,7 @@ day_glance_open_pocket_agent
 deactivate_skill_modal
 default_ai_item
 default_channel_knowledge_agent
+default_prompt
 delete_agent_thread_modal
 delete_mcp_server_modal
 delete_member_agent_sandbox
@@ -1081,6 +1089,7 @@ enable_wfb_ai_answer_step
 end_of_trial_plan_recommender_slackbot_plans_comparison
 end_user_no_ai
 end_user_with_ai
+enterprise_search_connector_slackbot_in_channels
 enterprise_search_settings_ai_addon_admins
 enterprise_search_settings_ai_addon_fallback
 eot_recommender_slackbot_response
@@ -1259,6 +1268,7 @@ ia_slackbot_survey_sent
 ia_slackbot_survey_timestamp_48h
 ia_slackbot_survey_timestamp_7d
 idlexbr_assistant
+im_foreword_default_prompt
 im_foreword_suggested_prompt
 include_slack_ai
 include_slackbot
@@ -1678,6 +1688,7 @@ screen_sharing_upgrade_prompt
 search_accept_to_render_complete_slackbot_search_query
 search_ai_answer
 search_answers_slackbot_handoff_next
+search_inline_slackbot
 search_omniswitcher_slackbot_mode_nux_modal
 search_omniswitcher_slackbot_mode_switch_hint
 search_omniswitcher_slackbot_mode_toggle_glow
@@ -2057,6 +2068,7 @@ slackbot_ai_mcp_context_bar_cta
 slackbot_ai_meet_slackbot
 slackbot_ai_memory_enabled
 slackbot_ai_memory_nux
+slackbot_ai_memory_v3_read
 slackbot_ai_mini_nux
 slackbot_ai_minimal_composer
 slackbot_ai_mobile_paywall_approaching_limit

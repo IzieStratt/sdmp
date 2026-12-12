@@ -22,6 +22,9 @@
  "a2a_client_entrypoint_fe": [
   "on"
  ],
+ "a2a_member_entrypoint_fe": [
+  "treatment"
+ ],
  "a2a_publish": [
   "on"
  ],
@@ -175,10 +178,7 @@
  "agent_command_center": [
   "on"
  ],
- "agent_dm_attenuated_tokens": [
-  "on"
- ],
- "agent_dm_thread_conversion": [
+ "agent_dm_thread_conversion_pilot_rollout": [
   "on"
  ],
  "agent_dm_thread_naming": [
@@ -192,9 +192,6 @@
  ],
  "agent_hover_card_social_proof": [
   "treatment"
- ],
- "agent_identity_overrides": [
-  "on"
  ],
  "agent_landing_page_translations": [
   "on"
@@ -293,6 +290,9 @@
   "on"
  ],
  "agentic_ia_3_modes": [
+  "on"
+ ],
+ "agentic_ia_activity": [
   "on"
  ],
  "agentic_ia_activity_conversations": [
@@ -548,6 +548,9 @@
  "apps_connection_status": [
   "on"
  ],
+ "apps_partner_gate_error_copy": [
+  "on"
+ ],
  "apps_store_isolate_other_org_installs": [
   "on"
  ],
@@ -767,6 +770,7 @@
  "canvas_autoopen_in_dm_huddle": [
   "on"
  ],
+ "canvas_cache_unencrypted": [],
  "canvas_chunk_appends_in_order": [
   "on"
  ],
@@ -1504,6 +1508,9 @@
  "external_huddles_guest_feedback_screen": [
   "on"
  ],
+ "external_sensitivity_labels": [
+  "on"
+ ],
  "fe_block_sharing_file_types": [
   "on"
  ],
@@ -1620,6 +1627,9 @@
   "on"
  ],
  "find_in_thread_resolve_mentions": [
+  "on"
+ ],
+ "firefox_linux_huddle_support": [
   "on"
  ],
  "first_login_loader_copy": [
@@ -1782,6 +1792,9 @@
   "treatment"
  ],
  "hide_file_retention_banner": [
+  "on"
+ ],
+ "hide_hidden_sender": [
   "on"
  ],
  "hide_slackbot_task_bot_dms_in_sidebar": [
@@ -1986,6 +1999,9 @@
  "huddles_skip_unchanged_device_reapply": [
   "on"
  ],
+ "huddles_snowball_throw": [
+  "on"
+ ],
  "huddles_spooktober": [
   "on"
  ],
@@ -2108,6 +2124,12 @@
   "control",
   "treatment"
  ],
+ "jp_segmentation_workspace_creator": [
+  "aa_control",
+  "aa_treatment",
+  "control",
+  "treatment"
+ ],
  "keyboard_shortcuts_search": [
   "on"
  ],
@@ -2139,6 +2161,9 @@
   "treatment"
  ],
  "lato_v3_mono": [
+  "on"
+ ],
+ "lato_v3_opt_in": [
   "on"
  ],
  "lato_v3_ss09": [
@@ -2410,6 +2435,10 @@
  ],
  "ml_autocomplete_nav_query_history": [
   "treatment"
+ ],
+ "ml_autocomplete_personal_candidates": [
+  "treatment",
+  "wide_cut_6x"
  ],
  "ml_autocomplete_search_filter_self_boost": [
   "treatment"
@@ -2801,10 +2830,10 @@
  "relative_time_difference": [
   "on"
  ],
- "remove_browser_session_if_ssb": [
+ "remove_fromnow_translations": [
   "on"
  ],
- "remove_fromnow_translations": [
+ "remove_response_for_apps": [
   "on"
  ],
  "remove_suggest_message_tip": [
@@ -2868,9 +2897,6 @@
   "on"
  ],
  "rtl_support": [
-  "on"
- ],
- "rtm_member_count_deltas": [
   "on"
  ],
  "rtp_modal": [
@@ -3008,6 +3034,9 @@
   "on"
  ],
  "search_in_product_survey_v2_nav_success_disabled": [
+  "on"
+ ],
+ "search_inline_slackbot": [
   "on"
  ],
  "search_normalize_visible_external_users": [
@@ -3272,6 +3301,9 @@
  "slack_crm_delete_custom_field": [
   "on"
  ],
+ "slack_crm_discovery_tips": [
+  "on"
+ ],
  "slack_crm_email_activity_capture": [
   "on"
  ],
@@ -3481,6 +3513,9 @@
   "on"
  ],
  "slackbot_ai_live_voice_coachmark": [
+  "on"
+ ],
+ "slackbot_ai_memory_v3_read": [
   "on"
  ],
  "slackbot_ai_model_override_button": [
@@ -3829,6 +3864,9 @@
  "slackcrm_onboarding_translations": [
   "on"
  ],
+ "slackcrm_sales_tracker_empty_state_tour": [
+  "on"
+ ],
  "slackforce_a11y_translations": [
   "on"
  ],
@@ -3881,9 +3919,6 @@
   "on"
  ],
  "slackforce_muting_salesforce_notifications_channel": [
-  "on"
- ],
- "slackforce_org_jwt_invalid_client_translations": [
   "on"
  ],
  "slackforce_pnp_huddles": [
@@ -3965,6 +4000,9 @@
   "on"
  ],
  "slides_editor": [
+  "on"
+ ],
+ "slugify_3p_links_after_send": [
   "on"
  ],
  "smaller_secondary_headers": [
@@ -4053,6 +4091,9 @@
   "on"
  ],
  "surface_direct_actions": [
+  "on"
+ ],
+ "surface_external_links": [
   "on"
  ],
  "surface_links": [
@@ -4541,6 +4582,9 @@
  "wfb_custom_step_after_form": [
   "on"
  ],
+ "wfb_draft_wo_reject_action": [
+  "on"
+ ],
  "wfb_enforce_slackbot_tasks_limit_in_dev": [
   "on"
  ],
@@ -4605,6 +4649,9 @@
   "on"
  ],
  "wfb_task_details_pane_redesign": [
+  "on"
+ ],
+ "wfb_tasks_autoapprove": [
   "on"
  ],
  "wfb_types_defaults": [
