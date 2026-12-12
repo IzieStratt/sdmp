@@ -2447,6 +2447,7 @@ app_details.f3ef89c: Ask each time
 app_details.f7d19e6: Your requests were denied in {firstWorkspaceName} and {secondWorkspaceName}.
 app_details.fb91e24: Update
 app_details.fc4a695: App
+app_dialog.0997bad: Header Icon
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_dialog.2dacf65: Submit
 app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
@@ -7258,6 +7259,7 @@ client.825ce9e: Workflows
 client.844df14: All channels
 client.8703a74: Catch up
 client.891e9d6: Agenda
+client.8a9f380: All {contacts}
 client.8ac2f6f: Sidebar collapsed
 client.8b4785f: New Team Launchpad
 client.8f41805: *{command}* failed with an unknown error.
@@ -7293,6 +7295,7 @@ client.c4fd3d4: External people
 client.c97501d: Don’t ask me again
 client.cc05a66: Conversation with {memberName}
 client.cce7155: Reload
+client.cd99987: All {accounts}
 client.cde3c02: About {userGroupName}
 client.cecb00f: Secondary view has closed
 client.cfed893: Huddles
@@ -8188,8 +8191,6 @@ contextual_help.c8a4874: Got It
 contextual_help.d2b7376: F6
 contextual_help.f39b8ff: {ctrlKey}+{f6Key}
 conversations_archive.2aac3a4: Channel archive suggestion
-conversations_leave_recommendations_api.6eb8af0: Your list looks fresh! <clap></clap>
-conversations_leave_recommendations_api.8f0c948: No new recommendations right now, but check back later for updates.
 countries.00f33fc: Antarctica
 countries.027a12c: Belarus
 countries.027ed37: Bermuda
@@ -15737,6 +15738,7 @@ enterprise_dashboard.09fef5d: Failed
 enterprise_dashboard.0a5c36e: Launch a Teams video call from Slack
 enterprise_dashboard.0b17c12: All workflow apps approved for everyone
 enterprise_dashboard.0b99715: Adding data
+enterprise_dashboard.0c89781: Renamed to {name}
 enterprise_dashboard.0c8cb8a: urn:oasis:names:tc:SAML:2.0:ac:classes:X509
 enterprise_dashboard.0d13db0: Open Google Admin
 enterprise_dashboard.0f0db58: Google Authentication is already on. Turn it off before turning on SAML single sign-on.
@@ -15745,6 +15747,7 @@ enterprise_dashboard.106c2b2: Slackbot can use MCP tools from these domains:
 enterprise_dashboard.10b1ff9: Upload an image that is square and {photo_length} x {photo_length}px or larger.
 enterprise_dashboard.115616f: OAuth, with each person’s own account
 enterprise_dashboard.1159057: Sign-in hosts
+enterprise_dashboard.1164a62: Delete {name}
 enterprise_dashboard.1196c38: To get set up, you’ll need <b>Global Administrator</b> access to your Microsoft workspace account.
 enterprise_dashboard.11c00d5: <span>{absoluteChange, number}</span> (-{percentChangeString})
 enterprise_dashboard.11dedfb: Not sure if you’re a <b>Global Administrator</b>? Learn more about admin roles <a>here</a>.
@@ -15769,6 +15772,7 @@ enterprise_dashboard.2164a9d: Range…
 enterprise_dashboard.2247db6: { username } was added to your Salesforce Org.
 enterprise_dashboard.22b61f9: People will no longer be able to use or request {appName} in workflows. Existing workflows using {appName} will continue to function.
 enterprise_dashboard.22e3fb7: All workspaces
+enterprise_dashboard.2556ca3: {count, plural, one {It has # skill. It won’t be deleted, and will move to the category you pick.} other {It has # skills. They won’t be deleted, and will move to the category you pick.}}
 enterprise_dashboard.263726d: File size must be {filesize} MB or less.
 enterprise_dashboard.2683787: Already added
 enterprise_dashboard.27af1b9: Join Teams meetings from calendar reminders
@@ -15796,6 +15800,7 @@ enterprise_dashboard.3da9a86: Automate tasks with Workflow Builder
 enterprise_dashboard.3deb745: Type
 enterprise_dashboard.3f39961: There was an error configuring Google Auth. Please try again or choose a different account.
 enterprise_dashboard.41c06c1: No one
+enterprise_dashboard.4209a42: Its skills won’t be deleted, and will move to the category you pick.
 enterprise_dashboard.42bda5a: A new tab was opened to complete the set up. Once you’re done in that tab, continue on to the next step.
 enterprise_dashboard.430b38b: Slack
 enterprise_dashboard.44aaaaa: Approve who can use or request {appName} in workflows. Your choice will apply to the listed workflow options, and it will be the default setting for future {appName} additions.
@@ -15859,6 +15864,7 @@ enterprise_dashboard.711705d: Learn more about how Slack apps use Google access
 enterprise_dashboard.717b337: Add Excel steps to workflows you create
 enterprise_dashboard.718d942: No members to assign to this permission
 enterprise_dashboard.7230098: Don’t send this value.
+enterprise_dashboard.72357fc: {count, plural, =0 {Deleted {name}.} one {Deleted {name}. # skill moved to {target}.} other {Deleted {name}. # skills moved to {target}.}}
 enterprise_dashboard.72962c5: We couldn’t start Google sign-in. Please try again later.
 enterprise_dashboard.72d6f43: Test email
 enterprise_dashboard.74a889c: Not a <b>super admin</b> for <b>{domain}</b>? Share <a>this link</a> with your workspace super admin to get set up.
@@ -15904,6 +15910,7 @@ enterprise_dashboard.954a926: OAuth client credentials
 enterprise_dashboard.9622962: {appName} is now connected.
 enterprise_dashboard.9639c93: There was a problem loading the Google Admin details. Give it another try.
 enterprise_dashboard.9809681: The Google account you signed in with isn’t on {domain}. Sign in with an admin account on {domain} to continue.
+enterprise_dashboard.99967ef: Delete “{name}”?
 enterprise_dashboard.99d6336: Last 24 hours
 enterprise_dashboard.9ac4d6c: No matches found for <b>{queryString}</b>.
 enterprise_dashboard.9cc6424: {count, plural, =1 {# selected} other {# selected}}
@@ -15918,11 +15925,14 @@ enterprise_dashboard.a5416d3: The selected date range can’t be applied. Please
 enterprise_dashboard.a5e367e: Connect with Office 365
 enterprise_dashboard.a766cd7: Client ID
 enterprise_dashboard.a80633a: PasswordProtectedTransport and windows (use with ADFS for internal/external authentication)
+enterprise_dashboard.a82b0f8: Delete category
 enterprise_dashboard.a9c95f6: per page
 enterprise_dashboard.a9dddb9: Add an Office 365 domain
 enterprise_dashboard.aa7c899: Import files into channels and DMs
 enterprise_dashboard.abe410f: Failed to load image. Please try another file.
+enterprise_dashboard.ac99bf2: Category name: {name}
 enterprise_dashboard.ada9705: {workspaceCount, plural, =1 {workspace} other {workspaces}}
+enterprise_dashboard.ae93a9d: Keep category
 enterprise_dashboard.af2e6b9: New category name
 enterprise_dashboard.af74f7c: Copy
 enterprise_dashboard.affd02a: Slack can:
@@ -15957,6 +15967,7 @@ enterprise_dashboard.c23540e: Scopes
 enterprise_dashboard.c407d6c: Reopen Google Admin
 enterprise_dashboard.c474515: Slack connects to this agent at these URLs:
 enterprise_dashboard.c55b54a: RSVP to invitations and get updates on changes
+enterprise_dashboard.c586690: Move them to
 enterprise_dashboard.c5d6fcb: You’ll be redirected to a new window to approve access.
 enterprise_dashboard.c756f6a: Everyone
 enterprise_dashboard.c8b3088: Add a Google domain
@@ -16016,6 +16027,7 @@ enterprise_dashboard.e9c42b6: Removing this organization may take some time, but
 enterprise_dashboard.ea4e9b9: Added {name}
 enterprise_dashboard.eba622f: {memberName} couldn’t be removed from this channel.
 enterprise_dashboard.ec65988: This app includes the following workflows:
+enterprise_dashboard.ecc5295: No skills found in it. Any that turn up will move to the category you pick.
 enterprise_dashboard.eceede4: Manage categories
 enterprise_dashboard.ed43f92: Who can use {appName} in workflows
 enterprise_dashboard.edb77ac: You’ll need <b>super admin</b> access to your Google Workspace account to get set up. Learn more about <a>Google admin roles</a>.
@@ -23019,6 +23031,7 @@ modernselling.1cfc405: Opportunity field mapping updated. Please reconfigure the
 modernselling.1d04051: Review our suggested matches for columns from your file to fields in the lead list. You can also skip unnecessary columns.
 modernselling.1d11bc0: View Salesforce Lists
 modernselling.1d26714: The Sales Tracker is your one-stop destination for managing your leads and sales opportunities.
+modernselling.1d60fb1: New Record
 modernselling.1d6e215: If you update the opportunity object, existing admin-suggested opportunity lists will be cleared and you’ll need to set up new ones.
 modernselling.1d75774: Order
 modernselling.1db0538: {numSelected}/{max} selected
@@ -23237,6 +23250,7 @@ modernselling.4438a67: stage is equal to {stages}
 modernselling.44396c1: Keep an eye on this space, we’ll be adding more templates soon!
 modernselling.448416b: Notification token
 modernselling.44b972e: Canvas template
+modernselling.44bffdb: This deletes <b>{fieldName}</b> and its data from Salesforce for everyone. A Salesforce admin may be able to restore it for a limited time.
 modernselling.44db5c3: ✍️ <strong>Try editing a record.</strong> Click into a field to update it. Changes will automatically sync with Salesforce.
 modernselling.44fc0e2: Choose approved objects for Salesforce lists
 modernselling.45240f4: Add Records
@@ -23442,7 +23456,6 @@ modernselling.66a41da: Maps to…
 modernselling.673f3fe: You haven’t set up notifications…yet
 modernselling.677a1e5: Gong! Another win.
 modernselling.67aa92f: {weekNum} {day} of the month
-modernselling.67d3abc: This will permanently delete <b>{fieldName}</b> and all of its data from Salesforce, for everyone. This can’t be undone.
 modernselling.68234df: Search fields…
 modernselling.68393c7: Show all fields
 modernselling.68596e5: The information you added won’t be saved.
@@ -23655,6 +23668,7 @@ modernselling.9046bd7: Notification ID copied to clipboard.
 modernselling.904faf1: Type at least 3 characters to search all accounts
 modernselling.905b9c9: Processing your file…
 modernselling.905f630: Sync
+modernselling.906e566: Importing {contacts}… You can continue using Slack.
 modernselling.907b3be: View Details
 modernselling.9080381: Let your workspace owner know you’d like to use customer management in Slack — only they can activate the features and start a trial of Business+.
 modernselling.909a0bb: Open list view
@@ -30440,7 +30454,6 @@ shortcuts_gallery.c05c73f: Browse workflows
 shortcuts_gallery.c1418c2: New Workflow
 shortcuts_gallery.c2363e2: All connectors
 shortcuts_gallery.c2845d7: Workflows Educational Video
-shortcuts_gallery.c431a26: Send feedback
 shortcuts_gallery.c49bceb: In review
 shortcuts_gallery.c52d5f2: Nothing here at the moment
 shortcuts_gallery.c8b3c73: Search for templates you manage
@@ -30470,7 +30483,6 @@ shortcuts_speedbump.77dfd21: Cancel
 shortcuts_speedbump.817d879: Select workspace to run slash command
 shortcuts_speedbump.a77bce4: Run Slash Command
 sidebar-sweeper-archive-channels.8297bb1: Got it!
-sidebar-sweeper-archive-channels.c4dade8: We’ll let you know when the cleanup’s complete.
 sidebar-sweeper-leave-channels.07bb774: Show channels I haven’t viewed in:
 sidebar-sweeper-leave-channels.0f0ba79: If you’re not ready to leave, you can mute them instead. You’ll still get notified only when someone @mentions you.
 sidebar-sweeper-leave-channels.11c5c08: Last viewed over {monthsAgo, plural, =1{# month} other {# months}} ago
@@ -30493,9 +30505,7 @@ sidebar-sweeper-leave-channels.f6443e9: Oops!
 sidebar-sweeper-leave-channels.f905cbf: You’re in {userChannels, plural, =1{# channel} other {# channels}}! Let’s remove some channels from your sidebar that have been collecting dust.
 sidebar_sweeper.03cb728: Leave and Finish
 sidebar_sweeper.04a2122: Confirm
-sidebar_sweeper.052a026: Don’t mute
 sidebar_sweeper.12eaf15: Show channels based on activity
-sidebar_sweeper.16d8bc9: {channelName} was selected for both leaving and archiving, so it will only be archived.
 sidebar_sweeper.17b8c92: Leave channels
 sidebar_sweeper.2040c1d: <strong>You are leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.</strong> Just a heads up that to rejoin these channels you’ll need to be invited again
 sidebar_sweeper.2621c6f: Archive
@@ -30504,7 +30514,6 @@ sidebar_sweeper.2e02623: Continue
 sidebar_sweeper.333252a: Archive channels
 sidebar_sweeper.3a4c585: Show channels inactive for more than:
 sidebar_sweeper.3da4745: Skip
-sidebar_sweeper.4298887: {channelCount, plural, =1{# channel to archive} other {# channels to archive}}
 sidebar_sweeper.43d657e: Leave inactive channels animation
 sidebar_sweeper.44075ab: That means…
 sidebar_sweeper.4cecd94: Last active over {monthsAgo, plural, =1{# month} other {# months}} ago
@@ -30512,8 +30521,6 @@ sidebar_sweeper.4fd874f: Archiving closes the channel for <b>everyone</b>. Conte
 sidebar_sweeper.55a1da8: Mute Channels
 sidebar_sweeper.56e2f5d: Later
 sidebar_sweeper.595dd06: Add or remove the people you want to see DMs, group messages and mentions from at the top of your channel list.
-sidebar_sweeper.59bd416: Don’t leave
-sidebar_sweeper.5b89feb: No changes to review
 sidebar_sweeper.5efcf00: Archive channels first — leaving channels is up next.
 sidebar_sweeper.5fcad3a: Here’s our recommendation for organizing a few channels into a section. It’ll give you the same satisfaction as color coordinating your closet.
 sidebar_sweeper.64b8619: Review VIP
@@ -30524,48 +30531,35 @@ sidebar_sweeper.69ed8b7: Let’s remove channels from your sidebar that have bee
 sidebar_sweeper.6d0cd7e: Heads up: to rejoin, you’ll need to be invited back.
 sidebar_sweeper.6f1b7d6: {monthsAgo} months
 sidebar_sweeper.77dfd21: Cancel
-sidebar_sweeper.7a175b4: This channel was selected for both leaving and archiving, so it will only be archived.
-sidebar_sweeper.7abbafc: Don’t archive
 sidebar_sweeper.7c590ea: No one will be able to send new messages.
 sidebar_sweeper.7e3520a: Leave
 sidebar_sweeper.7edbf29: Did you know that you can choose to only see channels when there’s new activity? Some people like how this helps them focus on the conversations that need attention. 
 sidebar_sweeper.8297bb1: Got it!
 sidebar_sweeper.83ee3c5: Leave Channels
-sidebar_sweeper.854b4d4: Remove {channelName} from channels to mute
 sidebar_sweeper.86040a0: Step {stepNumber} of {totalSteps}
-sidebar_sweeper.8622b87: Ask Slackbot to organize your sidebar
 sidebar_sweeper.8c059a7: Leave inactive channels
 sidebar_sweeper.8f609b7: Mute channels
 sidebar_sweeper.9055ccb: Tidy Up
 sidebar_sweeper.9ce3bd4: OK
 sidebar_sweeper.9cf25ad: Archive Channels
 sidebar_sweeper.a2a8a8e: Remind Me Later
-sidebar_sweeper.a708eed: This channel was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.a7b5c3a: Last viewed {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.a92043f: External members will be removed, but still have access to the chat history.
 sidebar_sweeper.ad6e27a: Contents stay searchable, and channels can be unarchived at any time.
-sidebar_sweeper.ae1c1ce: You haven’t selected any channels to leave or archive this time. Your sidebar will remain as is.
 sidebar_sweeper.b0559ff: ✨ You have some channels you haven’t visited in a while, ready to clean them up? ✨
 sidebar_sweeper.b52b36b: Back
 sidebar_sweeper.b74bdee: Finish
 sidebar_sweeper.bbfa773: Close
-sidebar_sweeper.bccdef2: {channelCount, plural, =1{# channel} other {# channels}} to archive for everyone
-sidebar_sweeper.c007f48: Remove {channelName} from channels to archive
 sidebar_sweeper.c3002dd: You’re archiving {archiveCount, plural, =1 {# channel} other {# channels}} and leaving {privateLeaveCount, plural, =1 {# private channel} other {# private channels}}.
 sidebar_sweeper.c7ff60a: Group channels into sections
 sidebar_sweeper.c8a4874: Got It
 sidebar_sweeper.d2e31f2: Review your changes
 sidebar_sweeper.d52bd10: Last active {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.d532d52: Archive inactive channels
-sidebar_sweeper.dd1a05b: You’re almost done — a less cluttered sidebar awaits.
 sidebar_sweeper.f1a7175: Last active {monthsAgo, plural, =1{# month} other {# months}} ago · {memberCount, plural, =1{# member} other {# members}}
-sidebar_sweeper.f4ced48: {channelCount, plural, =1{# channel to leave} other {# channels to leave}}
-sidebar_sweeper.f5e5d23: Remove {channelName} from channels to leave
-sidebar_sweeper.f73809f: {channelName} was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.f9141b5: You’re leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.
 sidebar_sweeper.fa58738: Clean up your sidebar
 sidebar_sweeper.fc191e3: This section will now show unread messages and mentions from <strong>{names}</strong>.
-sidebar_sweeper.fc86c47: {channelCount, plural, =1{# channel to mute} other {# channels to mute}}
 sidebar_sweeper_mute_channels.139f0cb: You’ve muted {channelCount, plural, =1{# channel} other {# channels}}! <a>Undo</a>
 sidebar_sweeper_mute_channels.87a765c: Reverting those changes
 sidebar_sweeper_mute_channels.a707b2e: We’ve unmuted {channelCount, plural, =1{# channel} other {# channels}}. <a>See more suggestions</a>
@@ -30858,13 +30852,13 @@ singer.0cd9450: Saved for later
 singer.0d4bcfd: Hold {fn} + right {command} to talk
 singer.0d5b01c: You’re offline
 singer.0d71702: Meeting selection changed. Confirm again before starting.
-singer.0d8c0b8: Your tasks will appear here.
 singer.0d9b55d: Loading your day…
 singer.0d9d0df: Needs you
 singer.0dcd858: Hearing your mic and computer audio
 singer.0dda2c9: Top results
 singer.0e56605: Slackbot options
 singer.0e59e33: Bring Singer home
+singer.0e610b0: Check on work in progress.
 singer.0e89d35: If an app isn’t connected yet, Singer asks first.
 singer.0e8e35d: DMs
 singer.0ea56c0: Buckle up, pilot.
@@ -31022,6 +31016,7 @@ singer.28abc03: Search by name
 singer.28bb3d0: You’ve got this
 singer.29a0039: Sign-in page hidden
 singer.29ddc4d: Coding agent
+singer.29e7d2c: All set. Click Singer anytime.
 singer.29f9bf5: Asking
 singer.2a1eb2a: Hand this off to Slackbot: {url}
 singer.2a49050: Tuck into the task notification
@@ -31399,6 +31394,7 @@ singer.6a64a48: <b>{agent} asks:</b> {question}
 singer.6a72085: All
 singer.6a94b2a: Your note is in this screenshot. Confirm and Start Listening is ready.
 singer.6ac4a1e: Create a canvas
+singer.6ad57e2: Say it out loud. Slackbot talks back.
 singer.6ad7577: Make a kanban of my Jira issues
 singer.6ba63c1: Ask Slackbot to fix or change some code, and its progress shows up here.
 singer.6bccbf1: No audio
@@ -31510,7 +31506,6 @@ singer.7b45734: Browser on {host}. You’re in control. Shift+Escape returns to 
 singer.7b72883: This week
 singer.7b90c3f: You’re offline. Slackbot is still recording. Live answers pause until you’re back.
 singer.7b9ff83: All Tasks
-singer.7ba81fc: Click Slackbot anytime to ask.
 singer.7bac799: Open {name}
 singer.7bf27f8: To take meeting notes and read a window you drop Singer on, Slack needs the macOS {permission} permission. Singer works without it.
 singer.7bf745a: So Slackbot can hear the call.
@@ -31616,6 +31611,7 @@ singer.8b02f3d: Not connected
 singer.8b41273: Talk to Slackbot is using your mic.
 singer.8b5f464: Ask Slackbot anything
 singer.8b808d1: {count, plural, =0 {No conversations found} one {# conversation found} other {# conversations found}}
+singer.8bcf1a7: Meet the buttons below.
 singer.8bd8f42: Stop {agent}…
 singer.8bf95ea: Log
 singer.8c07a56: Ctrl+Shift+O opens Singer with the cursor in the message box. Turn off to bring Singer up without taking focus.
@@ -31829,6 +31825,7 @@ singer.ad3bb04: Call ended.
 singer.ad5a095: Couldn’t load your conversations. Try again.
 singer.adab509: Calendar
 singer.adac693: Code
+singer.ade7132: Attach a file or screenshot, or use a skill.
 singer.ae01f69: Note Sent
 singer.ae3cd65: Meeting notes
 singer.ae44077: Hold to talk
@@ -31842,6 +31839,7 @@ singer.aebb592: More channel actions
 singer.aec1322: Ready when you are
 singer.aed2ec8: Reopen Singer from Slack’s menu bar icon or your Slackbot shortcut.
 singer.aef3650: In
+singer.af1d5d8: All set. Click Slackbot anytime.
 singer.af3ffa1: See Full Day
 singer.af74f7c: Copy
 singer.af99741: No audio is coming through
@@ -32007,6 +32005,7 @@ singer.c9bc849: now
 singer.c9d1bde: Loading browser settings…
 singer.c9deb2b: {check} failed on {task}.
 singer.c9f2042: Panel width
+singer.ca4638f: You’re all set. Ask away.
 singer.ca62995: Try a reaction.
 singer.ca76598: A head start for your next task
 singer.cab2a8a: Check audio
@@ -32055,6 +32054,7 @@ singer.cfa90f6: Full personality, unless Reduce Motion is on in macOS.
 singer.cfb699b: Recent threads aren’t available right now.
 singer.cfee790: There was a problem opening Slackbot. Give it another try.
 singer.d084684: Garden Party
+singer.d085b55: One last thing
 singer.d08d8da: Thinking
 singer.d0a73e1: Full personality
 singer.d0d2bcf: Create a list
@@ -32186,7 +32186,6 @@ singer.e2b6f61: Still respects Slack’s Do Not Disturb and VIP settings.
 singer.e2d963b: What can Singer help with?
 singer.e3080a7: Couldn’t load recent threads.
 singer.e3834e9: Single-Channel Guest
-singer.e3a0d4f: ,minQueryLength:m,optionsFetcher:h,prefetchOptions:!0,ref:this.setInputRef};return(0,y.jsx)(AP.A,{...t})}let w={...S,id:e,options:_,optionGroups:g};return(0,y.jsx)(AZ.w,{...w,onOpen:k})}};function deprecated_enhanced_select_mapStateToProps(e,{dataSource:t,selectedOptions:a}){let n=a&&a[0];if(n&&t&&
 singer.e3a65d7: You’re all done here.
 singer.e3b55e3: In the summary. Older unread messages aren’t included.
 singer.e3b8204: Now
@@ -32200,6 +32199,7 @@ singer.e4cc33d: New Meeting
 singer.e505acd: Open Browser
 singer.e51f426: Needs your attention
 singer.e553892: {count, plural, =1 {# other} other {# others}}
+singer.e58b580: See today’s meetings at a glance.
 singer.e5ad1c6: Renamed
 singer.e5bcc3c: Tuck away
 singer.e5f5809: Starting…
@@ -32304,6 +32304,7 @@ singer.f7b6ca5: Start a huddle
 singer.f7c3168: From minute {minute} of this meeting.
 singer.f7f3bca: Couldn’t start the task. Try again.
 singer.f7ff9e8: Hello
+singer.f806b83: Meet the buttons up top.
 singer.f807aaf: Slackbot can’t read this window right now.
 singer.f80eb4e: Slack can’t use your mic
 singer.f840ac6: Canceled
@@ -32649,7 +32650,6 @@ slack-docs.c1e2f5a: Teach Slackbot new tricks for your team
 slack-docs.c326a46: Field
 slack-docs.c3328c3: Text
 slack-docs.c462b3b: See Upgrade Options
-slack-docs.c4eab01: Formatting options
 slack-docs.c510d6c: See more
 slack-docs.c551b66: Report to Slack
 slack-docs.c67a89d: Nothing turned up
@@ -34900,6 +34900,7 @@ slackforce.1c54132: Record
 slackforce.1ca55c0: Follow up after your meetings
 slackforce.1d19564: New Account
 slackforce.1d40244: No value
+slackforce.1d60fb1: New Record
 slackforce.1dabd38: Couldn’t load related fields.
 slackforce.1dd9776: Your email may have been sent. Check your Gmail Sent folder before trying again.
 slackforce.1e7439b: Catch me up on every touch with a record: meetings, tasks, and logged calls, in order. Ask me which record.
@@ -41025,7 +41026,6 @@ workflow_builder.c3b1579: Add branches for each emoji reaction
 workflow_builder.c3ba234: Slackbot Response
 workflow_builder.c3cd636: Actions
 workflow_builder.c415ba9: Preview form
-workflow_builder.c431a26: Send feedback
 workflow_builder.c4340df: Eek
 workflow_builder.c447b4b: An admin has restricted one or more of the selected canvases for use with AI steps. Remove restricted canvases.
 workflow_builder.c460b3b: On a certain date
