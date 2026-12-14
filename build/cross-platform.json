@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "coverage": {"web":{"apiMethods":1734,"featureFlags":1944},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":617},"ios":{"apiMethods":null,"featureFlags":null}},
+ "coverage": {"web":{"apiMethods":1734,"featureFlags":1941},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":617},"ios":{"apiMethods":null,"featureFlags":null}},
  "notes": {
    "web": "api-methods.txt; flags: feature-flags.txt (prefix dropped) and experiments.txt",
    "desktop": "only the Electron shell's own API calls; the app runs the web client for everything else, which is not repeated here. No flag list is mined.",
    "android": "api-methods.txt; flags: android_* feature flags and the web flag names the app also reads (shared-flags.txt)",
    "ios": "not mined: App Store binaries are FairPlay-encrypted, only store metadata is available. Absent from a row means unknown, not missing."
  },
- "summary": {"apiMethods":{"web":1202,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1916,"android":589,"web+android":28}},
+ "summary": {"apiMethods":{"web":1202,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1913,"android":589,"web+android":28}},
  "apiMethods": {
   "activity.archive": ["web","android"],
   "activity.badgeCounts": ["android"],
@@ -1943,7 +1943,6 @@
   "agent_builder_prototype": ["web"],
   "agent_channel_header": ["web"],
   "agent_channel_thread_naming": ["web"],
-  "agent_channel_welcome": ["web"],
   "agent_command_center": ["web"],
   "agent_dm_thread_conversion_pilot_rollout": ["web"],
   "agent_dm_thread_naming": ["web"],
@@ -2836,7 +2835,6 @@
   "channel_items_open_in_secondary": ["web"],
   "channel_join_ai_section_recommendation": ["web"],
   "channel_join_banner_first_view": ["web"],
-  "channel_join_banner_new_strings": ["web"],
   "channel_join_experience_with_agents": ["web"],
   "channel_knowledge_canvas": ["web","android"],
   "channel_managers_convert_to_public": ["web"],
@@ -3202,7 +3200,6 @@
   "hall_pass_sc": ["web"],
   "happy_emails": ["web"],
   "hash_highlight_keywords": ["web"],
-  "hermes_3p_auth_manage_auth_entrypoint": ["web"],
   "hermes_3p_data_sources": ["web"],
   "hermes_builder_channel_created_trigger": ["web"],
   "hermes_builder_next": ["web"],

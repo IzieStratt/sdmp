@@ -490,7 +490,7 @@ files.getOverview: file_id
 files.getProviderPreviewUrlForFileStore: file_url, provider_token
 files.getShareCounts: file_id
 files.getShares: file_id, limit, share_type
-files.getUploadURL: alt_txt, client_context_team_id, filename, length, snippet_type, subtype
+files.getUploadURL: alt_txt, client_context_team_id, context, filename, length, snippet_type, subtype
 files.getUploadURLForFileStore: files, filestore
 files.getViewerCounts: file_id
 files.hasShares: channel_id, exclude_channel_tab_shares, file_id
@@ -684,7 +684,7 @@ rooms.inviteResponse: channel_id, response, room_id
 rooms.join: multidevice, regions
 rooms.leave: attendee_id, call_id, channel_id, reason
 rooms.notifyMember: channel_id, user_id
-rooms.request: app, channel
+rooms.request: app, channel, room, room_name
 rooms.startTranscription: call_id
 rooms.stopTranscription: call_id
 salesHome.admin.addMembers: salesforce_org_id, users
