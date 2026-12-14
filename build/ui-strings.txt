@@ -992,7 +992,7 @@ A voice call happened
 A weekly pipeline review
 A-Z
 A2A agent
-A2A agent URL
+A2A agent card URL
 ABN ID
 ACTIVE_EXPERIENCE state machine fetch timed out
 ADBE AnchorPoint
@@ -1720,7 +1720,6 @@ Add agents and apps to this group DM
 Add agents and apps to {channelName}
 Add agents to DMs
 Add amount
-Add an AI agent
 Add an AI agent to help you find information, create summaries, manage tasks, and keep your team in sync \u2013 right where you work.
 Add an Agent
 Add an App
@@ -3934,6 +3933,7 @@ Authenticator apps only
 Author
 Authorization
 Authorization URL
+Authorization host
 Authorized IP ranges
 Auto
 Auto Detect Type
@@ -4634,10 +4634,6 @@ Business+ Trial
 Business+ allows you to manage your team better with enhanced control and work faster with advanced AI and automations.
 Business+ gives you the tools to move fast, stay secure, and keep everyone in sync.
 Business+ includes AI-powered Slackbot
-Business+ is half price for {months, plural, =1 {# month} other {# months}}.
-Business+ is half price for {months, plural, =1 {# month} other {# months}}. Offer ends {offerEndDate}.
-Business+ is {discountPercent}% off for {months, plural, =1 {# month} other {# months}}.
-Business+ is {discountPercent}% off for {months, plural, =1 {# month} other {# months}}. Offer ends {offerEndDate}.
 Business+ plan
 Business+ suits you!
 But if you\u2019ve been loving it, get unlimited AI answers on our Business+ plan.
@@ -7852,6 +7848,7 @@ Couldn\u2019t save changes
 Couldn\u2019t save changes. Please try again.
 Couldn\u2019t save that mark. Try again.
 Couldn\u2019t save that memory. Please try again.
+Couldn\u2019t save the OAuth client, so the agent wasn\u2019t added. Try again.
 Couldn\u2019t save the OAuth client, so the agent wasn\u2019t connected. Try again.
 Couldn\u2019t save the changes. Try again.
 Couldn\u2019t save the credential, so the agent wasn\u2019t connected. Try again.
@@ -10824,6 +10821,7 @@ Everyone in this direct message will have access to what you add here.
 Everyone in this huddle will see the same theme.
 Everyone in your org will be able to add this to their Slackbot, so an admin must approve it first.
 Everyone in your organization has the ability to edit.
+Everyone in your workspace will be able to use this agent, so an admin must approve it first.
 Everyone in {channelDisplayName} will have access to the notes and transcript.
 Everyone in {channelDisplayName} will have access to the notes.
 Everyone in {channelDisplayName} will have access to the transcript.
@@ -12880,7 +12878,6 @@ Get 50% off Slack Pro
 Get AI-powered help with meeting prep, follow-ups, and pipeline insights
 Get Access to Today
 Get Business+ for {discountPercent}% off
-Get Business+ {discountPercent}% Off
 Get Edit Access
 Get Email Address
 Get My Daily Priorities
@@ -12902,8 +12899,8 @@ Get a daily digest of what\u2019s happening across your teams.
 Get a deep dive on the latest about a record, sourced from inside Slack and beyond.
 Get a detailed agenda, talking points and more.
 Get a dynamic view of the metrics, trends, and insights that matter to you \u2014 Slackbot can create a custom report with just a prompt.
-Get a head start on the new year with a boost for your team.
-Get a head start on the new year with a boost for your team. Offer ends {offerEndDate}.
+Get a head start on the new year with a productivity boost.
+Get a head start on the new year with a productivity boost. Offer ends {offerEndDate}.
 Get a head start on tomorrow, {firstName}?
 Get a new verification code.
 Get a notification in Activity when items change
@@ -13041,8 +13038,7 @@ Get things done automatically
 Get things set up properly with ease.
 Get this channel ready
 Get to know the benefits of your organization\u2019s Business+ plan.
-Get two months of Business+ for the price of one.
-Get two months of Business+ for the price of one. Offer ends {offerEndDate}.
+Get to work faster by adding context to the channel
 Get unlimited access to your full history.
 Get unlimited apps so your team never misses a beat.
 Get unlimited apps, including AI assistants
@@ -13065,7 +13061,6 @@ Get your whole team on the same page with canvases, the collaborative surface fo
 Get {discountOfferPercent}% off a paid plan, for a limited time.
 Get {discountOfferPercent}% off a premium plan for your first {discountDuration, plural, =1 {month} other {# months}}.
 Get {discountOfferPercent}% off your first three months of Slack Pro.
-Get {discountPct}% off Business+
 Get {discountPercentage}% off Slack {planName}
 Get {discountPercent}% Off Slack Pro
 Get {discountPercent}% Off Slack {plan}
@@ -16184,7 +16179,6 @@ Limited to 10
 Limited to past 90 days
 Limited to past {messageLimit} days
 Limited to select channels, files, and directory
-Limited-time offer
 Limited-time offer. Receive 20% off the Slack Business+ plan for up to twelve continuous months (the \u201CDiscount Period\u201D) when you renew your Slack Business+ plan early. 
 Limited-time offer. Receive 20% off the Slack Business+ plan for up to twelve continuous months (the \u201CDiscount Period\u201D) when you upgrade from a Pro Slack plan.
 Limited-time offer. Receive 50% off the Slack Pro or Business+ plan for up to three continuous months (the \u201CDiscount Period\u201D) when you upgrade from a free Slack plan. 
@@ -20263,6 +20257,7 @@ OAuth 2.0 settings
 OAuth Scopes
 OAuth Speedbump Complete
 OAuth Speedbump Installing
+OAuth client ID
 OAuth client credentials
 OAuth detected on this server
 OAuth scopes
@@ -21472,7 +21467,7 @@ Paste the Agent card URL to connect it. You may need to add authentication info 
 Paste the agent\u2019s URL. Slack checks what\u2019s there and works out how to talk to it.
 Paste the card
 Paste this URL in any channel, bookmarks bar or space to run this workflow from anywhere.
-Paste your A2A agent\u2019s JSON
+Paste your A2A agent card JSON
 Paste your legacy theme colors
 Pattern noted
 Patti Sullivan
@@ -26386,7 +26381,6 @@ Set up with Slackbot
 Set up workflows to collect items with forms, send due date reminders to assignees, and keep your team aligned with automatic summaries.
 Set up your Slack
 Set up your channel and bring the right collaborators together
-Set up your channel with Slackbot
 Set up your connection
 Set up your first channel
 Set up your new project tracker
@@ -27224,6 +27218,7 @@ Signed in with Slack
 Signing in for each person isn\u2019t available here yet. Go back to Sign in and choose another way.
 Signing in to this agent needs an OAuth client entered by hand, which only an admin can do. Ask an admin to add it.
 Signing in to this agent needs an OAuth client entered by hand, which only an admin can do. Choose another way to sign in, or ask an admin to add it.
+Signing in with an OAuth client isn\u2019t available in this workspace yet. Ask an admin to add this agent.
 Signing in with passkey\u2026
 Signing out in single-team mode
 Signing out of the only workspace we are signed into
@@ -29990,6 +29985,7 @@ The audio connection failed.
 The authentication provider could not be registered. Try again.
 The authenticator was unable to process the specified options, or could not create a new assertion signature
 The authorization URL must be a valid HTTPS URL.
+The authorization or token URL doesn\u2019t match the one in the agent card. Check the card and try again.
 The automation couldn\u2019t be added to this channel
 The automation will join this channel and stay a member for future runs.
 The average number of automated actions performed on a member\u2019s behalf by a specific app each day
@@ -30696,6 +30692,7 @@ This agent is unavailable. Contact a Slack Admin to learn more.
 This agent is waiting for an admin to approve it. Only an admin can change it until then.
 This agent may return content types Slack can\u2019t display yet; only text will be shown.
 This agent needs a key or a sign-in client set up before Slack can use it, which only an admin can do. Ask an admin to add it.
+This agent needs a key with every request. Go back and enter one under Authentication.
 This agent needs its key or password. Go back to Sign in to enter it.
 This agent now requires a sign-in or API key to connect. If it uses an API key, choose 
 This agent now requires a sign-in or API key to connect. If it uses an API key, choose \u201CUse a shared API key\u201D and enter it.
@@ -31492,6 +31489,8 @@ This workflow will stop working once it\u2019s removed from this list. The workf
 This workflow will stop working once it\u2019s removed from this template. The workflow\u2019s creators will be notified.
 This workflow will use variables to:
 This workspace doesn\u2019t allow file uploads. Remove the files before creating this channel.
+This workspace doesn\u2019t allow this agent.
+This workspace has denied this agent.
 This workspace is hidden. Once you leave, you won\u2019t have access unless you\u2019re invited back.
 This workspace is not meant to support building apps or regular conversation. Work may not be saved.
 This workspace isn\u2019t set up for Frontline members. Choose another workspace or contact an organization admin.
@@ -31675,6 +31674,7 @@ To check them now, paste an access token under Try the agent.
 To comply with our legal obligations;
 To connect to orgs not listed, contact your Sales admin.
 To connect with this org again, contact Slack
+To continue setting up this channel, turn visual context back on.
 To continue using Slack, please set up two-factor authentication.
 To continue using Slack, please set up two-factor authentication. We require all admins and owners to use 2FA for additional account protection.
 To continue using Slack, please set up two-factor authentication. Your organization requires everyone to use 2FA for additional account protection.
@@ -31880,6 +31880,7 @@ Toggle {workflowTitle} notifications
 Togo
 Tokelau
 Token URL
+Token host
 Token states (Butter Chicken)
 Tokyo Sight
 Tomato
@@ -35771,6 +35772,7 @@ You can write a paragraph
 You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
 You can\u2019t add a branch here
 You can\u2019t add agents here
+You can\u2019t add agents to this workspace.
 You can\u2019t add an agent to this channel. Choose another one.
 You can\u2019t add files while the channel is being created.
 You can\u2019t add more comments to this dashboard.
@@ -44807,7 +44809,6 @@ zzz
 {directMessageCopy} {memberDisplayName}. Is {onlineStatus}.
 {disallowedFieldCount, plural, =1 {# field is} other {# fields are}} not supported: {names}. Unsupported fields will not be available in the form.
 {discountPercent}% off 3 months
-{discountPercent}% off Business+
 {discountPercent}% off {discountDuration, plural, =1 {# month} other {# months}}
 {discountPercent}% off*
 {displayName} invited you to a huddle

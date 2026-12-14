@@ -3486,7 +3486,31 @@ auto_charge_feature_trials.aabc39d: Manage your <strong>{planName}</strong> Plan
 auto_charge_feature_trials.e92ceb9: Your workspace is on a free {featureTrialLength} day trial through {trialThruDate}. Your first bill starts after your trial ends.
 auto_charge_feature_trials.f562b01: <strong>Your workspace is on a free {trialLength} day trial through {trialEndDate}.</strong>
 auto_charge_feature_trials.fb4a282: Your Slack Pro plan will renew automatically after your trial ends.
+availability_prefs.27c8c35: You’ll only receive notifications in the hours you choose. Outside of those times, notifications will be paused except for {vipsLink}.
+availability_prefs.2c072b8: Your calendar has a focus block
+availability_prefs.2fc9456: Turn on focus mode when:
+availability_prefs.33f333c: <b>{focusEmoji} In focus mode</b> for focus mode
+availability_prefs.3f6caca: Google Calendar sync required
+availability_prefs.452009c: Automatic statuses
+availability_prefs.481e210: <b>{calendarEmoji} In a meeting</b> for scheduled meetings
+availability_prefs.516afc5: Get caught up on what you missed while you were in focus mode.
+availability_prefs.6306ea0: To enable this preference, turn on calendar status sync first
+availability_prefs.678acfd: <b>{afterWorkingHoursEmoji} Outside work hours</b> for outside working hours
+availability_prefs.681b5b5: Availability
+availability_prefs.6cc41ca: Calendar sync required
+availability_prefs.7c01d33: <b>{oooEmoji} Out of office</b> for scheduled time away
+availability_prefs.85fd412: Working hours
+availability_prefs.9a2af5e: Focus mode
+availability_prefs.a3ddb66: To enable this preference, connect a calendar app
+availability_prefs.aa661fe: <b>{huddleEmoji} In a huddle</b> for huddles
+availability_prefs.bd2f4e0: Additional options
+availability_prefs.bf55587: Send a recap after focus mode ends
+availability_prefs.bfc0330: You’ll only receive notifications in the hours you choose. Outside of those times, notifications will be paused.
+availability_prefs.c6db2da: To enable this preference, connect Google Calendar
 availability_prefs.d9e27fc: VIPs
+availability_prefs.dda86d3: Set status to:
+availability_prefs.f9c6f4c: To enable this preference, re-authorize your calendar app in your calendar app settings
+availability_prefs.fc71ca8: Let people know when responses might be delayed. If you already have a status set, Slack won’t change it.
 avatar.185e94b: This person isn’t in your workspace.
 avatar.715e86e: Multi-Channel Guests <span>see only a partial directory and can only access messages and files from selected channels.</span>
 avatar.845a65a: Frontline Members <span>see a partial directory and can only access messages and files from selected channels.</span>
@@ -6233,6 +6257,7 @@ channel_sidebar.4f32719: Canvas options
 channel_sidebar.501e012: Latest activity, unreads first
 channel_sidebar.53543e7: Notifications set to just mentions
 channel_sidebar.5490ce9: Unpin from your sidebar
+channel_sidebar.5616c87: Search options
 channel_sidebar.56e3bad: Refresh
 channel_sidebar.5787553: Remove from {section}
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
@@ -6308,7 +6333,6 @@ channel_sidebar.7bd227f: <strong>{channelEntity} muted for 1 hour.</strong>
 channel_sidebar.7da90c4: Star conversation with {memberName}
 channel_sidebar.7e3520a: Leave
 channel_sidebar.7f34e0b: Go to floating window
-channel_sidebar.8050cd9: )),n=(0,i.useCallback)(()=>{e((0,cB.n)())},[e]);return(0,a.jsx)(G.A,{cursor:
 channel_sidebar.8075078: Unread mention
 channel_sidebar.80b1a07: Ready to get organized?
 channel_sidebar.81b425a: Conversations in this section will move back to the Channels section of your Home sidebar.
@@ -6515,6 +6539,7 @@ channel_sidebar.e7eaff7: Remove section
 channel_sidebar.e7f73f4: Moved {numEntities, plural, =1{entity} other{# entities}} to {channelSection}.
 channel_sidebar.e86e9a3: Added a thread in {channel} to {section}.
 channel_sidebar.e892255: Nothing here yet
+channel_sidebar.e8c2ea0: {channelCount,plural, =1 {{channelCount} group channel} other {{channelCount} group channels}}
 channel_sidebar.e9480d4: Remove from Starred
 channel_sidebar.e963907: Remove
 channel_sidebar.e9b450d: Done
@@ -7885,17 +7910,48 @@ confirm-leave-channels.3e1c642: You’re about to leave {totalChannels, plural, 
 confirm-leave-channels.6fc6ab0: You can’t leave these channels.
 confirm-leave-channels.77dfd21: Cancel
 confirm-leave-channels.9ce3bd4: OK
+connected-accounts.01753f8: Disconnected ({numOfDisconnectedApps})
+connected-accounts.02a9c3d: No apps connected yet.
+connected-accounts.032ec6e: If you decline a request or skip it 3 times, you won’t get requests from that app again. If you change your mind, you can reconnect that app in Preferences.
+connected-accounts.0943da7: Connected accounts
+connected-accounts.0d68003: When you open a link from another app or service, you can use your Slack sign-in info to connect your account and see that link’s content. Apps will send you a request to connect when you open their links.
+connected-accounts.104923f: Skip Forever
 connected-accounts.17a3484: Turn Off
+connected-accounts.2399ef6: Currently connected accounts will be disconnected.
+connected-accounts.28a62a6: All settings will be reset when you enable it again.
+connected-accounts.315e0a6: Configurable notifications, rich link previews, and quick actions may stop working
+connected-accounts.3dd8326: Skip forever?
+connected-accounts.48a99d6: {remainingSkips} {skipText} remaining
+connected-accounts.51f4a5f: Connected ({numOfConnectedApps})
+connected-accounts.59d9cc3: Requests to connect ({numOfSkippedApps})
+connected-accounts.59daad7: You’ll no longer see the connection request from this app, but you can still connect from here at any time.
+connected-accounts.5c4bc32: Signed in with Slack
+connected-accounts.5df2599: You can connect your Slack account with other apps and services for faster sign-in, rich previews of links and more. {learnMoreLink}
+connected-accounts.62d3a1b: Links and content from other apps
+connected-accounts.6317c40: This feature has been disabled by admin. Contact your administrator for turning this on.
+connected-accounts.715d7fa: Allow Slack to connect with other apps
 connected-accounts.77dfd21: Cancel
+connected-accounts.7849ee2: Are you sure you want to turn off Connected accounts?
 connected-accounts.824d76b: Learn more
 connected-accounts.931e1a4: View all
+connected-accounts.9f30a7c: Are you sure you want to disconnect {appName}
 connected-accounts.b59cf9e: Decline
 connected-accounts.b65463c: Connect
+connected-accounts.c34376e: For now, you can find the apps that you have signed in with slack in your {thirdPartyAppsLink}.
+connected-accounts.c6dbb99: Are you sure you want to disconnect {appName}?
+connected-accounts.c7e1681: skip
+connected-accounts.c976918: You wont be able to undo this action.
+connected-accounts.d962050: skips
+connected-accounts.e9ee13c: What will change:
+connected-accounts.ec21356: app management page
 connected-accounts.ed28e06: Disconnect
+connected-accounts.f613c1b: You won’t get any new connection requests.
+connected-accounts.f757e6c: You may need to sign in manually to view the contents of links if you’re not logged in already
 connected-accounts.ff59b80: Declined
 connected-workflow-account-app-row.c2f9b7b: Connected
 connected-workflow-account-confirmation-modal.77dfd21: Cancel
 connected-workflow-account-confirmation-modal.9a3ea05: Something went wrong. Please try again.
+connected-workflow-account-confirmation-modal.e9ee13c: What will change:
 connected-workflow-account-confirmation-modal.ed28e06: Disconnect
 connected-workflow-account.9a7d4e0: Disable
 connected-workflow-account.bf58d17: Manage
@@ -9087,6 +9143,10 @@ desktop-app-menu.c47ae15: Help
 desktop-app-menu.d90ec0b: Workspace Settings
 desktop-app-menu.f16d095: Give Feedback
 desktop-app-menu.ff4fc02: Profile
+desktop.0a83407: You’ve disabled notifications for Slack from the Windows Action Center. <a>Visit our Help Center to learn how to enable them.</a>
+desktop.24a4694: Your system’s notification settings seem to be corrupt. To fix the issue, <a>please contact us</a>.
+desktop.281dccf: Your system administrator has disabled Windows Action Center notifications for Slack.
+desktop.2bb6ac8: During your first hour using a new Windows operating system, you won’t receive any notifications.
 dev_build_link_popover.3e44c92: Switch
 dev_build_link_popover.56c9779: Switch to dev build
 dev_build_link_popover.57d4ba4: Switch to the {devBuildEnvCode} build in your client?
@@ -15495,6 +15555,7 @@ enterprise_dashboard.0c8cb8a: urn:oasis:names:tc:SAML:2.0:ac:classes:X509
 enterprise_dashboard.0d13db0: Open Google Admin
 enterprise_dashboard.0f0db58: Google Authentication is already on. Turn it off before turning on SAML single sign-on.
 enterprise_dashboard.0f4d889: Not a <b>Global Administrator</b> for <b>{domain}</b>? Share <a>this link</a> with your workspace’s Global Administrator to get set up.
+enterprise_dashboard.0fa88e0: Authorization host
 enterprise_dashboard.106c2b2: Slackbot can use MCP tools from these domains:
 enterprise_dashboard.10b1ff9: Upload an image that is square and {photo_length} x {photo_length}px or larger.
 enterprise_dashboard.115616f: OAuth, with each person’s own account
@@ -15560,11 +15621,13 @@ enterprise_dashboard.4781eeb: Filter by name…
 enterprise_dashboard.486a9b9: Add your Google domain
 enterprise_dashboard.49b3cb2: Slack needs to verify that your domain matches the one your administrator approved.
 enterprise_dashboard.49ed44e: Add calendar steps in Workflow Builder
+enterprise_dashboard.4ca0a75: Workspace
 enterprise_dashboard.4cd5be3: Sign-in
 enterprise_dashboard.4d224a7: There was a problem loading this page. Try again in a few minutes.
 enterprise_dashboard.4e27cf4: Go back to step 2 and reinstall Slack, or wait a few minutes and try verifying again.
 enterprise_dashboard.4e7afeb: Admin
 enterprise_dashboard.4e8ad06: Connect Slack to Google Workspace
+enterprise_dashboard.4ef1b87: OAuth client ID
 enterprise_dashboard.4ef7d73: Uncategorized
 enterprise_dashboard.4fd4631: Enterprise Search
 enterprise_dashboard.50a279d: Show all
@@ -15591,6 +15654,7 @@ enterprise_dashboard.5f86087: Edit columns
 enterprise_dashboard.605da7e: Please try again later. If the issue still persists, contact Slack.
 enterprise_dashboard.61cc55a: Add
 enterprise_dashboard.62d196d: Username and password
+enterprise_dashboard.638af06: This workspace has denied this agent.
 enterprise_dashboard.643bd2a: Notifications when event details change
 enterprise_dashboard.64416db: There’s already a category with this name.
 enterprise_dashboard.645fe55: End users will need to re-authorize this app for changes to take effect.
@@ -15662,6 +15726,7 @@ enterprise_dashboard.9639c93: There was a problem loading the Google Admin detai
 enterprise_dashboard.9809681: The Google account you signed in with isn’t on {domain}. Sign in with an admin account on {domain} to continue.
 enterprise_dashboard.99d6336: Last 24 hours
 enterprise_dashboard.9cc6424: {count, plural, =1 {# selected} other {# selected}}
+enterprise_dashboard.9dcdc33: Token host
 enterprise_dashboard.9f5cd8a: Retry
 enterprise_dashboard.a00e048: Access granted.
 enterprise_dashboard.a05b579: No file chosen
@@ -18280,6 +18345,7 @@ huddles.7842d85: Secondary View
 huddles.7863f75: Thread
 huddles.7894616: Show captions
 huddles.78a541d: Transcription not available for huddles with guests
+huddles.78e2f5c: Show a reminder card
 huddles.79141e0: Confetti
 huddles.792468b: Having huddles issues? Open the <l>troubleshooting panel</l>.
 huddles.793c6f1: The Huddle has ended.
@@ -18316,6 +18382,7 @@ huddles.801aee6: There was a problem inviting {agentName}. Give it another try.
 huddles.8036b2e: <strong>Your connection is unstable. See details by <l>opening the troubleshooting panel</l></strong>
 huddles.8065d96: Share system audio
 huddles.80b11e8: Welcome to preview
+huddles.80c3052: Never
 huddles.80d435d: Camera background
 huddles.810c18e: Join when you’re ready!
 huddles.8119ebd: Any details for the invite?
@@ -18580,6 +18647,7 @@ huddles.ad0db33: {participants, plural, =0 {{firstParticipant} is} =1 {{firstPar
 huddles.ae032fa: When your computer locks, you automatically leave any huddle you’re in. You can change this in <a>Preferences</a>.
 huddles.ae1d7a8: Members can start and join huddles in this channel.
 huddles.ae3cd65: Meeting notes
+huddles.ae4d8d6: When off, the calendar icon turns into a Join button instead.
 huddles.ae6f20f: {countdown}, {action}
 huddles.ae771a1: In a huddle
 huddles.ae7e08c: Use this message as a jumping off point for a huddle. All <strong>{channelMembersCount}</strong> members of this conversation will be able to join.
@@ -19070,18 +19138,42 @@ huddles.ff45012: stopped screen sharing.
 huddles.ff4fc02: Profile
 huddles.ffbc8d4: Try reacting with an emoji to see it wiggle away, or click the reaction pill to +1, or +2, or +3…
 huddles.fffb811: Start a huddle in {channelName}
+huddles_audio_video_prefs.019b09c: Enable automatic gain control
+huddles_audio_video_prefs.088af1b: Input level:
+huddles_audio_video_prefs.14cd238: Send a warning if you’re starting a huddle in a channel with more than {huddleWarningCount} members
 huddles_audio_video_prefs.16a4155: Please select an option
+huddles_audio_video_prefs.2167d91: When audio or video is playing…
 huddles_audio_video_prefs.218f82c: Huddle motion
 huddles_audio_video_prefs.2428053: Microphone
+huddles_audio_video_prefs.267f76c: Prompt to leave after 20 minutes
+huddles_audio_video_prefs.27c3430: Allow keyboard shortcut to mute
+huddles_audio_video_prefs.36458c9: When your screen saver starts or computer locks…
 huddles_audio_video_prefs.3bca281: Camera permission denied
+huddles_audio_video_prefs.4ab3198: Turn off my video
 huddles_audio_video_prefs.4da9c9a: Camera
+huddles_audio_video_prefs.58241ca: When calendar app is connected…
 huddles_audio_video_prefs.61d92fb: Accessibility preferences
+huddles_audio_video_prefs.63e4663: Use {shortcut} to mute or unmute your mic.
+huddles_audio_video_prefs.79ee96f: When alone in a huddle…
 huddles_audio_video_prefs.7c23b0d: Speaker
+huddles_audio_video_prefs.80e1643: Automatically turn on captions when you’re in a huddle
+huddles_audio_video_prefs.8521549: Automatically dock to corner upon scroll or when navigating away
 huddles_audio_video_prefs.8b70f8e: Allow for reactions & effects
+huddles_audio_video_prefs.8cb5140: Automatically leave huddles
 huddles_audio_video_prefs.8e03c97: Enable noise suppression
+huddles_audio_video_prefs.a594666: Who can join your calendar huddles
+huddles_audio_video_prefs.a5a59e8: Set my status to “{huddleEmoji} In a huddle…”
+huddles_audio_video_prefs.c60d70e: <span className="sk_foreground_max">If you already have a status set, Slack won’t change it.</span>
+huddles_audio_video_prefs.c8159af: Blur your video background when you’re in a huddle with your camera on
 huddles_audio_video_prefs.d890e6d: Test Speaker
+huddles_audio_video_prefs.df0134a: Mute my microphone
+huddles_audio_video_prefs.e0fabc1: Show audio and video preview
+huddles_audio_video_prefs.e424b67: Default my calendar huddles to start recording when the huddle begins
+huddles_audio_video_prefs.e6302d2: Invite me to events with a huddle link
 huddles_audio_video_prefs.ec21b7d: Play music
+huddles_audio_video_prefs.f415a1c: When joining a huddle…
 huddles_audio_video_prefs.f57b6ea: Animations are turned off in {accessibilityPreferencesLink}.
+huddles_audio_video_prefs.f8fc76e: When Slack is in the background:
 huddles_audio_video_prefs.fb28c69: Microphone permission denied
 ia4.00da205: Only external people
 ia4.0111245: Show DMs
@@ -21377,6 +21469,7 @@ mentions.f5daa9c: Filter by unread messages; {n} unread
 mentions.fe1db26: {emoji} {title}
 menu.02fc0cf: View agents & apps
 menu.03a322d: Open in split view
+menu.057d9b3: By most recent
 menu.06b8375: Private channels won’t be visible to people who aren’t already in them
 menu.079c316: Create a code channel
 menu.081ae3f: Custom
@@ -22266,6 +22359,7 @@ message_kit.95190f7: {dateTime} by {name}
 message_kit.b6da09e: (edited)
 message_kit.c4f8e1e: {replyCount, plural, =1 {# reply} other {# replies}}
 message_kit.de406b5: (resolved)
+message_pane_foreword.0274c45: To continue setting up this channel, turn visual context back on.
 message_pane_foreword.02cd084: You created this channel {date}. This is the very beginning of {name}.
 message_pane_foreword.0323bf6: Invite teammates
 message_pane_foreword.0897a4b: I’m your AI assistant in Slack. For questions about using Slack or tips to get started, visit the <a>Help Center</a>.
@@ -22279,6 +22373,7 @@ message_pane_foreword.164ccfa: Bring your work into Slack
 message_pane_foreword.1aeab0f: Illustration of a sales deal tracking template
 message_pane_foreword.1c4bf5f: This is the very beginning of your direct message history with {names}. Only the {number} of you are in this conversation. <a>Learn more</a>
 message_pane_foreword.1f7f16d: Add an Agent
+message_pane_foreword.213cd9b: Get to work faster by adding context to the channel
 message_pane_foreword.223eb1e: Details for {name}
 message_pane_foreword.235d280: A flat illustration of three diverse people celebrating with a group high-five amidst falling confetti.
 message_pane_foreword.24f30e3: This conversation is just between {name} and you. Check out their profile to learn more about them.
@@ -22312,6 +22407,7 @@ message_pane_foreword.4e668e1: You’ll be notified for <strong>every new messag
 message_pane_foreword.5642921: Add an agent
 message_pane_foreword.56e4406: Opening
 message_pane_foreword.579f85f: Connect your apps
+message_pane_foreword.59c0ae0: Turn visual context back on
 message_pane_foreword.5be596a: Project starter kit
 message_pane_foreword.601682d: Welcome to your first channel {name}!
 message_pane_foreword.61762f3: Start from a template
@@ -22333,6 +22429,7 @@ message_pane_foreword.8547620: Slack notifications deliver messages about channe
 message_pane_foreword.8ad2216: Suggested prompts for {name}
 message_pane_foreword.8c782ad: Link Claude or ChatGPT
 message_pane_foreword.8d31ce3: You’re here! Hello!
+message_pane_foreword.8d712d0: Slackbot will use your view as context again
 message_pane_foreword.90e40d5: Get started
 message_pane_foreword.92fb916: This is the very beginning of your direct message history with {names}
 message_pane_foreword.9455854: Add people to channel
@@ -22346,7 +22443,6 @@ message_pane_foreword.ac7e9d7: Start an external channel
 message_pane_foreword.ad5146d: You’ve disallowed notifications in your browser. You’ll need to open your browser preferences to change that.
 message_pane_foreword.ae563cf: How does my team use you?
 message_pane_foreword.afe4132: A place for important notifications from Slack Security
-message_pane_foreword.b086438: Set up your channel with Slackbot
 message_pane_foreword.b3d3738: on {date}
 message_pane_foreword.b7f9cca: Try this prompt yourself to explore what this agent can do.
 message_pane_foreword.b965ae6: Explore
@@ -24307,9 +24403,9 @@ new_team_launchpad.fd6c3eb: Install
 new_team_launchpad.fe14b8e: Invite has been resent
 new_team_launchpad.ff16a6b: Easily find records and lists
 new_year_promo_27.0684edc: Take up to {discountPct}% off paid plans through {offerEndDate}
+new_year_promo_27.0914f3c: Get a head start on the new year with a productivity boost. Offer ends {offerEndDate}.
 new_year_promo_27.1d14f79: per person/month
 new_year_promo_27.23e3809: Save {discountPct}%
-new_year_promo_27.2e6a280: Get {discountPct}% off Business+
 new_year_promo_27.367ff58: Up to {discountPercent}% off paid plans
 new_year_promo_27.385e21e: External group conversations
 new_year_promo_27.3b28d29: Take up to {discountPct}% off paid plans
@@ -24318,23 +24414,17 @@ new_year_promo_27.4721064: AI search
 new_year_promo_27.4a29580: Save up to {maxDiscountPercent}% on paid plans
 new_year_promo_27.5883fa2: Offer valid for {days, plural, =1 {# day} other {# days}}
 new_year_promo_27.5faa154: AI file summaries
-new_year_promo_27.729dec4: Business+ is {discountPercent}% off for {months, plural, =1 {# month} other {# months}}. Offer ends {offerEndDate}.
 new_year_promo_27.754843b: SAML-based single sign-on
 new_year_promo_27.75720f1: Offer ends soon
-new_year_promo_27.7c050d1: Limited-time offer
 new_year_promo_27.8173c2a: Best value
 new_year_promo_27.824d76b: Learn more
-new_year_promo_27.83c283c: Business+ is half price for {months, plural, =1 {# month} other {# months}}. Offer ends {offerEndDate}.
-new_year_promo_27.879b858: Get two months of Business+ for the price of one.
 new_year_promo_27.935af2c: Upgrade Now
-new_year_promo_27.94565d1: Get a head start on the new year with a boost for your team.
 new_year_promo_27.a018d39: Slackbot (personal AI companion)
 new_year_promo_27.a152353: Offer ends {offerEndDate}
 new_year_promo_27.b211726: for the first {months, plural, =1 {month} other {# months}} per person/month
+new_year_promo_27.b5091e1: New year offer
 new_year_promo_27.b90c89c: Everything in Free, and:
-new_year_promo_27.bee9297: Business+ is half price for {months, plural, =1 {# month} other {# months}}.
-new_year_promo_27.c83e379: Get two months of Business+ for the price of one. Offer ends {offerEndDate}.
-new_year_promo_27.ce0e0f3: Business+ is {discountPercent}% off for {months, plural, =1 {# month} other {# months}}.
+new_year_promo_27.d45143a: Get a head start on the new year with a productivity boost.
 new_year_promo_27.d738853: AI conversation summaries
 new_year_promo_27.da27c2f: AI workflow generation
 new_year_promo_27.dfe8d5f: Unlimited app integrations
@@ -25069,207 +25159,409 @@ pnp_salesforce_embed_growth.f46bcdd: AI Search, translations, workflow generatio
 pnp_salesforce_embed_growth.f5655d2: Advanced AI features and automation
 pnp_salesforce_embed_growth.f82e4ec: Premium Salesforce integration
 pnp_salesforce_embed_growth.fb02199: Keep teams organized and on track
+prefs.00139b0: About notifications
 prefs.0050de5: You’ve reached the maximum number of workspaces that can be shown.
+prefs.00fc971: Now you can view, edit and collaborate on your Salesforce data — right in Slack.
 prefs.0144dae: Search results
+prefs.0202295: Unhide user
+prefs.025dce7: Use this setting to choose whether you want light or dark sidebars.
+prefs.02b840d: Copy email address
+prefs.0363bfa: Sidebar Organization
+prefs.037001a: Slack Dictation (aka Steno)
+prefs.0383099: At {time}
 prefs.042c862: Try again
+prefs.0522671: Send the message
+prefs.057d9b3: By most recent
+prefs.05a45d7: People you’ve hidden
 prefs.063ebf7: {font} (System)
+prefs.06e24bc: Pick a color
 prefs.07c9c3a: Date and time
 prefs.081ae3f: Custom
 prefs.08482ad: Dogfood
+prefs.087907d: Enable smart quotes and symbols
+prefs.091c805: Notification sound (calendar)
+prefs.0943da7: Connected accounts
+prefs.095ba8b: A maximum of {MAX_KEYWORDS_COUNT} keywords are allowed.
 prefs.09c8ea4: New activity within the last 30 days
 prefs.09ca55c: Share
 prefs.0a36696: You’re now using our updated font.
+prefs.0b9fe7c: The delegate is not in the channel you specified.
 prefs.0c6e3f4: Other display options
 prefs.0c8123c: Alphabetically
 prefs.0c8fb2d: React with emoji
 prefs.0cb5768: Slack AI
 prefs.0cd9450: Saved for later
+prefs.0ef00ab: When to notify you
+prefs.0f2cd12: Last used:
 prefs.0f7066d: File summaries
 prefs.0f76562: Fun and new
-prefs.1024b98: Press {up_arrow_key} in the empty message field to:
+prefs.0fd76bd: Channel organization
 prefs.108b931: Sort conversations by:
 prefs.1094f27: Badge every new message in your sidebar
 prefs.1104b81: Show a badge ({unreadBadge}) on the channel name for every new message.
 prefs.114b300: Show a badge in your channel list ({mentionBadge}) for every message sent
+prefs.126f9bd: Remove exception
+prefs.12ab214: Delegate
 prefs.12c0a09: Your manager’s manager
+prefs.13d6520: Choose the default skin tone that will be used whenever you use certain emojis in reactions and messages.
+prefs.142c881: Some views are hidden when you start using Slack to help you focus on joining the conversation with your team.
+prefs.1568acd: Default Skin Tone
 prefs.16a4155: Please select an option
-prefs.16eb2de: The most recent message in the list will be selected
 prefs.17063c5: Saturday
 prefs.17a3484: Turn Off
 prefs.17b874d: Sender
 prefs.18e03e2: Channels
 prefs.18f628e: {name}
 prefs.19605f7: Same as desktop
+prefs.199379c: Display the jumbo versions of emoji (up to 23 at a time!) in messages without text.
+prefs.19a8399: Slack Connect discoverability
 prefs.19af9e8: Get push notifications on desktop
 prefs.1a69c1f: Optimize readability
-prefs.1bdf634: Move focus to the message list
+prefs.1aae606: Megan Anne
+prefs.1b594c6: {host} removed from trusted sites
+prefs.1bdc8f3: Tell us what you’d generally like to be notified about. You can also set specific rules for specific conversations.
+prefs.1c2ccee: Presence indication
+prefs.1c61712: Include thread replies in badge count on Activity
 prefs.1c726d6: Number of attachments including (but not limited to) images, videos, files, canvases and message unfurls.
+prefs.1d37b89: Send notifications to my mobile devices:
 prefs.1dbdcfe: Mentions only
 prefs.1df2a09: Reply to thread
 prefs.1df39aa: Compact
+prefs.1e5578f: What do you know, it works?
+prefs.1e83255: Streaming
+prefs.1ed0b58: Selected items
 prefs.1ef4d3f: Screen reader announcements
+prefs.200dc1c: Note: This preference is inactive because you have {persistentActionsLink} checked
 prefs.205b456: Workspaces
 prefs.20d311a: Frequent collaborator
+prefs.20d922c: {icon} Saved
 prefs.20ec7e3: A–Z
+prefs.21a58f7: Audio & video
 prefs.224571f: To set your notifications for this channel, you’ll need to enable desktop notifications first.
+prefs.233f3ee: Trusted sites
 prefs.238cf95: Mobile push notifications are <strong>off</strong>
+prefs.239494c: How to notify you
+prefs.23f2200: Format messages with markup
+prefs.242fb6b: When I view a channel:
 prefs.2442e04: All of Slack’s functionality in a compact, more predictable layout designed to be easier to navigate and promote focus.
 prefs.246c6d4: Also include {atChannel} and {atHere}
 prefs.24fae0b: Sync across workspaces
 prefs.25ff9ec: Unmute Channel
 prefs.26563ef: Turn on
 prefs.2666954: Keyboard shortcuts
+prefs.270d172: To see whose invitations you’ve blocked, you’ll need to verify your email address{memberEmail}.
 prefs.274adc8: GPT-6 Luna
+prefs.27c0cf4: Add channels to a section in your Home
+prefs.27ebed7: You haven’t added any delegates yet. Add someone above to get started.
 prefs.2805395: No VIPs added yet
+prefs.2842918: Show an Example
+prefs.2909307: Move items with unread Mentions ({emoji}) to top of sections
 prefs.292065a: Push notifications are <strong>off</strong>
+prefs.2959f4d: Push notifications off
+prefs.299df74: Messaging defaults 
+prefs.29f9bc0: Exceptions to the defaults
 prefs.2a5ee7b: Add a workspace
+prefs.2ade9e1: Show times with 24-hour clock
+prefs.2b7c08c: Names
 prefs.2b9eceb: Enter
 prefs.2c4b31d: Confirmations and warnings
+prefs.2da08ee: Notification schedule
+prefs.2e1ca75: Edit {label} color
+prefs.2e75a64: <p className="margin_bottom_50 margin_left_150"><strong>Note:</strong> In compact mode, all emoji remain at a smaller, more sensible size.</p>
 prefs.2e8bbf3: Advanced settings
+prefs.2f42eb0: {learnMoreLink} for a specific day (like “tomorrow”) will be sent at the time you select.
+prefs.2fb1453: Type quotation marks {straightQuotes} to create curly ones {curlyQuotes}
+prefs.2fc5b1b: Mute all huddle sounds from Slack
 prefs.305f171: Download App
+prefs.307fd88: <span className="sk_foreground_high normal">Only bounce it once</span>
 prefs.308cfff: Get notified about all thread replies in this channel
-prefs.3098fd1: In reply to: Anyone available for a review?
-prefs.3248f2a: Show previews when hovering over tabs
+prefs.3090b18: You haven’t hidden anyone yet.
+prefs.30b544f: To-do reminders
+prefs.30f4d6a: Show attribution when a delegate sends a message on your behalf
+prefs.30fdbdc: Blend <strong>Window background</strong> and <strong>Selected items</strong> colors together in window backgrounds.
+prefs.32177b7: Set a default time for reminder notifications:
+prefs.3218e57: All your contacts
+prefs.32375e8: Sort…
+prefs.3254cc5: Send on behalf
+prefs.3258a29: App agents & assistants
+prefs.3264ea0: Notification sound (sending a message)
 prefs.3284641: Can be reordered, but not turned off.
+prefs.32d0e22: What to notify you about
+prefs.33acf37: Here’s an example
 prefs.33ce417: Loading…
+prefs.35606d6: Messages from VIPs, even if notifications are paused
 prefs.3571649: Message verbosity
 prefs.35f79a0: To enable notifications for Slack, you’ll need to allow notifications in your web browser’s preferences first.
+prefs.36117a3: Add section?
 prefs.36a5cc4: Cmd
+prefs.37229bd: You’ve set specific guidance for {numConversations} conversations.
 prefs.381cedd: Web search
+prefs.39469be: By priority
 prefs.3a4727a: Mute channel
+prefs.3b1037a: After I’ve been inactive for {value, plural, =1 {# minute} other {# minutes}}
 prefs.3b2eb51: Every day
 prefs.3c7999b: If you want to be notified about <strong>all new posts</strong>, you’ll need to turn desktop or mobile notifications on.
+prefs.3d4b4db: You won’t get notifications or see messages from these people. <Link>Learn more</Link>
+prefs.3d8a57f: Show text previews of linked websites
+prefs.3e8dace: Language & region
+prefs.3ebac4c: Invitations you’ve blocked
+prefs.3f04494: Channel notification overrides
 prefs.3ff59a1: Your admin has alt text reminders turned on for this workspace
+prefs.4035d33: Theme colors
+prefs.40ed405: Display color swatches next to hexadecimal values
 prefs.40ffef2: You can also change the zoom level by pressing {cmdKey} +/-
 prefs.410bf23: Are you sure?
 prefs.41c06c1: No one
+prefs.41def7a: Appearance
+prefs.429bbd8: {icon} {action}
+prefs.42b0bd8: {icon} Light
+prefs.42c00e6: Import theme
 prefs.42cfb88: Get push notifications on mobile
 prefs.42e43b6: Tuesday
 prefs.4374aae: to
+prefs.4377010: When copying a message, the text will use GitHub Flavored Markdown formatting.
+prefs.43b2ebc: You have reached the maximum of {max_delegates} delegates.
+prefs.43d7435: Show…
 prefs.4481948: Nothing
+prefs.44a2885: {icon} Huddles
 prefs.4538e18: What to show in Activity
 prefs.458aba6: {query}, {count, plural, =1 {# result} other {# results}} found
 prefs.45d3c1b: Underline links to websites
+prefs.465e287: Display emoji as plain text
 prefs.469d5b1: Shift
+prefs.46b3777: {icon} Show a dot on the Home icon when there is unread activity
+prefs.46cffa8: Change the sound for VIP notifications from {vipModalLink}
+prefs.475c344: Learn more about sidebar preferences
+prefs.47985d7: Unblock email
 prefs.497bdaf: Find another reaction
-prefs.49b1cd8: Change…
+prefs.49f5015: This person can’t be added as a delegate.
+prefs.4a4a014: You can’t add yourself as a delegate.
 prefs.4a5c25d: Capture is turned off by admin
+prefs.4a8ad60: Send me occasional channel suggestions
 prefs.4b69f01: GPT-6 Sol
+prefs.4bbeabd: Limit the width of messages in wide windows
 prefs.4c0c87f: Connect Gmail or Outlook to log your emails with contacts and leads.
 prefs.4c84fa6: Include the root message of a thread before the reply sent to the conversation.
+prefs.4ccdfc0: Set email notifications, including for when you’re not active on desktop, in your account settings
 prefs.4d06472: Advanced
 prefs.4d1f996: React
+prefs.4d73f76: <span className="p-prefs_modal--quick_reactions_radio_and_text">The emoji shown will change based on your usage.</span>
 prefs.4d824c1: Added to your VIP list
+prefs.4d85328: No channels added yet. Choose “Edit channels” to add channels this person can send to.
 prefs.4e09fe2: A clearer font is coming to Slack.
+prefs.4e119ca: your notification sound settings
 prefs.4e13562: Open System Settings
 prefs.4ed71c5: Choose how you want to use your keyboard with lists.
-prefs.4fa742a: Apply to list views
+prefs.4f5dcf9: Show suggestions for getting started in new channels
+prefs.4f6d4f4: Go online to change your language.
+prefs.4ffc67b: Weekdays
 prefs.50199e0: Slack is getting easier to read
 prefs.5090a9e: Emoji
 prefs.50af1d3: Number of replies and scheduled replies.
+prefs.515bdc1: Overrides normal browser search behavior
 prefs.51b35f6: Single color
+prefs.527c1c5: {icon} Recap
+prefs.5283029: Direct message notification overrides
 prefs.52cd1be: Notifications for Slack are disabled in your macOS System Settings. To receive push notifications, you’ll need to enable them in System Settings.
 prefs.5301648: Edit
+prefs.534401e: Mute all calendar sounds from Slack
 prefs.5397e05: Yes
 prefs.53a3505: Desktop notifications
 prefs.53ed25a: You’re now using our updated font. <link>Try another font</link>
+prefs.54c57ce: Push notifications on
 prefs.54e48ca: Frequently used
-prefs.552b22b: You can also press F7 to turn this on or off
 prefs.5552d28: Hide advanced mobile overrides
+prefs.5554c99: Add a delegate
+prefs.558287d: Midnight
+prefs.559efe9: Spellcheck languages
 prefs.55a21e7: Also sent to conversation
+prefs.55a442d: Ta-da! Your day just got more productive.
 prefs.55ca5fd: Input options
 prefs.55d2c90: Send Verification Email
+prefs.5616c87: Search options
 prefs.5656b9b: Wednesday
+prefs.56a5e62: You’ll start receiving Slack Connect invitations from {blockedEmail} again.
+prefs.56d708b: That access has already been removed.
 prefs.574ff9b: Display
 prefs.58160e0: Looking to change the font of Slack? Check out {fontSelectionLink} under Appearance preferences. 
 prefs.58160e0: M12.25 3.5a1 1 0 0 1 1-1h2.5a1 1 0 0 1 1 1v.75a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2V3.5a1 1 0 0 1 1-1h2.5a1 1 0 0 1 1 1v.75h1z
-prefs.5894841: The last message you sent will be selected and in editing mode
+prefs.5858b9a: Unread conversations, plus your Starred section
+prefs.5860691: As soon as I’m inactive
+prefs.58a66e6: Immediately, even if I’m active
+prefs.58b5f4c: When writing a message, press {enterKey} to…
+prefs.58bda7b: Notification sound (messages)
+prefs.59a5565: Hide muted channels from your sidebar
 prefs.59cdce6: Unreads only
-prefs.5b5e2a6: Note: this setting is for this computer only and affects all workspaces you are signed in to.
+prefs.5a147cc: Configure these tabs in the navigation bar. At smaller window sizes, not all selected tabs may appear.
+prefs.5a313ba: Paste in a theme string
+prefs.5a70b13: Notification sound (receiving a message while in the conversation)
+prefs.5ab3d12: Includes external people who can see you in Slack.
+prefs.5ab9256: Sort option default:
+prefs.5b31933: Choose if Slack’s appearance should be light or dark, or follow your computer’s settings.
+prefs.5bb74f8: You’ve stopped receiving Slack Connect invitations from these people.
+prefs.5bca56b: Reset notifications
+prefs.5c59f3f: If you want to be notified about <strong>everything</strong>, you’ll need to turn desktop or mobile notifications on.
 prefs.5cb5187: Not available for this organization.
 prefs.5d0208f: Witching Hour
-prefs.5db3ab0: Navigate messages with a text cursor
-prefs.5dd3e11: Read emoji reactions received in a huddle
+prefs.5d3aa92: When I mark everything as read:
+prefs.5dd9c57: Are you sure you want to set notifications for all {channelCount, plural, one {# channel} other {# channels}} back to the default?
+prefs.5e72634: Decide who or what you want prioritized at the top of your Home, DMs and Activity.
+prefs.5ed85d3: Change notification settings
 prefs.5ef4429: We’re updating our default font, Lato, to improve legibility.
 prefs.5f40130: Follow all thread replies in this channel
 prefs.5f4b3e9: Salesforce
 prefs.5fda23d: Author
+prefs.6158788: These act like mentions but can be set for topics that are important to you. <a>Learn more.</a>
+prefs.6184ef9: {icon} Threads
 prefs.61cc55a: Add
+prefs.6241619: I just reviewed it, and I’m ready to provide feedback
+prefs.62cfdf9: Notification position
+prefs.63a2c10: Always show in the sidebar:
+prefs.63c37b8: Messages & media
 prefs.63c9e0b: Advanced options
 prefs.643678e: Channels set to “All new posts”
 prefs.6491e3d: View your organization’s policies.
+prefs.64e90e8: Meeting artifacts
+prefs.64eae06: Display information about who is currently typing a message
 prefs.65ea12e: Improve your message reading experience by reducing the length of each line in a message. This could help reduce eye strain and make for a more pleasant Slack experience.
+prefs.661fa7e: Collaborate with your team on sales, support and marketing at no extra cost.
 prefs.6662c40: Keyboard
+prefs.67155bf: {modKey}{kKey} starts the Quick Switcher
+prefs.6766354: <span className="p-prefs_modal--quick_reactions_radio_and_text">Click below to choose the emoji you’d like.</span>
+prefs.680158c: Blurs sensitive content when you share your screen.
+prefs.681b5b5: Availability
 prefs.689626f: DMs and group DMs
 prefs.68c2cc7: Model
+prefs.68e94e7: Slackbot Mini keyboard shortcuts
 prefs.68f4145: Message
+prefs.69616bc: The text formatting toolbar won’t show in the composer.
 prefs.6a72085: All
+prefs.6bf8f75: This address will be permanently deleted
 prefs.6c2bb73: Reply
+prefs.6cb0e4e: Send me occasional surveys
 prefs.6cb3409: Salesforce orgs
 prefs.6ccb600: Categories
 prefs.6d920a5: Ask if I want to toggle my away status when I log in after having set myself away
+prefs.6df5252: People outside your company
 prefs.6e780f3: Show workspaces in {currentTeamName}
+prefs.6e80a50: Inline media & links
 prefs.6eef664: None
 prefs.6f1133f: Meeting Assistant
 prefs.6f20659: Root message of a reply
 prefs.6f22e7e: Always show collapsed menu
+prefs.6fd2d0a: Mobile push notifications off
+prefs.6fd7bf0: We’ll hide the Translate button for messages in these languages. Nice work, polyglot.
+prefs.6fee3d5: Reminders when Later item due dates arrive
+prefs.701d315: Also notify you about:
+prefs.709fb62: Choose who can find you via Slack search. They’ll only be able to see that you’re on Slack - no personal or workspace details will be shared. <a>Learn more</a>
+prefs.70d823e: Start me at the newest message, and mark the channel read
 prefs.70f8bb9: Home
+prefs.71466a0: Channel keywords
 prefs.71b35d4: Most relevant
-prefs.720984f: Supports one click reactions
 prefs.7213cc9: Send a notification for
+prefs.73e6b75: Default translation language
+prefs.740c137: Contact your admin to add or remove Salesforce orgs.
+prefs.744fde4: Here’s an example:
 prefs.74f3969: Before
 prefs.753a22b: Notifications
+prefs.75587a3: Slack themes
+prefs.756c491: Allow others to send messages on your behalf in specific channels. Delegates you add here will see a “From” option in their message composer.
+prefs.756d9ec: Marcel
 prefs.7597767: Your emails with contacts and leads aren’t logged.
 prefs.76031dd: Thursday
 prefs.7661585: Lists keyboard interactions
+prefs.767b31d: Enable smart quotes and symbols. Type quotation marks to create curly ones. Type two hyphens to create an em-dash. Type three periods to create an ellipsis. Type a hyphen and a greater-than sign, or a less-than sign and a hyphen, to create arrows.
 prefs.767d650: Learn more about Slack Connect
 prefs.7684c07: Just mentions
+prefs.7728b21: Shorten external links
+prefs.776f372: A dock badge on Mac
 prefs.77dfd21: Cancel
 prefs.7998913: You’re in a lot of channels. So we changed your notification default to help you focus. You’ll only be notified about <strong>mentions, direct messages, and keywords</strong> from here on out.
 prefs.79ba5e1: After
 prefs.7a77991: Fangtastic
+prefs.7ab74ab: This section will appear at the top of your sidebar so you never miss a mention or message.
+prefs.7b383f3: {icon} Directories
 prefs.7bb0ddf: Task
-prefs.7c516a7: Edit your last message
+prefs.7be38db: Separate direct messages and apps from channels in sidebar
+prefs.7c6b4aa: You’ll always see mentions, reactions, and thread replies.
+prefs.7cbd8ab: {icon} Dark
+prefs.7d604d7: VIP List
+prefs.7dcccba: Delegates
+prefs.7e0e193: Enable the keyboard shortcut
+prefs.7e13ecc: The address <strong>{emailForwardingAddress}</strong> will no longer work. If you’d like, you can always request a new forwarding address.
 prefs.7eefba1: Icons only
+prefs.7f05dfc: Unblock Invitations
+prefs.7f80152: After my last meeting
+prefs.807fae6: Reminders you set
 prefs.809aced: Reaction count
+prefs.80c3052: Never
+prefs.80f9aed: Start me where I left off, and mark the channel read
 prefs.8147879: Candy Corn
 prefs.816c52f: No
 prefs.817ef1a: Get different push notifications on mobile
+prefs.81ae19f: These appear as a banner on your desktop or mobile device.
 prefs.81b886d: Customize your screen reader experience
 prefs.824d76b: Learn more
+prefs.8283e01: When you’re not active on desktop…
+prefs.8312655: You have {numSections, plural, =1 {a custom filter} other {custom filters}} for {numSections, plural, =1 {# section} other {# sections}} in your channel list
 prefs.83445b6: Add a channel
 prefs.83edd91: Indicates a reply in a thread has also been sent to the conversation.
+prefs.857b26e: Disable Address
 prefs.85e12bc: Mentions
+prefs.8646df6: Custom, depending on the section
 prefs.8709fdd: Link count
 prefs.872d1b4: Mobile notifications
+prefs.87403e6: Simplified Layout is not yet supported in Slack 6
+prefs.8743143: Privacy & visibility
+prefs.879855d: <span className="sk_foreground_max">With this checked use {shiftKey}{enterKey} to send.</span>
 prefs.87b56ec: Are you sure you want to set your verbosity settings to default?
+prefs.8801bc8: Choose your settings for each section from the sidebar
 prefs.8807c2b: Turn off
+prefs.8811a58: User group channels and sections
+prefs.883d404: Overrides normal behavior in some browsers
 prefs.886cbff: Priority
 prefs.88a7229: If you disconnect {eacConnectedEmail}, future emails and events from this account don’t appear on the activity timeline of related Salesforce records. Past emails and events remain.
 prefs.88ac2cf: Most recent
 prefs.88d8206: Start time
+prefs.88dc2b2: Still get message notifications from your VIPs, even when general notifications are paused
 prefs.8900ce1: Show full action menu on hover only
 prefs.894e1d8: Show me a confirmation when I use {modifierKey}{zKey} to unsend a message I just sent
+prefs.89b86ab: Language
 prefs.89e2391: Applies to emoji animation, GIFs, and reactions & effects in huddles and across Slack
+prefs.89e2e7d: Icons & text
 prefs.89efa12: We can automatically prompt you to add alt text to your images before sending messages. You can always turn these reminders on or off in the Accessibility section of Preferences.
+prefs.89fd697: All your conversations
+prefs.8a154ac: Type a channel name…
 prefs.8a1fc72: Edit channels
+prefs.8a7ec82: Include a preview of the message in each notification <span class="sk_dark_gray">(disable this for extra privacy)</span>
 prefs.8ad8302: Translations
 prefs.8b02f3d: Not connected
+prefs.8bf1506: {icon} Unreads
 prefs.8e3df45: Copied
+prefs.8e59f88: Collaborate with your team on sales, support and marketing.
 prefs.8ec6f7d: Enable Notifications
+prefs.9022934: Set up mobile overrides
+prefs.92898d5: Surprise me
 prefs.932eeb1: Monday
 prefs.93a5a0c: Doesn’t support one click reactions
+prefs.93c7854: Copy message text as Markdown
 prefs.93cf400: Limit message line length
 prefs.944b88d: VIP
+prefs.94a3e70: You can only add delegates in channels.
+prefs.94a4038: Automatically activate Privacy Mode when sharing your screen in a huddle or recording a clip.
+prefs.94d5186: Themes
 prefs.9622983: Caret browsing
 prefs.9747db9: Disconnect Einstein Activity Capture?
 prefs.9764196: Muted channels are greyed out at the bottom of your channel list. You’ll still see a badge in the sidebar if you’ve been mentioned.
 prefs.978e8c3: Edited
+prefs.983524e: Color Mode
 prefs.9859f22: GPT-6.1 Sol
 prefs.98f022e: Choose which parts of a message to include and the order in which they are announced.
 prefs.994c7be: Translation available
 prefs.99f8bdd: Filter conversations by:
+prefs.9a02b32: Move online users to the top of the DM section
 prefs.9a3ea05: Something went wrong. Please try again.
+prefs.9a41179: Slack uses your time zone to send summary and notification emails, for times in your activity feeds, and for reminders.
 prefs.9acc058: Simplified layout mode
 prefs.9b2261a: Search to add people, apps and workflows
 prefs.9b3cbed: Zoom
@@ -25277,47 +25569,78 @@ prefs.9b3ce53: Channel member suggestions
 prefs.9b6c1f2: All new messages
 prefs.9c70b6c: Get notified about all thread replies in this conversation
 prefs.9ce3bd4: OK
+prefs.9d7436c: Start a new line (use {modifierKey}{enterKey} to send)
 prefs.9dfd349: Preferences
+prefs.9ecc7d3: <span className="p-prefs_modal--quick_reactions_label_text p-prefs_modal--quick_reactions_radio_and_text">My most frequently used emoji</span>
 prefs.9ef9375: Recommended
 prefs.9f708f9: Use Tab to move horizontally, Enter to move vertically between cells
 prefs.9fbb94b: Slackbot
 prefs.a1e34f9: More actions
 prefs.a1e71ee: message components
 prefs.a20bf93: mobile device notifications
+prefs.a266e5c: <strong>Show a badge {imgMacDockBadge} on Slack’s icon to indicate new activity</strong>
+prefs.a306bf7: Show activity
+prefs.a359ac0: Keyboard layout
+prefs.a36ef8a: Light
 prefs.a488d0b: <strong>Note:</strong> You can set notification keywords and change your workspace-wide settings in your <a>Preferences</a>.
 prefs.a49698c: Recap
 prefs.a5aa418: Turn On
+prefs.a6a450b: No Salesforce org
 prefs.a797e30: Theme
+prefs.a7b61d9: Exclude these channels from search results
+prefs.a83a52c: Bring emails into Slack
 prefs.a91bcce: Always
+prefs.a93c477: Color hex code
+prefs.a9a1db8: Always use dark color mode when in focus mode.
 prefs.a9afbb0: Once a day
+prefs.a9d62d4: Reset All to Default
 prefs.aa0aa33: Would you like reminders to add alt text?
+prefs.aa6e3a1: When typing code with ```, {enterKey} should not send the message.
+prefs.aa78dd7: We’re always working to make Slack better, and we’d love your thoughts.
 prefs.aa7dd10: Warn me when sharing files with external organizations
 prefs.aad317c: Screen reader
-prefs.aaeb3b6: Note: You can always press {modifier_key} + {up_arrow_key} to edit your last message.
+prefs.ab807e4: Use the keyboard shortcut {shortcut} to turn Privacy Mode on and off.
+prefs.ab94764: You won’t get suggestions to add people who aren’t in the channel when you @mention them in these channels:
+prefs.aba62d0: Anyone with your email address <strong>({email})</strong>
+prefs.ac08cd4: Spellcheck
+prefs.ac28042: Reveal DMs, Activity and other views
+prefs.ac2eecb: {modKey}{fKey} and {modKey}{gKey} start a Slack search
+prefs.ac91293: Show images and files uploaded to Slack
+prefs.ace4047: {wave_emoji} Hi, I’m <span>{name}</span>
 prefs.ad69916: See What’s Changing
 prefs.ad824e8: Slime Time
+prefs.ae1ef01: Dark
 prefs.ae79993: Message is saved for later or set as a reminder.
 prefs.ae8c393: Reminders
 prefs.af5d1c8: Unable to load Einstein Activity Capture status.
 prefs.af5d649: {query}, no results found
 prefs.af74f7c: Copy
+prefs.b1d1f32: Channels with notifications set to “All new posts”
 prefs.b1e5359: Not Now
 prefs.b2222e7: Einstein Activity Capture
-prefs.b27e05e: Choose location for each download
+prefs.b25ce9a: Show images and files from linked websites
 prefs.b36ca24: Locked by an Admin
 prefs.b36ed0c: All new posts
+prefs.b3ac837: Disable this address
+prefs.b4ce41a: Exclude these channels from search results:
 prefs.b50460c: Has draft reply
+prefs.b58fc7d: Paused: I’ll ask Slackbot when I need them
 prefs.b5921f7: Follow all thread replies in this conversation
+prefs.b59de33: Deliver notifications via…
 prefs.b65463c: Connect
+prefs.b6803af: Calendar notifications
+prefs.b6826df: Get recommendations to organize your channels
 prefs.b6d5d0c: Request Customer Management
-prefs.b701146: Hello World.
 prefs.b7c3ca0: Copied!
-prefs.b82af0c: Download Location
+prefs.b7c3fe2: Defaults customized
+prefs.b7f92f6: New huddles
 prefs.b899848: Reminders from Later
-prefs.b8c96ee: ARIA Application Role Usage
+prefs.b8dd2dc: Show AI Agents in top bar
 prefs.b912626: Undo Change
+prefs.b93a696: Bounce Slack’s icon when receiving a notification
 prefs.b97c4d4: Font
 prefs.b98986e: Friendly Ghost
+prefs.b98c933: Your delegates
 prefs.b9e78ce: Muted
 prefs.ba486a5: Reminders from to-dos
 prefs.baba478: Desktop notifications are disabled
@@ -25325,93 +25648,188 @@ prefs.bbfa773: Close
 prefs.bc5dd04: Sunday
 prefs.bc7819b: Unknown
 prefs.bc8d25e: Vision assistive
+prefs.bc93370: Show Agents in direct messages
 prefs.bcdf308: Automatically read new messages in the current conversation
+prefs.bd0d3a7: Blur all conversations, including public channels, when Privacy Mode turns on.
+prefs.bd0d6bd: Only people at {topLevelTeam}
+prefs.bd1866f: {icon} System
 prefs.bd24550: Unable to load email activity capture status.
 prefs.bd2cb05: Get Started
+prefs.bd2f4e0: Additional options
+prefs.bd7b85a: (inactive for at least 10 seconds)
+prefs.bd92dab: Includes people from {topLevelTeam} and any external people you’re using Slack Connect to work with.
+prefs.bdeab70: You’ll always be able to find them in the channel section menu and they’ll pop up again if someone mentions you.
+prefs.beafafb: Mobile push notifications on
+prefs.bec84c8: Configure these tabs in the navigation bar:
+prefs.c07cf13: Set Email Notifications
 prefs.c09e9de: Attachment count
 prefs.c0b4af2: Choose how to display message actions
+prefs.c0d6b4c: If I’m not active for more than 2 weeks, send me a mobile notification, summarizing activity I’ve missed
 prefs.c0d9bc1: Manage your customers, right in Slack
 prefs.c11adfd: @you, @channel, @here
 prefs.c127a5b: Get broadcast messages
 prefs.c1ee860: Mark as read
+prefs.c327edf: You can now manage the Slack Connect invitations you’ve blocked.
+prefs.c38872a: Show one-click reactions on messages
 prefs.c38c6a2: Custom Font
+prefs.c4715cf: Start me at the newest message, but leave unseen messages unread
 prefs.c54a95c: Try It Now
 prefs.c625821: Desktop push notifications are <strong>off</strong>
 prefs.c63fd55: Email activity capture
+prefs.c66846f: Allow notifications:
 prefs.c7ba743: handy keyboard shortcuts
+prefs.c8517ea: When pasting links to places outside Slack, URLs will be shortened.
 prefs.c884b97: See more emoji
 prefs.c8a4874: Got It
+prefs.c8cc15c: Move unread items to top of sections
 prefs.c8e8b26: Ask before turning on caret browsing with F7
+prefs.c9e1cfb: Reveal Views
 prefs.c9f72c9: Connect Gmail to log your emails with contacts and leads.
+prefs.ca3f253: Desktop push notifications off
+prefs.ca9e2e0: Prompt to confirm
 prefs.caa8542: You can improve the way you use Slack by learning our {keyboardShortcutsLink}.
+prefs.cac98b5: Show <strong>JUMBOMOJI</strong>
+prefs.cb36f2e: Window gradient
 prefs.cc0ae88: Show advanced mobile overrides
+prefs.cc16559: Feeling great!
+prefs.cc64a82: Choose the language you’d like to use with Slack.
 prefs.cd5aee6: Enable Browser Notifications
+prefs.cd75abc: Even if they’re larger than 20MB
 prefs.cd7800d: End time
 prefs.cdb115e: Updated classics
+prefs.ce0c51e: Marcel Gherkins
+prefs.ce426b9: Note: this setting is for this computer only. You may need to restart Slack to receive app updates.
+prefs.ce49566: Custom theme
+prefs.cec3026: Type {firstHyphen} and {greaterThan}, or {lessThan} and {secondHyphen} to create arrows {rightArrow} {leftArrow}
 prefs.ced7d4a: Keep Editing
 prefs.cee4949: Use different settings for mobile devices
+prefs.cf03cf2: Navigation
 prefs.cf05eca: Add reaction
+prefs.cf2c95c: Organize external conversations into the External Connections section
 prefs.cfc0f27: Share file…
 prefs.cfccdef: You can switch now, before it turns on for everyone.
 prefs.cfea419: Apply
+prefs.d041191: Import Slack theme strings. We’ll adapt the colors as best we can to preserve contrast. 
+prefs.d092cd7: Always allow notifications from VIPs
 prefs.d1018aa: No experiments matching <strong>{query}</strong>
 prefs.d166e84: Friday
+prefs.d1ae6ad: VIP Notifications
 prefs.d291165: Other options
+prefs.d2972fe: Navigation Tab Appearance
+prefs.d376855: Mobile notifications 
+prefs.d393033: You’ve set specific guidance for one conversation.
 prefs.d3f0b43: Discard changes?
+prefs.d488d87: Once your admin set up Salesforce org connections, Salesforce orgs that you have access to will appear here.
 prefs.d4ac40c: <strong>Full keyboard mode</strong> (best for assistive technology)
 prefs.d56662b: Thread replies
 prefs.d56a559: Allow animations
 prefs.d5bf2d0: Already shown
 prefs.d5e96a9: Play a sound when an emoji is sent or received in a huddle
-prefs.d63cb50: Change download location
+prefs.d6135e2: waving hand
 prefs.d660049: Accessibility
 prefs.d6c9d9d: You’ve muted this channel
 prefs.d6fbc9d: Import
+prefs.d780393: You haven’t blocked any invitations from anyone yet.
 prefs.d7925e8: Halloween
+prefs.d7a6575: Makes navigation tabs smaller, and automatically turns off numerical badges.
+prefs.d7b6631: Get help
+prefs.d833152: Meg
 prefs.d87b600: Reply count
+prefs.d8fe45f: Paste your legacy theme colors
 prefs.d936cac: Frankenstein
+prefs.d9741cf: /slackfont custom fonts are not officially supported by Slack
+prefs.d9a2c33: Show profile photos next to DMs
+prefs.dae0896: Darker sidebars
 prefs.dbadfe6: A Workspace Owner has restricted who can post to {channelName} to admins and/or owners. These notifications can not be ignored.
+prefs.dc7d71e: Flash window when a notification is received
+prefs.dcbf205: When typing code with three backticks, Enter should not send the message. With this checked use Shift + Enter to send
 prefs.dcf07a3: Your browser does not support desktop notifications. <a>Try using our app instead.</a>
 prefs.dd6a02a: Ctrl
-prefs.ddade2b: Move focus to the message list, only if the message field is empty
+prefs.dda174c: Additional calendar controls
 prefs.de25818: Your manager
 prefs.de3f125: Download location
 prefs.de598e8: Your emails with contacts and leads are saved to the matching records.
 prefs.de984c4: Connected to {eacConnectedEmail}
+prefs.df18c0d: Leo Hao
 prefs.df70fc7: Production
+prefs.df736f5: Type {doubleHyphen} to create an em-dash {emDash}
 prefs.df9983f: Einstein Activity Capture already logs your email.
+prefs.dfc8309: Sounds & appearance
 prefs.dff1854: Image alt text
+prefs.e065603: Release channel
 prefs.e0761ff: <strong>Data entry mode</strong> (default)
 prefs.e0e816d: You’ll see a banner when new messages come in.
 prefs.e17618b: Warn me about potentially malicious links
+prefs.e2b4071: Type {threePeriods} to create an ellipsis {ellipsis}
+prefs.e3d6ba0: Enable spellcheck on your messages and canvases
+prefs.e472fab: Separate private channels from public ones in sidebar
+prefs.e54eb7b: <span className="p-prefs_modal--quick_reactions_label_text p-prefs_modal--quick_reactions_radio_and_text">Custom</span>
+prefs.e572837: Choose the default language you’d like to translate into.
 prefs.e57fdbe: Get notified about every new thread and its replies.
+prefs.e588e29: You can also choose how individual sections are sorted directly from your sidebar.
 prefs.e5a176a: Active only
+prefs.e5ba863: Operating System
+prefs.e60b35a: Start in External demo mode
 prefs.e6ba0dd: Unreads
 prefs.e6ea411: After every meeting
+prefs.e774933: When left idle 
+prefs.e817a1f: Send to Slack <{emailForwardingAddress}>
 prefs.e963907: Remove
+prefs.e98f5a9: Desktop push notifications on
 prefs.e9b450d: Done
+prefs.ea8b9ad: Create VIP unreads section
+prefs.ea948eb: Privacy Mode
 prefs.eb07e10: We’ve turned down the noise
+prefs.eb0b04f: Group channels will be organized in your sidebar under <strong>{usergroupName}</strong>. Channels you already have organized in a custom section will stay put. You can re-organize channels or remove this section for yourself anytime.
+prefs.ec1cfad: Notification sound (huddles)
+prefs.ec8e606: Enable auto-detection
 prefs.ed28e06: Disconnect
+prefs.ee1abaf: Contact sharing
 prefs.eea79af: Time zone
 prefs.eec71d6: Use Tab to move between interactive elements, Enter to edit
+prefs.eef25f5: Channels alphabetically and DMs by recent activity
 prefs.eef3a34: Reset to Default
 prefs.eefa363: {font} (Default)
+prefs.ef36fe1: Set time zone automatically
 prefs.efc007a: Save
+prefs.f01b2bf: Organize group channels into a shared section in Home. These are the sections you’ve previously removed from your sidebar, but can add back, if you’d like.
 prefs.f034e50: If you want desktop or mobile notifications for thread replies, update your settings in <a>Preferences</a>.
 prefs.f03b60f: Beta
+prefs.f03ee7a: Include thread replies in badge counts on Activity
+prefs.f0c3cf8: {icon} Slackbot
+prefs.f10af92: {icon} Drafts & sent
+prefs.f185e6f: Languages you know
 prefs.f1b1f5c: Direct Messages
 prefs.f211652: Remind me to add an image description on image uploads
+prefs.f299115: You have {numSections, plural, =1 {a custom sort setting} other {custom sort settings}} for {numSections, plural, =1 {# section} other {# sections}} in your sidebar.
+prefs.f34d5b3: Choose who’s allowed to share your contact info — so they can introduce you to people outside {topLevelTeam}. {learnMoreLink}
+prefs.f38a232: Convert my typed emoticons to emoji, so :D becomes {smileEmoji}
+prefs.f3d580e: Permanently show hover actions
 prefs.f5171c9: Sidebar
 prefs.f535054: Follow every thread
 prefs.f65b78c: Alt text reminders
+prefs.f723fd6: Remove exception for {channelName}
+prefs.f73c820: Search for a person to add as a delegate
+prefs.f76ca59: Notification sound
 prefs.f81d5dc: Unable to update your notification preferences. Please try again later.
+prefs.f85d29f: Send notifications to my <t1>mobile devices</t1>:
 prefs.f931216: Pinned
+prefs.f9c56b4: System navigation
+prefs.f9c9a74: Use commas to separate each keyword. Keywords are not case sensitive.
+prefs.fa15332: Mute all messaging sounds from Slack
 prefs.fa2984b: Save Changes
-prefs.fa7af7d: Team photo
+prefs.fa893d8: Clean
+prefs.fa96265: Each new search defaults you to the option you last used
+prefs.fb0425f: Sort channels into sidebar sections automatically
 prefs.fb6fc48: Warn me when sharing canvases with external organizations
+prefs.fb76972: <strong>{label}</strong> Default
 prefs.fbb97f0: Be notified anytime someone uses {atChannel} or {atHere}.
+prefs.fbcd883: Desktop notifications 
 prefs.fd316b7: Recently viewed
 prefs.fd5a109: To change notification sounds, go to {notificationsLink}
+prefs.fe5b5d4: Display muted items outside of sidebar menus
+prefs.fe9ac45: Invalid theme string
+prefs.ff70653: Select the tabs you want to show, and drag to reorder them. At smaller window sizes, not all selected tabs may appear.
 presence.35f483e: Away, notifications snoozed
 presence.4c34541: You’re currently set to away, but it looks like you’re back. Want to update your availability?
 presence.4fae892: Away
@@ -25520,6 +25938,7 @@ privacy_mode.d7c4e8b: Anything outside Slack
 privacy_mode.dcfabac: Private channel
 privacy_mode.dd327fa: Privacy Mode is off.
 privacy_mode.ea0b12d: Privacy Mode is on
+privacy_mode.ea948eb: Privacy Mode
 privacy_mode.fc7f864: Direct message
 private_message_forwarding.095ee47: We’re unable to open this link
 private_message_forwarding.4b6837d: This link opens a channel section that you don’t have access to, or something else went wrong.
@@ -25530,7 +25949,6 @@ private_message_forwarding.bda6078: This link opens a message or conversation th
 private_message_forwarding.dff6215: This link opens a template that you don’t have access to, or that’s been deleted.
 pro_upgrade_ny_promo.0a3e48a: And more
 pro_upgrade_ny_promo.36ef7d2: Limited offer
-pro_upgrade_ny_promo.40b07ed: Get Business+ {discountPercent}% Off
 pro_upgrade_ny_promo.4721064: AI search
 pro_upgrade_ny_promo.5b7f7f2: Slackbot (personal AI agent)
 pro_upgrade_ny_promo.754843b: SAML-based single sign-on
@@ -28204,7 +28622,6 @@ search.7f94c4f: Enter keyword…
 search.7ff2a8e: <b>Connected!</b> Results from connected apps will now start appearing in search. Manage or connect more apps here, anytime.
 search.7ff5a6d: Sections
 search.80001eb: Exclude deactivated accounts
-search.8050cd9: )),n=(0,i.useCallback)(()=>{e((0,cB.n)())},[e]);return(0,a.jsx)(G.A,{cursor:
 search.80d0ba1: Manage agents, apps, and workflows
 search.817b79b: Creator
 search.81c0d91: Activity
@@ -28278,6 +28695,7 @@ search.932eeb1: Monday
 search.9359a2b: In this channel
 search.93f80e0: Slack AI doesn’t have a good answer for that right now
 search.9417380: Channel results
+search.948fe06: direct messages
 search.94aa291: , {fileType}
 search.94cd30e: You’re seeing this because you asked a question or used at least four words in your search.
 search.94dadf0: Channel Templates
@@ -28739,6 +29157,7 @@ segmented_team_creation.4550f68: Choose a plan
 segmented_team_creation.b0bf6d1: Recommended for you
 select.08d7aa3: Select an option
 select.109d3b6: {tokenLabel} added
+select.1ed0b58: Selected items
 select.247fd63: Clear selection
 select.311c2f6: {query} selected
 select.444a2fa: {tokenLabel} removed
@@ -29861,6 +30280,7 @@ shortcuts_flexpane.c7baa85: Remind me about this message
 shortcuts_flexpane.caef62a: Messaging
 shortcuts_flexpane.cd0af6c: No matches
 shortcuts_flexpane.cea3a12: Start or end a Slackbot voice call
+shortcuts_flexpane.cf03cf2: Navigation
 shortcuts_flexpane.cfed893: Huddles
 shortcuts_flexpane.d3af611:   and click message
 shortcuts_flexpane.d4ae988: Mark a message as unread
@@ -31658,6 +32078,7 @@ sk_banner.70afe9e: Dismiss
 sk_banner.bbfa773: Close
 sk_banner.e9c4556: Warning
 sk_banner.ecb26f4: Urgent
+sk_calendar.cf03cf2: Navigation
 sk_carousel.7e20641: {current} of {total}
 sk_carousel.8e53512: Previous slide
 sk_carousel.9ef0a58: carousel
@@ -32817,6 +33238,7 @@ slack_first_crm.d684fd6: This integration is no longer active. Remove it to set 
 slack_first_crm.d6b45b1: Couldn’t verify email
 slack_first_crm.d7376e5: Remove Email
 slack_first_crm.d73f4bd: Automatically log interactions with contacts
+slack_first_crm.d79cae7: Connect an existing Salesforce organization
 slack_first_crm.d80610a: Step 2 of 3
 slack_first_crm.da7d302: Please complete EAC connection process.
 slack_first_crm.db3c648: { memberName } is now a Salesforce user and can manage records and lists. You can limit management to just records, or expand permissions to configure all of Salesforce, including adding new users.
@@ -33840,6 +34262,7 @@ slackbot-mini.a3a5ad0: Deep research
 slackbot-mini.a63e551: Start Meeting Assistant
 slackbot-mini.a87dd8c: Capturing your huddle
 slackbot-mini.ad35bb5: What did the last speaker say?
+slackbot-mini.adbfb2f: Slackbot Mini
 slackbot-mini.b15ab59: What did I miss in the last few minutes?
 slackbot-mini.b2d0419: Input cleared
 slackbot-mini.b337a15: Summarize the discussion up to now
@@ -35086,6 +35509,7 @@ slides.f451c1f: Image overlay text
 slides.f6b935a: Unit
 slides.f71cfe4: Chart caption
 slides.f98b8b4: Stop and discard recording?
+slides.fa893d8: Clean
 slides.fa8fc04: Discard changes
 smart-invites-actions-menu.dd3c9b9: Don’t show me again in this workspace
 smart-invites-actions-menu.f502c8b: Don’t show me again in this channel
@@ -35650,7 +36074,6 @@ surface-tab.03a322d: Open in split view
 surface-tab.04338eb: The dashboard owner’s Salesforce sign-in has expired.
 surface-tab.077b770: The data source couldn’t be refreshed.
 surface-tab.07b032b: Unread
-surface-tab.08a7c24: Couldn’t open comments. Please try again.
 surface-tab.09ca55c: Share
 surface-tab.09fef5d: Failed
 surface-tab.153d7a5: Comment
@@ -35705,6 +36128,7 @@ surface-tab.7f6f892: {name}: {reason}
 surface-tab.84c3359: This data source’s tool isn’t available.
 surface-tab.859005b: Add To-do
 surface-tab.86c0a35: More options
+surface-tab.8913d73: View {count, plural, =1 {# data source} other {# data sources}}
 surface-tab.8b6955f: Surface not found
 surface-tab.8e3df45: Copied
 surface-tab.8edf62c: {count, plural, =1 {# source} other {# sources}}
@@ -39471,6 +39895,7 @@ workflow_builder.804f873: Connect a Salesforce org to add conditions
 workflow_builder.805e86a: Errors
 workflow_builder.808d7dc: Default
 workflow_builder.80b2f55: equals
+workflow_builder.80c3052: Never
 workflow_builder.80f6708: Set Up Variables
 workflow_builder.811bc46: Child Object {index}
 workflow_builder.8137500: Private channels are disabled for this trigger. Contact an admin for access or remove private channels to continue.
@@ -40591,6 +41016,7 @@ workspace_apps_manage.0c6c410: Optional
 workspace_apps_manage.0cbfe7c: Slack can talk to {name}. Continue to name it and add it.
 workspace_apps_manage.0cc162e: Only you can message or mention it.
 workspace_apps_manage.0d4ceff: React to messages
+workspace_apps_manage.0d4fc81: Add to workspace
 workspace_apps_manage.0d8456b: Couldn’t reach an agent at this URL. Check the URL and try again.
 workspace_apps_manage.0e8328c: You can try this agent, but only an admin can add agents to this workspace.
 workspace_apps_manage.0e9111a: Check URL
@@ -40664,6 +41090,7 @@ workspace_apps_manage.2a02ed5: Describe the API or paste a link to its docs, or 
 workspace_apps_manage.2a1bea9: Name the agent and request it
 workspace_apps_manage.2a42a3f: Request sent. Admins will review it.
 workspace_apps_manage.2a5607b: {workspaceName} workspace
+workspace_apps_manage.2af8096: Anyone here can message or mention it, and it signs in as you for all of them.
 workspace_apps_manage.2b2aa0b: Describe the API or paste a link to its docs below, or write the setup yourself.
 workspace_apps_manage.2b92ba0: Please enter a valid URL.
 workspace_apps_manage.2c05c3f: Couldn’t check whether this agent is already connected. Try again.
@@ -40672,6 +41099,7 @@ workspace_apps_manage.2cc6b45: Couldn’t save the key, so the agent wasn’t ad
 workspace_apps_manage.2d750dd: Specific people
 workspace_apps_manage.2e02623: Continue
 workspace_apps_manage.2e8ba77: The agent answered with an error. Check Details to see what it said.
+workspace_apps_manage.2f97930: Where do I find the agent card URL? <a>Learn more</a>
 workspace_apps_manage.2fbf605: Slack AI is reading what the agent sent back.
 workspace_apps_manage.3028362: Slack worked this out from the agent’s API. Check it and change what isn’t right.
 workspace_apps_manage.3090185: Review agent details
@@ -40687,10 +41115,12 @@ workspace_apps_manage.33d371b: This URL doesn’t point to a valid agent card. C
 workspace_apps_manage.34ac019: Try It First
 workspace_apps_manage.34df966: This agent is already in this workspace. Find it under Apps.
 workspace_apps_manage.34f3cb4: More than one connected Salesforce org can reach this agent. Try again later.
+workspace_apps_manage.35792e2: Everyone in the workspace who uses this agent will use your key or password, so the agent acts as you for everyone.
 workspace_apps_manage.36f4ee5: Not set yet. Say where the reply is under Advanced.
 workspace_apps_manage.3745251: Request canceled
 workspace_apps_manage.38cbf1b: The reply from {path}, as it streams in.
 workspace_apps_manage.38d5d11: JSONPath to the user identifier in the response (ex. $.id, $.email, $.user.id).
+workspace_apps_manage.38fdade: Everyone in your workspace will be able to use this agent, so an admin must approve it first.
 workspace_apps_manage.391d642: Access key
 workspace_apps_manage.39685f4: Slack checks what Slack AI wrote and asks it to fix any mistakes. This can take up to a minute.
 workspace_apps_manage.39d079f: What kind of agent is it?
@@ -40725,6 +41155,7 @@ workspace_apps_manage.472aa81: No agent card at this URL.
 workspace_apps_manage.477abc6: Slack couldn’t reach the agent. Check that the address is right and the server is running.
 workspace_apps_manage.47a5b7a: Where it can be used
 workspace_apps_manage.47e1b2f: Share with everyone
+workspace_apps_manage.483961f: It signs in as you, so only you can message or mention it.
 workspace_apps_manage.48f88ac: Something else
 workspace_apps_manage.48fd13d: Can’t open this request here. Review it on the <a>Requests page</a>.
 workspace_apps_manage.491a5a6: This request has already been handled.
@@ -40732,6 +41163,7 @@ workspace_apps_manage.49258b1: Keep Saved Password
 workspace_apps_manage.494beff: The account identifier must be a JSONPath expression, like $.id.
 workspace_apps_manage.49adf86: Slack read the docs and put their text in the box, so you can add detail and try again.
 workspace_apps_manage.4a261a2: Couldn’t save where this app can be used. Try again.
+workspace_apps_manage.4a3c8b8: The authorization or token URL doesn’t match the one in the agent card. Check the card and try again.
 workspace_apps_manage.4a4ce8e: The domains this app has configured aren’t available, so they aren’t listed.
 workspace_apps_manage.4aedf1e: The access requested for this app can’t be applied. It might include someone or a user group you can’t give access to. Try again. If the problem continues, deny the request and ask for a new one.
 workspace_apps_manage.4b0b86f: Remembers
@@ -40744,6 +41176,7 @@ workspace_apps_manage.4c5a9ba: Slack sent the same conversation ID with a follow
 workspace_apps_manage.4cd5be3: Sign-in
 workspace_apps_manage.4d3d35e: Workflow Builder steps
 workspace_apps_manage.4d613e6: Slack hasn’t had a reply with these changes yet. Save anyway?
+workspace_apps_manage.4dc3f32: Paste your A2A agent card JSON
 workspace_apps_manage.4e1ba7e: People may get errors when they message it. Try it first to check that Slack can read its replies.
 workspace_apps_manage.4e69426: This workspace only allows apps from the Slack Marketplace, so an admin has to add this agent.
 workspace_apps_manage.4e7015b: Your agents
@@ -40780,6 +41213,7 @@ workspace_apps_manage.59885fb: Checking the URL…
 workspace_apps_manage.59c6a64: Hide token
 workspace_apps_manage.5a21d11: Fill in how Slack sends a message and reads the reply under Advanced, then try the agent.
 workspace_apps_manage.5a4b2f5: Restarted an expired session
+workspace_apps_manage.5b3460f: This workspace doesn’t allow this agent.
 workspace_apps_manage.5b40d58: Check the details and save
 workspace_apps_manage.5b83c32: Ex. https://provider.com/oauth/token
 workspace_apps_manage.5bf64a2: Filter permissions
@@ -40813,6 +41247,7 @@ workspace_apps_manage.667c4ba: High risk
 workspace_apps_manage.6700697: Couldn’t load the access requested for this app.
 workspace_apps_manage.674b4ca: You haven’t added any agents.
 workspace_apps_manage.6765d82: {name} replied: {reply}
+workspace_apps_manage.67e593b: It signs in with your client ID and secret, so only you can message or mention it.
 workspace_apps_manage.68c2cc7: Model
 workspace_apps_manage.6995157: Slack uses the new one once you save your changes.
 workspace_apps_manage.69b805c: Enter the password.
@@ -40857,7 +41292,6 @@ workspace_apps_manage.7b519ad: Add the agent card JSON.
 workspace_apps_manage.7b55d10: Slack reached the agent
 workspace_apps_manage.7beb712: Slack AI isn’t available here, so paste a link to an OpenAPI document, or write the setup yourself.
 workspace_apps_manage.7c63bb6: Loading agent card…
-workspace_apps_manage.7c69495: Add an AI agent
 workspace_apps_manage.7d38bd8: Fix It with Slack AI
 workspace_apps_manage.7de45aa: Slack drafted how to talk to the agent from the docs. Check the summary.
 workspace_apps_manage.7e4a94a: Add this redirect URL to the OAuth client at the agent’s provider.
@@ -40893,6 +41327,7 @@ workspace_apps_manage.8de39b4: Test message
 workspace_apps_manage.8e36d6d: Slack AI drafted how to talk to the agent. Check the summary.
 workspace_apps_manage.8e3df45: Copied
 workspace_apps_manage.8e424ae: Edit agent
+workspace_apps_manage.8e6e6f9: Everyone in the workspace
 workspace_apps_manage.8f183c4: The agent is limiting requests right now. Wait a moment, then try again.
 workspace_apps_manage.8f64847: Automatic update · {timeAgo}
 workspace_apps_manage.8f82e32: Deny {appName}?
@@ -40900,6 +41335,7 @@ workspace_apps_manage.905cb32: You
 workspace_apps_manage.90f7659: Retry Deny
 workspace_apps_manage.9183fca: Add Anyway
 workspace_apps_manage.9193e91: (opens in new tab)
+workspace_apps_manage.91c6185: This agent needs a key with every request. Go back and enter one under Authentication.
 workspace_apps_manage.924e1c4: Use PKCE
 workspace_apps_manage.928515b: The agent rejected the credential. Check the header name and secret.
 workspace_apps_manage.93039e6: Not set
@@ -40910,6 +41346,7 @@ workspace_apps_manage.9575876: Show token
 workspace_apps_manage.958c084: Read mentions
 workspace_apps_manage.966eaca: Request Anyway
 workspace_apps_manage.9707fc9: The agent answered, but not in a form Slack could read. Check Details to see what came back.
+workspace_apps_manage.97523a0: Couldn’t save the OAuth client, so the agent wasn’t added. Try again.
 workspace_apps_manage.979bb1a: Token URL
 workspace_apps_manage.97b0a0d: Ready to connect. Each person signs in with their own account the first time they use this agent.
 workspace_apps_manage.9884cf5: Guests can’t add agents to this workspace.
@@ -40919,6 +41356,7 @@ workspace_apps_manage.993442e: For an API that expects a word like Token before 
 workspace_apps_manage.9a4030d: Enter the client ID.
 workspace_apps_manage.9a46607: This is how people see the agent in Slack. You can change it later.
 workspace_apps_manage.9b0e724: Slack AI drafted this from what you described. Check it and change what isn’t right.
+workspace_apps_manage.9b79be0: Everyone in the workspace who uses this agent will use your client ID and secret, so the agent has your app’s access for everyone.
 workspace_apps_manage.9bc2575: Send
 workspace_apps_manage.9d8ffd0: Slack couldn’t work this API out on its own. Paste a link to its OpenAPI document below, or write the setup yourself.
 workspace_apps_manage.9dd59ff: Canceling…
@@ -40928,7 +41366,7 @@ workspace_apps_manage.9fef5f5: The agent answered, but Slack didn’t find a rep
 workspace_apps_manage.a0d641b: Domains
 workspace_apps_manage.a1fdf1d: (on behalf of a user)
 workspace_apps_manage.a22cbc9: The agent kept its session for a follow-up
-workspace_apps_manage.a2e8def: Where do I find the agent URL? <a>Learn how to connect an agent</a>
+workspace_apps_manage.a2d02ef: Your admins see this with your request.
 workspace_apps_manage.a376af3: Slack AI is reading the docs.
 workspace_apps_manage.a41b858: Enter key
 workspace_apps_manage.a4b695e: Acts on your behalf
@@ -40978,11 +41416,11 @@ workspace_apps_manage.b58f962: Slack read its reply
 workspace_apps_manage.b65463c: Connect
 workspace_apps_manage.b6fa060: Slack AI drafted this from the API’s description. Check it and change what isn’t right.
 workspace_apps_manage.b74bdee: Finish
+workspace_apps_manage.b7b8a2f: Signing in with an OAuth client isn’t available in this workspace yet. Ask an admin to add this agent.
 workspace_apps_manage.b8088f8: Only an admin can share agents in this workspace. Ask an admin to share {name}.
 workspace_apps_manage.b829f95: Slack AI is looking for a fix…
 workspace_apps_manage.b838120: The address of the agent’s API, or of the site it runs on.
 workspace_apps_manage.b8c4eee: An admin approves agents in this workspace. This is how people see it in Slack once it’s approved.
-workspace_apps_manage.b918b8f: A2A agent URL
 workspace_apps_manage.b9b41b0: Add channels
 workspace_apps_manage.b9c735e: Add people
 workspace_apps_manage.ba0ef4c: Hide client secret
@@ -41062,6 +41500,7 @@ workspace_apps_manage.d45cdc2: The reply from {path}, all at once.
 workspace_apps_manage.d5b012b: Check that the agent replies
 workspace_apps_manage.d639cd7: MCP server domains for {appName}
 workspace_apps_manage.d68034b: This app is no longer available, so it can’t be denied. Go back and cancel the request instead.
+workspace_apps_manage.d70ea27: A2A agent card URL
 workspace_apps_manage.d747b8e: Add groups
 workspace_apps_manage.d850ee1: New password
 workspace_apps_manage.d88671f: Paste a link to the API’s docs first.
@@ -41091,7 +41530,6 @@ workspace_apps_manage.e3d92ad: No matches found.
 workspace_apps_manage.e40123b: Hide password
 workspace_apps_manage.e428d5f: Find the agent
 workspace_apps_manage.e51b7a9: Change how Slack signs in
-workspace_apps_manage.e5a7afd: Where do I find my agent card JSON? <a>Learn how to connect an agent</a>
 workspace_apps_manage.e6d8a33: What Slack asks to be allowed to do. Separate them with spaces.
 workspace_apps_manage.e6f82b7: Slack needs to know where the session ID is in the agent’s reply. Set {path} under Advanced.
 workspace_apps_manage.e7596a0: Direct messages
@@ -41112,6 +41550,7 @@ workspace_apps_manage.edf1cf7: Couldn’t send your request. Try again.
 workspace_apps_manage.ee1acfa: Authentication
 workspace_apps_manage.ee39282: The credential header name or secret contains characters that aren’t allowed.
 workspace_apps_manage.ef39749: Keep Saved Key
+workspace_apps_manage.ef4490f: You can’t add agents to this workspace.
 workspace_apps_manage.efb545d: Manual OAuth
 workspace_apps_manage.efc007a: Save
 workspace_apps_manage.efcc1a8: Next, choose how Slack signs in, then describe how the API works.
@@ -41124,9 +41563,9 @@ workspace_apps_manage.f219cc0: Reason
 workspace_apps_manage.f2a0aa3: The agent’s address must be a public https URL.
 workspace_apps_manage.f4fe031: {channels} · Not available in DMs
 workspace_apps_manage.f6b5a81: Go to Sign In
+workspace_apps_manage.f6bb52e: Where do I find the agent card JSON? <a>Learn more</a>
 workspace_apps_manage.f6fab23: Password saved
 workspace_apps_manage.f75d5a5: Couldn’t check whether this agent has already been added. Try again.
-workspace_apps_manage.f7922ef: Paste your A2A agent’s JSON
 workspace_apps_manage.f7cbbce: Identity URL
 workspace_apps_manage.f7f4ce3: When enabled, {appName} can install managed apps built with the agent builder platform for {appName}, without requiring admin approval for each one. Managed apps are limited to bot scopes only, and this permission can be revoked at any time from your automated app approval rules.
 workspace_apps_manage.f7ff9e8: Hello
@@ -41135,6 +41574,7 @@ workspace_apps_manage.f8a0f87: The agent won’t see earlier messages. Slack sen
 workspace_apps_manage.f8b4643: You changed where this app can be used, and you don’t have permission to manage channels. Keep the requested channels, or ask an admin with that permission to approve this request.
 workspace_apps_manage.f9c9d8c: Request for {appName} cancelled.
 workspace_apps_manage.fa09e8a: Slack needs somewhere to send the thread ID. Add {threadId} to the URL, a header or the request under Advanced.
+workspace_apps_manage.fa1633f: Anyone here can message or mention it, and it signs in with your client ID and secret for all of them.
 workspace_apps_manage.fa2984b: Save Changes
 workspace_apps_manage.fa5f76a: Couldn’t read its reply
 workspace_apps_manage.fac6c6e: Approve {connectorName} for workflows
@@ -41142,6 +41582,7 @@ workspace_apps_manage.fb78187: All channels except specific channels
 workspace_apps_manage.fbc5aa9: This agent’s card asks for an API key, so the agent may refuse requests without one.
 workspace_apps_manage.fc9225a: Internal
 workspace_apps_manage.fca3101: Paste a curl command, an example request and reply, or a link to the API’s docs or OpenAPI document. Slack removes keys and tokens before Slack AI reads anything.
+workspace_apps_manage.fd2139b: Why do you need it?
 workspace_apps_manage.fdb1712: This is how Slack talks to the agent now. Change what you need, then try it.
 workspace_apps_manage.fdcc910: Redirect URL copied
 workspace_apps_manage.fdfef25: Add workspaces
