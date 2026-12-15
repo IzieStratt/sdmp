@@ -39,7 +39,6 @@ action:addEventForDay
 action:addExternalTeamId
 action:addFeedbackFileId
 action:addFeedbackPendingFileId
-action:addFetchedRoleMemberId
 action:addFile
 action:addFileIdsToProcessing
 action:addFileMessages
@@ -269,9 +268,7 @@ action:clearBannerMessageForList
 action:clearBulkItems
 action:clearCalendarEvent
 action:clearCanvasContentDraftViewRequest
-action:clearChannelData
 action:clearChannelHistory
-action:clearChannelIds
 action:clearChannelJoinInviterId
 action:clearChannelJoinRequestsList
 action:clearChannelMembershipInfo
@@ -304,7 +301,6 @@ action:clearEmails
 action:clearError
 action:clearExternalGuestPrejoin
 action:clearFailureInducingRequest
-action:clearFetchedRoleMemberIds
 action:clearFieldToResumeEditing
 action:clearFileMessages
 action:clearFiles
@@ -344,7 +340,6 @@ action:clearMessagesToAnnounce
 action:clearNewBadge
 action:clearNewMentionFlagForChannel
 action:clearObjects
-action:clearOrgExternalMemberIds
 action:clearOriginalSearchQuery
 action:clearPeekViewList
 action:clearPendingAutoInitThreadTarget
@@ -380,7 +375,6 @@ action:clearSegmentedOfferEligibility
 action:clearSelectedApp
 action:clearSelectedAppId
 action:clearSelectedDraftIds
-action:clearSelectedMembers
 action:clearSendingInvitesForDraft
 action:clearSerializedData
 action:clearSerializedDataForKey
@@ -473,7 +467,6 @@ action:deleteBulkBookmarksFromStore
 action:deleteBulkItem
 action:deleteBulkItems
 action:deleteCachedRecordsBySalesforceOrgId
-action:deleteChannelCountsForMemberFromStore
 action:deleteChannelEmail
 action:deleteChannelSection
 action:deleteCurrentChannelTabInner
@@ -505,7 +498,6 @@ action:discardRecordUpdateError
 action:discardUnsavedActions
 action:disconnected
 action:disconnectHuddlesFromMediaServer
-action:disconnectOrgExternalMember
 action:disconnectPendingFileFromDraft
 action:disconnectPendingFileFromMessage
 action:dismissAssistiveSummaryInline
@@ -890,7 +882,6 @@ action:removeChannelFromRecents
 action:removeChannelJoinRequest
 action:removeChannelManagers
 action:removeChannelPrefix
-action:removeChannels
 action:removeChannelSectionChannels
 action:removeCodeChannelPullRequest
 action:removeCodeChannelPullRequestComment
@@ -968,7 +959,6 @@ action:removeNuxKickoffThreadTs
 action:removeObjects
 action:removeOfflineSystemMessage
 action:removeOrganization
-action:removeOrgExternalMember
 action:removeOrgWideTemplatePropFromFile
 action:removeOriginalMessage
 action:removePendingClear
@@ -1099,7 +1089,6 @@ action:resetCommands
 action:resetConnectInvites
 action:resetConnectorsLoadedFlag
 action:resetCurrentEnterpriseWorkspacesData
-action:resetCursorMark
 action:resetDigests
 action:resetDisplayRulesCollapsedSections
 action:resetDomainVerificationRecords
@@ -1446,7 +1435,6 @@ action:setChannelsSelectedWorkspaceId
 action:setChannelsSort
 action:setChannelStarred
 action:setChannelSuggestedSections
-action:setChannelSummaryNuxCoachmarkEligible
 action:setChannelTabDefaultRefineView
 action:setChannelTabIdToHighlight
 action:setChannelTeams
@@ -1710,7 +1698,6 @@ action:setFocusTopicsErrored
 action:setFocusTopicsRateLimited
 action:setFollowUpSuggestion
 action:setForceRefetchOnNextMount
-action:setForceShowChannelSummaryNuxCoachmark
 action:setFormError
 action:setFullSearchActiveRecordIds
 action:setFunctionLogFilters
@@ -1745,7 +1732,6 @@ action:setHasImportedGoogleContacts
 action:setHasInitialActivityFeedLoaded
 action:setHasInvalidEmailInput
 action:setHasKeyboardFocus
-action:setHasLoadedMembersInitially
 action:setHasMissingVariableData
 action:setHasNewLaunchpadRecommendations
 action:setHasNewUnreadsFeedTs
@@ -1873,7 +1859,6 @@ action:setIsFetchingFilters
 action:setIsFetchingHandraiseStatus
 action:setIsFetchingHeaderImage
 action:setIsFetchingHighlightedSections
-action:setIsFetchingMoreMembers
 action:setIsFetchingMoreUsers
 action:setIsFetchingRelevantRecordOptionsForOrg
 action:setIsFileEditMode
@@ -1893,7 +1878,6 @@ action:setIsHuddleWorkspaceRepositioned
 action:setIsImportInProgress
 action:setIsImportWaitingForCsvMapping
 action:setIsInitialActivityFeedPending
-action:setIsInitialApiError
 action:setIsInproductTeamCreationStateMachineLoaded
 action:setIsJoinerOnboardingNuxSession
 action:setIsLoaded
@@ -1905,7 +1889,6 @@ action:setIsLoadingChannels
 action:setIsLoadingComprehensibleInvitesEligibility
 action:setIsLoadingContactLookup
 action:setIsLoadingInitialSelectedMembers
-action:setIsLoadingMembers
 action:setIsLoadingMembersInUserGroup
 action:setIsLoadingNewPage
 action:setIsLoadingNewQuery
@@ -1951,10 +1934,8 @@ action:setIsSorting
 action:setIsSsoRequired
 action:setIsSubmittingInvites
 action:setIsSubmittingRegenerateRequest
-action:setIsSubsequentApiError
 action:setIsSummarizing
 action:setIsSwitchingWorkspaces
-action:setIsThemePreviewActive
 action:setIsThreadOpen
 action:setIsTodayItemsLoading
 action:setIsTrialDeepLinkEnabled
@@ -2083,7 +2064,6 @@ action:setMeetingsListError
 action:setMeetingsListLastFetched
 action:setMeetingsListLoading
 action:setMegaphoneNotification
-action:setMemberChannelCounts
 action:setMemberIdsForOrgUserGroupPage
 action:setMemberLoading
 action:setMembers
@@ -2102,8 +2082,6 @@ action:setMembersDataTimeRange
 action:setMembersDataVisibleColumns
 action:setMemberSortOptions
 action:setMembersSearchTerm
-action:setMembersTableFilter
-action:setMembersTableFilterQuery
 action:setMembersToInviteList
 action:setMessageAndChannel
 action:setMessageSpacing
@@ -2178,7 +2156,6 @@ action:setOrgAuthNone
 action:setOrgAuthOk
 action:setOrgDefault
 action:setOrgHasUserGroups
-action:setOrgMembers
 action:setOrgMembersAuthFilter
 action:setOrgMembersError
 action:setOrgMembersFirstPage
@@ -2556,7 +2533,6 @@ action:setSlackbotDmChannelId
 action:setSlackbotExcludedChannelIds
 action:setSlackbotMiniDictating
 action:setSlackbotMiniKeyboardShortcut
-action:setSlackbotMiniNuxImpressionCount
 action:setSlackbotMiniOpened
 action:setSlackbotModelOverride
 action:setSlackbotNoResultsDraft
@@ -2620,9 +2596,6 @@ action:setSuppressAutoInitThread
 action:setSystemSyncInternal
 action:setSystemTheme
 action:setTab
-action:setTableFilterOrganization
-action:setTableFilterQuery
-action:setTableSortDirection
 action:setTabOnly
 action:setTabScrollPosition
 action:setTabsOpenStateForSurface
@@ -2848,7 +2821,6 @@ action:togglePerformanceMonitor
 action:togglePinWithUnpinConfirmationCircular
 action:toggleShowAiPromptSummaryTranslation
 action:toggleShowAiTranslation
-action:toggleShowOnlySelected
 action:toggleTodoSectionCollapsed
 action:toggleVideo
 action:toggleWikiGroup
@@ -2947,7 +2919,6 @@ action:updateContainerForHistoryEntry
 action:updateContentShareConnectivityFeedback
 action:updateCounts
 action:updateCountsLastFetched
-action:updateCountsWithRemovedChannels
 action:updateCurrentDndStatuses
 action:updateCurrentMemberSnooze
 action:updateCurrentRoute
@@ -3062,7 +3033,6 @@ action:updateScopesReason
 action:updateSectionEmbed
 action:updateSectionEmbedLoading
 action:updateSelectedDatasourceInAdminOrgData
-action:updateSelectedMembers
 action:updateSendingStatus
 action:updateSfdcKpiMetric
 action:updateShareMetadataCountsForFile
@@ -3247,8 +3217,6 @@ action:upsertMultiChannelActivityItems
 action:upsertMyItem
 action:upsertMyItems
 action:upsertOrganization
-action:upsertOrgExternalMembers
-action:upsertOrgMembers
 action:upsertPartialHuddleCalls
 action:upsertPendingConnectInvite
 action:upsertPendingEventMarkers
@@ -3482,7 +3450,6 @@ fetcher:fetchGeneralChannel
 fetcher:fetchHistory
 fetcher:fetchImListApi
 fetcher:fetchInstalledApps
-fetcher:fetchLabFeatures
 fetcher:fetchLastEkmChangeTimestamp
 fetcher:fetchLegacyAppProfile
 fetcher:fetchMemberAssignments
@@ -3595,7 +3562,6 @@ fetcher:pinsRemove
 fetcher:postCalendarEventCreate
 fetcher:postChatAction
 fetcher:publishWorkflowFetcher
-fetcher:reactivateBulkUsers
 fetcher:redeemPromoCampaign
 fetcher:refreshFile
 fetcher:regenerateSecret
@@ -3861,7 +3827,6 @@ thunk:addToOpenWorkflowsAndLocalStorage
 thunk:addTractorChannelSetupTourResources
 thunk:addUpdateRecordErrorToast
 thunk:addUsersAndGroupsToChannel
-thunk:addUserToWorkspace
 thunk:addValidatedMembers
 thunk:addViewingPresence
 thunk:addWorkflowAsChannelMember
@@ -3992,7 +3957,6 @@ thunk:bulkUpsertAppsAndMarkAsFresh
 thunk:bulkUpsertBookmarks
 thunk:bulkUpsertViews
 thunk:calcStickiedCategoryName
-thunk:callNotificationClicked
 thunk:cancelAdminPageTTU
 thunk:cancelDesktopDownloadHandler
 thunk:cancelDraftFileUpload
@@ -4421,7 +4385,6 @@ thunk:dangerouslyReplaceTextEmojiWithNativeForNotifications
 thunk:dangerouslySetSelfWorkspaceIdsFromBootTeams
 thunk:dataResidencyDownplanGermanyMaybeLogExposure
 thunk:deactivateFocusMode
-thunk:deactivateMembers
 thunk:debouncedFetchAndUpsertTriggersWithQuery
 thunk:debouncedQueueDmToast
 thunk:debouncedQueueToast
@@ -4473,7 +4436,6 @@ thunk:deleteView
 thunk:deleteWorkflow
 thunk:deleteWorkflowById
 thunk:deleteWorkflowSuccessHandler
-thunk:demoteToOrgAdmin
 thunk:denyLicenseRequest
 thunk:deSegmentationQuestionsMaybeLogExposure
 thunk:disableAndUpdateUserGroup
@@ -4723,7 +4685,6 @@ thunk:fetchAndUpsertCalendarPrefs
 thunk:fetchAndUpsertCanHuddleChannelPref
 thunk:fetchAndUpsertCanvasSectionRichText
 thunk:fetchAndUpsertChannelAcceptanceEligibility
-thunk:fetchAndUpsertChannelCounts
 thunk:fetchAndUpsertChannelManagers
 thunk:fetchAndUpsertChannelMembershipForUsers
 thunk:fetchAndUpsertChannelPrefixesList
@@ -4950,7 +4911,6 @@ thunk:fetchRecordWithSubtasks
 thunk:fetchRelatedChannelsForRecord
 thunk:fetchRemotePreviewUrl
 thunk:fetchRequestedApps
-thunk:fetchRoleAssignmentsForMember
 thunk:fetchRoleMembers
 thunk:fetchRtmUserOrgAuthList
 thunk:fetchSalesforceOrgs
@@ -5177,7 +5137,6 @@ thunk:getLabelForSchedulingOptionThunk
 thunk:getLabelForStandardSchedulingOptionThunk
 thunk:getLeaveChannelCounts
 thunk:getLocalizedEmojiNameThunk
-thunk:getLowestAccessMemberTypeThunk
 thunk:getMemberByEmail
 thunk:getMemberById
 thunk:getMemberContextMenuTemplate
@@ -5377,7 +5336,6 @@ thunk:initializeUnreadCountsFromChannels
 thunk:initializeUserPrefs
 thunk:initiateSendAMessageCoachmark
 thunk:initiateShareFilesCoachmark
-thunk:initiateUserDisconnectAndOptimisticallyRemoveFromStores
 thunk:initPeopleBrowserFilter
 thunk:initSearch
 thunk:initSharedTeamsFilter
@@ -5495,7 +5453,6 @@ thunk:loadSearchDropdownMegaphoneNotificationData
 thunk:loadSlackAiDataForTimeRange
 thunk:loadSlackAiNfxModalOnReconnect
 thunk:loadSlackConnectMessageInputInviterBannerOnInviteCreated
-thunk:loadSrpCardDensityPref
 thunk:loadSuggestedChannelsOnSinglePrefChange
 thunk:loadSunroofAgents
 thunk:loadTeamCompanyInfo
@@ -5550,8 +5507,6 @@ thunk:makeLaterTodoRowLabel
 thunk:makeListHistorySummary
 thunk:makeMemberCardSummary
 thunk:makeMessageSummary
-thunk:makeOrgAdmin
-thunk:makeOrgOwner
 thunk:makeRegular
 thunk:makeSalesforceTaskSummary
 thunk:makeSavedReminderSummary
@@ -5705,7 +5660,6 @@ thunk:maybeLoadMeetingAssistantConsentPref
 thunk:maybeLoadMegaphoneAfterWelcomeModalClose
 thunk:maybeLoadRecentsPrefs
 thunk:maybeLoadSolutionsGallerySuccessCoachmark
-thunk:maybeLoadSrpCardDensityPref
 thunk:maybeLoadSuggestedChannels
 thunk:maybeLogEmailConnectorNewteamsExposure
 thunk:maybeLogExperimentExposureAndNavigateToInitialChannel
@@ -5880,7 +5834,6 @@ thunk:maybeShowDeprecationWarning
 thunk:maybeShowEarlyChannelReveal
 thunk:maybeShowInitialChannel
 thunk:maybeShowListsWelcomePeek
-thunk:maybeShowNfxContextualCoachmarks
 thunk:maybeShowOmniSwitcher
 thunk:maybeShowOnboardingReadyToast
 thunk:maybeShowShortcutsWorkspacePickerSpeedbump
@@ -5940,8 +5893,6 @@ thunk:maybeUpsertAgentSessionFromChannel
 thunk:maybeUpsertAgentSessionFromThreadMessage
 thunk:maybeWaitForSlackbotPermission
 thunk:measureFirstPageRenderThunk
-thunk:megaphoneShowChannelSummaryCoachmark
-thunk:megaphoneShowChannelSummaryCoachmarkStreaming
 thunk:membersEndedTyping
 thunk:membersStartedTyping
 thunk:messageActionsAddToLaterTodos
@@ -6752,7 +6703,6 @@ thunk:processUnchangedChannels
 thunk:processUnchangedChannelsAndAddMembership
 thunk:promiseToGetLegacyAppProfileByServiceId
 thunk:promiseToGetSubscribed
-thunk:promoteToMcg
 thunk:promptForPermission
 thunk:promptForPermissionAndSetPref
 thunk:proUpgradeNyPromoMaybeLogExposure
@@ -6783,7 +6733,6 @@ thunk:queueToast
 thunk:quickQuoteReplyAction
 thunk:quipTriggerAttachmentAction
 thunk:randomDelayedLoadMegaphoneNotificationData
-thunk:reactivateMember
 thunk:readActiveViewState
 thunk:readGitHubAuthBackoffState
 thunk:readSfdcActivityParentCompositeIds
@@ -6888,8 +6837,6 @@ thunk:removeAttachmentsIncludingChildren
 thunk:removeAutoStarterMember
 thunk:removeBlockedEmailThunk
 thunk:removeCanvasFromFavorites
-thunk:removeChannelsAndMembers
-thunk:removeChannelsById
 thunk:removeChannelsFromRecap
 thunk:removeCommand
 thunk:removeCreateASectionRow
@@ -6909,7 +6856,6 @@ thunk:removeFileFromCollectionThunk
 thunk:removeFileFromMeeting
 thunk:removeFileFromMessage
 thunk:removeFileIdFromDraft
-thunk:removeFromAllChannels
 thunk:removeFromOpenWorkflowsAndLocalStorage
 thunk:removeKickedExternalGuest
 thunk:removeMediaReaction
@@ -7439,7 +7385,6 @@ thunk:setTheme
 thunk:setThreadLastRead
 thunk:setThreadProject
 thunk:setToggleGroupsForNextSession
-thunk:setToMember
 thunk:setTriggerRunPermission
 thunk:setTroubleshootingSourceWithTrace
 thunk:setUiState
@@ -8078,7 +8023,6 @@ thunk:upsertEmoji
 thunk:upsertEntitiesInSidebar
 thunk:upsertEntity
 thunk:upsertEntityPinnedStatus
-thunk:upsertExternalMembersWithCounts
 thunk:upsertExternalTeamSummaries
 thunk:upsertFetchedListViews
 thunk:upsertFileCommentPinnedStatus
@@ -8092,7 +8036,6 @@ thunk:upsertMembersFromConnectInvites
 thunk:upsertMessagePinnedStatus
 thunk:upsertMessageStats
 thunk:upsertObjectsAndMarkFresh
-thunk:upsertOrgMembersChannels
 thunk:upsertQuipFileMentions
 thunk:upsertQuipIdForFileId
 thunk:upsertRawMessages
@@ -8150,6 +8093,8 @@ unknown:addA2aAgent
 unknown:addAgentBinding
 unknown:addCanvasLastReadBeforeOpenMount
 unknown:addDiscoverableChannelPreviews
+unknown:addDroppedExternalFileTab
+unknown:addDroppedNativeFileTab
 unknown:addImmediateClearInFlight
 unknown:addInvitedHuddleAgent
 unknown:addInviteesToPreaddChannels
@@ -8179,6 +8124,7 @@ unknown:applyQueuedChannelMgmtActions
 unknown:applyServerFiltersPref
 unknown:applySingerActivityDmRead
 unknown:applySkillSetLibraryChange
+unknown:applyStarterChannel
 unknown:appProfileReadsExpired
 unknown:appProfileReadStarted
 unknown:appProfileRequestsLoaded
@@ -8268,17 +8214,20 @@ unknown:copyStockSnapshot
 unknown:countStaleCanvasAutomationsFlag
 unknown:createAgentTestChannel
 unknown:createTaskV2
+unknown:createTaskV2Label
 unknown:createTaskV2List
 unknown:createTaskV2WithVisibleAssignees
 unknown:createWebhookLeadIntegration
 unknown:debouncedRefetchChannelJoinRequests
 unknown:deferBrowserSearch
+unknown:deleteTaskV2Label
 unknown:deleteUnsentFiles
 unknown:deliverSingerMessage
 unknown:detectAgentBinding
 unknown:discardAgentTestChannel
 unknown:dismissFocusedSidebarBanner
 unknown:dismissJpPocketGuideV2FlowStep
+unknown:dismissPreaddChannelsInvite
 unknown:dismissSlackbotChannelNudge
 unknown:dockSidebarAgent
 unknown:dockSlackbotForCanvasContentDraft
@@ -8288,6 +8237,7 @@ unknown:dropClosedCanvasContentDraftOnRetry
 unknown:dropPartlyDecidedCanvasContentDraft
 unknown:endCanvasContentDraftDecision
 unknown:endJpPocketGuideV2FlowOnViewClose
+unknown:endThemePreview
 unknown:engageSlackbotChannelNudge
 unknown:enqueueAgentInviteFailedToast
 unknown:enqueueAgentSkillLimitReachedToast
@@ -8296,6 +8246,7 @@ unknown:enqueueSkillEnabledForOtherAgentToast
 unknown:ensureExternalFileProviders
 unknown:ensureMyTasksV2
 unknown:ensureTaskV2Info
+unknown:ensureTaskV2Labels
 unknown:ensureTaskV2ListContents
 unknown:ensureTaskV2Lists
 unknown:enterSidebarArrangeMode
@@ -8346,6 +8297,7 @@ unknown:fetchStockMetrics
 unknown:fetchStockQuotes
 unknown:fetchStockSymbols
 unknown:fetchTaskV2Info
+unknown:fetchTaskV2Labels
 unknown:fetchTaskV2ListContents
 unknown:fetchTaskV2Lists
 unknown:fetchThirdPartyFilesPage
@@ -8377,6 +8329,7 @@ unknown:getOrFetchEventByEventLinkId
 unknown:getPrivacyUnblurMenuItems
 unknown:getRemoteFileByExactId
 unknown:getSavedMessageTargetInTime
+unknown:getSavedTabIdBefore
 unknown:getSearchAndQuerySessionIds
 unknown:getSingerFilesToRetry
 unknown:getSubscribedBatch
@@ -8385,6 +8338,7 @@ unknown:getVoiceSessionClientContext
 unknown:goldenGateBizPlusTrialV2MaybeLogExposure
 unknown:goToPreviousJpPocketGuideV2FlowStep
 unknown:handleWindowVisibilityEvent
+unknown:hideChannelVisitorsSpeedBumpFromNowOn
 unknown:holdCanvasContentDraftStaleToast
 unknown:hydrateAutocompletePersonalCandidates
 unknown:hydrateThread
@@ -8421,6 +8375,7 @@ unknown:loadMoreCodeChannelsSessions
 unknown:loadMyTasksV2
 unknown:loadNudgePrefState
 unknown:loadOfferableSkills
+unknown:loadOldestUnreads
 unknown:loadPickerTriggers
 unknown:loadRecentUpdatesFiltersPref
 unknown:loadSidebarFollowedThreads
@@ -8486,6 +8441,7 @@ unknown:notifyCanvasContentDraftStale
 unknown:offerSingerVoiceWindow
 unknown:onOverlayClosed
 unknown:onSystemPickerScreenShareStarted
+unknown:openAddCustomMcpFromDeepLink
 unknown:openAgentDmFromShortcut
 unknown:openAgenticIaFeedback
 unknown:openAgentSessionFromShortcut
@@ -8531,7 +8487,6 @@ unknown:openPreaddChannelsModal
 unknown:openPreaddChannelsModalForMessage
 unknown:openShare
 unknown:openSidebarHtmlDocument
-unknown:openSkillsBrowserInWindow
 unknown:openSkillsModal
 unknown:openSlackbotChannelSettingsCircular
 unknown:openSlackbotChannelSettingsHandler
@@ -8547,9 +8502,11 @@ unknown:openSlackbotWithComposerMessage
 unknown:openSlackbotWithPromptFullscreen
 unknown:openSpeckTaskInSlack
 unknown:openStockDetails
+unknown:openStudentStarterChannel
 unknown:openTabOrAgentDmDetails
 unknown:openTaskModalForReport
 unknown:openTasksModal
+unknown:openTaskV2LabelsDialog
 unknown:openTbdTaskModal
 unknown:openThirdPartyExplorerFile
 unknown:openUnlessAcknowledged
@@ -8560,6 +8517,8 @@ unknown:peopleSearchFilterTypeChanged
 unknown:peopleSearchHideDeactivatedUsersChanged
 unknown:peopleSearchSortChanged
 unknown:persistedConversationMarkDiscarded
+unknown:pickActivityEntryClickVisit
+unknown:pickDmRowOpenVisit
 unknown:pickTodoOpenVisit
 unknown:postHeadingOutInHuddleThread
 unknown:postHeadingOutOnceSwitched
@@ -8572,10 +8531,12 @@ unknown:prefetchThreadRepliesOnNavigate
 unknown:preloadConnectorsForThirdPartyFiles
 unknown:prepareSingerActivityDmRead
 unknown:prepareSingerVoiceCall
+unknown:preprocessSearchMessages
 unknown:previewA2aAgent
 unknown:prewarmNextFocusedItem
 unknown:priceStpAsymmetricDiscountPlans
 unknown:promptFileShareChoice
+unknown:promptSlackbotForApp
 unknown:provideSingerVoiceWindow
 unknown:queueCodeChannelPullRequestListRead
 unknown:readFiltersLoadResult
@@ -8606,7 +8567,9 @@ unknown:refetchRequestedApps
 unknown:refetchRequestedAppsAfterInstallChange
 unknown:refetchRequestedAppsOnReturnFromInstall
 unknown:refetchSalesforceUserOrgsIfOrgNotListed
+unknown:refetchTaskV2Labels
 unknown:refreshChannelCountsAfterThreadRead
+unknown:refreshChannelMgmtMemberCount
 unknown:refreshCodeChannelsSessionsFirstPageIfStale
 unknown:refreshLoadedCalendarDays
 unknown:refreshStaleActivityReactions
@@ -8618,6 +8581,7 @@ unknown:releaseCanvasLastReadBeforeOpen
 unknown:releaseKeepAliveAudio
 unknown:releaseSfdcRecordActivitiesView
 unknown:reloadLaunchModalAfterSegmentation
+unknown:rememberPageTab
 unknown:rememberSidebarFollowedThreads
 unknown:removeA2aAgentFromList
 unknown:removeAgentWithAccess
@@ -8631,8 +8595,10 @@ unknown:removeTaskV2
 unknown:removeTaskV2FromList
 unknown:removeTaskV2FromStore
 unknown:removeTaskV2FromStoredList
+unknown:removeTaskV2Label
 unknown:removeWebhookLeadIntegration
 unknown:renderRefusedPromptFilesToast
+unknown:reopenGreetingCardDraft
 unknown:replaceOmniswitcher
 unknown:replaceViewsInPlace
 unknown:replayAndReportFailure
@@ -8711,6 +8677,7 @@ unknown:setA2aAgentsFetchStatus
 unknown:setA2aAgentVisibility
 unknown:setActiveSlackbotChannelNudge
 unknown:setActivityViewNeedsRefetch
+unknown:setAdminModeActive
 unknown:setAgentFilteredSessionsFetchFailed
 unknown:setAgentFilteredSessionsIsLoading
 unknown:setAgentFilteredSessionsPaneOpen
@@ -8763,6 +8730,7 @@ unknown:setMainWindowTabbedViewState
 unknown:setMessagePinnedState
 unknown:setMyTasksV2
 unknown:setMyTaskV2Entry
+unknown:setNotificationsUnreadsFromPeek
 unknown:setPendingSecurityDraft
 unknown:setPendingTripWindowId
 unknown:setPeopleSearchCelebrationFilter
@@ -8787,6 +8755,7 @@ unknown:setRecordingShareApps
 unknown:setRequestedAppsRowTarget
 unknown:setSalesTrackerUnsupportedForOrg
 unknown:setScopePersistError
+unknown:setScreenShareSystemAudioMuted
 unknown:setSearchAnswerRequestId
 unknown:setSearchAnswerTriggerDecision
 unknown:setSearchInputQueryClearedAsStaleById
@@ -8802,15 +8771,19 @@ unknown:setSlackiversaryDismissStateFetchFailed
 unknown:setStoredFlag
 unknown:setStpAsymmetricDiscountCosts
 unknown:setStpAsymmetricDiscountCostsLoading
+unknown:setSystemAudioShareMuted
 unknown:setTabRailChoices
 unknown:setTaskV2Info
+unknown:setTaskV2Labels
 unknown:setTaskV2ListContents
 unknown:setTaskV2Lists
+unknown:setThreadName
 unknown:settleCanvasContentDraftDecision
 unknown:setUserPrefAloneTimeoutPrompt
 unknown:setUserPrefsVersion
 unknown:setViewerUnfurlPreview
 unknown:setWindowFetchedStart
+unknown:setWindowsTitlebarTextColor
 unknown:setWindowViewStateInternal
 unknown:setWritableCalendars
 unknown:shareChecklist
@@ -8851,6 +8824,7 @@ unknown:startJpPocketGuideV2FlowFromUrl
 unknown:startLiveVoiceWithNux
 unknown:startPendingMove
 unknown:startSearchRetry
+unknown:startThemePreview
 unknown:startWikiKindList
 unknown:startWikiPerKind
 unknown:stopNudges
@@ -8905,6 +8879,7 @@ unknown:updateChannelPreviewJoinRequest
 unknown:updateFindInChannelSearch
 unknown:updateFindInChannelSession
 unknown:updateTaskV2
+unknown:updateTaskV2Label
 unknown:uploadMeetingRecording
 unknown:upsertConnectInvites
 unknown:upsertConnectInviteSignature
@@ -8912,6 +8887,7 @@ unknown:upsertFileShareCounts
 unknown:upsertHasSharedContentByRoomId
 unknown:upsertSalesforceObjectLabelMaps
 unknown:upsertTasksV2
+unknown:upsertTaskV2Label
 unknown:wikiPageWritten
 unknown:wikiPieceDropped
 unknown:wikiSentenceWritten

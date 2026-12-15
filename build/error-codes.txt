@@ -58,9 +58,12 @@ agent_state_invalid_type
 agent_state_not_found
 agent_unavailable
 agent_update_in_progress
+agent_url_shared_domain
 agentforce_payload_update_failed
 all_invites_failed
+allowlist_not_enabled
 already_answered
+already_archived
 already_enabled
 already_enforced
 already_exported
@@ -160,6 +163,7 @@ cannot_trip_non_workflow_function
 cannot_update_filters_for_default_view
 cannot_use_default_view_name
 cant_broadcast_message
+cant_delete_draft
 cant_invite_agent
 cant_move_message
 cant_move_thread_root
@@ -259,6 +263,8 @@ could_not_move_slack_connect_channel
 could_not_set_teams_for_channel
 create_failed
 create_not_supported
+crm_pulse_item_fetch_failed
+crm_pulse_item_not_found
 curl_error
 currency_missing
 currency_not_supported
@@ -339,6 +345,7 @@ email_is_taken
 email_limit_exceeded
 email_not_found
 email_not_verified
+email_taken
 email_to_case_config_already_exists
 email_to_case_config_creation_failed
 emoji_limit_reached
@@ -418,7 +425,6 @@ failed_to_get_access_token
 failed_to_get_or_create_gdot_tenant
 failed_to_get_service_plugin
 failed_to_load_meeting_channel
-failed_to_promote_guest_to_full_member
 failed_to_remove_skill
 failed_to_restore
 failed_to_set_custom_instructions
@@ -540,8 +546,10 @@ integration_user_insufficient_access
 internal_error
 invalid_access
 invalid_account_identifier
+invalid_action
 invalid_action_id
 invalid_action_type
+invalid_anchor
 invalid_app
 invalid_app_action_type
 invalid_app_id
@@ -567,6 +575,7 @@ invalid_child_type
 invalid_client_cache
 invalid_client_msg_id
 invalid_column_type
+invalid_condition
 invalid_container
 invalid_context
 invalid_cursor
@@ -663,6 +672,7 @@ invalid_sections
 invalid_service_id
 invalid_service_team_id
 invalid_shortcut_type
+invalid_skill_set_id
 invalid_sort
 invalid_sort_dir
 invalid_source_channel
@@ -723,6 +733,8 @@ is_required_not_boolean
 is_restricted
 job_running
 knock_not_found
+label_create_conflict
+label_not_found
 label_not_string
 label_path_and_value_path_not_permitted
 label_path_and_value_path_required
@@ -758,6 +770,7 @@ max_external_invites_exceeded
 max_file_sharing_exceeded
 max_invitees_exceeded
 max_potential_participants
+max_rules_allowed_exceeded
 max_salesforce_connections_reached
 max_slack_connections_reached
 max_uras
@@ -879,6 +892,7 @@ not_allowed_for_external_workspaces
 not_allowed_for_grid_workspace
 not_allowed_for_record_channels
 not_an_admin
+not_an_appmin
 not_an_enterprise
 not_authed
 not_authenticated_to_server
@@ -1099,9 +1113,7 @@ server_not_found_after_enabling
 server_not_found_after_update
 service_limits_exceeded
 service_not_allowed
-set_regular_disallowed_top_level_user_is_an_admin
-set_regular_failed
-set_regular_on_teams_failed
+set_verified_failed
 sfdc_email_to_case_config_already_exists
 sfdc_request_failed
 share_channel_is_archived
@@ -1206,6 +1218,7 @@ too_many_frontline_channels
 too_many_global_actions
 too_many_ids_provided
 too_many_invitees
+too_many_labels
 too_many_lists
 too_many_mcp_servers
 too_many_message_actions
@@ -1324,6 +1337,7 @@ validation_failed
 value_not_string
 verification_failed
 verified
+version_conflict
 version_is_current
 version_not_found
 view_not_found

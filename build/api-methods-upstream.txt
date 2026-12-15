@@ -102,7 +102,6 @@ admin.conversations.getFileCountByType
 admin.conversations.getTeams
 admin.conversations.invite
 admin.conversations.kick
-admin.conversations.remove
 admin.conversations.removeCustomRetention
 admin.conversations.rename
 admin.conversations.search
@@ -156,14 +155,10 @@ admin.slackbot.channelExclusions.remove
 admin.usergroups.addChannels
 admin.usergroups.listChannels
 admin.usergroups.removeChannels
-admin.users.conversations.counts
-admin.users.conversations.search
-admin.users.externalUsers.disconnect
-admin.users.externalUsers.removeFromAllConversations
+admin.users.access.pause
+admin.users.access.resume
 admin.users.passkeys.removeAll
-admin.users.removeFromAllExternalLimitedConversations
 admin.users.resetPassword
-admin.users.search
 admin.users.sendEmailToPending
 admin.users.session.info
 admin.workflows.search
@@ -245,6 +240,7 @@ ai.alpha.singer.browsers.viewer
 ai.alpha.singer.device
 ai.alpha.singer.prepareVoiceCall
 ai.alpha.singer.remoteResponse
+ai.alpha.singer.speakMessage
 ai.alpha.singer.voiceWindow
 ai.alpha.singer.window
 ai.alpha.singer.windowConversation
@@ -268,8 +264,11 @@ ai.alpha.slackbot.skillCategories.list
 ai.alpha.slackbot.skillCategories.setBuiltinActive
 ai.alpha.slackbot.skillCategories.update
 ai.alpha.slackbot.skillSets.addToLibrary
+ai.alpha.slackbot.skillSets.infoForAdmin
 ai.alpha.slackbot.skillSets.listEnabled
 ai.alpha.slackbot.skillSets.removeFromLibrary
+ai.alpha.slackbot.skillSets.unverify
+ai.alpha.slackbot.skillSets.verify
 ai.alpha.slackbot.skills.activate
 ai.alpha.slackbot.skills.addToLibrary
 ai.alpha.slackbot.skills.adminDeactivate
@@ -278,6 +277,7 @@ ai.alpha.slackbot.skills.browse
 ai.alpha.slackbot.skills.canGrantAdminEditAccess
 ai.alpha.slackbot.skills.createShareLink
 ai.alpha.slackbot.skills.deactivate
+ai.alpha.slackbot.skills.files.update
 ai.alpha.slackbot.skills.getAggregateMetrics
 ai.alpha.slackbot.skills.getBuiltinInfo
 ai.alpha.slackbot.skills.getBuiltinUsageCounts
@@ -362,7 +362,6 @@ aiApps.history
 aiApps.list
 aiApps.setPhoto
 analytics.clogData
-api.benchmark
 api.features
 api.getFlannelHttpUrl
 api.statusSite
@@ -728,6 +727,8 @@ enterprise.apps.search
 enterprise.apps.searchInstallable
 enterprise.auth.session.set
 enterprise.auth.sso.get
+enterprise.auth.sso.rebind
+enterprise.auth.twofactor.disableForOrgUser
 enterprise.channels.admin.listDefault
 enterprise.channels.admin.removeDefault
 enterprise.channels.admin.removeMandatory
@@ -769,10 +770,14 @@ enterprise.tos.admin.get
 enterprise.usergroups.teams.get
 enterprise.usergroups.teams.remove
 enterprise.usergroups.teams.setProvisioning
+enterprise.users.admin.addUser
 enterprise.users.admin.removeUser
 enterprise.users.admin.setAdmin
 enterprise.users.admin.setOwner
 enterprise.users.admin.setRegular
+enterprise.users.admin.setRestricted
+enterprise.users.admin.setStatus
+enterprise.users.admin.setUltraRestricted
 enterprise.users.profile.set
 enterpriseSearch.getConnectorFilters
 enterpriseSearch.getConnectors
@@ -968,7 +973,6 @@ inprodsurveys.get
 insights.messageStats
 insights.messageStats.export
 instantSlack.moveSession
-lab.features
 links.disconnectApps
 links.getDomains
 links.getInterstitialFields
@@ -1062,6 +1066,7 @@ mpim.view
 oauth.access
 oauth.v2.access
 onboarding.fetch
+onboarding.studentStarterChannels.apply
 onboarding.updateTeam
 onboarding.updateUser
 payments.admin.resolveFailedCharges
@@ -1463,6 +1468,10 @@ tableau.embeds.list
 tasksV2.checkAccess
 tasksV2.create
 tasksV2.info
+tasksV2.labels.create
+tasksV2.labels.delete
+tasksV2.labels.list
+tasksV2.labels.update
 tasksV2.lists.addTask
 tasksV2.lists.checkShare
 tasksV2.lists.create
