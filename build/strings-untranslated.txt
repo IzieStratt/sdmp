@@ -110,8 +110,6 @@ Agentforce agent
 Agentforce tabs
 Agents required for Slack actions
 Agree to continue
-Align with message retention
-Align with message retention, keep deleted files
 All Settings
 All admins, via Slackbot
 All available workspaces
@@ -285,7 +283,6 @@ Channel Expert
 Channel Expert added to {teamName}
 Channel Expert unavailable
 Channel Management Table
-Channel Retention
 Channel archived
 Channel configs
 Channel created
@@ -309,7 +306,7 @@ Choose a workspace
 Choose a workspace below to get back to working with your team.
 Choose access
 Choose account type
-Choose how work object previews appear when shared with people outside of your workspace.
+Choose how work object previews will appear for members.
 Choose member access
 Choose servers
 Choose the workspaces where you want access to {appName}—and its AI capabilities—available in Slack’s top bar by default for members.
@@ -326,6 +323,7 @@ Close Without Saving
 Closure Stylesheets (GSS)
 CoffeeScript
 ColdFusion
+Compact preview
 Condition item {index}
 Configured
 Connect Salesforce Org
@@ -416,8 +414,6 @@ Default tool access
 Default tool permissions
 Default workspaces
 Delete Profile
-Delete messages & revisions after set number of days (History still accessible via Corporate Export)
-Delete messages and their revisions after a set number of days
 Delete messages older than {amount} {amount, plural, =1 {day} other {days}}
 Delete profile
 Delete records
@@ -440,6 +436,7 @@ Descriptions can’t be longer than {num} characters.
 Desktop
 Desktop only
 Detailed preview
+Detailed preview (recommended)
 Details to show in channel message unfurls
 Details to show in record previews
 Details to show in record unfurls
@@ -447,7 +444,6 @@ Developer type
 Didn’t use Slack enough
 Didn’t use the paid features
 Diff
-Direct Message Retention
 Directly to everyone who can manage Slack Connect
 Disable 2FA
 Disable canvas update messages
@@ -726,21 +722,8 @@ Join {teamName} ({memberCount, plural, =1 {# member} other {# members}})
 Joining external workspaces
 Julia
 Keep Requests
-Keep all messages, but don’t track revisions (i.e. edits and deletions)
-Keep all messages, including revision history
-Keep files
-Keep files for {policyDurationValue} days
-Keep files including deleted files
-Keep files including deleted files, but only for a set number of days
-Keep files, but only for a set number of days
 Keep messages forever
 Keep the current limit set by your organization
-Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}}
-Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} including deleted {category, select, lists {lists} canvases {canvases} other {canvases and lists}}
-Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} including deleted {category, select, lists {lists} canvases {canvases} other {canvases and lists}}, but only for a set number of days
-Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}}, but only for a set number of days
-Keep {salesHomePluralPrefs}
-Keep {salesHomePluralPrefs}, but only for a set number of days
 Keep {targetName} in {numPrivateChannels, plural, =1 {the private channel} other {the # private channels}} you’re not a member of
 Keeping apps when deactivating members
 Kick things off by creating a workspace for your team.
@@ -818,8 +801,8 @@ Medium risk list
 Member access
 Member access updated
 Member profile
+Members and user groups
 Members can only view lists. They can not create new lists.
-Members can see rich previews for URLs from apps that support rich previews
 Members couldn’t be added.
 Members filter
 Members from your organization can use workflows created by external organizations
@@ -830,8 +813,6 @@ Members to remove
 Members using this domain can only accept Slack Connect invites from {orgName}
 Members who can edit a canvas can export it to Google Docs.
 Members who can edit a canvas can export it to Microsoft Word.
-Members will not see any previews for URLs
-Members will only see compact previews for URLs from apps that support rich previews
 Membership limit updated
 Menu actions for 
 Menu actions for {name}
@@ -914,6 +895,7 @@ No one can use this server.
 No one will be able to accept these invitations. If these people need to join a channel in the future, you can send new invitations.
 No open requests at the moment
 No people have been selected
+No preview
 No record found. Make sure the domain was entered correctly. Then try again.
 No requests at the moment
 No sent invitations at the moment
@@ -1044,12 +1026,12 @@ Policies
 Policies (opens in new tab)
 Posting permissions updated
 PowerShell
+Preview Settings
 Preview contains static sample data
 Preview:
 Previous resolution
 Primary Workspace Owner
 Primary organization
-Private Channel Retention
 Private Channels
 Private channels
 Protect your Slack account with a Passkey
@@ -1182,8 +1164,6 @@ SSO + Two-Factor (2FA)
 SSO login is required for your account, so you can’t sign in with a passkey.
 SSO required by your admins
 SSO with any provider and SCIM user management
-Sales Elevate Retention
-Sales Elevate records
 Salesforce Organization
 Salesforce Organizations | Slack Admin
 Salesforce org instance URL and ID for {orgName}
@@ -1302,6 +1282,8 @@ Show archived channels
 Show canvas version history and allow restoration
 Show details for {count, plural, =1 {# object} other {# objects}}
 Show fewer workspaces
+Show icon, name and description only
+Show icon, name, description, and all provided fields
 Show in the table…
 Show organizations with these customized settings…
 Show {workspaceCount, plural, =1 {# more workspace} other {# more workspaces}}
@@ -1727,7 +1709,7 @@ Who can use this server?
 Who can use {permissionLocalizedDisplayName}?
 Will be added
 Will not be added
-Work object previews for Slack Connect
+Work object previews let members see key information from some connected apps like Jira, Google Drive and more — no extra click required.
 Workflow Managers can export workflows
 Workflow steps & triggers
 Workflow steps, triggers, & integrations
@@ -1781,7 +1763,6 @@ You don’t have permission to revoke passkeys.
 You haven’t added any domains yet
 You may refuse to consent to the collection of this personal information by declining to provide it. If you refuse, you will not be able to use the Services.
 You might want to try adjusting your filters.
-Your Full Name
 Your changes weren’t saved. Try again.
 Your current IP isn’t in the allowed ranges. Add your IP address to avoid being locked out.
 Your current IP {ip_address} isn’t in the allowed ranges. Add your IP address to avoid being locked out.
@@ -1824,9 +1805,7 @@ if
 includes any of those in
 includes only those in
 is a connector step
-locked to the org setting
 name@{example_com}
-not locked to the org setting
 of the following conditions are met:
 org
 received by
@@ -1862,7 +1841,6 @@ you@{example_com}
 {appName} is not set as a default {appType} for new workspaces.
 {appName} is set as a default {appType} for new workspaces.
 {appName} steps will be removed from all workflows and will not be available in Workflow Builder. 
-{basePolicy}, {lockedText}
 {browserName} icon
 {browserName} is now mandatory for unmanaged devices
 {channelManagerCount, plural, =1 {Channel Manager} other {Channel Managers}}

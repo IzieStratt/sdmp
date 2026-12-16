@@ -6,7 +6,7 @@ activity.markAllRead: filters, types
 activity.unarchive: key, ts, type
 activity.views.delete: view_id
 admin.advisor.recommendations.list: list_type, locale
-admin.agents.a2a.list: app_id
+admin.agents.a2a.list: app_id, cursor, limit, manager_app_id
 admin.analytics.channels.modal.export: channel_id, current_member_count, relative_date_range
 admin.apps.allowlistAutomation.rules.create: action, condition, description, is_enabled, team_id, title
 admin.apps.allowlistAutomation.rules.delete: rule_id, team_id
@@ -86,7 +86,7 @@ ai.agents.channelAgent.configure: channel_id, custom_instructions, include_all_f
 ai.agents.channelAgent.getConfiguration: channel_id
 ai.alpha.agents.channels.list: cursor, include_closed, limit
 ai.alpha.agents.diveDeeper: channel, message_ts, thread_ts
-ai.alpha.agents.sessions.list: limit
+ai.alpha.agents.sessions.list: cursor, limit
 ai.alpha.agents.sessions.listForChannel: channel_id, cursor, limit
 ai.alpha.agents.stop: channel, message_ts, thread_ts
 ai.alpha.agents.threads.list: include_types, type
@@ -116,7 +116,7 @@ ai.alpha.sidekicks.testPrompt: effort, history, instructions, knowledge, model, 
 ai.alpha.sidekicks.update: app, avatar_temp_id, effort, instructions, knowledge, model, name, persona, tools
 ai.alpha.singer.browsers.control: acknowledge_unknown, action, expected_revision, task_id
 ai.alpha.singer.browsers.info: task_id
-ai.alpha.singer.speakMessage: channel_id, ts
+ai.alpha.singer.speakMessage: channel_id, segment, ts
 ai.alpha.singer.voiceWindow: client_session_id, operation, transcript_item_id
 ai.alpha.singer.windowConversation: surface_id
 ai.alpha.slackbot.channelMemory.delete: channel_id, memory_id

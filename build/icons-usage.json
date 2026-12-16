@@ -69,7 +69,7 @@
   "labels": [],
   "snippets": [
    "urn{name:\"user\"};case Z.r.PLACEHOLDER_CARD_SUBMENU:return{name:\"add-placeholder\"};case Z.r.PLACEHOLDER_CARD_VIDEO:return{name:\"video\"};case Z.r.PLACEHOLDER_CARD_PROFILE:return{name:\"user\"};case Z.r.PL",
-   "urn{name:\"user\"};case i.r.PLACEHOLDER_CARD_SUBMENU:return{name:\"add-placeholder\"};case i.r.PLACEHOLDER_CARD_VIDEO:return{name:\"video\"};case i.r.PLACEHOLDER_CARD_PROFILE:return{name:\"user\"};case i.r.PL"
+   "urn{name:\"user\"};case r.r.PLACEHOLDER_CARD_SUBMENU:return{name:\"add-placeholder\"};case r.r.PLACEHOLDER_CARD_VIDEO:return{name:\"video\"};case r.r.PLACEHOLDER_CARD_PROFILE:return{name:\"user\"};case r.r.PL"
   ]
  },
  "add-reaction": {
@@ -113,7 +113,7 @@
    "Embed third-party agents and modern AI apps to work alongside you in Slack."
   ],
   "snippets": [
-   "s-browser\"),tw=new Set([\"most_recent\"]),tA={name:\"channel\"},tS={name:\"ai-agents\"},tx={name:\"user\"},use_code_channels_browser_NOOP=()=>{},ty=(0,a.lazy)(async()=>{let{PullRequestsList:e}=await t.e(\"clie",
+   "s-browser\"),ny=new Set([\"most_recent\"]),nx={name:\"channel\"},nj={name:\"ai-agents\"},nk={name:\"user\"},use_code_channels_browser_NOOP=()=>{},nM=(0,a.lazy)(async()=>{let{PullRequestsList:e}=await n.e(\"clie",
    "an\",{className:od,\"aria-hidden\":\"true\",children:(0,n.jsx)(m.Ah,{name:\"ai-agents\",size:\"16\"})}),y]}),l?null:(0,n.jsx)(l5.m,{socialProof:e,agentName:r,experimentFeatAgentsDmsGroupOn:g})]}),(0,n.jsx)(\"ul"
   ]
  },
@@ -149,8 +149,8 @@
   "labels": [
    "AI search",
    "SAML-based single sign-on",
-   "AI file summaries",
    "SCIM user management",
+   "AI file summaries",
    "AI workflow generation"
   ],
   "snippets": [
@@ -165,8 +165,8 @@
    "Use huddles in channels to get the whole team aligned"
   ],
   "snippets": [
-   "dles in channels to get the whole team aligned\")},icon:{name:\"ai-huddle-summary\"},assets:{backgroundColor:\"Palettes/Ocean/20\",\"de-DE\":{png:J,lottie:()=>q.e(\"lottie-use-huddles-notes-de-DE.json\").then(",
-   "dles in channels to get the whole team aligned\")},icon:{name:\"ai-huddle-summary\"},assets:{backgroundColor:\"Palettes/Ocean/20\",\"de-DE\":{png:s,lottie:()=>n.e(\"lottie-use-huddles-notes-de-DE.json\").then("
+   "dles in channels to get the whole team aligned\")},icon:{name:\"ai-huddle-summary\"},assets:{backgroundColor:\"Palettes/Ocean/20\",\"de-DE\":{png:s,lottie:()=>n.e(\"lottie-use-huddles-notes-de-DE.json\").then(",
+   "dles in channels to get the whole team aligned\")},icon:{name:\"ai-huddle-summary\"},assets:{backgroundColor:\"Palettes/Ocean/20\",\"de-DE\":{png:J,lottie:()=>q.e(\"lottie-use-huddles-notes-de-DE.json\").then("
   ]
  },
  "ai-huddle-summary-filled": {
@@ -181,11 +181,11 @@
    "SAML-based single sign-on",
    "AI file summaries",
    "AI conversation summaries",
-   "AI workflow generation"
+   "Slackbot (personal AI companion)"
   ],
   "snippets": [
    "summary\",iconColor:(0,n.Sh)(\"color.plt.ocean.50\")},use_context:{icon:\"ai-search\",iconColor:(0,n.Sh)(\"color.plt.cilantro.50\")},show_around:{icon:\"play\",iconColor:(0,n.Sh)(\"color.plt.campfire.50\")},try_",
-   "databases, and business systems with enterprise search.\"),icon:{name:\"ai-search\"},helpArticle:{id:0x2382bc046313},cta:{title:nf.t(\"Search across all your apps\"),subtitle:nf.t(\"Find all the information"
+   "summary\",iconColor:(0,r.Sh)(\"color.plt.ocean.50\")},use_context:{icon:\"ai-search\",iconColor:(0,r.Sh)(\"color.plt.cilantro.50\")},show_around:{icon:\"play\",iconColor:(0,r.Sh)(\"color.plt.campfire.50\")},try_"
   ]
  },
  "ai-skills": {
@@ -195,11 +195,11 @@
    "Skills",
    "Manage skills",
    "slackbot_manage_skills",
-   "Tip"
+   "Tasks"
   ],
   "snippets": [
    ",so.M)())},dataQa:\"slackbot_manage_skills\",icon:(0,n.jsx)(h.Ah,{name:\"ai-skills\",size:u}),label:i?sZ.t(\"Manage skills\"):\"Manage skills\"}:void 0,{click:()=>{clogItemClick({clogger:r,surface:d,label:\"sl",
-   "[H,q,ee]);return(0,e_.jsx)(SlackbotChannelSettingsListItem,{iconName:\"ai-skills\",id:H,label:ee,onRemove:z?ev:void 0,removeLabel:ep,removeTooltip:eg,subtext:(0,e_.jsxs)(e_.Fragment,{children:[em&&(0,e_"
+   "(0,i.jsxs)(\"span\",{className:\"FN1mmq\",children:[(0,i.jsx)(h.Ah,{name:\"ai-skills\",inline:!0}),e]})}function getTaskDescription(e,t){if(!t)return\"\";switch(e){case l6.W.TaskEndOfDayWrap:return ou.rt(\"Cre"
   ]
  },
  "ai-skills-filled": {
@@ -213,12 +213,12 @@
    "Advanced AI features",
    "Slack AI",
    "Summarize your busiest channels",
-   "Sidekicks",
-   "Open AI menu"
+   "Summarize all unread messages",
+   "Catch up available"
   ],
   "snippets": [
    "slack-ai-off\"});break;case\"include_slack_ai\":t=(0,n.jsx)(K.Ah,{name:\"ai-sparkle\"});break;default:t=null}return t};getChannelActionIcon.displayName=\"getChannelActionIcon\";let renderMenuItem=({channel:e",
-   "E_MENTION:return{name:\"calendar\"};case Z.r.AI_ASSISTANT:return{name:\"ai-sparkle\"};case Z.r.AI_ASSISTANT_CANVAS_SUMMARY:return{name:\"ai-summary\"};case Z.r.AI_ASSISTANT_CANVAS_ACTION_ITEMS:return{name:\""
+   "ced AI features\"),shortDescription:\"\",longDescription:\"\",icon:{name:\"ai-sparkle\"},cta:{title:i0?u.t(\"Summarize your busiest channels\"):u.t(\"Advanced AI features\"),subtitle:i0?u.t(\"Advanced AI summarie"
   ]
  },
  "ai-sparkle-alt": {
@@ -261,11 +261,11 @@
    "Unlimited app integrations",
    "Group meetings",
    "External group conversations",
-   "assistant"
+   "AI search"
   ],
   "snippets": [
-   "name:\"ai-sparkle\"};case Z.r.AI_ASSISTANT_CANVAS_SUMMARY:return{name:\"ai-summary\"};case Z.r.AI_ASSISTANT_CANVAS_ACTION_ITEMS:return{name:\"ai-check\"};case Z.r.CALLOUT:return{name:\"callout\"};case Z.r.SAL",
-   " in the loop on busy channels with daily AI summaries\")},icon:{name:\"ai-summary\"},helpArticle:{id:0x16ceab45bf13,hash:\"01JM0PAPCT4K0TWNWGJRQDXTBA\"},assets:{backgroundColor:\"Palettes/Cilantro/30\",\"de-D"
+   "ons\"),icon:\"buildings\"},{name:I.t(\"AI conversation summaries\"),icon:\"ai-summary\"}],missingFeatures:[{name:I.t(\"AI search\"),icon:\"ai-search\"},{name:I.t(\"Slackbot (personal AI companion)\"),icon:\"ai-file",
+   ",icon:\"slackbot-color\"},{name:I.t(\"AI conversation summaries\"),icon:\"ai-summary\"},{name:I.t(\"AI search\"),icon:\"ai-search\"},{name:I.t(\"SAML-based single sign-on\"),icon:\"key\"},{name:I.t(\"SCIM user manag"
   ]
  },
  "ai-summary-filled": {
@@ -315,8 +315,8 @@
    "Translate messages from your teammates with a click"
   ],
   "snippets": [
-   "messages and get results in your preferred language.\"),icon:{name:\"ai-translate\"},cta:{title:eC.t(\"Message translation\"),subtitle:eC.t(\"Translate messages from your teammates with a click\")},assets:{b",
-   "{name:\"ai-workflow\"},sparkles:{name:\"ai-sparkle\"},translate:{name:\"ai-translate\"}},Z={summary:{name:\"ai-summary-filled\"},\"summary-off\":{name:\"ai-summary-off-filled\"},workflow:{name:\"ai-workflow-filled"
+   "messages and get results in your preferred language.\"),icon:{name:\"ai-translate\"},cta:{title:f.t(\"Message translation\"),subtitle:f.t(\"Translate messages from your teammates with a click\")},assets:{bac",
+   "messages and get results in your preferred language.\"),icon:{name:\"ai-translate\"},cta:{title:eC.t(\"Message translation\"),subtitle:eC.t(\"Translate messages from your teammates with a click\")},assets:{b"
   ]
  },
  "ai-workflow": {
@@ -380,7 +380,7 @@
   "labels": [],
   "snippets": [
    ",eg={name:\"sf-record-filled\"},ev={name:\"headphones-filled\"},eb={name:\"approvals\"},ey={[J.Dj.Account]:{name:\"sf-account\"},[J.Dj.Case]:{name:\"sf-case\"},[J.Dj.Contact]:{name:\"sf-contact\"},[J.Dj.Lead]:{na",
-   "d\"},m={name:\"sf-record-filled\"},p={name:\"headphones-filled\"},h={name:\"approvals\"},f={[r.Dj.Account]:{name:\"sf-account\"},[r.Dj.Case]:{name:\"sf-case\"},[r.Dj.Contact]:{name:\"sf-contact\"},[r.Dj.Lead]:{nam"
+   "d\"},m={name:\"sf-record-filled\"},p={name:\"headphones-filled\"},h={name:\"approvals\"},f={[i.Dj.Account]:{name:\"sf-account\"},[i.Dj.Case]:{name:\"sf-case\"},[i.Dj.Contact]:{name:\"sf-contact\"},[i.Dj.Lead]:{nam"
   ]
  },
  "apps": {
@@ -407,7 +407,7 @@
    "Archive"
   ],
   "snippets": [
-   "nnel-copy-link\"}),d&&e.push({label:C,click:v,icon:(0,s.jsx)(m.Ah,{name:\"archive\",size:\"18\"}),danger:!0,dataQa:\"code-channel-archive\"}),e},[d,f,v,p,C,n,b,h])}useCodeChannelMenuTemplate.displayName=\"use",
+   "nnel-copy-link\"}),d&&e.push({label:f,click:C,icon:(0,s.jsx)(m.Ah,{name:\"archive\",size:\"18\"}),danger:!0,dataQa:\"code-channel-archive\"}),e},[d,v,C,g,f,t,b,h])}useCodeChannelMenuTemplate.displayName=\"use",
    "ally{s(!1)}}},[a,i,l,e,r,n]),p=(0,u.useMemo)(()=>(0,y.jsx)(e8.Ah,{name:\"archive\",size:\"20\"}),[]);return(0,y.jsx)(dv.A,{...t,label:d,icon:p,onSelected:m})};BaseRecordQuickActionCloseCaseMenuItem.displa"
   ]
  },
@@ -479,8 +479,8 @@
    "Help me respond"
   ],
   "snippets": [
-   "A,{size:\"small\",inline:!0,noMargin:!0}):(0,Z.jsx)(ek.Ah,{name:\"arrow-down-right\",size:e_?\"16\":\"20\",\"aria-hidden\":\"true\"})}),(0,Z.jsx)(\"span\",{className:(0,ee.A)(\"fC_I7r\",{[tE]:e_}),children:H.text.tex",
-   ":\"c-search_query_entity__icon\",children:(0,G.jsx)(eT.Ah,{name:\"arrow-down-right\",size:\"18\"})}),(0,G.jsx)(tI.A,{lines:1,children:(0,G.jsx)(iI.A,{id:H,isActive:ee,query:eo,type:\"slackbot\"})})]}),[H,ee,e"
+   "(aH.c$,{label:n}),(0,r.jsx)(aH.Dr,{icon:(0,r.jsx)(eu.Ah,{name:\"arrow-down-right\",size:\"16\"}),label:a,onSelected:w,\"data-qa\":\"sales_tracker_card_slackbot_research_item\"}),(0,r.jsx)(aH.Dr,{icon:(0,r.jsx",
+   "_research_item\"}),(0,r.jsx)(aH.Dr,{icon:(0,r.jsx)(eu.Ah,{name:\"arrow-down-right\",size:\"16\"}),label:s,onSelected:T}),(0,r.jsx)(aH.Dr,{icon:(0,r.jsx)(eu.Ah,{name:\"arrow-down-right\",size:\"16\"}),label:l,o"
   ]
  },
  "arrow-expand": {
@@ -494,8 +494,8 @@
    "Search table"
   ],
   "snippets": [
-   "P.A.dataTableBlockHeaderButton,children:(0,J.jsx)(eb.A,{icon:\"arrow-expand-full\",onClick:tK,\"aria-label\":e2.t(\"View {caption}\",{caption:tp}),size:\"small\"})}),(0,J.jsx)(\"div\",{className:eP.A.dataTableB",
-   ",n.jsx)(h.Ah,{name:\"share-message\"}),ah=(0,n.jsx)(h.Ah,{name:\"arrow-expand-full\"}),DataVisualizationBlock=({blockId:a,title:e,size:i,chart:c,previewImages:_,ariaLabel:g,blockKitClogger:v,blocksContain"
+   ",n.jsx)(h.Ah,{name:\"share-message\"}),ah=(0,n.jsx)(h.Ah,{name:\"arrow-expand-full\"}),DataVisualizationBlock=({blockId:a,title:e,size:i,chart:c,previewImages:_,ariaLabel:g,blockKitClogger:v,blocksContain",
+   "P.A.dataTableBlockHeaderButton,children:(0,J.jsx)(eb.A,{icon:\"arrow-expand-full\",onClick:tK,\"aria-label\":e2.t(\"View {caption}\",{caption:tp}),size:\"small\"})}),(0,J.jsx)(\"div\",{className:eP.A.dataTableB"
   ]
  },
  "arrow-left": {
@@ -563,9 +563,9 @@
   "labels": [
    "Import",
    "Sort ascending",
-   "Send to Slackbot",
-   "Group options",
-   "Insert item"
+   "Jump to new activity",
+   "New activity",
+   "Send to Slackbot"
   ],
   "snippets": [
    "s.useCallback)((e,a=\"trash\")=>{switch(e){case\"up\":default:return{name:\"arrow-up\",size:\"18\"};case\"down\":return{name:\"arrow-down\",size:\"18\"};case\"visibility\":return{name:a,size:\"18\"};case\"rename\":return",
@@ -622,8 +622,8 @@
    "Screenshot"
   ],
   "snippets": [
-   "me:\"p-embedded_message_unfurl_icon\",children:(0,ep.jsx)(e5.Ah,{name:\"attachment\"})}),(0,ep.jsx)(\"span\",{children:H})]})})})}return null},[H?.blocks,H?.files,J]),ef=(0,eA.A)(\"p-embedded_message_unfurl_",
-   "+\"),Z=q(\"0xFu\");q.d(z,{},{P:H=>{switch(H){case Z.r.FILE:return{name:\"attachment\"};case Z.r.UNIFIED_FILE_PICKER:return{name:\"canvas-browser\"};case Z.r.IMAGE:return{name:\"image\"};case Z.r.CHECK_LIST:cas"
+   "lComposerMinimizedAttachmentIndicator,children:(0,a.jsx)(f.Ah,{name:\"attachment\",size:\"16\"})}),(0,a.jsx)(v.Ay,{tip:eh.t(\"Expand\"),children:(0,a.jsx)(ed.A,{ref:i,onClick:r,\"aria-label\":eh.t(\"Expand\"),s",
+   "\"Sd60hV\",{kZpbjT:eu}),children:[I>0&&(0,a.jsx)(f.Ah,{inline:!0,name:\"attachment\",size:\"16\"}),(0,a.jsx)(\"span\",{className:\"fJblhv\",children:H})]})]}),T?(0,a.jsx)(\"div\",{className:\"NIsw0_\",children:U}):"
   ]
  },
  "backspace": {
@@ -717,11 +717,11 @@
  "bookmark": {
   "count": 45,
   "labels": [
-   "Save for later",
    "Add to-do",
+   "Save for later",
    "View all your saved items",
    "View all your downloads",
-   "Ask Slackbot"
+   "Remove to-do"
   ],
   "snippets": [
    "name:\"star\",size:\"18\"}),[]),R=(0,u.useMemo)(()=>(0,y.jsx)(e8.Ah,{name:\"bookmark\",size:\"18\"}),[]),M=(0,u.useCallback)((e,t)=>{if(!r)return null;let a=e.replace(\"workflow-channel-\",\"\").replace(\"bookmark",
@@ -729,7 +729,7 @@
   ]
  },
  "bookmark-filled": {
-  "count": 10,
+  "count": 12,
   "labels": [
    "Remove to-do",
    "Add to-do",
@@ -737,8 +737,8 @@
    "Save for later"
   ],
   "snippets": [
-   "aQ=(0,G.jsx)(eE.Ah,{name:\"bookmark\"}),a$=(0,G.jsx)(eE.Ah,{name:\"bookmark-filled\"}),aZ=(0,G.jsx)(eE.Ah,{name:\"folder\"}),aJ=(0,G.jsx)(eE.Ah,{name:\"close\"}),aX=(0,G.jsx)(eE.Ah,{name:\"ellipsis-vertical-fi",
-   "x)(tf.Ah,{name:\"bookmark\",size:\"16\"}),rC=(0,J.jsx)(tf.Ah,{name:\"bookmark-filled\",size:\"16\"}),rS=(0,J.jsx)(tf.Ah,{name:\"check-add\",size:\"16\"}),rk=(0,J.jsx)(tf.Ah,{name:\"check-circle-filled\",size:\"16\"})"
+   "sName:(0,l.A)(\"yG_ekI\",{[yr]:t}),children:(0,i.jsx)(h.Ah,{name:\"bookmark-filled\"})}),n=(0,i.jsx)(yn.B,{name:\"bookmark\",className:(0,l.A)(\"p-channel_sidebar__link__icon\",{JBoGPd:!!a,[yr]:t})});return(0",
+   ".jsx)(p.Ah,{name:\"bookmark\",size:\"18\"}),d=(0,n.jsx)(p.Ah,{name:\"bookmark-filled\",size:\"18\"}),c=eV.t(\"Remove from Later\"),u=eV.t(\"Save for later\");return[{label:a?c:u,icon:a?d:o,click:()=>e((0,E.A)({ts"
   ]
  },
  "bot": {
@@ -751,8 +751,8 @@
    "Your agents"
   ],
   "snippets": [
-   "{name:z?\"threads-filled\":\"threads\",size:\"16\"};case eo.Xy.Agent:return{name:\"bot\",size:\"16\"};case eo.Xy.SlackbotAiConversation:return{name:z?\"message-filled\":\"message\",size:\"16\"};case eo.Xy.SlackbotAiH",
-   "ame:\"sf-cloud\"},[ee.k6.Agents]:{name:\"agentforce\"},[ee.k6.Sidekicks]:{name:\"bot\"},[ee.k6.SlackKitPlayground]:{name:\"sparkles\"},[ee.k6.BBM]:{name:\"home\"},[ee.k6.Admin]:{name:\"settings\"},[ee.k6.Today]:{"
+   "ortDescription:\"\",longDescription:\"\",cta:{title:\"\",subtitle:\"\"},icon:{name:\"bot\"},helpArticle:{id:0xc0aac36},assets:{backgroundColor:\"Palettes/Aquarium/5\",\"de-DE\":{png:b,lottie:()=>a.e(\"lottie-use-sla",
+   "{name:z?\"threads-filled\":\"threads\",size:\"16\"};case eo.Xy.Agent:return{name:\"bot\",size:\"16\"};case eo.Xy.SlackbotAiConversation:return{name:z?\"message-filled\":\"message\",size:\"16\"};case eo.Xy.SlackbotAiH"
   ]
  },
  "branch": {
@@ -1158,7 +1158,7 @@
   "snippets": []
  },
  "building": {
-  "count": 20,
+  "count": 22,
   "labels": [
    "This person isn\\u2019t in your workspace.",
    "1-10",
@@ -1167,8 +1167,8 @@
    "500+"
   ],
   "snippets": [
-   "ldren:ex.t(\"This person isn\\u2019t in your workspace.\")})]}),iconName:\"building\",iconLabel:H,withSlash:!0,className:\"c-avatar__badge--external-huddle-guest\"})}return eD&&tx>=32?renderBadgeElement({too",
-   "50 p-invite_list--external-email-icon\",children:(0,G.jsx)(nJ.Ah,{name:\"building\"})}),(0,G.jsx)(\"strong\",{\"data-qa\":\"comprehensible-invite-list-external-email-copy\",children:rw.t(\"{unqiueExternalDomain"
+   "50 p-invite_list--external-email-icon\",children:(0,a.jsx)(tP.Ah,{name:\"building\"})}),(0,a.jsx)(\"strong\",{\"data-qa\":\"comprehensible-invite-list-external-email-copy\",children:n$.t(\"{unqiueExternalDomain",
+   "ldren:ex.t(\"This person isn\\u2019t in your workspace.\")})]}),iconName:\"building\",iconLabel:H,withSlash:!0,className:\"c-avatar__badge--external-huddle-guest\"})}return eD&&tx>=32?renderBadgeElement({too"
   ]
  },
  "buildings": {
@@ -1181,8 +1181,8 @@
    "Work securely with external organizations"
   ],
   "snippets": [
-   "izations\"):ek.t(\"Work in channels with external people\")},icon:{name:\"buildings\"},helpArticle:{id:0x53d3c387be},assets:{backgroundColor:\"Palettes/Jade/40\",\"de-DE\":{png:ee,lottie:()=>q.e(\"lottie-use-sl",
-   "),text:eC.t(\"Share and track work in Slack\")},slackConnect:{iconName:\"buildings\",title:eC.t(\"Slack Connect channels\"),text:eC.t(\"Work with people from other organizations\")},workflows:{iconName:\"bolt\""
+   "nizations\"):k.t(\"Work in channels with external people\")},icon:{name:\"buildings\"},helpArticle:{id:0x53d3c387be},assets:{backgroundColor:\"Palettes/Jade/40\",\"de-DE\":{png:i,lottie:()=>n.e(\"lottie-use-sla",
+   "\"),icon:\"headphones\"},{name:I.t(\"External group conversations\"),icon:\"buildings\"},{name:I.t(\"AI conversation summaries\"),icon:\"ai-summary\"}],missingFeatures:[{name:I.t(\"AI search\"),icon:\"ai-search\"},{"
   ]
  },
  "buildings-filled": {
@@ -1209,7 +1209,7 @@
   ],
   "snippets": [
    "n_workspace_rule_placeholder_icon\",children:(0,n.jsx)(U.Ah,{name:\"bulleted-list\"})})}function getOrderCellData(e,t,a){return a?hasOrderIcon(e.type)?getOrderIcon(e.type):t.get(e.id):e.type===aP?e.order",
-   "video-filled\"},palette:\"mojito\"}],[G.p.gdraw,{svgIconProps:{name:\"bulleted-list\"},palette:\"aubergine\"}],[G.p.generic,{svgIconProps:{name:\"file\"},palette:\"ocean\"}],[G.p.gif,{svgIconProps:{name:\"image-f"
+   "-browser\"};case\"sparkles\":return l;case\"bullet-list\":return{name:\"bulleted-list\"};case\"ai-agents\":case\"bookmark\":case\"buildings\":case\"calendar\":case\"check-circle\":case\"email\":case\"emoji\":case\"headphon"
   ]
  },
  "calculator": {
@@ -1261,7 +1261,7 @@
   ],
   "snippets": [
    "ut_modal__member_profile_section_item_icon\",children:(0,t.jsx)(C.Ah,{name:\"call\",size:\"20\"})}),(0,t.jsx)(am.A,{href:`tel:${m}`,children:m})]}),A&&(0,t.jsxs)(\"div\",{className:\"p-about_modal__member_pro",
-   "on\",\"aria-label\":$7.t(\"Leave Huddle\"),children:[z&&(0,eU.jsx)(am.Ah,{name:\"call\",size:\"20\"}),!z&&J&&(0,eU.jsx)(am.Ah,{name:\"call\",size:\"20\"}),!z&&(0,eU.jsx)(\"span\",{children:$7.t(\"Leave\")})]})});if(!e"
+   "t,\"aria-label\":a,className:l,\"data-qa\":\"channel_header_calls_button\",icon:\"call\",onClick:e,size:\"smedium\",autoClogProps:M})})}getCallButtonUseInspectStyle(e){let{tooltipAriaLabel:a}=this.props,t=I.t(\""
   ]
  },
  "call-declined": {
@@ -1301,7 +1301,7 @@
   "labels": [],
   "snippets": [
    "NVAS_ACTION_ITEMS:return{name:\"ai-check\"};case Z.r.CALLOUT:return{name:\"callout\"};case Z.r.SALESFORCE_DATA_MENTION:return{name:\"sf-cloud\"};default:return{name:\"help\"}}}})},kQz7(H,z,q){\"use strict\";var",
-   "NVAS_ACTION_ITEMS:return{name:\"ai-check\"};case i.r.CALLOUT:return{name:\"callout\"};case i.r.SALESFORCE_DATA_MENTION:return{name:\"sf-cloud\"};default:return{name:\"help\"}}}})}),dyDr:(function(e,t,n){\"use "
+   "NVAS_ACTION_ITEMS:return{name:\"ai-check\"};case r.r.CALLOUT:return{name:\"callout\"};case r.r.SALESFORCE_DATA_MENTION:return{name:\"sf-cloud\"};default:return{name:\"help\"}}}})}),dyDr:(function(e,t,n){\"use "
   ]
  },
  "callout-filled": {
@@ -1353,8 +1353,8 @@
    "Keep and find answers in your team\\u2019s archive"
   ],
   "snippets": [
-   ":\"lock-filled\"},eI={name:\"channel\"},eR={name:\"channel-filled\"},ex={name:\"canvas\"},eN={name:\"code\"};function getChannelIconType(H,z,{filled:q,bold:eL,disableArchived:eO,showDraftIcon:eM,showCodeIcon:eP",
-   "(\"Insert a new or existing canvas.\"),buttonText:eK??lq.t(\"Canvas\"),icon:\"canvas\",onButtonClick:e4,loading:e0,isDisabled:eW?.isReadOnly()})})}EmbeddedCanvasPlaceholder.displayName=\"EmbeddedCanvasPlaceh"
+   "d:i,secondaryMemberId:s})}case\"private\":if(h)return(0,n.jsx)(eo.A,{name:\"canvas\"});return(0,n.jsx)(eo.A,{name:\"lock-filled\"});case\"channel\":return(0,n.jsx)(eo.A,{name:\"channel-filled\"});default:if(P&&",
+   "Id:a,secondaryMemberId:i})}case\"private\":if(g)return(0,n.jsx)(M.A,{name:\"canvas\"});return(0,n.jsx)(M.A,{name:\"lock-filled\"});default:return(0,n.jsx)(M.A,{name:\"channel-filled\"})}};return renderAvatar."
   ]
  },
  "canvas-browser": {
@@ -1368,7 +1368,7 @@
   ],
   "snippets": [
    "gleHuddleHistoryFilterHas\"};let tZ=new o.Ay(\"huddles\"),tq={name:\"canvas-browser\"},FilterHuddleHas=()=>{let e=(0,_.wA)(),t=(0,g.d4)(v.$Z),s=(0,a.useMemo)(()=>t||[],[t]),n=(0,g.d4)(A.cc),i=(0,a.useMemo)",
-   "urn{name:\"attachment\"};case Z.r.UNIFIED_FILE_PICKER:return{name:\"canvas-browser\"};case Z.r.IMAGE:return{name:\"image\"};case Z.r.CHECK_LIST:case Z.r.CHECK_LIST_TOGGLE:return{name:\"checkbox\"};case Z.r.BU"
+   "ame:el})]}),icon:(0,i.jsx)(\"div\",{children:(0,i.jsx)(p.Ah,{name:\"canvas-browser\",size:\"20\"})}),enabled:er,autoClogProps:aC(\"add_file_tab_item\"),click:aA},{label:(0,i.jsxs)(\"span\",{className:ac.A.add_t"
   ]
  },
  "canvas-browser-filled": {
@@ -1387,7 +1387,7 @@
   ],
   "snippets": [
    "is.props,{isCanvasExpanded:t}=this.state,a=(0,s.jsx)(H.Ah,{name:\"canvas-content\",size:\"20\",inline:!0}),n=ty.t(\"{count, plural, =0 {No canvases} =1 {# canvas} other {# canvases}}\",{count:e});return e?(",
-   "files, images, videos, and more in a Slack canvas.\"),icon:{name:\"canvas-content\"},cta:{title:tS.t(\"Create a canvas\"),subtitle:tS.t(\"Create content including text, files, images, videos, and more.\")},h"
+   "en:[(0,s.jsx)(\"span\",{className:S,children:(0,s.jsx)(u.Ah,{name:\"canvas-content\",inline:!0,\"aria-hidden\":!0})}),R.content]}),j=Q.rt(\"Section in {name}\",{name:_}),I=renderRowTombstone({isTombstoned:r,s"
   ]
  },
  "canvas-content-filled": {
@@ -1461,8 +1461,8 @@
    "Add phone number"
   ],
   "snippets": [
-   "[ep.$.Select,{value:ep.$.Select,label:e_.t(\"Select\"),icon:{name:\"caret-dropdown\"},configColumnDefaultOptions:{format:\"single_select\",choices:[]}}],[ep.$.Date,{value:ep.$.Date,label:e_.t(\"Date\"),icon:{",
-   "case eJ.C.Picklist:return{text:tp.t(\"Select option\"),icon:{name:\"caret-dropdown\"}};case eJ.C.MultiPicklist:return{text:tp.t(\"Select option(s)\"),icon:{name:\"caret-dropdown\"}};case eJ.C.Url:return{text:"
+   "electStatic:{questionType:\"selectStatic\",baseType:\"select\",icon:\"caret-dropdown\"},selectUser:{questionType:\"selectUser\",baseType:\"select\",icon:\"user\"},selectConversation:{questionType:\"selectConversat",
+   "ionType:\"dropdown\",baseType:Q.TE.SlackTypesLimitedRichText,icon:\"caret-dropdown\"},staticMultiSelect:{questionType:\"staticMultiSelect\",baseType:\"array\",icon:\"check-list\"},staticMultiSelectWithCheckboxe"
   ]
  },
  "caret-dropdown-filled": {
@@ -1622,8 +1622,8 @@
    "Say who can manage and post in channels"
   ],
   "snippets": [
-   "new d.Ay(\"code-channels-browser\"),tw=new Set([\"most_recent\"]),tA={name:\"channel\"},tS={name:\"ai-agents\"},tx={name:\"user\"},use_code_channels_browser_NOOP=()=>{},ty=(0,a.lazy)(async()=>{let{PullRequestsL",
-   "xt:l,ariaLabel:ai.t(\"People with access\")},[e2.b.Channels]:{icon:{name:\"channel\"},title:ai.t(\"Channels\"),getSubText:d,ariaLabel:ai.t(\"Channels with access\")},[e2.b.Settings]:{icon:{name:\"settings\"},ti"
+   "xt:l,ariaLabel:ai.t(\"People with access\")},[e2.b.Channels]:{icon:{name:\"channel\"},title:ai.t(\"Channels\"),getSubText:d,ariaLabel:ai.t(\"Channels with access\")},[e2.b.Settings]:{icon:{name:\"settings\"},ti",
+   "new d.Ay(\"code-channels-browser\"),ny=new Set([\"most_recent\"]),nx={name:\"channel\"},nj={name:\"ai-agents\"},nk={name:\"user\"},use_code_channels_browser_NOOP=()=>{},nM=(0,a.lazy)(async()=>{let{PullRequestsL"
   ]
  },
  "channel-add": {
@@ -1650,7 +1650,7 @@
   "labels": [],
   "snippets": [
    "tx_menu_convert_mpdm_to_private\",icon:(0,n.jsx)(h.Ah,{name:\"channel-arrow-right\",size:u?\"20\":\"16\"})}]}function getMuteConversationItem({dispatch:e,props:t},{hasIcon:a=!0}={}){let{clogger:s,id:r,isMute",
-   "reen\"===H?{name:\"window-expand\"}:\"view-in-slack\"===H?{name:\"channel-arrow-right\"}:\"open-in-detached-window\"===H?{name:\"open-in-window\"}:\"open-in-new-window\"===H?{name:\"new-window\"}:\"slackhorizontalrul"
+   "tx_menu_convert_mpdm_to_private\",icon:(0,n.jsx)(h.Ah,{name:\"channel-arrow-right\",size:u?\"20\":\"16\"})}]}function getMuteConversationItem({dispatch:e,props:t},{hasIcon:a=!0}={}){let{clogger:i,id:s,isMute"
   ]
  },
  "channel-disconnected": {
@@ -1665,7 +1665,7 @@
   ],
   "snippets": [
    "Team:!1}),!r&&(0,n.jsxs)(\"span\",{children:[(0,n.jsx)(m.Ah,{name:\"channel-filled\",inline:!0}),(0,n.jsx)(\"span\",{className:\"margin_left_50\",children:e?.name})]})]}),(0,n.jsx)(\"div\",{className:\"zVziWB\",c",
-   "me:\"lock\"},eT={name:\"lock-filled\"},eI={name:\"channel\"},eR={name:\"channel-filled\"},ex={name:\"canvas\"},eN={name:\"code\"};function getChannelIconType(H,z,{filled:q,bold:eL,disableArchived:eO,showDraftIcon"
+   "case\"mpim\":{let e=(0,em.Ug)(N);if(!e)return(0,n.jsx)(eo.A,{name:\"channel-filled\"});let a=e.filter(e=>e!==L),i=t?.user&&t?.user!==L?t?.user:a[0],s=a.find(e=>e!==i);return(0,n.jsx)(el.A,{\"data-qa\":\"avat"
   ]
  },
  "channel-search": {
@@ -1678,8 +1678,8 @@
    "Channels"
   ],
   "snippets": [
-   "mpty_state__contact_lookup_icon\",children:(0,G.jsx)(eC.Ah,{name:\"channel-search\"})}),ExternalConnectionsConnectableContactNotOnSlack=({query:H,contact:z})=>{let q=(0,J.wA)(),[ee,eo]=(0,Z.useState)(!1)",
-   "return{name:\"user-directory\"};case\"share-other-alt\":return{name:\"channel-search\"};case\"dm\":return{name:\"direct-messages\"};case\"paper-plane-alt\":return{name:\"send\"};case\"bell-o\":return{name:\"notificati"
+   "return{name:\"user-directory\"};case\"share-other-alt\":return{name:\"channel-search\"};case\"dm\":return{name:\"direct-messages\"};case\"paper-plane-alt\":return{name:\"send\"};case\"bell-o\":return{name:\"notificati",
+   ")(\"span\",{className:\"H1oGeL\",children:el}),(0,n.jsx)(v.Ah,{name:\"channel-search\",size:\"20\"})]})]})]})};NotificationsFilterMenu.displayName=\"NotificationsFilterMenu\";var V=a(\"sMjT\"),z=a(\"8J6X\"),W=a(\"S3"
   ]
  },
  "channel-search-filled": {
@@ -1717,19 +1717,19 @@
   ],
   "snippets": [
    "\"),hB=n(\"ExJi\"),hq=n(\"r2vX\");let hU=new p.Ay(\"slack_first_crm\"),hz={name:\"check\"},hH={name:\"warning\"},WebhookLeadsIntegration=({channelId:e})=>{let a=(0,d.d4)(hP.a$),n=(0,i.wA)(),{sendMessageToAnnounc",
-   "t(\"jlKY\"),ey=t(\"LKZ6\");let ej=new d.Ay(\"code-channels-browser\"),eM={name:\"check\"};function useAgentThreadMenuTemplate(e){let n=(0,r.wA)(),t=(0,o.d4)(y.z4),l=(0,o.d4)(n=>(0,eS.OL)(n,e.channelId)),i=(0,"
+   "n(\"jlKY\"),ek=n(\"LKZ6\");let eM=new d.Ay(\"code-channels-browser\"),eI={name:\"check\"};function useAgentThreadMenuTemplate(e){let t=(0,r.wA)(),n=(0,o.d4)(x.z4),l=(0,o.d4)(t=>(0,ex.OL)(t,e.channelId)),i=(0,"
   ]
  },
  "check-add": {
   "count": 16,
   "labels": [
+   "Add To-do",
    "Save for later",
-   "Add to-do",
-   "Add To-do"
+   "Add to-do"
   ],
   "snippets": [
-   "key:\"add-to-todo\",label:rJ.t(\"Add to-do\"),icon:(0,G.jsx)(eC.Ah,{name:\"check-add\",size:\"16\"}),click:()=>{eo()},dataQa:\"add_file_todo\"}:null,{type:rP.A.separator,key:\"divider\"},{key:\"copy-link\",label:rJ",
-   ")(tf.Ah,{name:\"bookmark-filled\",size:\"16\"}),rS=(0,J.jsx)(tf.Ah,{name:\"check-add\",size:\"16\"}),rk=(0,J.jsx)(tf.Ah,{name:\"check-circle-filled\",size:\"16\"}),MoreActionsMenu=({listId:H,channelTabActions:z,s"
+   "\",{className:K.A.addTodoButtonContent,children:[(0,l.jsx)(b.Ah,{name:\"check-add\",size:\"18\",inline:!0}),V.t(\"Add To-do\")]})}),(0,l.jsx)(CleanupMenuButton,{}),(0,l.jsx)(_.C,{})]})})]})};LaterTodosHeader",
+   "sName:B,onClick:eT,\"aria-disabled\":es,children:[(0,a.jsx)(k.Ah,{name:\"check-add\",size:\"16\"}),eL]}),(0,a.jsx)(TodosCleanupMenuButton,{...ez}),(0,a.jsx)(p.A,{renderMenu:eO,position:\"bottom-right\",onPopo"
   ]
  },
  "check-circle": {
@@ -1767,7 +1767,7 @@
    "Workspace automated messages won\\u2019t be sent in this channel.",
    "Guests are not allowed in this channel.",
    "Sharing and downloading are not allowed in this channel.",
-   "Ungrouped"
+   "Feature available"
   ],
   "snippets": [
    "span\",{className:\"padding_right_50\",children:(0,t.jsx)(C.Ah,{name:\"check-filled\",color:(0,er.Sh)(\"color.content.hgl.2\"),inline:!0})}),(0,t.jsx)(\"span\",{children:ew.t(\"Channel content can be used by AI",
@@ -1798,8 +1798,8 @@
    "Couldn\\u2019t load your lists."
   ],
   "snippets": [
-   "e:\"image\"};case Z.r.CHECK_LIST:case Z.r.CHECK_LIST_TOGGLE:return{name:\"checkbox\"};case Z.r.BULLET_LIST:return{name:\"bulleted-list\"};case Z.r.ORDERED_LIST:return{name:\"numbered-list\"};case Z.r.VIDEO_CL",
-   "[ep.$.Checkbox,{value:ep.$.Checkbox,label:e_.t(\"Checkbox\"),icon:{name:\"checkbox\"},description:\"A single checkbox that can be checked or unchecked.\"}],[ep.$.Email,{value:ep.$.Email,label:\"Email\",icon:{"
+   "{questionType:\"staticMultiSelectWithCheckboxes\",baseType:\"array\",icon:\"checkbox\"},userMultiSelect:{questionType:\"userMultiSelect\",baseType:\"array\",icon:\"user-groups\"},channelMultiSelect:{questionType:",
+   "e:\"image\"};case Z.r.CHECK_LIST:case Z.r.CHECK_LIST_TOGGLE:return{name:\"checkbox\"};case Z.r.BULLET_LIST:return{name:\"bulleted-list\"};case Z.r.ORDERED_LIST:return{name:\"numbered-list\"};case Z.r.VIDEO_CL"
   ]
  },
  "checkbox-filled": {
@@ -1820,7 +1820,7 @@
   ],
   "snippets": [
    "]),d=w.t(\"Actions\"),c=(0,r.useMemo)(()=>(0,i.jsx)(u.Jp,{ariaLabel:n,icon:\"clear\",renderMenu:o,dataQa:\"saved-tab-clean-up-button\"}),[n,o]),m=(0,r.useMemo)(()=>(0,i.jsx)(u.B8,{template:s}),[s]);return e",
-   "ve.\",{itemCount:G.length});J?H((0,nk.E)({customText:z,svgIconProps:{name:\"clear\"}})):H((0,sw.A)({message:z,onUndo:()=>H(sE.t({listId:q})),svgIconProps:{name:\"clear\"}}))}catch(z){(0,rd.A)({label:\"lists"
+   "YokT\"),E=r(\"H2iM\"),I=r(\"XkaG\");let L=new p.Ay(\"saved_for_later\"),M={name:\"clear\"},D={elementName:\"later_todos_clean_up_complete_all\",onClick:{enableClogAction:!0}},F={elementName:\"later_todos_clean_up"
   ]
  },
  "clock": {
@@ -1848,8 +1848,8 @@
    "Close",
    "Dismiss",
    "Remove from huddle",
-   "Cancel",
-   "Hide thread"
+   "Clear search",
+   "Cancel"
   ],
   "snippets": [
    "ialog_share_locations__revoke_button_icon\",children:(0,i.jsx)(T.Ah,{name:\"close\",inline:!0})})]})})})}ShareDialogRevokeUnknownButton.displayName=\"ShareDialogRevokeUnknownButton\";let eQ=new y.Ay(\"share",
@@ -1864,7 +1864,7 @@
    "Close"
   ],
   "snippets": [
-   ")(i.Fragment,{children:[\"Denied for \",e]})},cancelled:{icon:{name:\"close-circle\",className:\"cO6EFz\"},timestampKey:\"resolved\",getLabel:e=>e?gR.t(\"Canceled\"):\"Canceled\",getTeamLabel:(e,t)=>t?gR.rt(\"Canc",
+   ")(i.Fragment,{children:[\"Denied for \",e]})},cancelled:{icon:{name:\"close-circle\",className:\"cO6EFz\"},timestampKey:\"resolved\",getLabel:e=>e?gM.t(\"Canceled\"):\"Canceled\",getTeamLabel:(e,t)=>t?gM.rt(\"Canc",
    "m-unblock-button\",onClick:p,\"aria-label\":n,id:t,size:\"small\",icon:\"close-circle\"})})]},t)},[o,p]);if(m||r||l)return(0,a.jsx)(al.A,{\"data-qa\":\"blocked-invites-list-spinner\",color:\"blue\",size:\"large\"});"
   ]
  },
@@ -1965,7 +1965,7 @@
   "labels": [],
   "snippets": [
    "CKQUOTE_LAYOUT:return{name:\"quote\"};case Z.r.CODE_BLOCK:return{name:\"code-block\"};case G.L.CODE:return{name:\"code\"};case Z.r.PARAGRAPH:return{name:\"paragraph\"};case Z.r.H1:return{name:\"heading-1\"};cas",
-   "CKQUOTE_LAYOUT:return{name:\"quote\"};case i.r.CODE_BLOCK:return{name:\"code-block\"};case a.L.CODE:return{name:\"code\"};case i.r.PARAGRAPH:return{name:\"paragraph\"};case i.r.H1:return{name:\"heading-1\"};cas"
+   "CKQUOTE_LAYOUT:return{name:\"quote\"};case r.r.CODE_BLOCK:return{name:\"code-block\"};case a.L.CODE:return{name:\"code\"};case r.r.PARAGRAPH:return{name:\"paragraph\"};case r.r.H1:return{name:\"heading-1\"};cas"
   ]
  },
  "cogs": {
@@ -1978,7 +1978,7 @@
   "labels": [],
   "snippets": [
    "S:return{name:\"column-two\"};case Z.r.LAYOUT_3_COLUMNS:return{name:\"column-three\"};case Z.r.PINS:return{name:\"pin\"};case Z.r.SMART_SUMMARY:case Z.r.RECENT_FILES:case Z.r.ACTIVE_DISCUSSIONS:case Z.r.CHA",
-   "S:return{name:\"column-two\"};case i.r.LAYOUT_3_COLUMNS:return{name:\"column-three\"};case i.r.PINS:return{name:\"pin\"};case i.r.SMART_SUMMARY:case i.r.RECENT_FILES:case i.r.ACTIVE_DISCUSSIONS:case i.r.CHA"
+   "S:return{name:\"column-two\"};case r.r.LAYOUT_3_COLUMNS:return{name:\"column-three\"};case r.r.PINS:return{name:\"pin\"};case r.r.SMART_SUMMARY:case r.r.RECENT_FILES:case r.r.ACTIVE_DISCUSSIONS:case r.r.CHA"
   ]
  },
  "column-two": {
@@ -2040,14 +2040,14 @@
   "count": 28,
   "labels": [
    "New Chat",
-   "Start new conversation",
    "New message",
+   "Start new conversation",
    "Done",
    "Close"
   ],
   "snippets": [
-   "suggest-edits\":return{name:\"glasses\"};case\"canvas-rewrite\":return{name:\"compose\"};case\"canvas-chat\":return{name:\"direct-messages\"};case\"canvas-explain\":return{name:\"help\"};default:return{name:\"magic-w",
-   "jsx)(eg.A,{\"aria-label\":n5.t(\"Start new conversation\"),onClick:eT,icon:\"compose\"})}):null,(0,G.jsx)(eg.A,{\"aria-label\":n5.t(\"Close\"),\"data-qa\":\"sk_close_modal_button\",onClick:ej,icon:\"close\"})]})]})})"
+   "ed:E}),(0,r.jsx)(aH.bX,{}),(0,r.jsx)(aH.Dr,{icon:(0,r.jsx)(eu.Ah,{name:\"compose\",size:\"16\"}),label:o,onSelected:R})]})},[t,A,w,T,E,R,b]),I=(0,s.useMemo)(()=>d(e),[d,e]),L=(0,s.useCallback)(()=>h(e=>e+",
+   "ldren:(0,i.jsx)(sY.A,{\"aria-label\":v,onClick:y,className:\"Y_re23\",icon:\"compose\"})})};AgentforceDmNewChatButton.displayName=\"AgentforceDmNewChatButton\";var oq=a(\"WywB\"),oV=a(\"N7LN\"),oz=a(\"tjDO\");a(\"N+"
   ]
  },
  "copy": {
@@ -2056,8 +2056,8 @@
    "Copy",
    "Copy table",
    "Download table",
-   "Copy link",
-   "Copy user group id"
+   "Copy user group id",
+   "Copy link"
   ],
   "snippets": [
    "0,t.jsx)(\"span\",{className:\"margin_left_25\",children:(0,t.jsx)(C.Ah,{name:\"copy\",inline:!0})})})}),(0,t.jsx)(iF.A,{assertive:!0,message:r?_:\"\",uuid:c})]})}DebugDataText.displayName=\"DebugDataText\";var",
@@ -2117,7 +2117,7 @@
   "labels": [],
   "snippets": [
    "className:\"df_x24\",\"aria-hidden\":\"true\",children:(0,n.jsx)(J.Ah,{name:\"database\",size:\"20\"})}),(0,n.jsxs)(\"div\",{className:\"IEjVRV\",children:[(0,n.jsx)(\"h3\",{className:\"cnQVfx\",children:e.display_name",
-   "ps:{name:\"spreadsheet\"},palette:\"ocean\"}],[G.p.db,{svgIconProps:{name:\"database\"},palette:\"tomato\"}],[G.p.diff,{svgIconProps:{name:\"code\"},palette:\"tomato\"}],[G.p.dmg,{svgIconProps:{name:\"disc-image\"}"
+   "els and direct messages, as needed and permitted by law.\"),icon:{name:\"database\"},helpArticle:{id:0xc05123f},availabilityByPlanLevel:{free:{isAvailable:!1,limitation:null},pro:{isAvailable:!1,limitati"
   ]
  },
  "desktop-notification": {
@@ -2136,12 +2136,12 @@
    "Unlimited message history",
    "Unlimited app integrations",
    "Group meetings",
-   "Direct messages",
-   "Up to 10 apps"
+   "All",
+   "DMs"
   ],
   "snippets": [
-   "Ay(\"attachment_media\"),eZ=(0,ep.Wo)(),eJ=(0,Z.jsx)(ef.Ah,{name:\"direct-messages\"}),eX=(0,Z.jsx)(ef.Ah,{name:\"share-message\"}),e0=(0,Z.jsx)(ef.Ah,{name:\"user-directory-add\"}),ContactCard=({contactUserI",
-   "-rewrite\":return{name:\"compose\"};case\"canvas-chat\":return{name:\"direct-messages\"};case\"canvas-explain\":return{name:\"help\"};default:return{name:\"magic-wand\"}}}let eE={...eo.zF,...em.L},eT={...eE,...ef,"
+   ".F2.STD?{features:[{name:I.t(\"Unlimited message history\"),icon:\"direct-messages\"},{name:I.t(\"Unlimited app integrations\"),icon:\"apps\"},{name:I.t(\"Group meetings\"),icon:\"headphones\"},{name:I.t(\"Externa",
+   "F2.PLUS?{features:[{name:I.t(\"Unlimited message history\"),icon:\"direct-messages\"},{name:I.t(\"Unlimited app integrations\"),icon:\"apps\"},{name:I.t(\"Group meetings\"),icon:\"headphones\"},{name:I.t(\"1:1 ext"
   ]
  },
  "direct-messages-filled": {
@@ -2191,7 +2191,7 @@
   ],
   "snippets": [
    "me:\"three-d-graphic\"},palette:\"ocean\"}],[G.p.gdoc,{svgIconProps:{name:\"document\"},palette:\"ocean\"}],[G.p.gpres,{svgIconProps:{name:\"presentation\"},palette:\"tangerine\"}],[G.p.gsheet,{svgIconProps:{name",
-   "join(\"\").trimEnd()}\\u{2026}`:em:ex,eK=(0,eH.useMemo)(()=>[{id:HX,icon:\"document\",title:ev[HX],subtitle:eG},{id:H0,icon:\"ai-skills\",title:ev[H0],subtitle:eW},...q.is_memory_enabled?[{id:H1,icon:\"ai-spa"
+   "join(\"\").trimEnd()}\\u{2026}`:em:ex,eK=(0,eH.useMemo)(()=>[{id:H0,icon:\"document\",title:ev[H0],subtitle:eG},{id:H1,icon:\"ai-skills\",title:ev[H1],subtitle:eW},...q.is_memory_enabled?[{id:H2,icon:\"ai-spa"
   ]
  },
  "download": {
@@ -2229,13 +2229,13 @@
   "snippets": []
  },
  "edit": {
-  "count": 244,
+  "count": 246,
   "labels": [
    "Edit",
    "Remove",
    "More actions",
-   "Start workflow",
-   "Edit message"
+   "Edit message",
+   "Delete draft"
   ],
   "snippets": [
    ":\"18\"};case\"visibility\":return{name:a,size:\"18\"};case\"rename\":return{name:\"edit\",size:\"18\"}}},[]),Z=(0,s.useCallback)(e=>()=>A(e),[]),K=(0,s.useCallback)(e=>()=>y(e),[]),J=(0,s.useCallback)(e=>()=>{Z(",
@@ -2266,7 +2266,7 @@
   ],
   "snippets": [
    ",\"data-qa\":\"channel_title_edit_icon\",children:(0,n.jsx)(d.Ah,{name:\"edit-filled\"})})},[O]);return(0,n.jsxs)(n.Fragment,{children:[L?(0,n.jsx)(\"span\",{className:\"p-view_header__channel_title_emoji\",\"da",
-   "me:\"archive\"},eA={name:\"archive-filled\"},eC={name:\"edit\"},eS={name:\"edit-filled\"},ek={name:\"file\"},ew={name:\"lists\"},eE={name:\"lock\"},eT={name:\"lock-filled\"},eI={name:\"channel\"},eR={name:\"channel-fill"
+   ",\"data-qa\":\"channel_title_edit_icon\",children:(0,s.jsx)(c.Ah,{name:\"edit-filled\"})})},[R]);return(0,s.jsxs)(s.Fragment,{children:[F?(0,s.jsx)(\"span\",{className:\"p-view_header__channel_title_emoji\",\"da"
   ]
  },
  "einstein-alt-filled": {
@@ -2299,8 +2299,8 @@
    "More actions",
    "More options",
    "More list actions",
-   "Edit",
-   "Expand"
+   "Workflow Actions",
+   "Edit"
   ],
   "snippets": [
    "position:\"bottom-right\",children:(0,t.jsx)(i1.A,{icon:\"ellipsis-vertical-filled\",\"aria-label\":m?i4.t(\"More options for {name}\",{name:c}):`More options for ${c}`})}):null,[i,n.length,h,m,c]),p=(0,s.use",
@@ -2328,8 +2328,8 @@
    "Surface"
   ],
   "snippets": [
-   "illed\":\"ai-workflow\",size:\"16\"};case eo.Xy.ImportEmails:return{name:\"email-down\",size:\"16\"};case eo.Xy.Emails:return{name:\"email\",size:\"16\"};case eo.Xy.AppHome:return{name:z?\"home-filled\":\"home\",size:",
-   "mport\",click:eK,icon:(0,i.jsx)(\"div\",{children:(0,i.jsx)(p.Ah,{name:\"email-down\",size:\"20\"})}),autoClogProps:aC(\"add_import_emails_tab_item\"),enabled:eU},{label:ah.t(\"Surface\"),click:ej,icon:(0,i.jsx)"
+   "mport\",click:eK,icon:(0,i.jsx)(\"div\",{children:(0,i.jsx)(p.Ah,{name:\"email-down\",size:\"20\"})}),autoClogProps:aC(\"add_import_emails_tab_item\"),enabled:eU},{label:ah.t(\"Surface\"),click:ej,icon:(0,i.jsx)",
+   "illed\":\"ai-workflow\",size:\"16\"};case eo.Xy.ImportEmails:return{name:\"email-down\",size:\"16\"};case eo.Xy.Emails:return{name:\"email\",size:\"16\"};case eo.Xy.AppHome:return{name:z?\"home-filled\":\"home\",size:"
   ]
  },
  "email-filled": {
@@ -2339,8 +2339,8 @@
    "Invitations"
   ],
   "snippets": [
-   "pan\",{className:\"rsCWTi\",children:(0,G.jsx)(eC.Ah,{inline:!0,name:\"email-filled\",size:\"20\"})}),(0,G.jsx)(ek.A,{lines:3,withTooltip:!0,children:nI()})]}),tV>0&&(0,G.jsx)(\"div\",{className:\"KKOqKZ\",child",
-   "span\",{className:\"rsCWTi\",children:(0,a.jsx)(f.Ah,{inline:!0,name:\"email-filled\",size:\"20\"})}),(0,a.jsx)(C.A,{lines:3,withTooltip:!0,children:tu()})]}),eP>0&&(0,a.jsx)(\"div\",{className:\"KKOqKZ\",childr"
+   "span\",{className:\"rsCWTi\",children:(0,a.jsx)(f.Ah,{inline:!0,name:\"email-filled\",size:\"20\"})}),(0,a.jsx)(C.A,{lines:3,withTooltip:!0,children:tu()})]}),eP>0&&(0,a.jsx)(\"div\",{className:\"KKOqKZ\",childr",
+   "pan\",{className:\"rsCWTi\",children:(0,G.jsx)(eC.Ah,{inline:!0,name:\"email-filled\",size:\"20\"})}),(0,G.jsx)(ek.A,{lines:3,withTooltip:!0,children:nI()})]}),tV>0&&(0,G.jsx)(\"div\",{className:\"KKOqKZ\",child"
   ]
  },
  "email-invite": {
@@ -2362,8 +2362,8 @@
    "Reply to Email"
   ],
   "snippets": [
-   "mailComposerMinimizedReplyIndicator,children:(0,G.jsx)(eC.Ah,{name:\"email-reply\",size:\"20\"})}),(0,G.jsxs)(\"div\",{className:tv.emailComposerMinimizedContent,children:[(0,G.jsxs)(\"div\",{className:tv.ema",
-   "b,loading:nv,ariaLoadingMessage:\"\",children:[(0,G.jsx)(eC.Ah,{name:\"email-reply\",size:\"20\"}),\"\\xa0\",n0.t(\"Reply to Email\")]});return nb?(0,G.jsx)(eS.Ay,{tip:\"To respond to this email, your team must h"
+   "emailComposerMinimizedReplyIndicator,children:(0,a.jsx)(f.Ah,{name:\"email-reply\",size:\"20\"})}),(0,a.jsxs)(\"div\",{className:eu.emailComposerMinimizedContent,children:[(0,a.jsxs)(\"div\",{className:eu.ema",
+   "tn,loading:tt,ariaLoadingMessage:\"\",children:[(0,a.jsx)(f.Ah,{name:\"email-reply\",size:\"20\"}),\"\\xa0\",tD.t(\"Reply to Email\")]});return tn?(0,a.jsx)(v.Ay,{tip:\"To respond to this email, your team must ha"
   ]
  },
  "email-up": {
@@ -2384,8 +2384,8 @@
    "Explore some productivity boosters."
   ],
   "snippets": [
-   "span\",{className:$B.A.emojiButtonResting,children:(0,eU.jsx)(am.Ah,{name:\"emoji\"})}),(0,eU.jsx)(\"span\",{className:$B.A.emojiButtonHover,children:(0,eU.jsx)(am.Ah,{name:\"emoji-filled\"})})]})}),[em,ep,e",
-   ":[{type:\"string\",name:\"emoji_name\"}],outputParameter:{type:\"string\",name:\"emoji\"}},{callbackId:\"qualified_emoji\",inputParameters:[{type:\"string\",name:\"emoji_name\"}],outputParameter:{type:\"string\",name"
+   "rds\":case\"sun\":case\"tools\":case\"user\":return{name:e};default:return{name:\"emoji\"}}},[e,l]);return(0,r.jsx)(\"span\",{className:o,\"data-qa\":e,children:(0,r.jsx)(s.Ah,{size:\"16\",inline:!0,...d})})};Sideba",
+   "{name:\"mentions\"},[i.Li.Replies]:{name:\"threads\"},[i.Li.Reactions]:{name:\"emoji\"},[i.Li.Apps]:{name:\"apps\"},[i.Li.Invitations]:{name:\"paper-plane\"},[i.Li.Reminders]:{name:\"reminder\"},[i.Li.Archive]:{n"
   ]
  },
  "emoji-activities": {
@@ -2410,7 +2410,7 @@
   "count": 12,
   "labels": [],
   "snippets": [
-   ",{className:$B.A.emojiButtonHover,children:(0,eU.jsx)(am.Ah,{name:\"emoji-filled\"})})]})}),[em,ep,e_,H,eo]);return(0,eU.jsx)($1,{trackOpenCloseState:!0,isToolbar:!0,children:H=>ef(H?.isEmojiMenuOpen)})",
+   ",{className:$U.A.emojiButtonHover,children:(0,eU.jsx)(am.Ah,{name:\"emoji-filled\"})})]})}),[em,ep,e_,H,eo]);return(0,eU.jsx)($2,{trackOpenCloseState:!0,isToolbar:!0,children:H=>ef(H?.isEmojiMenuOpen)})",
    "ion_modal_input__emoji_happy_icon\",children:(0,Z.jsx)(eM.Ah,{name:\"emoji-filled\",size:\"20\"})})]})})}),(0,Z.jsx)(ChannelSectionNameInput,{selectId:\"channel-section-name-input\",filterQuery:eb,isExpanded"
   ]
  },
@@ -2455,7 +2455,7 @@
   ],
   "snippets": [
    "reword_app_help_button\",onClick:o,children:[(0,n.jsx)(m.Ah,{name:\"emoji-objects\",size:\"20\",inline:!0}),\" \",o0.t(\"How does {name} work?\",{name:(0,lO.Ay)(l)})]})};AppHelpButton.displayName=\"AppHelpButto",
-   "g&&ev&&{id:\"slackbot-channel-memory\",label:ng.t(\"Memories\"),icon:\"emoji-objects\",render:()=>(0,e_.jsx)(tQ,{channelId:H,serverCanEdit:eC})}]):[],[H,z,q,eg,ev,eC])}useSlackbotChannelSettingsItems.displa"
+   "reword_app_help_button\",onClick:o,children:[(0,n.jsx)(m.Ah,{name:\"emoji-objects\",size:\"20\",inline:!0}),\" \",o0.t(\"How does {name} work?\",{name:(0,lP.Ay)(l)})]})};AppHelpButton.displayName=\"AppHelpButto"
   ]
  },
  "emoji-objects-filled": {
@@ -2467,7 +2467,7 @@
   ],
   "snippets": [
    ":\"HpmZOE\",children:(0,y.jsx)(e8.Ah,{\"aria-hidden\":!0,name:\"emoji-objects-filled\",size:\"16\"})}):(0,y.jsx)(ac.Ay,{className:\"BUsuVi\",text:\"star\",emojiSize:ac.lw.SMALL}),(0,y.jsx)(tH.A,{lines:1,withToolt",
-   "ation\",isMicro:z,...G,children:[!z&&(0,Z.jsx)(ee.Ah,{name:\"emoji-objects-filled\"}),\"new\"===H?em.t(\"New\"):em.t(\"Tip\")]})}EducationTag.displayName=\"EducationTag\",q.d(z,{},{P:EducationTag,by:ep})},\"+wRg\""
+   ",n.jsx)(\"span\",{className:t,children:(0,n.jsx)(s.Ah,{name:\"emoji-objects-filled\",size:\"20\"})})}ActivityInboxOnboardingIcon.displayName=\"ActivityInboxOnboardingIcon\"},UYnt(e,t,a){\"use strict\";var n=a(\""
   ]
  },
  "emoji-symbols": {
@@ -2488,8 +2488,8 @@
   "count": 6,
   "labels": [],
   "snippets": [
-   "_item\",children:eN.rt(\"{symbol} to select\",{symbol:(0,G.jsx)(ef.Ah,{name:\"enter\",inline:!0})})}),(0,G.jsx)(\"span\",{className:\"c-texty_autocomplete__help_item\",children:eN.rt(\"<strong>esc</strong> to d",
-   "lp_item\",children:k.rt(\"{symbol} to select\",{symbol:(0,i.jsx)(m.Ah,{name:\"enter\",inline:!0})})}),(0,i.jsx)(\"span\",{className:\"c-texty_autocomplete__help_item\",children:k.rt(\"<strong>esc</strong> to di"
+   "lp_item\",children:k.rt(\"{symbol} to select\",{symbol:(0,i.jsx)(m.Ah,{name:\"enter\",inline:!0})})}),(0,i.jsx)(\"span\",{className:\"c-texty_autocomplete__help_item\",children:k.rt(\"<strong>esc</strong> to di",
+   "_item\",children:eN.rt(\"{symbol} to select\",{symbol:(0,G.jsx)(ef.Ah,{name:\"enter\",inline:!0})})}),(0,G.jsx)(\"span\",{className:\"c-texty_autocomplete__help_item\",children:eN.rt(\"<strong>esc</strong> to d"
   ]
  },
  "eraser": {
@@ -2498,8 +2498,8 @@
    "Clear all before\\u2026"
   ],
   "snippets": [
-   "):`${e_} columns will be deleted`}),ef>0&&eC.push({id:\"cell_clear\",icon:\"eraser\",text:z?p3.t(\"{count} cell {count, plural, one {value} other {values}} will be cleared\",{count:ef}):`${ef} cell values w",
-   "=q(\"tMno\");let tW=new ep.Ay(\"saved_for_later\"),tq=(0,G.jsx)(ew.Ah,{name:\"eraser\"}),tG=(0,G.jsx)(ew.Ah,{name:\"trash\"}),tK=(0,ef.jB)((H,{ts:z,channelId:q})=>{if(!(0,tz.tj)(H))return null;let G=(0,eM.Ld)"
+   ":\"paper-plane\"},[i.Li.Reminders]:{name:\"reminder\"},[i.Li.Archive]:{name:\"eraser\"},[i.Li.SalesforceChannels]:{name:\"sf-cloud\"},[i.Li.ExcludeAutomations]:{name:\"apps\"},[i.Li.AutomationsOnly]:{name:\"apps",
+   "\"}),e_=(0,n.jsx)(h.Ah,{name:\"clock\",size:\"16\"}),eg=(0,n.jsx)(h.Ah,{name:\"eraser\",size:\"16\"}),ey=(0,n.jsx)(h.Ah,{name:\"trash\",size:\"16\"}),ev=(0,n.jsx)(h.Ah,{name:\"archive\",size:\"16\"}),ef=(0,n.jsx)(h.Ah"
   ]
  },
  "eraser-filled": {
@@ -2517,8 +2517,8 @@
    "Show more"
   ],
   "snippets": [
-   "jsxs)(ey.A,{className:\"LZlfe2\",children:[(0,J.jsx)(ef.Ah,{name:\"expand-diagonal\"}),eA.t(\"Open full table\")]})});ViewTablePill.displayName=\"ViewTablePill\";var eC=q(\"KllZ\"),eS=q(\"VI9Z\"),ek=q(\"V33e\"),ew=",
-   "p.jsxs)(n$.A,{position:\"inset\",children:[(0,ep.jsx)(nY.A,{icon:\"expand-diagonal\",tooltip:em,onClick:Z}),(0,ep.jsx)(nQ.A,{renderMenu:J,position:nq.yX.LeftBottom,preventScroll:!0})]})}MermaidCardActions"
+   "{ref:i,onClick:r,\"aria-label\":eh.t(\"Expand\"),size:\"small\",icon:\"expand-diagonal\"})})]})]}));var eg=n(\"G5fU\"),ef=n(\"OzOk\");let EmailComposerSkeleton=()=>{let e=(0,r.useRef)(null),[t,n]=(0,r.useState)(4",
+   "jsxs)(ey.A,{className:\"LZlfe2\",children:[(0,J.jsx)(ef.Ah,{name:\"expand-diagonal\"}),eA.t(\"Open full table\")]})});ViewTablePill.displayName=\"ViewTablePill\";var eC=q(\"KllZ\"),eS=q(\"VI9Z\"),ek=q(\"V33e\"),ew="
   ]
  },
  "explore": {
@@ -2541,7 +2541,7 @@
    "External huddle guests can only see information inside the huddle."
   ],
   "snippets": [
-   "_external_people_joined_banner\",children:(0,eU.jsx)(am.Ah,{name:\"external-guest\",size:\"18\",inline:!0,\"aria-label\":z})})}):(0,eU.jsxs)(\"div\",{className:QU,\"data-qa\":\"huddle_external_people_joined_banne",
+   "_external_people_joined_banner\",children:(0,eU.jsx)(am.Ah,{name:\"external-guest\",size:\"18\",inline:!0,\"aria-label\":z})})}):(0,eU.jsxs)(\"div\",{className:QH,\"data-qa\":\"huddle_external_people_joined_banne",
    "external_people_joined_banner\",children:[(0,eU.jsx)(am.Ah,{name:\"external-guest\",size:\"18\",inline:!0}),z]})}function useGroupedJoinersLeavers(){let[H,z]=(0,eH.useState)({lastActivity:Date.now(),joins:"
   ]
  },
@@ -2560,7 +2560,7 @@
   ]
  },
  "eye-open": {
-  "count": 48,
+  "count": 50,
   "labels": [
    "View reasoning trace",
    "Only admins can see this setting",
@@ -2604,7 +2604,7 @@
   ],
   "snippets": [
    "IconImg});else if(p.isExternalFile||p.isNativeFile)a=(0,i.jsx)(h.Ah,{name:\"file\",size:\"16\",inline:!0});else{let e=b&&(0,aB.l7)(b);a=(0,i.jsx)(h.Ah,{name:e?\"lists\":\"canvas-content\",size:\"16\",inline:!0}",
-   "{name:\"archive-filled\"},eC={name:\"edit\"},eS={name:\"edit-filled\"},ek={name:\"file\"},ew={name:\"lists\"},eE={name:\"lock\"},eT={name:\"lock-filled\"},eI={name:\"channel\"},eR={name:\"channel-filled\"},ex={name:\"ca"
+   "ing\",icon:\"radio-button\"},file:{questionType:\"file\",baseType:\"array\",icon:\"file\"}},createQuestion=({questionType:e=\"text\",label:t=\"\",is_required:a=!0,name:i,description:r=\"\",previousOptions:n=[],title"
   ]
  },
  "file-adobe-flash": {
@@ -2619,8 +2619,8 @@
    "Files"
   ],
   "snippets": [
-   "(0,J.jsx)(tf.Ah,{name:\"canvas-browser\"}),d3=(0,J.jsx)(tf.Ah,{name:\"file-browser\"}),d4=(0,J.jsx)(tf.Ah,{name:\"laptop\"}),d7=new Map,d6=\"AddFile\",d8=\"RecentFile\",d9=\"UploadFile\",ut=\"Divider\",ul=\"FileLimi",
-   "case\"gn-menu\":return{name:\"apps\"};case\"all-files-alt\":return{name:\"file-browser\"};case\"team-directory\":case\"unified-directory\":return{name:\"user-directory\"};case\"share-other-alt\":return{name:\"channel-"
+   "case\"gn-menu\":return{name:\"apps\"};case\"all-files-alt\":return{name:\"file-browser\"};case\"team-directory\":case\"unified-directory\":return{name:\"user-directory\"};case\"share-other-alt\":return{name:\"channel-",
+   "(0,J.jsx)(tf.Ah,{name:\"canvas-browser\"}),d3=(0,J.jsx)(tf.Ah,{name:\"file-browser\"}),d4=(0,J.jsx)(tf.Ah,{name:\"laptop\"}),d7=new Map,d6=\"AddFile\",d8=\"RecentFile\",d9=\"UploadFile\",ut=\"Divider\",ul=\"FileLimi"
   ]
  },
  "file-browser-filled": {
@@ -2684,14 +2684,14 @@
   "count": 23,
   "labels": [
    "Upload File",
-   "Paste or drag a file here, or",
    "Drop to upload",
    "Upload image",
-   "Upload"
+   "Upload",
+   "Paste or drag a file here, or"
   ],
   "snippets": [
    "{className:t6.A.uploadButtonContent,children:[(0,i.jsx)(h.Ah,{name:\"file-upload\",size:\"20\"}),eI]})}),(0,i.jsx)(Y.Ay,{type:\"outline\",onClick:eu,\"aria-disabled\":E||void 0,children:(0,i.jsxs)(\"span\",{cla",
-   "G.jsxs)(\"span\",{className:\"o2BLcS\",children:[(0,G.jsx)(eD.Ah,{name:\"file-upload\",size:\"20\"}),eK.t(\"Upload File\")]})})]})]})})]}),(0,G.jsx)(\"input\",{type:\"file\",className:\"p-hidden_file_input\",id:\"file"
+   "[(0,a.jsx)(\"div\",{className:\"Fpmoqi\",children:(0,a.jsx)(g.Ah,{name:\"file-upload\"})}),(0,a.jsx)(_.Ay,{disabled:!0,children:v.t(\"Upload\")}),(0,a.jsx)(\"p\",{className:\"q_4g1c\",children:t})]}):(0,a.jsx)(\"d"
   ]
  },
  "file-vector": {
@@ -2729,7 +2729,7 @@
   ],
   "snippets": [
    "e5.Dr,{type:e6.A.checkbox,checked:q,label:Z,icon:(0,y.jsx)(e8.Ah,{name:\"filters\",inline:!0,size:\"20\"}),onSelected:V},\"filter_column\"),(0,y.jsx)(e5.Dr,{label:J,icon:(0,y.jsx)(e8.Ah,{name:\"eye-closed\",i",
-   "y\"),eP=q(\"ngF9\");let ej=new ef.Ay(\"message\"),eD=(0,em.jsx)(eO.Ah,{name:\"filters\"}),eF=(0,ep.jB)((H,{ts:z,channelId:q})=>{let G=(0,eP.k)(H);if(!G)return null;let Z=(0,eT.Ld)(H,q,z);if(!Z||(0,eC.aw)(Z)|"
+   "ine_pill_lob__text--column-name__sort\",children:[(0,r.jsx)(eu.Ah,{name:\"filters\"}),d?rP.t(\"Edit view\"):\"Edit view\"]}),[d]),b=(0,s.useMemo)(()=>({renderPopover:f,onOpen:p,onClose:h}),[f,p,h]);return(0,"
   ]
  },
  "flag": {
@@ -2811,8 +2811,8 @@
    "Outline"
   ],
   "snippets": [
-   "ormatting menu\"),tooltipLabel:a9.t(\"Formatting\"),svgIconProps:{name:\"formatting\"},key:\"open-formatting\",renderMenu:z=>(0,G.jsx)(InsertionToolbarFormattingMenu,{menuProps:z,onItemClick:H,selectedFormat",
-   "\"div\",{className:\"c-menu_item__icon\",children:(0,G.jsx)(eg.Ah,{name:\"formatting\"})}),(0,G.jsx)(\"div\",{className:\"c-menu_item__icon\",children:(0,G.jsx)(eg.Ah,{name:\"caret-down\"})})]},\"canvas_text_empha"
+   "Text:{questionType:\"richText\",baseType:Q.TE.SlackTypesRichText,icon:\"formatting\"},selectStatic:{questionType:\"selectStatic\",baseType:\"select\",icon:\"caret-dropdown\"},selectUser:{questionType:\"selectUse",
+   "ormatting menu\"),tooltipLabel:a9.t(\"Formatting\"),svgIconProps:{name:\"formatting\"},key:\"open-formatting\",renderMenu:z=>(0,G.jsx)(InsertionToolbarFormattingMenu,{menuProps:z,onItemClick:H,selectedFormat"
   ]
  },
  "forward-fifteen": {
@@ -2823,15 +2823,15 @@
  "gauge": {
   "count": 9,
   "labels": [
-   "Analytics",
    "Surface",
+   "Analytics",
    "Dashboard",
    "Create your own sales report",
    "Lists"
   ],
   "snippets": [
-   "(\"nav_team_site\"),ef={id:\"analytics\",getLabel:()=>e_.t(\"Analytics\"),icon:\"gauge\",canUserAccess:ep.Zu,defaultPage:\"workspace-analytics\",pages:[\"workspace-analytics-overview\",\"workspace-analytics-member",
-   "(\"Surface\"),click:ej,icon:(0,i.jsx)(\"div\",{children:(0,i.jsx)(p.Ah,{name:\"gauge\",size:\"20\"})}),autoClogProps:aC(\"add_surface_tab_item\"),enabled:N&&!S&&!ap},...e,{type:\"separator\",enabled:ep},{label:e_"
+   "(\"Surface\"),click:ej,icon:(0,i.jsx)(\"div\",{children:(0,i.jsx)(p.Ah,{name:\"gauge\",size:\"20\"})}),autoClogProps:aC(\"add_surface_tab_item\"),enabled:N&&!S&&!ap},...e,{type:\"separator\",enabled:ep},{label:e_",
+   "(\"nav_team_site\"),ef={id:\"analytics\",getLabel:()=>e_.t(\"Analytics\"),icon:\"gauge\",canUserAccess:ep.Zu,defaultPage:\"workspace-analytics\",pages:[\"workspace-analytics-overview\",\"workspace-analytics-member"
   ]
  },
  "gauge-filled": {
@@ -2850,7 +2850,7 @@
   ],
   "snippets": [
    ":\"decorate_general_random_foreword\"}),[]),W=(0,s.useMemo)(()=>{let e={name:\"gif\"},t={name:\"headphones\"},a={isChannelGeneral:[{title:U.videoClipsTitle,subtitle:U.videoClipsSubtitle,emoji:{name:\"video\"}",
-   "ren:[(0,G.jsx)(\"div\",{className:\"is-second\",children:(0,G.jsx)(ef.Ah,{name:\"gif\",size:\"18\"})}),(0,G.jsx)(\"div\",{className:\"is-first\",children:(0,G.jsx)(eb.x,{entryPoint:eD,defaultIcon:ew})})]})}):(0,G"
+   ":\"decorate_general_random_foreword\"}),[]),H=(0,i.useMemo)(()=>{let e={name:\"gif\"},t={name:\"headphones\"},a={isChannelGeneral:[{title:B.videoClipsTitle,subtitle:B.videoClipsSubtitle,emoji:{name:\"video\"}"
   ]
  },
  "gif-wink": {
@@ -2940,8 +2940,8 @@
   "labels": [
    "Unlimited message history",
    "Group meetings",
-   "Huddle",
    "Unlimited app integrations",
+   "Huddle",
    "AI conversation summaries"
   ],
   "snippets": [
@@ -2954,7 +2954,7 @@
   "labels": [],
   "snippets": [
    ":\"user-groups-filled\"},eg={name:\"sf-record-filled\"},ev={name:\"headphones-filled\"},eb={name:\"approvals\"},ey={[J.Dj.Account]:{name:\"sf-account\"},[J.Dj.Case]:{name:\"sf-case\"},[J.Dj.Contact]:{name:\"sf-con",
-   "me:\"user-groups-filled\"},m={name:\"sf-record-filled\"},p={name:\"headphones-filled\"},h={name:\"approvals\"},f={[r.Dj.Account]:{name:\"sf-account\"},[r.Dj.Case]:{name:\"sf-case\"},[r.Dj.Contact]:{name:\"sf-conta"
+   ")=>{let n;return(0,tb.d4)(oM.s7)?(n=e?(0,tp.jsx)(tw.Ah,{name:\"headphones-filled\",size:\"20\"}):(0,tp.jsx)(tw.Ah,{name:\"calendar\",size:\"20\"}),(0,tp.jsx)(\"span\",{className:(0,tg.A)(\"p-today_event_icon\",{\""
   ]
  },
  "heart": {
@@ -3007,8 +3007,8 @@
    "Advanced channel permissions"
   ],
   "snippets": [
-   " connector app alongside a supported identity provider.\"),icon:{name:\"hierarchy\"},cta:{title:ee.t(\"Set up SCIM user management\"),subtitle:ee.t(\"Manage access, policies, and accounts from one place\")},",
-   "and login frictionless.\"):\"\"}},{key:\"channel-permissions\",icon:{name:\"hierarchy\"},cta:{title:ev?eg.t(\"Advanced channel permissions\"):\"\",subtitle:ev?eg.t(\"Manage access, policies, and accounts from one"
+   " connector app alongside a supported identity provider.\"),icon:{name:\"hierarchy\"},cta:{title:l.t(\"Set up SCIM user management\"),subtitle:l.t(\"Manage access, policies, and accounts from one place\")},he",
+   " connector app alongside a supported identity provider.\"),icon:{name:\"hierarchy\"},cta:{title:ee.t(\"Set up SCIM user management\"),subtitle:ee.t(\"Manage access, policies, and accounts from one place\")},"
   ]
  },
  "hierarchy-filled": {
@@ -3027,7 +3027,7 @@
    "Sharpening on. Click to compare"
   ],
   "snippets": [
-   ",showBadge:!q&&!G,\"aria-disabled\":G,onClick:Z,size:\"medium\",icon:\"high-contrast\"})})};HuddleToolbarScreenshareSharpeningButtonBase.displayName=\"HuddleToolbarScreenshareSharpeningButtonBase\";let enx=eH",
+   ",showBadge:!q&&!G,\"aria-disabled\":G,onClick:Z,size:\"medium\",icon:\"high-contrast\"})})};HuddleToolbarScreenshareSharpeningButtonBase.displayName=\"HuddleToolbarScreenshareSharpeningButtonBase\";let enO=eH",
    ",showBadge:!a&&!r,\"aria-disabled\":r,onClick:p,size:\"medium\",icon:\"high-contrast\"})})};HuddleToolbarScreenshareSharpeningButtonBase.displayName=\"HuddleToolbarScreenshareSharpeningButtonBase\";let p=s.me"
   ]
  },
@@ -3051,8 +3051,8 @@
    "Plus access to archives for every existing conversation"
   ],
   "snippets": [
-   ",\"data-qa\":\"surface_versions_open\",children:[aA,(0,ep.jsx)(e5.Ah,{name:\"history\",size:\"16\"})]}),J&&!tE&&nX&&!o2&&(0,ep.jsx)(rD.x,{iconOnly:ab,iconBeforeLabel:!0,source:oV.XM.SurfaceHeader,className:ab",
-   ":eC.t(\"Quickly find answers from across Slack and beyond\")},icon:{name:\"history\"},helpArticle:{id:0x1cde0b041713},assets:{backgroundColor:\"Palettes/Aubergine/30\",\"de-DE\":{png:J,lottie:()=>q.e(\"lottie-"
+   "e:y.t(\"Quickly find answers from across Slack and beyond\")},icon:{name:\"history\"},helpArticle:{id:0x1cde0b041713},assets:{backgroundColor:\"Palettes/Aubergine/30\",\"de-DE\":{png:n,lottie:()=>t.e(\"lottie-",
+   "\"Plus access to archives for every existing conversation\")},icon:{name:\"history\"},helpArticle:{id:0xc2082a3},assets:{backgroundColor:\"Palettes/Cilantro/30\",\"de-DE\":{png:s,lottie:()=>t.e(\"lottie-use-me"
   ]
  },
  "home": {
@@ -3126,17 +3126,17 @@
   ]
  },
  "image": {
-  "count": 35,
+  "count": 38,
   "labels": [
    "Media",
+   "Select thumbnail",
+   "Select Thumbnail",
    "Files",
-   "Links",
-   "Upload an image.",
-   "Add an image"
+   "Links"
   ],
   "snippets": [
    "iles\"),icon:\"files\",galleryType:_2}),p&&A.push({label:ga.t(\"Media\"),icon:\"image\",galleryType:_1}),_&&A.push({label:ga.t(\"Links\"),icon:\"link\",galleryType:_4}),A.length>0&&!u&&g.push({key:\"more-results-",
-   "escription:cW.t(\"Upload an image.\"),buttonText:cW.t(\"Add an image\"),icon:\"image\",onButtonClick:eo,loading:em,isDisabled:Z?.isReadOnly(),autoClogProps:ev}),(0,ep.jsx)(cv.A,{ref:q,onFilesSelectedHandler"
+   "me:\"download\"}),ad=(0,n.jsx)(h.Ah,{name:\"copy\"}),au=(0,n.jsx)(h.Ah,{name:\"image\"}),ap=(0,n.jsx)(h.Ah,{name:\"share-message\"}),ah=(0,n.jsx)(h.Ah,{name:\"arrow-expand-full\"}),DataVisualizationBlock=({bloc"
   ]
  },
  "image-broken": {
@@ -3233,7 +3233,7 @@
    "Open profile",
    "Details",
    "open_details_modal",
-   "This file is already attached to this channel"
+   "Go Back"
   ],
   "snippets": [
    "t.jsx)(J.A,{id:e},e)),{react:!0});return(0,t.jsx)(_.Ay,{type:\"boxed\",icon:\"info\",className:\"margin_top_125\",children:a3.rt(\"Since this channel was previously shared with {previouslyConnectedOrgs}, you",
@@ -3250,8 +3250,8 @@
    "Awaiting user action"
   ],
   "snippets": [
-   "ame:\"c-pillow_file--disabled_alert\",children:(0,G.jsx)(eg.Ah,{name:\"info-filled\"})})}),tw&&(0,G.jsx)(FileSearchJustification,{file:z})]}),!tf&&nt]}),nd,(0,G.jsx)(SaveToExternalProviderFooterConnector,",
-   "omptIsSlashCommand?(0,a.jsx)(n.Ay,{type:\"boxed\",level:\"error\",icon:\"info-filled\",heading:c.t(\"Prompts that start with a slash command can\\u2019t be shared\"),\"data-qa\":\"share-prompt-error-alert\",childr"
+   "omptIsSlashCommand?(0,a.jsx)(n.Ay,{type:\"boxed\",level:\"error\",icon:\"info-filled\",heading:c.t(\"Prompts that start with a slash command can\\u2019t be shared\"),\"data-qa\":\"share-prompt-error-alert\",childr",
+   "\\u201C/\\u201D.\")}):(0,a.jsx)(n.Ay,{type:\"boxed\",level:\"error\",icon:\"info-filled\",heading:c.t(\"Something went wrong creating this prompt.\"),\"data-qa\":\"share-prompt-error-alert\",children:(0,a.jsxs)(\"div"
   ]
  },
  "internal-slackbot-status-filled": {
@@ -3314,8 +3314,8 @@
    "Gallery"
   ],
   "snippets": [
-   "G.t(\"View as table\")},board:{type:\"board\",label:G.t(\"Board\"),icon:{name:\"kanban\"},ariaLabel:G.t(\"View as board\")},gallery:{type:\"gallery\",label:G.t(\"Gallery\"),icon:{name:\"workspace\"},ariaLabel:G.t(\"Vi",
-   "l_=\"customize-crm-save-blocked\",lk=\"sales-stages\",lv=\"objects\",ly={name:\"kanban\"},lC={name:\"sf-record\"},lA=[ej.Dj.Account,ej.Dj.Contact,ej.Dj.Opportunity,ej.Dj.Lead,ej.Dj.Case],lx=new Set([tv,ty,tC]),"
+   "l_=\"customize-crm-save-blocked\",lk=\"sales-stages\",lv=\"objects\",ly={name:\"kanban\"},lC={name:\"sf-record\"},lA=[ej.Dj.Account,ej.Dj.Contact,ej.Dj.Opportunity,ej.Dj.Lead,ej.Dj.Case],lx=new Set([tv,ty,tC]),",
+   "G.t(\"View as table\")},board:{type:\"board\",label:G.t(\"Board\"),icon:{name:\"kanban\"},ariaLabel:G.t(\"View as board\")},gallery:{type:\"gallery\",label:G.t(\"Gallery\"),icon:{name:\"workspace\"},ariaLabel:G.t(\"Vi"
   ]
  },
  "key": {
@@ -3328,8 +3328,8 @@
    "AI conversation summaries"
   ],
   "snippets": [
-   "e-single-sign-on-sso-de-DE.json\").then(q.t.bind(q,\"802m\",17))}},icon:{name:\"key\"},cta:{title:ee.t(\"Set up SAML-SSO\"),subtitle:ee.t(\"Connect your SSO to any identity provider\")},helpArticle:{id:0xd28a2",
-   "ll members to keep data secure\"):\"\"},helpArticle:{id:0xc308f8c},icon:{name:\"key\"},availabilityByPlanLevel:{free:{isAvailable:!0,limitation:null},pro:{isAvailable:!0,limitation:null},business:{isAvaila"
+   "ion)\"),icon:\"ai-file-summary\"},{name:I.t(\"SAML-based single sign-on\"),icon:\"key\"},{name:I.t(\"SCIM user management\"),icon:\"user-directory\"}]}:e===w.F2.PLUS?{features:[{name:I.t(\"Unlimited message histo",
+   "\"AI search\"),icon:\"ai-search\"},{name:I.t(\"SAML-based single sign-on\"),icon:\"key\"},{name:I.t(\"SCIM user management\"),icon:\"user-directory\"}],missingFeatures:[]}:{features:[],missingFeatures:[],featureH"
   ]
  },
  "key-filled": {
@@ -3384,8 +3384,8 @@
   "count": 12,
   "labels": [],
   "snippets": [
-   "?[{type:\"separator\"}]:[],{type:\"submenu\",icon:(0,G.jsx)(ef.Ah,{name:\"left-click\",size:\"20\"}),label:th,description:tC,renderSubmenu:ty}]:eQ,[tC,th,e7,eQ,ty]);return eU?(0,G.jsx)(ee.A,{eventId:2000200,u",
-   "ren:[(0,G.jsx)(ep.bX,{}),(0,G.jsx)(e_.A,{icon:(0,G.jsx)(ef.Ah,{name:\"left-click\",size:\"20\"}),label:th,description:tC,renderSubmenu:ty})]})]})})};SalesforceEntityMoreActionsMenu.displayName=\"Salesforce"
+   "h?[{type:\"separator\"}]:[],{type:\"submenu\",icon:(0,a.jsx)(u.Ah,{name:\"left-click\",size:\"20\"}),label:el,description:e_,renderSubmenu:ep}]:W,[e_,el,ee,W,ep]);return P?(0,a.jsx)(l.A,{eventId:2000200,uiCom",
+   "ildren:[(0,a.jsx)(d.bX,{}),(0,a.jsx)(c.A,{icon:(0,a.jsx)(u.Ah,{name:\"left-click\",size:\"20\"}),label:el,description:e_,renderSubmenu:ep})]})]})})};SalesforceEntityMoreActionsMenu.displayName=\"Salesforce"
   ]
  },
  "life-ring": {
@@ -3406,7 +3406,7 @@
   "snippets": []
  },
  "link": {
-  "count": 221,
+  "count": 223,
   "labels": [
    "Copy link",
    "Copy Link",
@@ -3442,8 +3442,8 @@
    "View as list"
   ],
   "snippets": [
-   "\"),children:(0,G.jsx)(aw.A,{className:\"p-explorer_toggle__icon\",icon:\"list-view\",size:\"smedium\",\"aria-label\":aI.t(\"View as list\"),\"aria-pressed\":\"list\"===H,onClick:q})}),(0,G.jsx)(n_.Ay,{position:\"bot",
-   "e:\"p-list_thread_zero_state__header\",children:[(0,G.jsx)(tB.Ah,{name:\"list-view\",size:\"16\",inline:!0}),(0,G.jsx)(\"span\",{id:t7.ne,children:H})]}),(0,G.jsx)(\"div\",{id:t7.mc,className:\"p-list_thread_zer"
+   "switch(e){case\"all-files\":return{name:\"edit\"};case\"list\":return{name:\"list-view\"};case\"gn-menu\":return{name:\"apps\"};case\"all-files-alt\":return{name:\"file-browser\"};case\"team-directory\":case\"unified-di",
+   ")(e=>()=>t(e),[t]),r=(0,i.useMemo)(()=>null===e?{name:\"check\"}:{name:\"list-view\"},[e]),l=(0,i.useMemo)(()=>\"ai\"===e?S.t(\"AI\"):S.rt(\"<gradient>AI</gradient>\",{\"<gradient>\":j.N}),[e]);return(0,n.jsxs)(C"
   ]
  },
  "lists": {
@@ -3451,13 +3451,13 @@
   "labels": [
    "List",
    "Track projects or gather feedback",
-   "Lists",
    "Write and organize content",
+   "Lists",
    "Build lists with custom fields, filters, and views to manage and plan."
   ],
   "snippets": [
    "ount:e}=this.props,{isListsExpanded:t}=this.state,a=(0,s.jsx)(H.Ah,{name:\"lists\",size:\"20\",inline:!0}),n=ty.t(\"{count, plural, =0 {No lists} =1 {# list} other {# lists}}\",{count:e});return e?(0,s.jsxs",
-   "led\"},eC={name:\"edit\"},eS={name:\"edit-filled\"},ek={name:\"file\"},ew={name:\"lists\"},eE={name:\"lock\"},eT={name:\"lock-filled\"},eI={name:\"channel\"},eR={name:\"channel-filled\"},ex={name:\"canvas\"},eN={name:\"c"
+   ",{label:ah.t(\"List\"),icon:(0,i.jsx)(\"div\",{children:(0,i.jsx)(p.Ah,{name:\"lists\",size:\"20\"})}),description:a?ah.t(\"Track projects or gather feedback\"):void 0,click:()=>eR(\"list\"),enabled:!G&&eX,autoCl"
   ]
  },
  "lists-filled": {
@@ -3541,7 +3541,7 @@
   ],
   "snippets": [
    ":\"play\",iconColor:(0,n.Sh)(\"color.plt.campfire.50\")},try_sample_data:{icon:\"map\",iconColor:(0,n.Sh)(\"color.plt.aubergine.50\")}},o=\"sales-tracker-onboarding\",c=\"djNc6X4LiwWo4eBRj3CC38\",d=\"https://play.",
-   "ariaLabel:G.t(\"View as list\")},map:{type:\"map\",label:G.t(\"Map\"),icon:{name:\"map\"},ariaLabel:G.t(\"View as map\")},record:{type:\"record\",label:G.t(\"Record\"),icon:{name:\"workspace\"},ariaLabel:G.t(\"View as"
+   ":\"play\",iconColor:(0,r.Sh)(\"color.plt.campfire.50\")},try_sample_data:{icon:\"map\",iconColor:(0,r.Sh)(\"color.plt.aubergine.50\")}},i=\"sales-tracker-onboarding\",c=\"djNc6X4LiwWo4eBRj3CC38\",d=\"https://play."
   ]
  },
  "mark-as-important": {
@@ -3553,8 +3553,8 @@
    "Important conversations"
   ],
   "snippets": [
-   "\",title:z?ee.t(\"Important unreads\"):\"Important unreads\",icon:\"mark-as-important\",filter:{unread:!0,minPriorityTier:\"high\",...eo},sort:\"priority\",limit:10,canShowMore:!0,keepWhenEmpty:!0};case\"recent\":",
-   "ked:p,disabled:h,click:v,label:g(),icon:(0,n.jsx)(w.Ah,{name:\"mark-as-important\"}),autoClogProps:(0,b.Uj)({elementName:\"today_manage_highlight_sources_priority_menu_item\"})},{key:\"mark-as-ignored\",typ"
+   "ked:p,disabled:h,click:v,label:g(),icon:(0,n.jsx)(w.Ah,{name:\"mark-as-important\"}),autoClogProps:(0,b.Uj)({elementName:\"today_manage_highlight_sources_priority_menu_item\"})},{key:\"mark-as-ignored\",typ",
+   "redListItemButton,onClick:w(a),children:(0,n.jsx)(h.Ah,{name:\"mark-as-important\",size:\"16\"})})})]})})]})},[o,m,I,k,w,y,T,b,x]);return o.length?(0,n.jsx)(\"div\",{className:D.listContainer,children:(0,n."
   ]
  },
  "mark-as-important-filled": {
@@ -3579,7 +3579,7 @@
   ],
   "snippets": [
    "t.jsxs)(\"span\",{className:\"XYMnNJ\",children:[(0,t.jsx)(F.Ah,{name:\"mark-as-read\",size:\"18\",inline:!0}),l]})}),(0,t.jsx)($.Ay,{delay:300,hideFromScreenReader:!0,position:\"bottom\",tip:h,children:(0,t.js",
-   "et t$=new ep.Ay(\"messages_action_items\"),tZ=(0,G.jsx)(ew.Ah,{name:\"mark-as-read\"}),{THREAD:tJ,THREADS_VIEW:tX}=eN.Y,t0=(0,ef.eI)((H,{ts:z,channelId:q,messageContainerType:G,showIcon:Z})=>{let J,ee=G=="
+   "[];N&&E.push({label:I.t(\"Mark as read\"),icon:(0,s.jsx)(m.Ah,{name:\"mark-as-read\",size:\"18\"}),click:()=>e((0,f.m$)({activityItem:a,isDmTab:n})),autoClogProps:{...L,elementName:n?\"dms_mark_as_read\":\"act"
   ]
  },
  "mark-as-read-filled": {
@@ -3604,8 +3604,8 @@
    "Always show in the sidebar:"
   ],
   "snippets": [
-   "=q(\"JS3Q\");let eS=new ee.Ay(\"message\"),ek=(0,G.jsx)(eo.Ah,{name:\"mark-as-unread\"}),{THREAD:ew,THREADS_VIEW:eE,SLACKBOT_AI_CONVERSATION:eT}=ey.Y,eI=(0,Z.jB)((H,{ts:z,channelId:q,messageContainerType:G,",
-   "=q(\"JS3Q\");let eE=new em.Ay(\"message\"),eT=(0,G.jsx)(ep.Ah,{name:\"mark-as-unread\"}),{MESSAGE_PANE:eI,UNREAD_VIEW:eR}=eS.Y,ex=(0,Z.jB)((H,{ts:z,channelId:q,messageContainerType:G,showIcon:Z})=>{let em,e"
+   "strict\";var n=a(\"fTZA\"),i=a(\"vILk\");let s={[i.Li.Unreads]:{name:\"mark-as-unread\"},[i.Li.Mentions]:{name:\"mentions\"},[i.Li.Replies]:{name:\"threads\"},[i.Li.Reactions]:{name:\"emoji\"},[i.Li.Apps]:{name:\"a",
+   "&&E.push({label:I.t(\"Mark as unread\"),icon:(0,s.jsx)(m.Ah,{name:\"mark-as-unread\",size:\"18\"}),click:()=>e((0,A.$P)({activityItem:a})),autoClogProps:{...L,elementName:n?\"dms_mark_as_unread\":\"activity_ma"
   ]
  },
  "mark-as-unread-filled": {
@@ -3654,7 +3654,7 @@
   ],
   "snippets": [
    ".e(\"shortcuts-local-actions\").then(a.bind(a,\"NB6r\"))).default()),icon:\"mentions\"},{id:\"slack-view-saved\",getName:()=>Nm.t(\"View all your saved items\"),aliases:()=>[\"/saved\"],isEnabled:()=>!0,action:()",
-   "eturn{id:H,source:\"channels\",title:z?ee.t(\"Mentions\"):\"Mentions\",icon:\"mentions\",filter:{unread:!0,mentionsOnly:!0,botDm:!1,...eo},sort:\"priority\",limit:5,canShowMore:!0};case\"unread_threads\":return{i"
+   ");let s={[i.Li.Unreads]:{name:\"mark-as-unread\"},[i.Li.Mentions]:{name:\"mentions\"},[i.Li.Replies]:{name:\"threads\"},[i.Li.Reactions]:{name:\"emoji\"},[i.Li.Apps]:{name:\"apps\"},[i.Li.Invitations]:{name:\"pa"
   ]
  },
  "mentions-filled": {
@@ -3688,8 +3688,8 @@
    "Add"
   ],
   "snippets": [
-   "H}))},[q,H]),e2=(0,J.useMemo)(()=>{let H=[];return z?(ef||H.push({name:\"message\",label:e$.t(\"Message\"),icon:eJ,action:eR}),eb&&H.push({name:\"share_contact\",label:e$.t(\"Share contact\\u2026\"),icon:eX,ac",
-   ",conversationName:(0,J.nr)(G)})}})(eN),labelResolverParams:eN,iconName:\"message\",isDisabled:eT===ee.eE.Unavailable||eT===ee.eE.NotLoaded,isLoading:eT===ee.eE.NotLoaded}}},\"/IhM\"(H,z,q){\"use strict\";va"
+   "ollaboration tools\"),shortDescription:\"\",longDescription:\"\",icon:{name:\"message\"},helpArticle:{id:0x1ac6c6df58},cta:{title:i_.t(\"Productivity and collaboration tools\"),subtitle:\"\"},availabilityByPlanL",
+   "jsxs)(tE,{className:cF.A.sectionHeading,children:[(0,i.jsx)(h.Ah,{name:\"message\",size:\"16\",\"aria-hidden\":\"true\"}),c2.t(\"{count, plural, =1 {# message} other {# messages}}\",{count:tL})]}),e2.map((t,a)="
   ]
  },
  "message-filled": {
@@ -3990,12 +3990,12 @@
    "Notifications",
    "Threads only",
    "Activity",
-   "In Activity",
-   "activity"
+   "Mute channel",
+   "Edit notifications"
   ],
   "snippets": [
    "channel_ctx_menu_change_notifications\",icon:(0,n.jsx)(h.Ah,{name:\"notifications\",size:\"20\"}),label:sZ.t(\"Notifications\"),submenuWidth:\"auto\",type:p.A.submenu,renderSubmenu:e=>(0,n.jsx)(eV.A,{subtype:\"",
-   "me\"},[ee.k6.DMs]:{name:\"direct-messages\"},[ee.k6.Activity]:{name:\"notifications\"},[ee.k6.ActivityInbox]:{name:\"notifications\"},[ee.k6.ActivityInboxSidebarPrototype]:{name:\"notifications\"},[ee.k6.Searc"
+   "se\"paper-plane-alt\":return{name:\"send\"};case\"bell-o\":return{name:\"notifications\"};case\"small-reply\":return{name:\"threads\"};case\"shared-channels-outline\":return{name:\"shared-channel\"};case\"your-files\":"
   ]
  },
  "notifications-all-new-posts": {
@@ -4045,7 +4045,7 @@
   ],
   "snippets": [
    "lassName:\"p-view_header__bell\",children:(0,n.jsx)(r.Ah,{name:\"notifications-off\"})}):null}TitleSuffix.displayName=\"TitleSuffix\",a.d(t,{},{i:TitleSuffix})},\"4U6Y\"(e,t,a){var n=a(\"nKUr\"),s=a(\"q1tI\"),r=a",
-   "set_duration_icon\",children:(0,em.jsx)(e1.Ah,{inline:!0,name:\"notifications-off\",size:\"16\"})})]})}return renderPresetDuration.displayName=\"renderPresetDuration\",(0,em.jsxs)(\"div\",{className:(0,ep.A)(\""
+   "lassName:\"p-view_header__bell\",children:(0,s.jsx)(n.Ah,{name:\"notifications-off\"})}):null}TitleSuffix.displayName=\"TitleSuffix\",t.d(a,{},{i:TitleSuffix})},\"4U6Y\"(e,a,t){var s=t(\"nKUr\"),l=t(\"q1tI\"),n=t"
   ]
  },
  "notifications-off-filled": {
@@ -4063,8 +4063,8 @@
    "Text"
   ],
   "snippets": [
-   "ext\"}}],[ep.$.Number,{value:ep.$.Number,label:e_.t(\"Number\"),icon:{name:\"number\"},configColumnDefaultOptions:{precision:0}}],[ep.$.Select,{value:ep.$.Select,label:e_.t(\"Select\"),icon:{name:\"caret-drop",
-   ":case eJ.C.Int:case eJ.C.Long:return{text:tp.t(\"Add number\"),icon:{name:\"number\"}};case eJ.C.Percent:return{text:tp.t(\"Add percent\"),icon:{name:\"percent\"}};case eJ.C.Picklist:return{text:tp.t(\"Select "
+   "\"radio-button\"},integer:{questionType:\"integer\",baseType:\"integer\",icon:\"number\"},number:{questionType:\"number\",baseType:\"number\",icon:\"number\"},textarea:{questionType:\"textarea\",baseType:\"textarea\",i",
+   "er\",icon:\"number\"},number:{questionType:\"number\",baseType:\"number\",icon:\"number\"},textarea:{questionType:\"textarea\",baseType:\"textarea\",icon:\"text-snippet\"},richText:{questionType:\"richText\",baseType:"
   ]
  },
  "numbered-list": {
@@ -4093,7 +4093,7 @@
    "open_in_slackbot"
   ],
   "snippets": [
-   ";return n&&e.push({label:h,click:b,icon:(0,s.jsx)(m.Ah,{name:\"open-in-main-view\",size:\"18\"}),dataQa:\"code-channel-open-in-main-view\"},{type:e3.A.separator,key:\"open-in-main-view-separator\"}),e.push({l",
+   ";return t&&e.push({label:h,click:b,icon:(0,s.jsx)(m.Ah,{name:\"open-in-main-view\",size:\"18\"}),dataQa:\"code-channel-open-in-main-view\"},{type:e7.A.separator,key:\"open-in-main-view-separator\"}),e.push({l",
    ")},dataQa:\"open_in_sidebar_action\",icon:(0,n.jsx)(h.Ah,{name:\"open-in-main-view\",size:o?\"20\":\"16\"}),label:o?E:R},O=!!T&&!m&&_&&(x?.viewType===J.D.Channel||x?.viewType===J.D.AppSpace)&&!b,P=_&&(0,al.B)"
   ]
  },
@@ -4169,7 +4169,7 @@
   "labels": [],
   "snippets": [
    "k\"};case G.L.CODE:return{name:\"code\"};case Z.r.PARAGRAPH:return{name:\"paragraph\"};case Z.r.H1:return{name:\"heading-1\"};case Z.r.H2:return{name:\"heading-2\"};case Z.r.H3:return{name:\"heading-3\"};case Z.",
-   "k\"};case a.L.CODE:return{name:\"code\"};case i.r.PARAGRAPH:return{name:\"paragraph\"};case i.r.H1:return{name:\"heading-1\"};case i.r.H2:return{name:\"heading-2\"};case i.r.H3:return{name:\"heading-3\"};case i."
+   "k\"};case a.L.CODE:return{name:\"code\"};case r.r.PARAGRAPH:return{name:\"paragraph\"};case r.r.H1:return{name:\"heading-1\"};case r.r.H2:return{name:\"heading-2\"};case r.r.H3:return{name:\"heading-3\"};case r."
   ]
  },
  "pause": {
@@ -4229,8 +4229,8 @@
    "Pinned agent conversations"
   ],
   "snippets": [
-   "Z.r.LAYOUT_3_COLUMNS:return{name:\"column-three\"};case Z.r.PINS:return{name:\"pin\"};case Z.r.SMART_SUMMARY:case Z.r.RECENT_FILES:case Z.r.ACTIVE_DISCUSSIONS:case Z.r.CHANNEL_HUDDLES:return{name:\"magic-w",
-   "q.length?H:{...H,pinnedItems:q,sections:[{id:\"pinned\",source:\"pinned\",icon:\"pin\",pinnedItems:q},...H.sections]}}function getNamedPreset(H){return\"custom\"===H?\"unreads_only\":(0,ep.Ih)(H)?\"default\":H}fu"
+   "t.id);if(\"pins\"===t.kind)return(0,i.jsx)(ArtifactsFolder,{id:t.id,iconName:\"pin\",label:x,secondaryLabel:G,qa:\"artifacts_pins_row\",onClick:eh},t.id);let{tab:a}=t;return(0,i.jsx)(ArtifactsFolder,{id:t.i",
+   "Z.r.LAYOUT_3_COLUMNS:return{name:\"column-three\"};case Z.r.PINS:return{name:\"pin\"};case Z.r.SMART_SUMMARY:case Z.r.RECENT_FILES:case Z.r.ACTIVE_DISCUSSIONS:case Z.r.CHANNEL_HUDDLES:return{name:\"magic-w"
   ]
  },
  "pin-filled": {
@@ -4499,8 +4499,8 @@
    "Multiple choice"
   ],
   "snippets": [
-   "eU.jsx)(\"div\",{className:\"glOnOp\",children:(0,eU.jsx)(am.Ah,{name:\"radio-button\",size:\"20\"})}):(0,eU.jsx)(N4.o,{type:ej?\"summary-off\":\"summary\",size:\"20\"})}),(0,eU.jsx)(\"span\",{children:eD?eY:eK}),eE&",
-   "r__button\",\"c-wysiwyg_container__button--meeting_assistant\"),icon:\"radio-button\",size:\"smedium\",\"aria-label\":ag.t(\"Record meeting notes\"),onClick:eo,\"data-qa\":\"meeting_assistant_record_button\"})}Meeti"
+   "xt-snippet\"},boolean:{questionType:\"text\",baseType:\"boolean\",icon:\"radio-button\"},integer:{questionType:\"integer\",baseType:\"integer\",icon:\"number\"},number:{questionType:\"number\",baseType:\"number\",icon",
+   "questionType:\"staticSingleSelectWithRadio\",baseType:\"string\",icon:\"radio-button\"},file:{questionType:\"file\",baseType:\"array\",icon:\"file\"}},createQuestion=({questionType:e=\"text\",label:t=\"\",is_required"
   ]
  },
  "radio-button-filled": {
@@ -4512,14 +4512,14 @@
   "count": 18,
   "labels": [
    "Emoji reactions",
-   "Search members",
-   "Channels",
    "API timestamp of the reacted message",
-   "The channel where the reacted message is in"
+   "The channel where the reacted message is in",
+   "The reaction used",
+   "Search members"
   ],
   "snippets": [
-   "s:20}];case\"reaction_added\":return[{type:\"slack#/types/reaction\",name:\"reaction\",title:\"Emoji reactions\",is_required:!0,isFilter:!0},{name:\"channel_ids\",title:\"Channels\",is_required:!0,type:\"array\",it",
-   "erGroupOn:Z}=z;return({[J.$.ReactionAdded]:[{type:eo.HN.Reaction,name:\"reaction\",title:em.t(\"Emoji reactions\"),is_required:!0,isFilter:!0},{type:eo.HN.Array,items:{type:eo.HN.SlackTypesChannelId},name"
+   "e channel where the reacted message is in\"},\"{{data.reaction}}\":{name:\"reaction\",type:s.TE.String,title:\"The reaction used\"},\"{{data.message_link}}\":{name:\"message_link\",type:s.TE.String,title:\"Link t",
+   "s:20}];case\"reaction_added\":return[{type:\"slack#/types/reaction\",name:\"reaction\",title:\"Emoji reactions\",is_required:!0,isFilter:!0},{name:\"channel_ids\",title:\"Channels\",is_required:!0,type:\"array\",it"
   ]
  },
  "reaction-filled": {
@@ -4562,7 +4562,7 @@
   "count": 1,
   "labels": [],
   "snippets": [
-   "\":!0,children:[!z&&n.onFold&&(0,S.jsx)(HeaderControl,{label:D,icon:\"reduce-full\",onClick:n.onFold,foldsPreview:!0}),eX&&(0,S.jsx)(\"span\",{className:ce,children:(0,S.jsx)(xm.iN,{onOpen:eQ,shortcut:!1,\""
+   "\":!0,children:[!z&&n.onFold&&(0,S.jsx)(HeaderControl,{label:D,icon:\"reduce-full\",onClick:n.onFold,foldsPreview:!0}),eX&&(0,S.jsx)(\"span\",{className:ct,children:(0,S.jsx)(xf.iN,{onOpen:eQ,shortcut:!1,\""
   ]
  },
  "reference": {
@@ -4615,7 +4615,7 @@
   ],
   "snippets": [
    "e(\"shortcuts-local-actions\").then(a.bind(a,\"ai/o\"))).default(e)),icon:\"reminder\"},{id:\"slack-create-a-snippet\",isInDefaultView:!0,getName:()=>Nm.t(\"Create a text snippet\"),aliases:()=>[\"/snippet\"],isE",
-   ",size:H});if(eO){if(eF)return z;if(eU||eH)return(0,G.jsx)(ep.Ah,{name:\"reminder\",size:H});if(eV)return(0,G.jsx)(ep.Ah,{name:eR?\"clock-filled\":\"clock\",size:H})}return z},[eO,eU,eH,eV,eF,eI,eR]);eR?eL=e"
+   "apps\"},[i.Li.Invitations]:{name:\"paper-plane\"},[i.Li.Reminders]:{name:\"reminder\"},[i.Li.Archive]:{name:\"eraser\"},[i.Li.SalesforceChannels]:{name:\"sf-cloud\"},[i.Li.ExcludeAutomations]:{name:\"apps\"},[i."
   ]
  },
  "reorder": {
@@ -4655,21 +4655,21 @@
   "labels": [],
   "snippets": [
    "s)(\"div\",{className:\"margin_top_50\",children:[(0,G.jsx)(J.Ah,{name:\"right-click\",inline:!0,size:\"18\"}),(0,G.jsx)(\"span\",{className:\"margin_left_25\",children:eo.t(\"Right click to add to your organizati",
-   "s)(\"div\",{className:\"margin_top_50\",children:[(0,a.jsx)(r.Ah,{name:\"right-click\",inline:!0,size:\"18\"}),(0,a.jsx)(\"span\",{className:\"margin_left_25\",children:o.t(\"Right click to add to your organizatio"
+   "s)(\"div\",{className:\"margin_top_50\",children:[(0,a.jsx)(i.Ah,{name:\"right-click\",inline:!0,size:\"18\"}),(0,a.jsx)(\"span\",{className:\"margin_left_25\",children:o.t(\"Right click to add to your organizatio"
   ]
  },
  "rocket": {
   "count": 65,
   "labels": [
-   "Request Upgrade",
    "Upgrade Now",
+   "Request Upgrade",
    "Upgrade Plan",
    "See Upgrade Options",
    "Not Now"
   ],
   "snippets": [
-   "wTemplate\"===z?q=(0,Z.jsxs)(Z.Fragment,{children:[(0,Z.jsx)(eS.Ah,{name:\"rocket\",size:\"20\"}),eD.t(\"Channel overview\")]}):\"WeeklySyncTemplate\"===z?q=(0,Z.jsxs)(Z.Fragment,{children:[(0,Z.jsx)(eS.Ah,{na",
-   "abel:im.t(\"See Upgrade Options\"),cancelButtonLabel:im.t(\"Not Now\"),icon:\"rocket\",onCancel:H,onContinue:tj,onContinueAfterTrialStart:ee.noop,reason:\"channel_invite_modal_speedbump\",context:r1.M.channel"
+   "abel:aw.t(\"See Upgrade Options\"),cancelButtonLabel:aw.t(\"Not Now\"),icon:\"rocket\",onCancel:e,onContinue:ew,onContinueAfterTrialStart:l.noop,reason:\"channel_invite_modal_speedbump\",context:aC.M.channelI",
+   "qDnr\");let b=\"YiZ70T\",P=new l.Ay(\"pnp_salesforce_embed_growth\"),y={name:\"rocket\"},T={},RequestToPurchaseCtaBase=({type:e=\"button\",requestButtonClassName:t,requestedButtonClassName:a,buttonSize:s=\"medi"
   ]
  },
  "rotate": {
@@ -4693,7 +4693,7 @@
   ],
   "snippets": [
    "}),icon:\"\",tooltip:\"\"},[E$.hI.Sales]:{label:E9.t(\"Sales templates\"),icon:\"sales\",tooltip:E9.t(\"Includes ways to feature Salesforce record information\")}},{sendMessageToAnnouncerAPI:eg}=(0,u.useContext",
-   "omer conversations, context, and data are all side-by-side.\"),icon:{name:\"sales\"},availabilityByPlanLevel:{free:{isAvailable:n9,limitation:{label:nD.t(\"90-day history\"),description:null}},pro:{isAvail"
+   "omer conversations, context, and data are all side-by-side.\"),icon:{name:\"sales\"},availabilityByPlanLevel:{free:{isAvailable:iY,limitation:{label:ik.t(\"90-day history\"),description:null}},pro:{isAvail"
   ]
  },
  "sales-filled": {
@@ -4740,8 +4740,8 @@
    "Edit draft"
   ],
   "snippets": [
-   "&&(0,a.jsx)(ew.A,{\"data-qa\":\"outgoing_scheduled_reschedule\",icon:\"schedule-send\",onClick:v,tooltip:eS.t(\"Reschedule message\"),autoClogProps:eP}),g&&(0,a.jsx)(ew.A,{\"data-qa\":\"outgoing_scheduled_send\",",
-   "),R&&(0,a.jsx)(ew.A,{\"data-qa\":\"drafts_page_draft_schedule\",icon:\"schedule-send\",onClick:Y,tooltip:e0.t(\"Schedule message\")}),R&&(0,a.jsx)(ew.A,{\"data-qa\":\"drafts_page_draft_send\",icon:\"send\",onClick:"
+   "&&(0,a.jsx)(ew.A,{\"data-qa\":\"outgoing_scheduled_reschedule\",icon:\"schedule-send\",onClick:v,tooltip:eS.t(\"Reschedule message\"),autoClogProps:eN}),g&&(0,a.jsx)(ew.A,{\"data-qa\":\"outgoing_scheduled_send\",",
+   "),R&&(0,a.jsx)(ew.A,{\"data-qa\":\"drafts_page_draft_schedule\",icon:\"schedule-send\",onClick:V,tooltip:e0.t(\"Schedule message\")}),R&&(0,a.jsx)(ew.A,{\"data-qa\":\"drafts_page_draft_send\",icon:\"send\",onClick:"
   ]
  },
  "screen": {
@@ -4814,7 +4814,7 @@
   ],
   "snippets": [
    "3\"),em=q(\"wucc\"),ep=q(\"w5B1\");let e_=new Z.Ay(\"message\"),ef={icon:\"search-files\",tone:\"aubergine\",dataQa:\"code-channel-review-request-avatar\"},eg={icon:\"check\",tone:\"jade\",dataQa:\"code-channel-review-",
-   "\"OKmv\"),l=n(\"9CCZ\"),d=n(\"90Zw\");let c=new i.Ay(\"message\"),u={icon:\"search-files\",tone:\"aubergine\",dataQa:\"code-channel-review-request-avatar\"},m={icon:\"check\",tone:\"jade\",dataQa:\"code-channel-review-a"
+   "\"OKmv\"),l=n(\"9CCZ\"),d=n(\"90Zw\");let c=new r.Ay(\"message\"),u={icon:\"search-files\",tone:\"aubergine\",dataQa:\"code-channel-review-request-avatar\"},m={icon:\"check\",tone:\"jade\",dataQa:\"code-channel-review-a"
   ]
  },
  "search-filled": {
@@ -4854,7 +4854,7 @@
   ],
   "snippets": [
    "ildren:(0,n.jsxs)(\"span\",{className:tj,children:[(0,n.jsx)(y.Ah,{name:\"security\",size:\"20\",\"aria-hidden\":!0}),x,(0,n.jsxs)(\"span\",{className:\"offscreen\",children:[\" \",S]})]})})]}):null]}),(0,n.jsx)(\"d",
-   "e-feature-access\"]},{id:\"security\",getLabel:()=>tU.t(\"Security\"),icon:\"security\",pages:[\"workspace-security-admin-advisor\",\"workspace-security-security-settings\",\"workspace-security-sso-settings\",\"wor"
+   "ildren:(0,t.jsxs)(\"span\",{className:sj,children:[(0,t.jsx)(w.Ah,{name:\"security\",size:\"20\",\"aria-hidden\":!0}),N,(0,t.jsxs)(\"span\",{className:\"offscreen\",children:[\" \",S]})]})})]}):null]}),(0,t.jsx)(\"d"
   ]
  },
  "security-filled": {
@@ -4879,8 +4879,8 @@
    "Send this notification"
   ],
   "snippets": [
-   "(()=>{(0,G.ri)(q)}),getInstanceSafeFromState(z()).send(q)));e_.meta={name:\"send\"};let ef=(0,Z.Ay)(\"Disconnect from the current WebSocket\",(H,z)=>{getInstanceSafeFromState(z()).disconnect()});ef.meta={",
-   "case\"dm\":return{name:\"direct-messages\"};case\"paper-plane-alt\":return{name:\"send\"};case\"bell-o\":return{name:\"notifications\"};case\"small-reply\":return{name:\"threads\"};case\"shared-channels-outline\":retur"
+   "case\"dm\":return{name:\"direct-messages\"};case\"paper-plane-alt\":return{name:\"send\"};case\"bell-o\":return{name:\"notifications\"};case\"small-reply\":return{name:\"threads\"};case\"shared-channels-outline\":retur",
+   "logProps:eN}),g&&(0,a.jsx)(ew.A,{\"data-qa\":\"outgoing_scheduled_send\",icon:\"send\",onClick:x,tooltip:eS.t(\"Send message\"),autoClogProps:eP}),!s&&(0,a.jsx)(ej.A,{position:Q.yX.BottomLeft,renderMenu:R,onO"
   ]
  },
  "send-filled": {
@@ -4952,7 +4952,7 @@
   "labels": [],
   "snippets": [
    "provalWorkItem:eb,agent_channel:ep},eA={[J.Dj.Account]:{name:\"sf-account-filled\"},[J.Dj.Case]:{name:\"sf-case-filled\"},[J.Dj.Contact]:{name:\"sf-contact-filled\"},[J.Dj.Lead]:{name:\"sf-lead-filled\"},[J.D",
-   ",ApprovalWorkItem:h,agent_channel:d},g={[r.Dj.Account]:{name:\"sf-account-filled\"},[r.Dj.Case]:{name:\"sf-case-filled\"},[r.Dj.Contact]:{name:\"sf-contact-filled\"},[r.Dj.Lead]:{name:\"sf-lead-filled\"},[r.D"
+   ",ApprovalWorkItem:h,agent_channel:d},g={[i.Dj.Account]:{name:\"sf-account-filled\"},[i.Dj.Case]:{name:\"sf-case-filled\"},[i.Dj.Contact]:{name:\"sf-contact-filled\"},[i.Dj.Lead]:{name:\"sf-lead-filled\"},[i.D"
   ]
  },
  "sf-case": {
@@ -4960,7 +4960,7 @@
   "labels": [],
   "snippets": [
    ":\"approvals\"},ey={[J.Dj.Account]:{name:\"sf-account\"},[J.Dj.Case]:{name:\"sf-case\"},[J.Dj.Contact]:{name:\"sf-contact\"},[J.Dj.Lead]:{name:\"sf-lead\"},[J.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:",
-   "e:\"approvals\"},f={[r.Dj.Account]:{name:\"sf-account\"},[r.Dj.Case]:{name:\"sf-case\"},[r.Dj.Contact]:{name:\"sf-contact\"},[r.Dj.Lead]:{name:\"sf-lead\"},[r.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:"
+   "e:\"approvals\"},f={[i.Dj.Account]:{name:\"sf-account\"},[i.Dj.Case]:{name:\"sf-case\"},[i.Dj.Contact]:{name:\"sf-contact\"},[i.Dj.Lead]:{name:\"sf-lead\"},[i.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:"
   ]
  },
  "sf-case-filled": {
@@ -4968,7 +4968,7 @@
   "labels": [],
   "snippets": [
    "eA={[J.Dj.Account]:{name:\"sf-account-filled\"},[J.Dj.Case]:{name:\"sf-case-filled\"},[J.Dj.Contact]:{name:\"sf-contact-filled\"},[J.Dj.Lead]:{name:\"sf-lead-filled\"},[J.Dj.Opportunity]:{name:\"sf-opportunity",
-   ",g={[r.Dj.Account]:{name:\"sf-account-filled\"},[r.Dj.Case]:{name:\"sf-case-filled\"},[r.Dj.Contact]:{name:\"sf-contact-filled\"},[r.Dj.Lead]:{name:\"sf-lead-filled\"},[r.Dj.Opportunity]:{name:\"sf-opportunity"
+   ",g={[i.Dj.Account]:{name:\"sf-account-filled\"},[i.Dj.Case]:{name:\"sf-case-filled\"},[i.Dj.Contact]:{name:\"sf-contact-filled\"},[i.Dj.Lead]:{name:\"sf-lead-filled\"},[i.Dj.Opportunity]:{name:\"sf-opportunity"
   ]
  },
  "sf-cloud": {
@@ -5054,7 +5054,7 @@
   "labels": [],
   "snippets": [
    "ame:\"sf-account\"},[J.Dj.Case]:{name:\"sf-case\"},[J.Dj.Contact]:{name:\"sf-contact\"},[J.Dj.Lead]:{name:\"sf-lead\"},[J.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:\"check-circle\"},Event:{name:\"calend",
-   "ame:\"sf-account\"},[r.Dj.Case]:{name:\"sf-case\"},[r.Dj.Contact]:{name:\"sf-contact\"},[r.Dj.Lead]:{name:\"sf-lead\"},[r.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:\"check-circle\"},Event:{name:\"calend"
+   "ame:\"sf-account\"},[i.Dj.Case]:{name:\"sf-case\"},[i.Dj.Contact]:{name:\"sf-contact\"},[i.Dj.Lead]:{name:\"sf-lead\"},[i.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:\"check-circle\"},Event:{name:\"calend"
   ]
  },
  "sf-contact-filled": {
@@ -5062,7 +5062,7 @@
   "labels": [],
   "snippets": [
    "d\"},[J.Dj.Case]:{name:\"sf-case-filled\"},[J.Dj.Contact]:{name:\"sf-contact-filled\"},[J.Dj.Lead]:{name:\"sf-lead-filled\"},[J.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\"",
-   "d\"},[r.Dj.Case]:{name:\"sf-case-filled\"},[r.Dj.Contact]:{name:\"sf-contact-filled\"},[r.Dj.Lead]:{name:\"sf-lead-filled\"},[r.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\""
+   "d\"},[i.Dj.Case]:{name:\"sf-case-filled\"},[i.Dj.Contact]:{name:\"sf-contact-filled\"},[i.Dj.Lead]:{name:\"sf-lead-filled\"},[i.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\""
   ]
  },
  "sf-lead": {
@@ -5072,7 +5072,7 @@
   ],
   "snippets": [
    ":{name:\"sf-case\"},[J.Dj.Contact]:{name:\"sf-contact\"},[J.Dj.Lead]:{name:\"sf-lead\"},[J.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:\"check-circle\"},Event:{name:\"calendar\"},ListView:{name:\"sf-recor",
-   ":{name:\"sf-case\"},[r.Dj.Contact]:{name:\"sf-contact\"},[r.Dj.Lead]:{name:\"sf-lead\"},[r.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:\"check-circle\"},Event:{name:\"calendar\"},ListView:{name:\"sf-recor"
+   ":{name:\"sf-case\"},[i.Dj.Contact]:{name:\"sf-contact\"},[i.Dj.Lead]:{name:\"sf-lead\"},[i.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:\"check-circle\"},Event:{name:\"calendar\"},ListView:{name:\"sf-recor"
   ]
  },
  "sf-lead-filled": {
@@ -5080,7 +5080,7 @@
   "labels": [],
   "snippets": [
    "d\"},[J.Dj.Contact]:{name:\"sf-contact-filled\"},[J.Dj.Lead]:{name:\"sf-lead-filled\"},[J.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\"},Event:{name:\"calendar-filled\"},Lis",
-   "d\"},[r.Dj.Contact]:{name:\"sf-contact-filled\"},[r.Dj.Lead]:{name:\"sf-lead-filled\"},[r.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\"},Event:{name:\"calendar-filled\"},Lis"
+   "d\"},[i.Dj.Contact]:{name:\"sf-contact-filled\"},[i.Dj.Lead]:{name:\"sf-lead-filled\"},[i.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\"},Event:{name:\"calendar-filled\"},Lis"
   ]
  },
  "sf-opportunity": {
@@ -5091,7 +5091,7 @@
   ],
   "snippets": [
    "portunity:o.label}):m,h=(0,u.useMemo)(()=>(0,y.jsx)(e8.Ah,{name:\"sf-opportunity\",size:\"20\"}),[]);return(0,y.jsx)(dv.A,{...t,icon:h,label:p,onSelected:d,autoClogProps:dq,\"data-qa\":\"record-quick-action-",
-   "contact\"},[J.Dj.Lead]:{name:\"sf-lead\"},[J.Dj.Opportunity]:{name:\"sf-opportunity\"},Task:{name:\"check-circle\"},Event:{name:\"calendar\"},ListView:{name:\"sf-record-list\"},Org:{name:\"sf-cloud\"},Record:em,Bo"
+   "Callback)(e=>W&&e.full_name===W.full_name?(0,r.jsx)(eu.Ah,{name:\"sf-opportunity\",size:\"16\",role:\"img\",\"aria-hidden\":\"false\",\"aria-label\":D}):Y&&e.full_name===Y.full_name?(0,r.jsx)(eu.Ah,{name:\"archive"
   ]
  },
  "sf-opportunity-filled": {
@@ -5099,7 +5099,7 @@
   "labels": [],
   "snippets": [
    "j.Lead]:{name:\"sf-lead-filled\"},[J.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\"},Event:{name:\"calendar-filled\"},ListView:{name:\"sf-record-list-filled\"},Org:{name:\"sf",
-   "j.Lead]:{name:\"sf-lead-filled\"},[r.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\"},Event:{name:\"calendar-filled\"},ListView:{name:\"sf-record-list-filled\"},Org:{name:\"sf"
+   "j.Lead]:{name:\"sf-lead-filled\"},[i.Dj.Opportunity]:{name:\"sf-opportunity-filled\"},Task:{name:\"check-circle-filled\"},Event:{name:\"calendar-filled\"},ListView:{name:\"sf-record-list-filled\"},Org:{name:\"sf"
   ]
  },
  "sf-record": {
@@ -5108,16 +5108,16 @@
    "Record details"
   ],
   "snippets": [
-   "\"),J=q(\"0OtA\");let ee={name:\"user\"},eo={name:\"user-groups\"},em={name:\"sf-record\"},ep={name:\"code\"},e_={name:\"user-filled\"},ef={name:\"user-groups-filled\"},eg={name:\"sf-record-filled\"},ev={name:\"headpho",
-   "rn(0,G.jsx)(\"div\",{className:\"g5VJor\",children:(0,G.jsx)(eT.Ah,{name:\"sf-record\",\"data-qa\":\"context-bar-salesforce-channel-linked-private-icon\"})})}BaseContextBarSalesforceChannelLinkedPrivateIcon.dis"
+   "-blocked\",lk=\"sales-stages\",lv=\"objects\",ly={name:\"kanban\"},lC={name:\"sf-record\"},lA=[ej.Dj.Account,ej.Dj.Contact,ej.Dj.Opportunity,ej.Dj.Lead,ej.Dj.Case],lx=new Set([tv,ty,tC]),lN=[\"Prospecting\",\"Qua",
+   "\"),J=q(\"0OtA\");let ee={name:\"user\"},eo={name:\"user-groups\"},em={name:\"sf-record\"},ep={name:\"code\"},e_={name:\"user-filled\"},ef={name:\"user-groups-filled\"},eg={name:\"sf-record-filled\"},ev={name:\"headpho"
   ]
  },
  "sf-record-filled": {
   "count": 5,
   "labels": [],
   "snippets": [
-   "={name:\"user-filled\"},ef={name:\"user-groups-filled\"},eg={name:\"sf-record-filled\"},ev={name:\"headphones-filled\"},eb={name:\"approvals\"},ey={[J.Dj.Account]:{name:\"sf-account\"},[J.Dj.Case]:{name:\"sf-case\"",
-   "me:(0,r.A)(\"KeTREF\"),children:(0,n.jsx)(en.Ah,{size:\"24\",name:\"sf-record-filled\"})}),ActivityApproval=({activityTs:e,className:t,userMessagesTheme:a,activityItem:l,listApprovalPayload:o,isReviewed:d,i"
+   "me:(0,r.A)(\"KeTREF\"),children:(0,n.jsx)(en.Ah,{size:\"24\",name:\"sf-record-filled\"})}),ActivityApproval=({activityTs:e,className:t,userMessagesTheme:a,activityItem:l,listApprovalPayload:o,isReviewed:d,i",
+   "={name:\"user-filled\"},ef={name:\"user-groups-filled\"},eg={name:\"sf-record-filled\"},ev={name:\"headphones-filled\"},eb={name:\"approvals\"},ey={[J.Dj.Account]:{name:\"sf-account\"},[J.Dj.Case]:{name:\"sf-case\""
   ]
  },
  "sf-record-list": {
@@ -5131,7 +5131,7 @@
   ],
   "snippets": [
    "Show All Open Tasks\"),l=(0,u.useMemo)(()=>(0,y.jsx)(e8.Ah,{name:\"sf-record-list\",size:\"20\"}),[]);return!a||r?null:(0,y.jsx)(dv.A,{...t,icon:l,label:i,onSelected:n,autoClogProps:d$,\"data-qa\":\"record-qu",
-   " management\"),shortDescription:\"\",longDescription:\"\",icon:{name:\"sf-record-list\"},cta:{title:nG.t(\"Customer relationship management\"),subtitle:\"\"},availabilityByPlanLevel:{free:{isAvailable:!1,limitat"
+   " management\"),shortDescription:\"\",longDescription:\"\",icon:{name:\"sf-record-list\"},cta:{title:iF.t(\"Customer relationship management\"),subtitle:\"\"},availabilityByPlanLevel:{free:{isAvailable:!1,limitat"
   ]
  },
  "sf-record-list-filled": {
@@ -5180,8 +5180,8 @@
    "Share",
    "Share record",
    "More actions",
-   "Share thread\\u2026",
-   "Share item"
+   "Share item",
+   "Share thread\\u2026"
   ],
   "snippets": [
    "0,y.jsx)(e8.Ah,{name:\"plus\",size:\"20\"}),ix=(0,y.jsx)(e8.Ah,{name:\"share-message\",size:\"20\"}),iS=(0,y.jsx)(e8.Ah,{name:\"open-in-window\",size:\"20\"}),iw=(0,y.jsx)(e8.Ah,{name:\"refresh\",size:\"20\"}),iN=u.m",
@@ -5209,8 +5209,8 @@
    "Slack Connect"
   ],
   "snippets": [
-   "H)},{id:\"slack-connect\",getLabel:()=>tQ.t(\"Slack Connect\"),icon:\"shared-channel\",pages:[\"workspace-slack-connect-connections\",\"workspace-slack-connect-invitations\",\"workspace-slack-connect-settings\"]}",
-   ".$_.External?\" is-selected\":\"\"}`,children:(0,G.jsx)(eo.Ah,{name:\"shared-channel\",size:\"24\"})}),click:()=>{q?.setPreviewMode(e_.$_.External)},checked:q?.previewMode===e_.$_.External}],[q,ef.external,ef"
+   "eturn{name:\"threads\"};case\"shared-channels-outline\":return{name:\"shared-channel\"};case\"your-files\":return{name:\"canvas-content\"};case\"create-post\":return{name:\"canvas-browser\"};case\"sparkles\":return l",
+   "H)},{id:\"slack-connect\",getLabel:()=>tQ.t(\"Slack Connect\"),icon:\"shared-channel\",pages:[\"workspace-slack-connect-connections\",\"workspace-slack-connect-invitations\",\"workspace-slack-connect-settings\"]}"
   ]
  },
  "shared-channel-filled": {
@@ -5250,12 +5250,12 @@
    "Open",
    "View in split view",
    "Open tab in secondary view",
-   "Open item",
-   "Search for Salesforce records (DM-only)"
+   "Move to",
+   "Open item"
   ],
   "snippets": [
    "aria-label\":f,autoClogProps:_,children:(0,y.jsx)(e8.Ah,{size:\"16\",name:\"sidebar\"})})})})});var n7=a(\"peK0\");let FieldLimitAlertBanner=({config:e})=>(0,y.jsx)(\"div\",{className:\"rueU40\",children:(0,y.js",
-   " in split view\"),onClick:H,className:z,children:(0,ep.jsx)(e5.Ah,{name:\"sidebar\",size:\"16\"})})})}SidebarButton.displayName=\"SidebarButton\";let fW=SidebarButton,fq=new eg.Ay(\"embedded_unfurl_in_hoverca"
+   "o_stage_submenu\")}),rT=new i.Ay(\"slackforce\"),rE=(0,r.jsx)(eu.Ah,{name:\"sidebar\",size:\"18\"}),SalesTrackerRecordContextMenu=({recordId:e,records:a,groupByColumnKey:t,orderedGroups:l,leadStageValues:o,o"
   ]
  },
  "sidebar-filled": {
@@ -5398,12 +5398,12 @@
    "Sort",
    "Filter",
    "Hide fields",
-   "Insert field right",
-   "Sort by"
+   "Sort by",
+   "Insert field right"
   ],
   "snippets": [
    ")},active:!1}),e.push({key:tf,label:rf.t(\"Sort\"),description:k,icon:{name:\"sort\"},onSelected:()=>{c(tf),l.onClose?.()},active:!1}),e.push({key:tb,label:rf.t(\"Hide fields\"),description:N,icon:{name:\"ey",
-   ".t(\"Sort ({sortCount} applied)\",{sortCount:ev}),description:eo,icon:{name:\"sort\"},onSelected:()=>{ew(oh),ep.onClose?.()},active:ev>0},{key:op,label:of.t(\"Hide fields\"),ariaLabel:of.t(\"Hide fields ({hi"
+   "ght\",children:(0,l.jsx)(y.Fr,{size:h.F.small,variant:y.Kw.menu,icon:{name:\"sort\"},ariaLabel:eP.t(\"Sort\")})})})]})};LaterTodoFilterBar.displayName=\"LaterTodoFilterBar\";var eE=r(\"YBDc\"),eI=r(\"lcxN\"),eL="
   ]
  },
  "sound": {
@@ -5496,8 +5496,8 @@
    "Found in profile",
    "Surprise me",
    "Ask your workspace owner to enable AI search",
-   "Write with AI",
-   "assistant"
+   "Easily find your team\\u2019s important files and links",
+   "Organize files"
   ],
   "snippets": [
    "}=this.props;t?s(e):r?i(a?{element:(0,y.jsx)(tG.A,{svgIconProps:{name:\"sparkles\"},children:kC.rt(\"Enable AI search for your workspace <link>Manage access</link>\",{\"<link>\":({text:e})=>(0,y.jsx)(e0.A,{",
@@ -5643,7 +5643,7 @@
    "Remind Me When It Starts"
   ],
   "snippets": [
-   "Z,autoClogProps:J,children:[(0,eU.jsx)(am.Ah,{inline:!0,name:\"status-mobile-dnd\",size:\"16\"}),(0,eU.jsx)(\"span\",{className:K7,children:YC.t(\"Remind Me When It Starts\")})]});return(0,eU.jsxs)(\"div\",{cla",
+   "Z,autoClogProps:J,children:[(0,eU.jsx)(am.Ah,{inline:!0,name:\"status-mobile-dnd\",size:\"16\"}),(0,eU.jsx)(\"span\",{className:K6,children:YS.t(\"Remind Me When It Starts\")})]});return(0,eU.jsxs)(\"div\",{cla",
    "k:o,autoClogProps:l,children:[(0,n.jsx)(P.Ah,{inline:!0,name:\"status-mobile-dnd\",size:\"16\"}),(0,n.jsx)(\"span\",{className:x,children:B.t(\"Remind Me When It Starts\")})]});return(0,n.jsxs)(\"div\",{classNa"
   ]
  },
@@ -5692,7 +5692,7 @@
   ],
   "snippets": [
    "ase\"Suspended\":return{label:i.t(\"Suspended\"),color:l,tag:\"sunflower\",icon:\"stop\"};default:return{label:i.t(\"Unknown\"),color:\"gray\",tag:\"gray\",icon:\"help\"}}}function isApprovalWorkItem(e){return(0,r._s",
-   "trict\";var G=q(\"1oyN\");let Z=(0,G.Ay)(\"Stops the API queue\");Z.meta={name:\"stop\"};let J=(0,G.Ay)(\"Restarts the API queue\");J.meta={name:\"restart\"};let ee=(0,G.Ay)(\"Wait until this ApiQ Instance has an"
+   "\"small\",className:\"Oramsc\",autoClogProps:Q,children:[(0,a.jsx)(f.Ah,{name:\"stop\",size:\"16\"}),K.t(\"Stop\")]})]})}return(0,a.jsx)(\"div\",{className:(0,l.A)(E,\"border_bottom\"),children:t})};PromptBarHeader"
   ]
  },
  "stop-filled": {
@@ -5752,8 +5752,8 @@
    "Projects"
   ],
   "snippets": [
-   "lCards:(0,G.useMemo)(()=>H?[{id:\"builtin:productivity:daily_briefing\",icon:\"sun\",title:em.t(\"Get a daily briefing\"),subtitle:em.t(\"A list of your priorities from across Slack, email and calendar sent ",
-   ".k6.BBM]:{name:\"home\"},[ee.k6.Admin]:{name:\"settings\"},[ee.k6.Today]:{name:\"sun\"}};q.d(z,{},{A:(H,z=!1,q=!1)=>z&&H===ee.k6.Later?{name:\"check-circle\"}:q&&H===ee.k6.Platform?{name:\"ai-agents\"}:eo[H],C:"
+   "ldren:[(0,i.jsx)(\"span\",{className:hs,children:t}),(0,i.jsx)(MiniRow,{icon:\"sun\",label:n,isHighlighted:!0}),(0,i.jsx)(\"div\",{className:\"ersn_2\"}),(0,i.jsx)(MiniRow,{icon:\"sf-cloud\",label:s,isSectionHe",
+   "TodayV2),svgIcon:(0,fH.w0)(D.c.TodayV2),sidebar:{icon:(0,i.jsx)(yn.B,{name:\"sun\",iconLocation:\"sidebar\"}),renderLinkContent:e=>(0,i.jsx)(vZ,{...e}),renderWrapper:e=>(0,i.jsx)(oR.A,{children:(0,i.jsx)("
   ]
  },
  "sun-filled": {
@@ -5787,6 +5787,16 @@
    "onIds:eo}))}))};e_.push({label:em,description:em,iconProps:{...eo,name:\"surface\"},actionType:\"open_in_surface_menu\",renderSurfaceMenu:!0,onOpenInMainView:getSlackbotSurfaceClickHandler(\"main_view\"),on"
   ]
  },
+ "tab-window": {
+  "count": 0,
+  "labels": [],
+  "snippets": []
+ },
+ "tab-window-filled": {
+  "count": 0,
+  "labels": [],
+  "snippets": []
+ },
  "table": {
   "count": 18,
   "labels": [
@@ -5797,8 +5807,8 @@
    "Feed Layout"
   ],
   "snippets": [
-   "!H.caption)??z[0];return{caption:\"caption\"in q?q.caption:void 0,iconName:\"table\",tableBlock:q}}function fileHasSearchMatch(H){return!!(H?.transcription_hl?.lines?.length||H?.file_contents_hl?.lines?.l",
-   ")(\"div\",{className:\"TmTFdo\",children:[(0,n.jsx)(HeaderActionButton,{icon:\"table\",label:z.viewAsTable,onClick:g}),(0,n.jsx)(HeaderActionButton,{icon:\"download\",label:z.download,onClick:v}),f?(0,n.jsxs)"
+   ")(\"div\",{className:\"TmTFdo\",children:[(0,n.jsx)(HeaderActionButton,{icon:\"table\",label:z.viewAsTable,onClick:g}),(0,n.jsx)(HeaderActionButton,{icon:\"download\",label:z.download,onClick:v}),f?(0,n.jsxs)",
+   "dSch\"),at=i(\"dfee\");let ao=new c.Ay(\"block_kit\"),as=(0,n.jsx)(h.Ah,{name:\"table\"}),ar=(0,n.jsx)(h.Ah,{name:\"new-window\"}),ac=(0,n.jsx)(h.Ah,{name:\"download\"}),ad=(0,n.jsx)(h.Ah,{name:\"copy\"}),au=(0,n."
   ]
  },
  "tablet": {
@@ -5828,7 +5838,7 @@
    "Export workflow"
   ],
   "snippets": [
-   "alues:eZ}),e.includes(e_.hv.TITLE)&&facetFilter(e_.hv.TITLE,{label:tj,icon:\"tag\",placeholder:tR,selections:eC,facetValues:e$}),e.includes(e_.hv.CELEBRATION)&&{kind:\"multi\",id:e_.hv.CELEBRATION,group:t",
+   "alues:eZ}),e.includes(e_.hv.TITLE)&&facetFilter(e_.hv.TITLE,{label:tj,icon:\"tag\",placeholder:tR,selections:eA,facetValues:e$}),e.includes(e_.hv.CELEBRATION)&&{kind:\"multi\",id:e_.hv.CELEBRATION,group:t",
    "rF,children:(0,em.jsx)(\"div\",{className:rU,children:(0,em.jsx)(t$.Ah,{name:\"tag\",size:\"20\"})})}),(0,em.jsxs)(\"div\",{className:rB,children:[(0,em.jsxs)(\"div\",{className:rH,children:[(0,em.jsx)(\"h2\",{cl"
   ]
  },
@@ -5881,8 +5891,8 @@
    "A single line of text."
   ],
   "snippets": [
-   "void 0,K2:(H,z)=>{let q=(0,eg.nF)(z);return q.get(H)?.icon||{name:\"text-snippet\"}},Ke:H=>null==H||Array.isArray(H)&&0===H.length,Lx:H=>{let z=(0,eg.nF)();return z.get(H)?.label},MB:eS,Pe:isListRecordS",
-   "ew Map([[ep.$.Text,{value:ep.$.Text,label:e_.t(\"Text\"),icon:{name:\"text-snippet\"},description:e_.t(\"A single line of text.\"),configColumnDefaultOptions:{format:\"text\"}}],[ep.$.Number,{value:ep.$.Numbe"
+   "ileId:e_}=Q.TE,eT={text:{questionType:\"text\",baseType:\"text\",icon:\"text-snippet\"},boolean:{questionType:\"text\",baseType:\"boolean\",icon:\"radio-button\"},integer:{questionType:\"integer\",baseType:\"integer",
+   "mber\"},textarea:{questionType:\"textarea\",baseType:\"textarea\",icon:\"text-snippet\"},richText:{questionType:\"richText\",baseType:Q.TE.SlackTypesRichText,icon:\"formatting\"},selectStatic:{questionType:\"sele"
   ]
  },
  "threads": {
@@ -5925,8 +5935,8 @@
    "Good response"
   ],
   "snippets": [
-   "bel:tK.t(\"Was this response helpful? Thumbs down\"),iconProps:{name:\"thumbs-down\"},handler:q,size:\"small\"})]});return(0,ep.jsxs)(\"div\",{\"data-qa\":\"canvas_ai_disclaimer\",className:tW.disclaimerContainer",
-   "ernal_guest_in_huddle_survey_bad\",children:[(0,eU.jsx)(am.Ah,{name:\"thumbs-down\",size:\"20\"}),(0,eU.jsx)(\"span\",{children:O8.t(\"Bad\")})]})]})]}):(0,eU.jsxs)(\"div\",{className:\"MR2OOA\",onMouseEnter:eP,on"
+   "dback-negative\",click:p,label:c.t(\"Bad\"),icon:(0,n.jsx)(l.Ah,{name:\"thumbs-down\"}),disabled:a,autoClogProps:_}],[m,p,a,h,_])};useFeedbackMenuItems.displayName=\"useFeedbackMenuItems\",a.d(t,{},{g:useFee",
+   "bel:tK.t(\"Was this response helpful? Thumbs down\"),iconProps:{name:\"thumbs-down\"},handler:q,size:\"small\"})]});return(0,ep.jsxs)(\"div\",{\"data-qa\":\"canvas_ai_disclaimer\",className:tW.disclaimerContainer"
   ]
  },
  "thumbs-down-filled": {
@@ -5939,13 +5949,13 @@
   "labels": [
    "Good",
    "Good response",
-   "Good translation",
    "I Want More",
-   "I Want This"
+   "I Want This",
+   "Good translation"
   ],
   "snippets": [
-   "iaLabel:tK.t(\"Was this response helpful? Thumbs up\"),iconProps:{name:\"thumbs-up\"},handler:z,size:\"small\"}),(0,ep.jsx)(ActionButton,{\"data-qa\":(0,eG.id)(\"dislike\"),autoClogProps:(0,eG.tU)(\"canvas_ai_ne",
-   "ternal_guest_in_huddle_survey_good\",children:[(0,eU.jsx)(am.Ah,{name:\"thumbs-up\",size:\"20\"}),(0,eU.jsx)(\"span\",{children:O8.t(\"Good\")})]}),(0,eU.jsxs)(dC.Nm,{className:O6,onClick:eL,\"data-qa\":\"externa"
+   "\"mtaI\"),b=a(\"OXuf\"),P=a(\"Dcpd\");let y=new d.Ay(\"r2p_upvote\"),T={name:\"thumbs-up\"};function getRequestButtonText(e,t){if(e)return t?y.t(\"I Want More\"):y.t(\"I Want This\")}function RequestToPurchaseUpvot",
+   "edback-positive\",click:m,label:c.t(\"Good\"),icon:(0,n.jsx)(l.Ah,{name:\"thumbs-up\"}),disabled:a,autoClogProps:h},{key:\"feedback-negative\",click:p,label:c.t(\"Bad\"),icon:(0,n.jsx)(l.Ah,{name:\"thumbs-down\""
   ]
  },
  "thumbs-up-filled": {
@@ -5983,8 +5993,8 @@
    "Template",
    "add_workflow",
    "Add template to channel",
-   "Channels",
-   "Tools"
+   "Templates",
+   "Channels"
   ],
   "snippets": [
    "urn a?[{label:vn.t(\"Add template to channel\"),icon:(0,y.jsx)(e8.Ah,{name:\"tools\",size:\"18\"}),click:()=>{e((0,b3.y)({channelId:n,entryPoint:\"channel_overflow\"}))},autoClogProps:{uiComponentName:\"add_so",
@@ -6018,13 +6028,13 @@
   ]
  },
  "trash": {
-  "count": 214,
+  "count": 219,
   "labels": [
    "Remove",
    "Delete filter",
-   "This file was deleted.",
-   "Remove link",
-   "Draft actions"
+   "Draft actions",
+   "Delete draft",
+   "This file was deleted."
   ],
   "snippets": [
    "ortMemoriesModal\";let gR=new p.Ay(\"assistant\"),gL={name:\"edit\"},gO={name:\"trash\"},MemoryActionsToolbar=({onEdit:e,onRemove:a,children:n})=>{let s=gR.t(\"Edit\"),i=gR.t(\"Remove\");return(0,t.jsx)(\"div\",{c",
@@ -6098,8 +6108,8 @@
    "Last edited by"
   ],
   "snippets": [
-   "w Set([\"most_recent\"]),tA={name:\"channel\"},tS={name:\"ai-agents\"},tx={name:\"user\"},use_code_channels_browser_NOOP=()=>{},ty=(0,a.lazy)(async()=>{let{PullRequestsList:e}=await t.e(\"client-activity-pull-",
-   ">0?(0,eX.A)(a):\"\"},[n,s]),u=(0,r.useMemo)(()=>({[e2.b.People]:{icon:{name:\"user\"},title:ai.t(\"People\"),getSubText:l,ariaLabel:ai.t(\"People with access\")},[e2.b.Channels]:{icon:{name:\"channel\"},title:a"
+   ">0?(0,eX.A)(a):\"\"},[n,s]),u=(0,r.useMemo)(()=>({[e2.b.People]:{icon:{name:\"user\"},title:ai.t(\"People\"),getSubText:l,ariaLabel:ai.t(\"People with access\")},[e2.b.Channels]:{icon:{name:\"channel\"},title:a",
+   "w Set([\"most_recent\"]),nx={name:\"channel\"},nj={name:\"ai-agents\"},nk={name:\"user\"},use_code_channels_browser_NOOP=()=>{},nM=(0,a.lazy)(async()=>{let{PullRequestsList:e}=await n.e(\"client-activity-pull-"
   ]
  },
  "user-add": {
@@ -6128,11 +6138,11 @@
    "SCIM user management",
    "AI search",
    "AI file summaries",
-   "View profile"
+   "Slackbot (personal AI companion)"
   ],
   "snippets": [
-   "G.jsx)(eT.Ah,{name:\"arrow-down-right\"})}),(0,G.jsx)(eT.Ah,{name:\"user-directory\",size:\"20\"}),(0,G.jsx)(\"span\",{className:\"c-search_autocomplete__profile_only_user\",children:sx.t(\"View profile\")})]}),e",
-   "pens if I don\\u2019t upgrade?\"),eW=[{icon:\"key\",title:eL},{icon:\"user-directory\",title:eO},...eb?[{icon:\"direct-messages\",title:eM}]:[],{icon:\"headphones\",title:eI}],eG=ep?eH:eV,eK=(0,Z.useMemo)(()=>["
+   "le sign-on\"),icon:\"key\"},{name:I.t(\"SCIM user management\"),icon:\"user-directory\"}]}:e===w.F2.PLUS?{features:[{name:I.t(\"Unlimited message history\"),icon:\"direct-messages\"},{name:I.t(\"Unlimited app int",
+   "le sign-on\"),icon:\"key\"},{name:I.t(\"SCIM user management\"),icon:\"user-directory\"}],missingFeatures:[]}:{features:[],missingFeatures:[],featureHeading:\"\"},[e]);var E=a(\"XOs3\"),B=a(\"tamx\"),M=a(\"L3y4\"),z"
   ]
  },
  "user-directory-add": {
@@ -6164,8 +6174,8 @@
    "Channels"
   ],
   "snippets": [
-   "ame:\"user-groups\"},em={name:\"sf-record\"},ep={name:\"code\"},e_={name:\"user-filled\"},ef={name:\"user-groups-filled\"},eg={name:\"sf-record-filled\"},ev={name:\"headphones-filled\"},eb={name:\"approvals\"},ey={[J",
-   "TY\",ek=\"kaTNBA\",ew=\"TEZcda\",eE=new eo.Ay(\"modernselling\"),eT={name:\"user-filled\"},eI=Z.memo(({fields:H})=>{let z=(0,Z.useMemo)(()=>(H=>{let z={};if(!H)return z;for(let q of H)z[q.label]=q;return z})(H"
+   "\"lgJVTY\",k=\"kaTNBA\",b=\"TEZcda\",v=new s.Ay(\"modernselling\"),j={name:\"user-filled\"},S=i.memo(({fields:e})=>{let t=(0,i.useMemo)(()=>(e=>{let t={};if(!e)return t;for(let a of e)t[a.label]=a;return t})(e)",
+   "ame:\"user-groups\"},em={name:\"sf-record\"},ep={name:\"code\"},e_={name:\"user-filled\"},ef={name:\"user-groups-filled\"},eg={name:\"sf-record-filled\"},ev={name:\"headphones-filled\"},eb={name:\"approvals\"},ey={[J"
   ]
  },
  "user-group-add": {
@@ -6242,7 +6252,7 @@
   ],
   "snippets": [
    "aria-label\":g,className:\"g8UHJ0\",children:(0,n.jsx)(y.Ah,{name:\"verified-filled\",size:\"20\",\"aria-hidden\":!0})})}):null]})]}),A?(0,n.jsx)(\"p\",{className:\"ApIHtC\",children:A}):null]})]})}AppRequestAppIc",
-   "el:eT,for:qI},{...eF,dataQa:eF.key,icon:(0,eU.jsx)(am.Ah,{name:\"verified-filled\",size:\"20\"}),click:ew,group:qI},...em?[{key:\"get-edit-access\",dataQa:\"get-edit-access\",label:eL,description:eO,icon:(0,e"
+   "aria-label\":v,className:\"g8UHJ0\",children:(0,t.jsx)(w.Ah,{name:\"verified-filled\",size:\"20\",\"aria-hidden\":!0})})}):null]})]}),x?(0,t.jsx)(\"p\",{className:\"ApIHtC\",children:x}):null]})]})}AppRequestAppIc"
   ]
  },
  "video": {
@@ -6306,9 +6316,9 @@
   "labels": [
    "Something went wrong",
    "Close",
-   "Invite Declined",
    "Your request has already been submitted.",
-   "this"
+   "this",
+   "Invite Declined"
   ],
   "snippets": [
    "s.add\");var S=a(\"LKZ6\");let G=new d.Ay(\"enterprise_dashboard\"),F={name:\"warning\"},AddInstallationForm=({host:e,installations:t,onAdded:a})=>{let s=(0,l.wA)(),[o,r]=(0,i.useState)(\"\"),[d,p]=(0,i.useSta",
@@ -6372,7 +6382,7 @@
    "Window gradient"
   ],
   "snippets": [
-   "ssName:KT.A.blurIconContainer,children:[(0,eU.jsx)(am.Ah,{name:\"window-gradient\"}),(0,eU.jsx)(\"span\",{className:KT.A.previewText,children:\"Blur\"})]})]}),(0,eU.jsx)(\"div\",{className:KT.A.optionLabel,ch",
+   "ssName:KI.A.blurIconContainer,children:[(0,eU.jsx)(am.Ah,{name:\"window-gradient\"}),(0,eU.jsx)(\"span\",{className:KI.A.previewText,children:\"Blur\"})]})]}),(0,eU.jsx)(\"div\",{className:KI.A.optionLabel,ch",
    "isplay_flex align_items_center\",children:[(0,a.jsx)(I.Ah,{name:\"window-gradient\"}),a0.t(\"Window gradient\")]}),[]);return(0,a.jsx)(W.A,{text:d,subtext:a0.rt(\"Blend <strong>Window background</strong> an"
   ]
  },
@@ -6398,15 +6408,15 @@
  "wrench": {
   "count": 8,
   "labels": [
-   "Edit template",
    "Send message",
    "Draft info",
+   "Edit template",
    "Information",
    "Managed by"
   ],
   "snippets": [
-   "lN.t(\"Edit template\")}),(0,G.jsx)(\"div\",{children:(0,G.jsx)(eC.Ah,{name:\"wrench\"})})]});return[{key:\"edit\",dataQa:\"edit\",label:Z?ep:eA,click:z=>{let q=(0,lv.cX)()?z.metaKey:z.ctrlKey,G={source:\"your-w",
-   "tType:2,onClick:{enableClogAction:!0}}:void 0}),o&&(0,n.jsx)(eC.A,{icon:\"wrench\",onClick:Y,tooltip:\"Draft info\"}),ef&&!M&&ex]})]});return(0,n.jsxs)(\"div\",{className:\"p-drafts_page__draft_container\",ch"
+   "tType:2,onClick:{enableClogAction:!0}}:void 0}),o&&(0,n.jsx)(eC.A,{icon:\"wrench\",onClick:Y,tooltip:\"Draft info\"}),ef&&!M&&ex]})]});return(0,n.jsxs)(\"div\",{className:\"p-drafts_page__draft_container\",ch",
+   "lN.t(\"Edit template\")}),(0,G.jsx)(\"div\",{children:(0,G.jsx)(eC.Ah,{name:\"wrench\"})})]});return[{key:\"edit\",dataQa:\"edit\",label:Z?ep:eA,click:z=>{let q=(0,lv.cX)()?z.metaKey:z.ctrlKey,G={source:\"your-w"
   ]
  },
  "wrench-filled": {

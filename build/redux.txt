@@ -8103,6 +8103,7 @@ unknown:addTaskV2List
 unknown:addTaskV2ToList
 unknown:agentDmClosedForSocialProof
 unknown:agentDmOpenedForSocialProof
+unknown:agentSessionArchiveFailed
 unknown:agentSocialProofAwaitedByOpen
 unknown:agentsWithAccessLoaded
 unknown:agentsWithAccessLoadFailed
@@ -8200,8 +8201,10 @@ unknown:codeChannelsSessionsLoadMoreFinished
 unknown:codeChannelsSessionsLoadMoreRequested
 unknown:codeChannelsSessionsPageLoaded
 unknown:codeChannelsSessionsReconnectRefetchStarted
+unknown:codeChannelsSessionsRestartFailed
 unknown:codeChannelsSupportedAppsFailed
 unknown:codeChannelsSupportedAppsRequested
+unknown:codeChannelsThreadSessionsInserted
 unknown:commitPendingBulkClearsReaching
 unknown:commitPendingClearIfToastGone
 unknown:commitPendingMove
@@ -8292,6 +8295,7 @@ unknown:fetchSearchFilesModule
 unknown:fetchSearchMessagesModule
 unknown:fetchSearchPeopleModule
 unknown:fetchSearchTriggersModule
+unknown:fetchSessionsListPage
 unknown:fetchSidebarSectionChannels
 unknown:fetchSkillFile
 unknown:fetchStockEarnings
@@ -8351,6 +8355,8 @@ unknown:hydrateThread
 unknown:insertActiveCodeChannelsSessions
 unknown:insertActiveCodeChannelsSessionsFromLatests
 unknown:insertActiveCodeChannelsSessionsFromMessages
+unknown:insertActiveCodeChannelsThreadSessionsFromMessages
+unknown:insertActiveCodeChannelsThreadSessionsFromSession
 unknown:insertRecordedFile
 unknown:invalidateAllChannelJoinRequestChecks
 unknown:invalidateChannelJoinRequestChecks
@@ -8374,6 +8380,7 @@ unknown:loadAgentsWithAccess
 unknown:loadCanvasCommentContext
 unknown:loadDontAskAgain
 unknown:loadHasAcknowledgedExternalDemo
+unknown:loadImSenderPilotCheck
 unknown:loadLatestReplyThreads
 unknown:loadLiveVoiceList
 unknown:loadLiveVoiceOpened
@@ -8748,6 +8755,8 @@ unknown:setMessagePinnedState
 unknown:setMyTasksV2
 unknown:setMyTaskV2Entry
 unknown:setNotificationsUnreadsFromPeek
+unknown:setOnboardingNextUnshownThreadTs
+unknown:setPendingPromptLink
 unknown:setPendingSecurityDraft
 unknown:setPendingTripWindowId
 unknown:setPeopleSearchCelebrationFilter
@@ -8765,6 +8774,7 @@ unknown:setPrivacyModePref
 unknown:setProductDemoModeActive
 unknown:setProductDemoModeActiveEverywhere
 unknown:setProgressToastWindowId
+unknown:setPromptLinkProvenance
 unknown:setQueuedChannelMgmtActionsId
 unknown:setReadOnlyFetchBlockedUntil
 unknown:setRecordingShareApps
@@ -8829,7 +8839,6 @@ unknown:showSlackbotThreadOpenInSplitView
 unknown:skipJpPocketGuideV2FlowStep
 unknown:slackbotFreeTeamsSegmentedOfferMaybeLogExposure
 unknown:slackbotPaywallRedesignMaybeLogExposure
-unknown:slackbotSamplingUpgradeNudgeOnAllSurfacesExperimentMaybeLogExposure
 unknown:slackbotSurfaceThreadChanged
 unknown:stageSidebarEditProposal
 unknown:startArchiveLogExport

@@ -216,7 +216,7 @@ $ {amount} USD
 % in private channels
 % in public channels
 %cTip: This selector is causing unnecessary re-renders. Consider using a shallow equality check or empty constants. Note that deeper equality checks come with added performance cost.
-&&e&&!xn.has(l)&&(xn.add(l),decideSpokenHandoff(i,e,void 0,isSingerCodingHandoffGoAheadWords(e)?
+&&e&&!xr.has(l)&&(xr.add(l),decideSpokenHandoff(i,e,void 0,isSingerCodingHandoffGoAheadWords(e)?
 &Finish signing in
 &Leave
 &Remove
@@ -747,7 +747,7 @@ $ {amount} USD
 <{googleSheetUrl}|Open in Google Sheets>
 <{listUrl}|Open in Slack lists>
 ?a:void 0)?
-?t.header:void 0)??e?.header??e5,keyPrefix:t?.prefix??e?.prefix??
+?t.header:void 0)??e?.header??tn,keyPrefix:t?.prefix??e?.prefix??
 ?void 0:v.observedStatus)??f??v?.observedStatus??(v?.summaryDone?
 @ symbol illustration
 @-mention
@@ -1377,6 +1377,7 @@ Actions for {skillName}
 Actions for {title}
 Actions taken
 Actions taken with apps
+Actions {agentName} can take
 Activate
 Activate Update
 Activate a salesforce domain verification
@@ -2176,6 +2177,7 @@ Added by you
 Added by you ({count})
 Added by you {timeAgo}
 Added by your administrator
+Added by {name}
 Added by {name} on {date}
 Added by {personName} {timeAgo}
 Added members to your Salesforce Org.
@@ -2406,6 +2408,7 @@ Agent name
 Agent not found
 Agent only responds when @mentioned
 Agent or app name
+Agent permissions
 Agent preview
 Agent profile
 Agent prompt blocks.actions callback failed
@@ -4960,6 +4963,7 @@ Can\u2019t continue
 Can\u2019t delete the project. Try again.
 Can\u2019t disconnect {name}. Try again.
 Can\u2019t edit in Slack
+Can\u2019t enable {name} because the member who added its key is deactivated. Replace the key first.
 Can\u2019t end the huddle for everyone. Try again.
 Can\u2019t find the list you need?
 Can\u2019t find your note in this screenshot
@@ -5277,7 +5281,6 @@ Capturing your huddle
 Capturing your huddle in {channel}
 Card
 Card View
-Card access
 Card actions
 Card moved to {stage}
 Card options
@@ -7037,6 +7040,7 @@ Contact Support, opens in a new tab
 Contact Us
 Contact Us, opens in new window
 Contact \xb7 New
+Contact an admin to get access.
 Contact an admin to make changes.
 Contact an admin to use Slack Connect
 Contact an admin to use Slack Connect in DMs
@@ -7748,6 +7752,7 @@ Couldn\u2019t load more files
 Couldn\u2019t load more lines. Try again.
 Couldn\u2019t load more requests. Try again.
 Couldn\u2019t load more results. Try again later.
+Couldn\u2019t load more sessions.
 Couldn\u2019t load more tabs
 Couldn\u2019t load more threads.
 Couldn\u2019t load objects.
@@ -7767,6 +7772,7 @@ Couldn\u2019t load records.
 Couldn\u2019t load related fields.
 Couldn\u2019t load requests
 Couldn\u2019t load scope ratings
+Couldn\u2019t load sessions
 Couldn\u2019t load sources.
 Couldn\u2019t load the Slackbot record settings. Refresh the page to try again.
 Couldn\u2019t load the access requested for this app.
@@ -10490,14 +10496,17 @@ Enter IP ranges in CIDR notation, separated by commas
 Enter IPv4 addresses or CIDR ranges, separated by commas or line breaks. Example: 1.2.3.4/32
 Enter Voice Mode
 Enter a URL
+Enter a URL with no port, or with port 443 or 8443. Slack connects to agents only on those ports.
 Enter a backup selector
 Enter a display name
 Enter a display name for this MCP server
+Enter a docs link with no port, or with port 443 or 8443.
 Enter a domain or URL prefix.
 Enter a domain.
 Enter a folder name
 Enter a full email address
 Enter a link to a Google Doc, Google Slides, or uploaded Google Drive file.
+Enter a link to the docs, not a webhook link.
 Enter a name for the agent.
 Enter a name for the category.
 Enter a name or email
@@ -10548,6 +10557,7 @@ Enter one number or letter into each input. The focus will automatically move to
 Enter someone\u2019s email address to start a conversation using Slack Connect
 Enter text
 Enter the URL Slack gets a token from.
+Enter the agent\u2019s URL, not a webhook link. A webhook posts messages but can\u2019t answer them.
 Enter the agent\u2019s key or token.
 Enter the authorization URL, where people sign in.
 Enter the client ID.
@@ -11772,6 +11782,9 @@ Fetch a Tasks v2 task with its Activity and lists
 Fetch a discoverable channel preview when stale
 Fetch a file by id, retrying until it is readable
 Fetch a page of the apps the user has requested, or only the requests for one app
+Fetch a page of the code channels sessions list
+Fetch a page of the code channels sessions list from ai.alpha.agents.sessions.list
+Fetch a page of the code channels sessions list, retrying failures
 Fetch a record channel given a record id
 Fetch a record channel given a record id and navigate
 Fetch a single daily digest by id
@@ -13794,6 +13807,7 @@ Help teammates automatically join all the necessary channels by setting up a wor
 Help us with follow-up questions about this.
 Help with
 Help you create a new {appName} account, if you don\u2019t already have one.
+Help your Slack admin to understand why you need this agent.
 Help your new teammate feel welcome. Share a channel where they can get to know the rest of the team.
 Help your teammates know they\u2019re talking to the right person.
 Help your teammates recognize and connect with you more easily.
@@ -14860,6 +14874,7 @@ Information was accurate
 Information was accurate, up to date or clear
 Information was inaccurate
 Information was inaccurate, outdated or confusing
+Information {agentName} can view
 Init new canvas AI content request
 Initial alone timeout deferred until self join
 Initial browse-and-find search failed
@@ -15359,6 +15374,7 @@ It\u2019s private: you\u2019ll need an invite to rejoin.
 It\u2019s quiet.
 It\u2019s quiet. Enjoy the peace\u2026
 It\u2019s quiet. Too quiet\u2026
+It\u2019s ready to use.
 It\u2019s that time of the week! Recognize people who went above and beyond this week and deserve some kudos
 It\u2019s the last day of your Pro trial
 It\u2019s the last day of your trial
@@ -16449,6 +16465,7 @@ Load older suggestions
 Load published workflow count for free teams only
 Load sorted channel data
 Load the agents with access to a DM or group DM
+Load the apps.profile.check of a DM notification sender other than the DM partner
 Load the asymmetric STP discount plan costs for setup
 Load the huddle runtime
 Load the members named in agent social proof
@@ -16548,6 +16565,7 @@ Loading more files
 Loading more messages\u2026
 Loading more replies
 Loading more requests\u2026
+Loading more sessions
 Loading more threads\u2026
 Loading more\u2026
 Loading next question
@@ -16923,6 +16941,7 @@ M18 15h-6v4l-7-7 7-7v4h6v6z
 M18 8h.01
 M18.25 4.5a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5zm0 4.75a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5zm.75 5.5a.75.75 0 0 0-.75-.75H1.75a.75.75 0 0 0 0 1.5h16.5a.75.75 0 0 0 .75-.75
 M18.397 12.894a.75.75 0 0 1-1.5 0V4.11L2.821 18.188a.75.75 0 1 1-1.06-1.061L15.835 3.051h-8.86a.75.75 0 0 1 0-1.5h10.671a.75.75 0 0 1 .75.75z
+M18.5 13.744a3.75 3.75 0 0 1-3.75 3.75h-9.5a3.75 3.75 0 0 1-3.75-3.75v-5.25h17zM11 6.994H1.5v-.75a3.75 3.75 0 0 1 3.75-3.75H11zm3.75-4.5a3.75 3.75 0 0 1 3.75 3.75v.75h-6v-4.5z
 M18.5 7.445 10 17.665 1.5 7.444l4.25-5.11h8.5z
 M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0
 M182.778 37.055a.614.614 0 0 0 .546-.86c-1.496-3.372-.815-5.78 0-7.245a.695.695 0 0 0-.494.329c-.875 1.443-1.623 3.918-.104 7.41a.625.625 0 0 1 .052.366Z
@@ -17280,6 +17299,7 @@ Manage Channels
 Manage Connection
 Manage Connectors
 Manage DLP
+Manage Distribution
 Manage Guest Channels
 Manage Integrations
 Manage Members
@@ -17838,6 +17858,7 @@ Member search results
 Members
 Members & Agents
 Members ({memberCount})
+Members and user groups
 Members are able to copy messages on Slack mobile apps.
 Members are able to download files on Slack desktop apps.
 Members are able to download files on Slack mobile apps.
@@ -19447,7 +19468,6 @@ No code tasks yet
 No coding agent here yet
 No coding agent is available in this workspace. Your task is saved in the input.
 No comments on this surface yet.
-No comments or reactions on this section
 No commitment needed
 No commitments. Your Business+ plan reverts to the free version of Slack when the trial ends.
 No connected apps
@@ -20009,6 +20029,7 @@ Not available while filtering
 Not checked
 Not checking for changes in DND status as all members are stale
 Not checking persistence storage method version because localStorage doesn
+Not clearing the system audio capture of an earlier share: a newer share prepared its own
 Not cloning input audio tracks to output, do not have media streams ready
 Not complete
 Not completed
@@ -21274,6 +21295,7 @@ Organization ID
 Organization Settings
 Organization analytics
 Organization channels
+Organization instructions
 Organization is always just a click away.
 Organization name
 Organization overview
@@ -21736,6 +21758,7 @@ People you might know
 People you\u2019ve hidden
 People, agents, & apps
 People, apps, and agents
+People, channels, and workspaces
 Percent of total
 Perception Analysis
 Perfect moment for a quick win \u2014 or a long rabbit hole.
@@ -21949,6 +21972,7 @@ Play or Pause {gifName}
 Play summary of notifications across workspaces
 Play video
 Play {appName} video
+Play {title}
 Play {voice}
 Play, {duration}
 Play, {mediaType}
@@ -22571,6 +22595,9 @@ Prompt examples
 Prompt for permission to send desktop notifications
 Prompt is required.
 Prompt link copied to clipboard
+Prompt shared by someone in your organization
+Prompt shared by {name}
+Prompt suggested by Slack
 Prompt suggestions
 Prompt the browser for permission and set the user pref on the backend
 Prompt to confirm
@@ -22693,6 +22720,7 @@ Put a face to the name
 Put a face to your name
 Put a form on your website. I\u2019ll post every new lead right here.
 Put a form on your website. I\u2019ll post every new {lead} record right here.
+Put a new thread session at the top of the sessions list
 Put agents to work in Slack
 Put away
 Put away all
@@ -23241,6 +23269,7 @@ Records the Slackbot conversation a navigation landed on
 Records the calendar-first onboarding kickoff thread for this session
 Records the timestamp when the user last navigated to the Slackbot tab
 Records your mic and computer audio
+Records, or forgets, an onboarding kickoff thread that a prompt link kept from being shown
 Recount cached unreads after channel cursor upserts
 Recount channel unreads from cached history
 Recount channel unreads, loading history if needed
@@ -23306,6 +23335,7 @@ Refresh oauth token
 Refresh recap
 Refresh snapshot for {symbol}
 Refresh the connection with this Salesforce org by logging in with your account.
+Refresh the sessions list when a thread beyond its pages gets a reply
 Refresh this with the latest data
 Refresh to see changes
 Refresh to see the latest from {totalUnreadCount} more.
@@ -23985,6 +24015,7 @@ Reply count
 Reply in Thread
 Reply in a thread
 Reply in thread
+Reply in {thread_name}
 Reply in {where}
 Reply posted
 Reply ready
@@ -25147,6 +25178,8 @@ Screen readers
 Screen share
 Screen share did not stop; not restarting it with audio
 Screen share source type selection
+Screen share stopped while Chime was starting it
+Screen share stopped while its capture was starting
 Screen share stopped while the system picker was open
 Screen sharing
 Screen sharing limit reached
@@ -26079,6 +26112,7 @@ Send reminders about unresolved requests
 Send reply
 Send reply to this channel
 Send reply to this conversation
+Send request to admin
 Send scheduled reminders to make sure opportunity details are accurate.
 Send status updates, track decisions, and keep all tasks and files related to a project in one spot. Everyone can collaborate without switching tabs.
 Send survey results
@@ -26605,6 +26639,7 @@ Sets whether to override the NUX toggle
 Sets whether we
 Sets whether we are currently switching workspaces
 Sets whether web search mode is active for the next message
+Sets who wrote the prompt a link put in a Slackbot New Chat composer
 Sets window viewport (position and size) for a given windowId across all booted workspaces
 Setting URL rewriter to use TURN port override
 Setting a11y description when no such container exists.
@@ -27702,6 +27737,7 @@ Slack gives your team a home \u2014 a place where they can talk and work togethe
 Slack had a problem loading requests. If it keeps happening, contact Slack support.
 Slack has been disconnected from {orgName}. Contact Salesforce admin to get help or switch to another Salesforce org.
 Slack has nothing saved to sign in to this agent with. Enter it below.
+Slack has sent too many requests to agents. Try again in a minute.
 Slack hasn\u2019t been set up for this site. Contact your admin for more info.
 Slack hasn\u2019t had a reply with these changes yet. Save anyway?
 Slack hasn\u2019t seen this agent reply yet. Add it anyway?
@@ -29145,6 +29181,7 @@ Stop {agentName}
 Stop {agent}?
 Stop {agent}\u2026
 Stop {appName}
+Stop {title}
 Stop {voice}
 Stopped
 Stopped at the 2-hour limit. Creating notes.
@@ -29599,7 +29636,6 @@ Syrian Arab Republic
 System
 System (default)
 System Administrator
-System audio capture: shareAudio was requested but no audio tracks were returned
 System audio stopped
 System default
 System is experiencing significant pressure but remains sustainable; close to operational limits.
@@ -30578,6 +30614,7 @@ There was a problem loading the scope ratings. Give it another try in a few minu
 There was a problem loading these Channel Managers. Give it another try in a few minutes.
 There was a problem loading these channels. Give it another try.
 There was a problem loading these files
+There was a problem loading these sessions. Give it another try.
 There was a problem loading this field. Try again in a few minutes or <{supportLink}|contact Slack support>.
 There was a problem loading this page. Try again in a few minutes.
 There was a problem loading trusted sites. Try again in a few minutes.
@@ -32210,6 +32247,7 @@ Tracking agent work isn\u2019t available in this workspace.
 Tracking agent work isn\u2019t available on templates.
 Tracking agent work with the fields already on this list.
 Tracking customer service cases
+Tracks the Slackbot prompt link being opened
 Tracks the state of a huddles.history fetch request after a filter is set on the huddles page
 Tracks the topics you care about across channels
 Trade Gothic Next Heavy
@@ -34580,6 +34618,7 @@ Wave {wave, number}
 Ways to ask again
 Ways to start
 We added a new view to the More menu for you to quickly access the messages you save for later.
+We added the hosts that agents built with {appName} already run on. Remove any you don\u2019t trust.
 We already have a socket
 We based this on average reading time, but your own pace is the best pace.
 We brought back your notifications
@@ -35218,6 +35257,7 @@ Where can new channels live when MPDMs are changed to a private channel?
 Where can new channels live when invitations are automatically accepted?
 Where can this app be used?
 Where conversations happen
+Where do you want to use {agentName}?
 Where editor save blocked: entity-based app has no members
 Where is my pipeline coming from?
 Where it can be used
@@ -35880,6 +35920,8 @@ You can list up to 50 domains and URL prefixes.
 You can list up to {max} domains and URL prefixes.
 You can make this app more helpful
 You can manage AI features and who can access them at any time in the admin dashboard.
+You can manage its workspaces and access.
+You can manage where it\u2019s available.
 You can manually deactivate this account anytime
 You can navigate messages with a text cursor. Press F7 to turn off.
 You can not see meeting details because you are not invited to this private meeting
@@ -37113,6 +37155,8 @@ Your plan for today is ready. I found {count, plural, one {# thing} other {# thi
 Your plan will be switched back to Pro and you will not be charged for Business+.
 Your postal code can\u2019t contain special characters.
 Your preview ended. Upgrade to pick up where you left off.
+Your preview ends {previewEndDate}
+Your preview of Slackbot\u2019s AI abilities on your plan ends {previewEndDate}.
 Your private conversation is ready
 Your private conversation with {agent} is ready
 Your profile
@@ -37414,7 +37458,7 @@ ZoomAudioDevice (Virtual)
 \xd7
 \xd7{multiplier, number}
 \xf7
-]:void 0)??(t?F[e??
+]:void 0)??(t?P[e??
 ]:void 0)??(z?eU[H??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
 _blank_
@@ -44521,6 +44565,7 @@ zzz
 {count, plural, =1 {# more code channel loaded} other {# more code channels loaded}}
 {count, plural, =1 {# more image} other {# more images}}
 {count, plural, =1 {# more live status} other {# more live statuses}}
+{count, plural, =1 {# more session loaded} other {# more sessions loaded}}
 {count, plural, =1 {# more step} other {# more steps}}
 {count, plural, =1 {# more step} other {# more steps}} with errors
 {count, plural, =1 {# more task} other {# more tasks}}
@@ -45558,6 +45603,7 @@ zzz
 {name} installed
 {name} installed. Connect your account to finish.
 {name} is already a member of this channel.
+{name} is already added
 {name} is already in this workspace. Switched to a direct message.
 {name} is already in {count, plural, one {that channel} other {those channels}}.
 {name} is already installed for your team.
@@ -45712,6 +45758,7 @@ zzz
 {numPrivateChannels, plural, =1 {The private channel you\u2019re not a member of doesn\u2019t allow guests. Uncheck the box below to continue.} other {At least one of the private channels you\u2019re not a member of doesn\u2019t allow guests. Uncheck the box below to continue.}}
 {numPrivateChannels, plural, =1 {You can\u2019t see this channel, so it isn\u2019t listed. If you leave this unchecked, {targetName} will be removed from it.} other {You can\u2019t see these channels, so they aren\u2019t listed. If you leave this unchecked, {targetName} will be removed from them.}}
 {numRemaining} remaining
+{numSamplesRemaining, plural, =1 {# message} other {# messages}} left before your preview ends {previewEndDate}
 {numSamplesRemaining, plural, =1 {# message} other {# messages}} left in your preview
 {numSaved} saved, {numSaving} saving
 {numSaving} records saving
@@ -46347,6 +46394,7 @@ zzz
 {user} is already in this channel.
 {user} is editing
 {user} joined #{channel}. They\u2019re also new to {team}.
+{usesRemaining, plural, =1 {# message} other {# messages}} left before your preview ends {previewEndDate}.
 {usesRemaining, plural, =1 {# message} other {# messages}} left in your preview.
 {validApprovalsCount, plural, =1 {# request {invalidApprovalsText}} other {# requests {invalidApprovalsText}}}
 {validApprovalsCount} of {selectedApprovalsCount} requests {invalidApprovalsText}
