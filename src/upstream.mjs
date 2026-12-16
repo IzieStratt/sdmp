@@ -7,6 +7,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { looksLikeCode } from './extras.mjs';
 
 const require = createRequire(import.meta.url);
 const CJS = [...require('./upstream/flags.js'), ...require('./upstream/api.js'), ...require('./upstream/catalogs.js')];
@@ -33,7 +34,7 @@ const RE_STR = /['"]([^'"\\\n]{8,200})['"]/g;
 
 const DATAMINE = [
   { key: 'i18nStrings', file: 'strings-en-US.txt', run: (js, add) => {
-    for (const [s, t] of lits(js)) { const k = hash(s); if (I18N.has(k) && (t || /[\s{A-Z]/.test(s))) add(`${k}\t${s}`); }
+    for (const [s, t] of lits(js)) { const k = hash(s); if (I18N.has(k) && (t || /[\s{A-Z]/.test(s)) && !looksLikeCode(s)) add(`${k}\t${s}`); }
   }, post: (vals) => vals.flatMap((v) => (I18N.get(v.slice(0, 7)) || []).map((ns) => [ns, v.slice(8), `${ns}.${v.slice(0, 7)}: ${oneLine(v.slice(8))}`]))
     .sort((a, b) => cmp(a[0], b[0]) || cmp(a[1], b[1])).map((x) => x[2]) },
   { key: 'i18nUntranslated', file: 'strings-untranslated.txt', run: (js, add) => {

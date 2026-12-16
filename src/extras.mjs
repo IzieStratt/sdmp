@@ -6,6 +6,10 @@
 const S = String.raw;
 const str = S`"((?:[^"\\\n]|\\.)*)"`;
 
+// a "string" that is really minified code: no run of three plain words, and two or more tokens that only code has
+// (`??`, `void 0`, `=>`, `a.b(`, ...). Dev warnings that mention code still read as sentences, so they stay.
+export const looksLikeCode = (s) => !/(?:[A-Za-z]+ ){3}/.test(s) && (s.match(/\?\?|\bvoid 0\b|=>|&&|\|\||!0\b|!1\b|\)\{|;[A-Za-z_$]|[A-Za-z_$][\w$]*\.[A-Za-z_$][\w$]*\(/g) || []).length >= 2
+
 // ---- experiments -------------------------------------------------------------------------------------------------------------
 // Same idea as taut's Experiments plugin (plugins/Experiments.tsx scanCode), done statically:
 //   1. find the selector module (the one whose selectors carry .meta = {name: "getGroupForUser"}) and its minified export keys,
@@ -211,7 +215,8 @@ export function extractExtras(js, into = emptyExtras()) {
   for (const m of js.matchAll(/\bkeys?\s*:\s*\[((?:"[^"\\]+",?)+)\]/g)) for (const k of m[1].matchAll(/"([^"]+)"/g)) if (SHORTCUT.test(k[1])) add('shortcuts', k[1]);
   for (const m of js.matchAll(/"((?:(?:mod|ctrl|cmd|shift|alt|opt)\+)+[^"\s]+)"/g)) add('shortcuts', m[1]);
   // UI strings: i18n calls `x.t("...")`
-  for (const m of js.matchAll(/\.t\("((?:[^"\\\n]|\\.){2,300})"/g)) add('ui-strings', m[1]);
+  // skips minified code that the pattern catches between two unrelated quotes (e.g. `)??new Set;S.current.clear()`)
+  for (const m of js.matchAll(/\.t\("((?:[^"\\\n]|\\.){2,300})"/g)) if (!looksLikeCode(m[1])) add('ui-strings', m[1]);
   // enums (TS enums compile to `a.NAME="value"`) and their AI / MCP / Block Kit slices
   for (const m of js.matchAll(ENUM_RE)) {
     const [, name, val] = m, line = `${name}=${val}`;

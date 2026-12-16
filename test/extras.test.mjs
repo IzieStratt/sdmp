@@ -58,3 +58,12 @@ test('block registry: lazy blocks and prototype candidates get fields from a com
     'fields: page: file_id, app_id', 'fields: prototype/chart: chart_type, title', 'fields: prototype/checklist: title, show_progress',
     'prototype: chart (experiment bk_next)', 'prototype: checklist (experiment bk_next)', 'registered: page']);
 });
+
+test('ui strings skip minified code caught between two quotes', async () => {
+  const { looksLikeCode } = await import('../src/extras.mjs');
+  assert.equal(looksLikeCode(')??new Set;S.current.clear(),S.current.set(o??'), true);
+  assert.equal(looksLikeCode(',teamId:n??void 0,responseType:s?.responseType??'), true);
+  assert.equal(looksLikeCode(', opens in a new tab'), false);
+  assert.equal(looksLikeCode(':wave: Hi there, we changed your font to your language\\u2019s default.'), false);
+  assert.equal(looksLikeCode('The ReactIs.isAsyncMode() alias has been deprecated, and will be removed in React 17+. Update your code to use ReactIs.isConcurrentMode() instead.'), false);
+});
