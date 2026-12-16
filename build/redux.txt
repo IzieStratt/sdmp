@@ -1049,7 +1049,6 @@ action:replaceSeasonalStatusSections
 action:replaceStarredCollectionId
 action:replaceTempOpenedFiles
 action:replayScheduledExternalHuddleHighlight
-action:reportAppMetrics
 action:requestCanvasContentDraftView
 action:requestedAppsLoaded
 action:requestExternalFileProviders
@@ -1170,7 +1169,6 @@ action:searchSessionMaxReached
 action:selectScope
 action:selectTeam
 action:sendActionsCircular
-action:sendEphemeralMessage
 action:sendJukeboxActiveSong
 action:sendMuteRequestMessage
 action:sendReactionMessage
@@ -2437,7 +2435,6 @@ action:setSfdcUnboundLayoutForQuickAction
 action:setSfdcUserInfo
 action:setShareableTeammateCount
 action:setSharedCanvasTemplates
-action:setSharedChannelSectionCoachmarkData
 action:setSharedChannelSectionErrors
 action:setSharedInviteAcceptanceResult
 action:setSharedInviteDetails
@@ -3078,13 +3075,11 @@ action:updateWidgetPlacementBlocks
 action:updateWindowFrameState
 action:updateWorkflowEditorData
 action:updateWorkflowEditorDynamicInputs
-action:updateWorkflowFailure
 action:updateWorkflowForm
 action:updateWorkflowMetadataSuccess
 action:updateWorkflowPermissions
 action:updateWorkflowStepBegin
 action:updateWorkflowStepSuccess
-action:updateWorkflowSuccess
 action:updateWorkflowTitleById
 action:updateWorkObjectAwaitingRefresh
 action:updateWorkObjectEditing
@@ -3323,7 +3318,6 @@ fetcher:chatDeleteApi
 fetcher:chatPostMessage
 fetcher:chatRemoveFile
 fetcher:checkAndUpsertIP
-fetcher:checkDuplicateName
 fetcher:clearCompleted
 fetcher:collapseChannel
 fetcher:commitMessageEdit
@@ -3338,7 +3332,6 @@ fetcher:createBetaApp
 fetcher:createChildChannel
 fetcher:createDraftApi
 fetcher:createExternalFile
-fetcher:createPostFile
 fetcher:createTriggerFetcher
 fetcher:deleteAppAction
 fetcher:deleteAttachmentWithBlocklist
@@ -3457,7 +3450,6 @@ fetcher:fetchMessagesByIdsUncached
 fetcher:fetchMessagesSentList
 fetcher:fetchMigrationStatus
 fetcher:fetchMpimListApi
-fetcher:fetchNewTrigger
 fetcher:fetchNewWorkflow
 fetcher:fetchOrgRetention
 fetcher:fetchOrgRetentionForDashboard
@@ -3530,7 +3522,6 @@ fetcher:getSubscribed
 fetcher:getThreadTimestamps
 fetcher:getTransferPayload
 fetcher:getUploadURL
-fetcher:getUserCalendarFreeBusyInfo
 fetcher:getUserCalendarInfo
 fetcher:getUserPrefsByApi
 fetcher:getView
@@ -3551,7 +3542,6 @@ fetcher:markThread
 fetcher:notifyCancelDialog
 fetcher:notifyMember
 fetcher:openConversationBetweenMembers
-fetcher:optOutPromoCampaign
 fetcher:pauseFrontlineMemberAccess
 fetcher:pinsAdd
 fetcher:pinsList
@@ -3623,14 +3613,12 @@ fetcher:setChannelPrefsFetcher
 fetcher:setChannelRename
 fetcher:setCustomRetentionSettings
 fetcher:setDataRetention
-fetcher:setFileEditorBaton
 fetcher:setGrantAppFutureWorkspacesForApp
 fetcher:setGuestExpiration
 fetcher:setMultiNotificationsChannelOverride
 fetcher:setMultiNotificationsGlobalPref
 fetcher:setMultipleTeamPrefsFetcher
 fetcher:setMultipleUserPrefsFetcher
-fetcher:setNonOwnerFileEditability
 fetcher:setNotificationsChannelOverride
 fetcher:setNotificationsGlobalPref
 fetcher:setObjectMappingsWithCapitalizedKeys
@@ -3681,8 +3669,6 @@ fetcher:toggleSavedListRecordFieldArchived
 fetcher:toggleSavedListRecordFieldComplete
 fetcher:toggleSavedMessageArchived
 fetcher:toggleSavedMessageComplete
-fetcher:unsetFileEditorBaton
-fetcher:unshareFile
 fetcher:unsubscribeFromThread
 fetcher:updateAppAction
 fetcher:updateAppInfoSecurityCompliance
@@ -4361,11 +4347,9 @@ thunk:createShortcutWorkflowFromTemplate
 thunk:createSnippetShortcut
 thunk:createSpreadsheet
 thunk:createTodo
-thunk:createTriggerlessWorkflow
 thunk:createUserGroup
 thunk:createView
 thunk:createWindow
-thunk:createWorkflow
 thunk:createWorkflowAndTriggerFromAiPreview
 thunk:createWorkflowNewShortcut
 thunk:createWorkflowSuccessHandler
@@ -5058,7 +5042,6 @@ thunk:getCanonicalEmojiNameThunk
 thunk:getChannelById
 thunk:getChannelContextMenuTemplate
 thunk:getChannelEmailAddress
-thunk:getChannelFilter
 thunk:getChannelIdForSharing
 thunk:getChannelMembershipInfoForUsers
 thunk:getChannelMembershipInfoFromOptions
@@ -5622,7 +5605,6 @@ thunk:maybeFetchDigestChannels
 thunk:maybeFetchDrafts
 thunk:maybeFetchEmailConnectorStatus
 thunk:maybeFetchListDailyDigests
-thunk:maybeFetchMegaphoneDataImmediately
 thunk:maybeFetchMegaphoneOnBootEvent
 thunk:maybeFetchMyTasksList
 thunk:maybeFetchPinsList
@@ -7987,7 +7969,6 @@ thunk:updateWorkflowMetadataSuccessHandler
 thunk:updateWorkflowStep
 thunk:updateWorkflowTemplate
 thunk:updateWorkflowTemplateCollaborators
-thunk:updateWorkflowWithRequiredContext
 thunk:updateWorkspaceOrTeamGifPickerPrefs
 thunk:uploadAndAttachMeetingFiles
 thunk:uploadCloudFile
@@ -8143,6 +8124,7 @@ unknown:captureCanvasLastReadBeforeOpen
 unknown:channelCursorRequestMiddleware
 unknown:channelJoinRequestsListClosed
 unknown:channelJoinRequestsListOpened
+unknown:channelPreviewNavigationMiddleware
 unknown:channelSearchFilterOnlyRecordChannelsChanged
 unknown:channelSearchFilterTypeChanged
 unknown:channelSearchHideMemberChannelsChanged
@@ -8179,6 +8161,7 @@ unknown:clogEntityFilterSeeAllClick
 unknown:clogFindInChannelClose
 unknown:clogFindInChannelNavigate
 unknown:clogFindInChannelOpen
+unknown:clogFindInChannelPane
 unknown:clogFindInChannelPaneResultClick
 unknown:clogFindInChannelSearch
 unknown:clogMeetingArtifactsThreadFollowup
@@ -8228,6 +8211,7 @@ unknown:discardAgentTestChannel
 unknown:dismissFocusedSidebarBanner
 unknown:dismissJpPocketGuideV2FlowStep
 unknown:dismissSlackbotChannelNudge
+unknown:dismissSlackbotPromptDraftRequest
 unknown:dockSidebarAgent
 unknown:dockSlackbotForCanvasContentDraft
 unknown:draftAgentBinding
@@ -8261,6 +8245,7 @@ unknown:fastReconnectDroppedSubscriptions
 unknown:fetchA2aAgent
 unknown:fetchA2aAgents
 unknown:fetchAdminSuggestedListsForSidebar
+unknown:fetchAgentTaskTriggerTypes
 unknown:fetchAlertSettings
 unknown:fetchAllSkillFiles
 unknown:fetchAndSetUserAppPermissions
@@ -8281,9 +8266,11 @@ unknown:fetchFiltersPref
 unknown:fetchGoogleContactsForInviteStep
 unknown:fetchHuddleAgentForIm
 unknown:fetchLastSlackbotAnswerTs
+unknown:fetchMcpServerApps
 unknown:fetchMoreRequestedApps
 unknown:fetchNengajoCampaign
 unknown:fetchNengajoCampaignFallback
+unknown:fetchOrgAppNamesByIds
 unknown:fetchPageWithRetries
 unknown:fetchPeekUnreadMessages
 unknown:fetchPlansPageCouponCosts
@@ -8323,6 +8310,7 @@ unknown:focusForwardedMessage
 unknown:focusQuipEmbed
 unknown:forgetNoSharedContentForRoomId
 unknown:forgetRemovedTaskV2
+unknown:forgetSlackbotCalendarCardFocus
 unknown:forgetTurnedOnPrivacyModeWhenOff
 unknown:getAgentBinding
 unknown:getAgentSessionsSectionMenuItems
@@ -8464,10 +8452,13 @@ unknown:openAgentTileDestination
 unknown:openAgentViewSlackLink
 unknown:openAllUnreadsCommand
 unknown:openAppRequestFromCard
+unknown:openAppRequestFromLegacyMessage
 unknown:openAppRequestReview
 unknown:openAppsBrowserModal
 unknown:openAppsModal
 unknown:openCanvasBesideDockedSlackbot
+unknown:openChannelDestination
+unknown:openChannelPreview
 unknown:openChannelSetupInvite
 unknown:openChannelSetupWorkflow
 unknown:openChannelSetupWorkflowCircular
@@ -8480,6 +8471,7 @@ unknown:openComparePlansModal
 unknown:openCreateTaskModalForReport
 unknown:openCreateTaskV2Dialog
 unknown:openDocumentCommentThread
+unknown:openEditWorkspaceIconModal
 unknown:openEmailToCaseErrorDialog
 unknown:openFindInChannelPane
 unknown:openFindInChannelPaneFromView
@@ -8501,6 +8493,7 @@ unknown:openNengajoComposerModalCircularHandler
 unknown:openNewChannelTaskModal
 unknown:openNewYearPromo27Modal
 unknown:openPocketGuideTask
+unknown:openRequestCardModal
 unknown:openShare
 unknown:openSidebarHtmlDocument
 unknown:openSkillsModal
@@ -8509,6 +8502,7 @@ unknown:openSlackbotChannelSettingsHandler
 unknown:openSlackbotForAnalyticsExplore
 unknown:openSlackbotForTaskCopy
 unknown:openSlackbotIm
+unknown:openSlackbotPromptDraft
 unknown:openSlackbotSkillsModalCircular
 unknown:openSlackbotSkillsModalCircularHandler
 unknown:openSlackbotTasksModalCircular
@@ -8545,6 +8539,7 @@ unknown:prefetchCanvasCommentContext
 unknown:prefetchReplies
 unknown:prefetchThreadRepliesOnNavigate
 unknown:preloadConnectorsForThirdPartyFiles
+unknown:preparePromptLinkSendLog
 unknown:prepareSingerActivityDmRead
 unknown:prepareSingerVoiceCall
 unknown:preprocessSearchMessages
@@ -8585,6 +8580,7 @@ unknown:refetchRequestedAppsAfterInstallChange
 unknown:refetchRequestedAppsOnReturnFromInstall
 unknown:refetchSalesforceUserOrgsIfOrgNotListed
 unknown:refetchTaskV2Labels
+unknown:refreshChannelCounts
 unknown:refreshChannelCountsAfterThreadRead
 unknown:refreshChannelMgmtMemberCount
 unknown:refreshCodeChannelsSessionsFirstPageIfStale
@@ -8609,6 +8605,7 @@ unknown:removeDraftRecordSaveToast
 unknown:removeImmediateClearInFlight
 unknown:removeInvitedHuddleAgents
 unknown:removeJoinedHuddleAgent
+unknown:removeReplacedDraftFiles
 unknown:removeStaleDraftRecordToasts
 unknown:removeSuggestMessageTipMaybeLogExposure
 unknown:removeTaskV2
@@ -8635,6 +8632,7 @@ unknown:requestCancelAlreadyResolved
 unknown:requestCancelFailed
 unknown:requestCancelStarted
 unknown:requestCancelSucceeded
+unknown:requestChannelPreviewNavigation
 unknown:requestedAppsNextPageUnavailable
 unknown:requestSearchAnswer
 unknown:requestSingerCodeReviewers
@@ -8679,6 +8677,7 @@ unknown:scheduleStaleOmniswitcherQueryClear
 unknown:scrollConversationToLatest
 unknown:searchAllInChannel
 unknown:searchChannelMgmtOrgMembers
+unknown:searchMcpSkillsThunk
 unknown:searchOnceWithMetadata
 unknown:searchOnlyByEnterpriseTeamId
 unknown:searchOnlyMyChannelsChanged
@@ -8706,6 +8705,7 @@ unknown:setAgentFilteredSessionsFetchFailed
 unknown:setAgentFilteredSessionsIsLoading
 unknown:setAgentFilteredSessionsPaneOpen
 unknown:setAgentFilteredSessionsRequestedAt
+unknown:setAgentTaskTriggerTypes
 unknown:setAiSearchAccessType
 unknown:setAllViewUnreadsFilter
 unknown:setBackgroundWorkspacePrimaryView
@@ -8715,6 +8715,7 @@ unknown:setBottomBarBannerActiveState
 unknown:setCanvasExtra
 unknown:setCanvasLastReadBeforeOpen
 unknown:setCanvasSlackbotSelection
+unknown:setChannelBadgeAllUnreads
 unknown:setChannelDiscoverability
 unknown:setChannelIconEmoji
 unknown:setChannelJoinRequestsBulkAction
@@ -8745,6 +8746,7 @@ unknown:setIsFloatingSidebarHeldOpen
 unknown:setIsSidebarDockable
 unknown:setIsSlackbotPaywallExposurePending
 unknown:setIsSlackbotTabDeepLinkPending
+unknown:setIsTcOnboardingReskinStateMachineLoaded
 unknown:setIsTestingInfoBlocking
 unknown:setJoinRequestPendingStatuses
 unknown:setLastSlackbotMessageCopy
@@ -8803,6 +8805,7 @@ unknown:setTaskV2Info
 unknown:setTaskV2Labels
 unknown:setTaskV2ListContents
 unknown:setTaskV2Lists
+unknown:setTcOnboardingReskinUserObjectState
 unknown:setThreadName
 unknown:settleCanvasContentDraftDecision
 unknown:setUserPrefAloneTimeoutPrompt
@@ -8911,6 +8914,7 @@ unknown:updateFindInChannelSearch
 unknown:updateFindInChannelSession
 unknown:updateProfileSection
 unknown:updateTaskV2
+unknown:uploadFilesToCollection
 unknown:uploadMeetingRecording
 unknown:upsertConnectInvites
 unknown:upsertConnectInviteSignature

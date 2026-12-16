@@ -297,6 +297,7 @@ ai.alpha.slackbot.skills.requestReactivation
 ai.alpha.slackbot.skills.resolveBuiltinReferences
 ai.alpha.slackbot.skills.revokeShareLinks
 ai.alpha.slackbot.skills.search
+ai.alpha.slackbot.skills.searchMcp
 ai.alpha.slackbot.skills.setAutoEnabled
 ai.alpha.slackbot.skills.setCanvasAsSkill
 ai.alpha.slackbot.skills.setDisabled
@@ -732,7 +733,6 @@ enterprise.apps.searchInstallable
 enterprise.auth.session.set
 enterprise.auth.sso.get
 enterprise.auth.sso.rebind
-enterprise.auth.twofactor.disableForOrgUser
 enterprise.channels.admin.listDefault
 enterprise.channels.admin.removeDefault
 enterprise.channels.admin.removeMandatory
@@ -780,6 +780,7 @@ enterprise.users.admin.setAdmin
 enterprise.users.admin.setOwner
 enterprise.users.admin.setRegular
 enterprise.users.admin.setRestricted
+enterprise.users.admin.setStatus
 enterprise.users.admin.setUltraRestricted
 enterprise.users.profile.set
 enterpriseSearch.getConnectorFilters
@@ -825,11 +826,7 @@ files.createSkillCanvas
 files.delete
 files.disableCrossWorkspaceLinkSharing
 files.disableRestrictedSharing
-files.docs.create
 files.docs.fetchAccessLevelForUsers
-files.docs.setEditor
-files.docs.setNonOwnerEditability
-files.docs.unsetEditor
 files.edit
 files.embedWithPermissions
 files.enableCrossWorkspaceLinkSharing
@@ -879,7 +876,6 @@ files.sharedPublicURL
 files.suggestions.list
 files.undelete
 files.unlock
-files.unshare
 files.updatePermission
 files.uploadExternal
 folders.create
@@ -1085,7 +1081,6 @@ platform.requests.create
 presence.set
 profiling.addJSTrace
 promo.campaigns.eligibilityInfo
-promo.campaigns.optOut
 promo.campaigns.redeem
 promo.codes.redeem
 quip.cloneCanvas
@@ -1434,6 +1429,7 @@ slackbot.projects.threads.list
 slackbot.projects.threads.remove
 slackbot.projects.threads.update
 slackbot.projects.update
+slackbot.promptLinks.info
 slackbot.skills.library.add
 slackbot.skills.library.remove
 slackbot.skills.list

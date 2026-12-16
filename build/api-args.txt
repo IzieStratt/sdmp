@@ -154,6 +154,7 @@ ai.alpha.slackbot.skills.removeFromLibrary: skill_id
 ai.alpha.slackbot.skills.requestReactivation: message, skill_file_id
 ai.alpha.slackbot.skills.resolveBuiltinReferences: builtin_skill_ids
 ai.alpha.slackbot.skills.revokeShareLinks: skill_file_id
+ai.alpha.slackbot.skills.searchMcp: query
 ai.alpha.slackbot.skills.setAutoEnabled: permission_type, skill_file_id, usergroup_ids
 ai.alpha.slackbot.skills.setCanvasAsSkill: canvas_file_id, set_boilerplate
 ai.alpha.slackbot.skills.setDisabled: is_disabled, skill_file_id
@@ -164,7 +165,7 @@ ai.alpha.slackbotNuxCarousel.addMemory: content
 ai.alpha.summarize.channelUnreads: channel, channel_summary_type, end_ts, last_unread_ts, prompt_variants, start_ts
 ai.alpha.summarize.feedback: additional_feedback, canvas_id, channel_digest_id, file_id, include_message_content, rating, summary_channel, summary_id, summary_type
 ai.alpha.summarize.thread: channel, initiated_by, latest_ts, thread_ts, variant
-ai.alpha.surfaces.addCommentPin: anchor_path, anchor_x, anchor_y, card_id, card_title, cx, cy, file_id, max_attempts
+ai.alpha.surfaces.addCommentPin: anchor_hash, anchor_path, anchor_x, anchor_y, card_id, card_title, cx, cy, file_id, max_attempts
 ai.alpha.surfaces.deleteVersion: file_id, version_id
 ai.alpha.surfaces.editText: base_version_id, file_id, new_text, old_text
 ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
@@ -282,7 +283,7 @@ canvases.notificationSections: file_id, timestamp
 channelSections.channels.recommend: limit, section_name
 channelSections.recommend: debug_info, limit, query, source
 channelSuggestions.fileCollaborators.info: file_id
-channels.prefs.get: channel_id, cursor, filter, include_shares, include_tombstones, limit, pref_name, query
+channels.prefs.get: channel_id, cursor, filter, include_tombstones, limit, pref_name
 channels.prefs.set: channel_id, prefs
 chat.action: bot, payload
 chat.attachmentSuggestion: app_id, payload, service_id
@@ -373,6 +374,7 @@ conversations.mark: channel, reason, ts
 conversations.meetingnotes.getLock: channel
 conversations.meetingnotes.unlock: channel
 conversations.members: channel, limit
+conversations.open: name
 conversations.permissions.accountTypes.list: channel_id, permissions
 conversations.permissions.accountTypes.set: account_type, channel_id, permissions
 conversations.preview: channel_id
@@ -426,7 +428,6 @@ emoji.getInfo: name
 emoji.removeCollection: collection_id
 enterprise.apps.search: limit, query
 enterprise.auth.sso.rebind: user
-enterprise.auth.twofactor.disableForOrgUser: user
 enterprise.channels.admin.listDefault: limit
 enterprise.channels.admin.removeDefault: channel
 enterprise.channels.admin.removeMandatory: channel, prefs
@@ -446,6 +447,7 @@ enterprise.usergroups.teams.remove: teams, usergroup
 enterprise.usergroups.teams.setProvisioning: auto_provision, team, usergroup
 enterprise.users.admin.addUser: enterprise_token, team, user_ids
 enterprise.users.admin.setRestricted: user
+enterprise.users.admin.setStatus: status, user
 enterprise.users.admin.setUltraRestricted: user
 enterpriseSearch.getConnectorFilters: app_id
 enterpriseSearch.getEntity: lookup_function, record_id
@@ -478,11 +480,7 @@ files.createExternal: create_slack_file, filename, mime_type, open_edit, service
 files.createSkillCanvas: markdown, title
 files.delete: file, is_draft
 files.disableRestrictedSharing: file_id
-files.docs.create: title
 files.docs.fetchAccessLevelForUsers: file_id, users
-files.docs.setEditor: file
-files.docs.setNonOwnerEditability: file, non_owner_editability
-files.docs.unsetEditor: file
 files.edit: file, title
 files.embedWithPermissions: access_level, channel_id, embedded_canvas_id, parent_canvas_id
 files.enableRestrictedSharing: file_id
@@ -527,7 +525,6 @@ files.setSensitivityLabel: file_id, sensitivity_label_id
 files.sharedPublicURL: file
 files.undelete: file_id
 files.unlock: file_id
-files.unshare: channel, file
 files.updatePermission: file_id, team_id
 files.uploadExternal: blocks, broadcast, channels, initial_comment, link, thread_ts, title
 folders.create: description, folder_type, title
@@ -667,7 +664,6 @@ platform.requests.create: entity_id, request_type
 presence.set: presence
 profiling.addJSTrace: trace, type
 promo.campaigns.eligibilityInfo: campaign_sub_type, campaign_type, context
-promo.campaigns.optOut: campaign_type
 promo.campaigns.redeem: campaign_sub_type, campaign_type, context
 quip.cloneCanvas: file_id, keep_original_title, target_file_created, target_file_id, title
 quip.getCanvasBulkSectionIdsData: file_id, include_dependent_sections, section_ids
@@ -698,7 +694,7 @@ rooms.inviteResponse: channel_id, response, room_id
 rooms.join: multidevice, regions
 rooms.leave: attendee_id, call_id, channel_id, reason
 rooms.notifyMember: channel_id, user_id
-rooms.request: app, channel, room, room_name
+rooms.request: app, channel
 rooms.startTranscription: call_id
 rooms.stopTranscription: call_id
 salesHome.admin.addMembers: salesforce_org_id, users
@@ -1005,7 +1001,7 @@ workflows.templates.localize: template_id, template_type
 workflows.templates.setStatus: status, template_id, template_type
 workflows.templates.update: categories, description, icon, madlibs_config, name, steps_configuration, template_id, trigger_configuration, workflow_id
 workflows.templates.validate: name
-workflows.triggers.create: inputs, name, team_id, type, webhook, workflow, workflow_app_id
+workflows.triggers.create: inputs, name, type, webhook, workflow, workflow_app_id
 workflows.triggers.delete: trigger_id
 workflows.triggers.info: include_workflow_details, trigger_id
 workflows.triggers.list: app_id

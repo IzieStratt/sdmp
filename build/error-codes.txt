@@ -25,6 +25,7 @@ access_denied
 access_error
 access_paused
 access_request_not_allowed
+access_timeout
 access_token_exchange_failed
 acl_not_supported
 acl_update_failed
@@ -56,6 +57,7 @@ agent_session_not_found
 agent_skill_limit_reached
 agent_state_invalid_type
 agent_state_not_found
+agent_thread
 agent_unavailable
 agent_update_in_progress
 agent_url_shared_domain
@@ -236,6 +238,7 @@ comment_required
 comments_not_enabled
 communication_disabled
 composer_suggestions_not_enabled
+composer_unavailable
 compute_failed
 config_not_found
 confirm_email_failed
@@ -289,6 +292,7 @@ default_workspace_not_found
 delegation_token_channel_not_supported
 delegation_token_requires_bot_token
 delete_failed
+denied
 description_invalid
 description_not_supported
 description_too_long
@@ -342,6 +346,7 @@ dynamic_client_registration_not_supported
 dynamic_client_registration_rejected
 eac_connected
 eac_not_configured
+edit_conflict
 edit_expired
 edit_failed
 edit_role_scope_api_error
@@ -441,8 +446,10 @@ failed_to_load_meeting_channel
 failed_to_remove_skill
 failed_to_restore
 failed_to_set_custom_instructions
+failed_to_set_icon
 failed_to_start_backfill
 failed_to_start_trial
+failed_to_update_description
 failed_to_upsert_salesforce_org
 failed_to_validate_field_api_name
 failed_to_verify_email
@@ -451,6 +458,7 @@ feature_disabled
 feature_disabled_for_lite_sandbox
 feature_not_available
 feature_not_enabled
+feature_off
 fetch_cka_failed
 fetch_failed
 field_level_error
@@ -469,6 +477,7 @@ file_not_shared
 file_not_supported
 file_share_limit_reached
 file_size_too_large
+file_too_large
 file_upload_quota_exceeded
 file_upload_size_restricted
 file_uploads_disabled
@@ -552,6 +561,7 @@ installed_team_not_found
 instance_url_unavailable
 insufficent_access
 insufficient_access
+insufficient_permissions
 insufficient_permissions_to_share_channel
 insufficient_posting_permissions
 insufficient_record_access
@@ -619,6 +629,7 @@ invalid_file_permissions_format
 invalid_file_permissions_grant
 invalid_file_type
 invalid_filter
+invalid_for_external_shared_channel
 invalid_function_type
 invalid_grant
 invalid_handoff_channel_externally_shared
@@ -672,6 +683,7 @@ invalid_recommendation_source
 invalid_record_id
 invalid_recording_type
 invalid_recurrence
+invalid_ref
 invalid_request
 invalid_request_id
 invalid_request_params
@@ -700,6 +712,7 @@ invalid_suggestions
 invalid_target_team
 invalid_team
 invalid_team_id
+invalid_team_name
 invalid_template
 invalid_template_args
 invalid_thread_position
@@ -775,6 +788,7 @@ license_limit_exceeded
 list_not_available
 list_not_found
 list_view_restricted
+long_url
 magic_login_failed
 malformed_response
 malware_detected
@@ -838,6 +852,7 @@ missing_record_channel_config
 missing_room
 missing_scope
 missing_summary_id
+missing_target_team
 missing_team_id
 missing_tenant_id
 move_failed
@@ -851,6 +866,7 @@ must_provide_thread_ts_and_broadcast
 name_already_exists
 name_required
 name_taken
+name_taken_in_org
 name_too_long
 named_entities_cannot_be_empty
 no_alias_selected
@@ -872,6 +888,7 @@ no_image_uploaded
 no_invitees
 no_item_specified
 no_messages_found
+no_name
 no_pending_request
 no_permission
 no_permissions_discovery
@@ -880,6 +897,7 @@ no_pin
 no_recent_login
 no_self_vip
 no_serializable_content
+no_slackbot_dm
 no_speech
 no_such_field
 no_target_language
@@ -1026,6 +1044,7 @@ profile_required
 profile_username_set_failed
 prompt_is_slash_command
 prompt_not_found
+prompt_unavailable
 proposed_acl_apply_failed
 proposed_acl_channel_not_found
 proposed_acl_channel_restrictions_not_available
@@ -1165,6 +1184,7 @@ slack_connect_team_blocked
 slackbot_ai_disabled
 slackbot_ai_emergency_stop_enabled
 slackbot_dm_not_found
+slackbot_not_enabled
 slackbot_read_denied
 slackbot_rules_unavailable
 solr_failed
@@ -1189,8 +1209,10 @@ surface_edits_not_enabled
 suspicious
 tab_label_too_long
 tab_not_found
+taken_url
 target_array_invalid_format
 target_array_not_found
+target_team_is_org
 target_team_not_on_org
 task_fetch_failed
 task_not_found
@@ -1199,6 +1221,8 @@ task_run_cooldown
 team_access_not_granted
 team_id_required
 team_is_not_open
+team_name_has_url
+team_name_too_long
 team_not_connected
 team_not_eligible
 team_not_eligible_for_sales_tracker

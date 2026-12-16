@@ -57,7 +57,6 @@ admin_analytics_explore_with_slackbot
 admin_analytics_slackbot_tab_click
 admin_analytics_team_site_slack_ai
 admin_analytics_team_site_slackbot
-admin_apps_mcp_filter
 admin_apps_mcp_filter_workspace
 admin_billing_slack_ai
 admin_billing_slack_ai_trial_info_banner
@@ -150,6 +149,7 @@ agent_dm_details_header_mention_tag
 agent_dm_details_header_message
 agent_dm_details_header_social_proof
 agent_dm_details_header_social_proof_loading
+agent_dm_details_huddle_remove
 agent_dm_details_settings
 agent_dm_details_settings_empty
 agent_dm_details_settings_shown_in_conversation
@@ -411,6 +411,7 @@ agentic_ia_experimental
 agentic_ia_experimental_override_toggle
 agentic_ia_feedback
 agentic_ia_feedback_button
+agentic_ia_files_layout
 agentic_ia_internal
 agentic_ia_native_feedback_form
 agentic_ia_nav
@@ -443,9 +444,11 @@ agentic_ia_product_demo_mode_active_everywhere
 agentic_ia_product_demo_mode_turned_on_privacy_mode
 agentic_ia_quiet_badging
 agentic_ia_sales_page
+agentic_ia_sentiment_survey_sidebar_popout
 agentic_ia_sidebar_admin_requests
 agentic_ia_sidebar_agenda
 agentic_ia_sidebar_browse
+agentic_ia_sidebar_crm_pulse
 agentic_ia_sidebar_dock_agent
 agentic_ia_sidebar_drafts_sent
 agentic_ia_sidebar_filter
@@ -1235,8 +1238,6 @@ huddle_floating_ask_slackbot_docked_button
 huddle_floating_ask_slackbot_entry
 huddle_floating_ask_slackbot_input
 huddle_floating_ask_slackbot_send
-huddle_floating_composer_card_prompt
-huddle_floating_composer_card_prompts
 huddle_floating_slackbot_dock
 huddle_floating_slackbot_panel
 huddle_floating_slackbot_panel_dock_button
@@ -1406,7 +1407,6 @@ meeting_assistant_record_button
 meeting_assistant_send_failed
 meeting_assistant_user_attribution
 meeting_recap
-meeting_recap_share
 meeting_recap_start
 meeting_recap_topic_agenda
 meeting_recap_topic_thread
@@ -1569,6 +1569,7 @@ prompt_cards_view
 prompt_field
 prompt_for_scdm_after_accept_in_web
 prompt_has_connector_step
+prompt_id
 prompt_input
 prompt_is_slash_command
 prompt_not_found
@@ -1586,6 +1587,7 @@ prompt_submit
 prompt_suggestion
 prompt_text
 prompt_too_long
+prompt_unavailable
 prompts
 provisioned_agent_is_not_cka
 quip_permissions_request_slackbot
@@ -1681,6 +1683,7 @@ salesforce_record_summarize_with_ai
 salesforce_restricted_with_ai
 salesforce_setup_slackbot_rules
 sample_slackbot_free_teams_translations
+saved_prompt
 sb_welcome_mat_next_skills
 screen_sharing_upgrade_prompt
 search_accept_to_render_complete_slackbot_search_query
@@ -1828,6 +1831,7 @@ skill_share
 skill_share_consent_add
 skill_share_consent_loading
 skill_share_consent_modal
+skill_share_link_guidance
 skill_share_link_loading
 skill_share_link_modal
 skill_share_link_warning
@@ -1892,7 +1896,6 @@ slack_ai_file_summary_coachmark
 slack_ai_file_summary_disabled
 slack_ai_files_search_opt_out
 slack_ai_files_workflow_steps_opt_out
-slack_ai_huddle_summaries_nudge_banner
 slack_ai_huddle_summary_nudge_timer_elapsed
 slack_ai_huddle_thread_reply_ai_notes_autostart_nudge
 slack_ai_huddles__legal_modal
@@ -1959,7 +1962,6 @@ slack_ai_search
 slack_ai_search_answer
 slack_ai_search_banner
 slack_ai_search_fus_migration
-slack_ai_search_keywords_new_label
 slack_ai_search_nux_banner
 slack_ai_search_summary_answer
 slack_ai_search_summary_detail_view
@@ -2209,6 +2211,7 @@ slackbot_big_mode_welcome_mat
 slackbot_button
 slackbot_bypass_page_layout
 slackbot_bypass_page_layout_updated
+slackbot_calendar_card
 slackbot_calendar_recurring_meetings
 slackbot_canvas_auto_open
 slackbot_canvas_selection_banner
@@ -2231,6 +2234,7 @@ slackbot_collaborate_on_artifact
 slackbot_coming_soon_future_switch
 slackbot_composer
 slackbot_composer_formatting_enabled
+slackbot_composer_mcp_skill_search
 slackbot_connectors_authentication
 slackbot_context_prioritization
 slackbot_conversation_ctx_menu_open_in_new_window
@@ -2283,6 +2287,7 @@ slackbot_in_channels_team_awareness
 slackbot_inline_file_context
 slackbot_instructions_after_change
 slackbot_invitation
+slackbot_jellyfish
 slackbot_joiner_onboarding_eligible
 slackbot_joiner_onboarding_prompts_used
 slackbot_joiner_onboarding_redirected_to_big_mode
@@ -2381,6 +2386,7 @@ slackbot_more_conversation
 slackbot_nav_hidden
 slackbot_nav_shown
 slackbot_new_chat_button
+slackbot_not_enabled
 slackbot_nux_accepted_recommendations
 slackbot_nux_carousel
 slackbot_nux_kickoff_thread_ts
@@ -2399,6 +2405,7 @@ slackbot_private_channel_speedbump
 slackbot_pro
 slackbot_project_description
 slackbot_project_instructions
+slackbot_prompt
 slackbot_prompt_sharing_slimline
 slackbot_prompts_count_90d
 slackbot_quick_share
@@ -2463,6 +2470,7 @@ slackbot_singer
 slackbot_singer_background_handoff
 slackbot_singer_bar
 slackbot_singer_cloud_browser
+slackbot_singer_window_attach_slack
 slackbot_singer_window_attachment
 slackbot_skill_deactivation
 slackbot_skill_detail
@@ -2507,7 +2515,6 @@ slackbot_tasks
 slackbot_tasks_colleague_adoption
 slackbot_tasks_colleague_adoption_summary
 slackbot_tasks_modal
-slackbot_tasks_social_proof
 slackbot_teaser
 slackbot_thread
 slackbot_thread_conversion
@@ -2593,6 +2600,7 @@ static_ai_features
 static_no_advanced_ai
 step_requires_team_ai_access
 suggest_recaps
+suggested_prompt
 suggested_prompts
 suggested_prompts_button
 suggested_prompts_button_click
