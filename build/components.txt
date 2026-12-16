@@ -37,6 +37,7 @@ AboutPagePermissions
 AboutPageSecurityCompliance
 AboutPageSidebar
 AboutUserGroupTitle
+AboutYouSection
 AcceptEditButton
 AcceptingSlackConnectInvitesOption
 AcceptInvitationErrorModalContent
@@ -198,6 +199,7 @@ ActivityLogDetails
 ActivityLogPaginationBar
 ActivityLogRefreshButton
 ActivityLogTable
+ActivityMember
 ActivityMention
 ActivityMentionWrapped
 ActivityMessage
@@ -331,7 +333,6 @@ addJoinLeaveKeyboardShortcuts
 AddMcpServerReviewToolsPane
 AddMcpServerUrlInputPane
 AddMcpServerWorkspacesPane
-AddMembersModal
 AddMemberSuggestionsField
 addMenuItem
 AddMoreRowElement
@@ -704,6 +705,8 @@ AgentTaskDetailContent
 AgentTaskDetailsViewInner
 AgentTaskItem
 AgentTaskMoreActionsMenu
+AgentTaskPromptBody
+AgentTaskPromptHeader
 AgentTasksCoachmarkAnchor
 AgentTasksEmptyStateHero
 AgentTasksRecentPrompts
@@ -826,6 +829,7 @@ AllThreadsHeader
 AllThreadsRowElement
 AllThreadsView
 AllUnreadsHeader
+AlmostDonePane
 AltTextReminderSettings
 AltTextRemindersModal
 AltTextRemindersPref
@@ -947,6 +951,7 @@ AppLauncherBanner
 AppLauncherFilterMenu
 AppLauncherPageHeader
 AppleCreateSignInView
+AppLimitMeterContainer
 AppLinkManager
 AppListEntity
 ApplyFooter
@@ -1021,7 +1026,10 @@ AppRow
 AppRowConnectPrompt
 AppRowSkeleton
 AppsAgentsSection
+AppsBrowser
+AppsBrowserActionText
 AppsBrowserFilter
+AppsBrowserModal
 AppScopes
 AppScopesAccordion
 AppScopesAccordionRow
@@ -1228,6 +1236,7 @@ AudioPlayerStates
 AudioPopover
 AudioPopoverOverlay
 AudioPopoverOverlayContext
+AudioPreview
 AudioProcessingCheckbox
 AudioRecorderModal
 AudioWaveform
@@ -1280,6 +1289,7 @@ AutoSlackForeword
 AutoSlackPostTrialCta
 AutoSlackSalesforcePlusTrialAwarenessHuddlesBanner
 AutoSortActivityAnnotation
+AutoSortBanner
 AutoStarterMembersTable
 AutoTimezonePref
 AutoTracing
@@ -1324,6 +1334,7 @@ BannerDownloadSsb
 BannerEnableNotifications
 BannerSection
 BarChart
+BarControl
 BarRow
 BarsGhost
 BaseAboutChannelModal
@@ -1333,6 +1344,7 @@ BaseActionLibraryModal
 BaseActivityMentionBadge
 BaseActivityRowContentInviteActions
 BaseAddItemAtLimitConfirmationModal
+BaseAddMembersModal
 BaseAdminInviteSettings
 BaseAdminInviteSettingsContainer
 BaseAdministrationPage
@@ -1366,10 +1378,13 @@ BaseAppIntegrationsModal
 BaseAppLauncherConnectedBanner
 BaseAppLauncherPersistentBanner
 BaseAppleLoginButton
+BaseAppLimitMeter
 BaseAppManagementGrantFutureWorkspaces
 BaseAppManagementModal
 BaseAppProfileCardHeader
 BaseAppProfileCardInstallationSummary
+BaseAppsBrowserHeaderLinks
+BaseAppsBrowserResults
 BaseAppsInChannelItem
 BaseAppSpace
 BaseAppSpaceProfileDisclaimer
@@ -1414,6 +1429,7 @@ BaseCanvasSearchInput
 BaseCanvasSearchInputWithAutocomplete
 BaseCatchupList
 BaseCatchupView
+BaseChannelEmailAddressesDomainAllowlist
 BaseChannelInfo
 BaseChannelInviteModalComponent
 BaseChannelLink
@@ -1487,9 +1503,11 @@ BaseCustomStatusTooltipContent
 BaseDateColumnEditor
 BaseDegradedList
 BaseDeleteChannelEmailAddressModal
+BaseDeleteDraftModal
 BaseDeleteMessageAttachmentDialog
 BaseDeleteMessageDialog
 BaseDeleteMessageErrorDialog
+BaseDeleteOlderDraftsModal
 BaseDeprecatedAlertDialog
 BaseDeprecatedOnboardingPeopleBrowser
 BaseDetailsPane
@@ -1610,6 +1628,7 @@ BaseListExplorerFreemiumHero
 BaseListExplorerNUXHeader
 BaseListIcon
 BaseListNameField
+BaseListPreviewBoard
 BaseListPrimaryColumnActions
 BaseListRecordDetailAddCommentButton
 BaseListRecordDetailCopyLinkButton
@@ -1617,6 +1636,10 @@ BaseListRecordDetailUnarchiveButton
 BaseListRecordOverflowMenuTrigger
 BaseListRecordStaticEntity
 BaseListsAboutModal
+BaseListsTemplates
+BaseListTemplateBrowseModal
+BaseListTemplatePreview
+BaseListTemplatePreviewContent
 BaseListThreadZeroState
 BaseListTitleHeader
 BaseLoadingModal
@@ -1768,7 +1791,6 @@ BaseSharedChannelOrgList
 BaseSharedInviteLandingView
 BaseShareEventInChannel
 BaseSidebarMenuHeader
-BaseSlackAiSearchNuxBanner
 BaseSlackAssistantProgressMsgText
 BaseSlackbotBigModeNuxModalContents
 BaseSlackbotChannelSettingApps
@@ -1815,6 +1837,7 @@ BaseUnfurledJoinersViewMembersCard
 BaseUnifiedFilesSurfacesEmptyState
 BaseUsageCoachmarkUpsell
 BaseUserGroupView
+BaseVersionHistoryView
 BaseViewSwitcherItem
 BaseVisuallyHiddenBroadcastThreadRootMessage
 BaseVisuallyHiddenCounts
@@ -2088,6 +2111,7 @@ CalendarCardError
 CalendarConnectCard
 CalendarConnectCardSkeleton
 CalendarDraftDateTimeInput
+CalendarFeatureStageCallout
 CalendarFocusSyncPref
 CalendarHeader
 CalendarHuddlesInvitePreferences
@@ -2350,7 +2374,6 @@ ChannelDetailsTabs
 ChannelDetailsViewComponent
 ChannelDiscoverabilityField
 ChannelDiscoverabilityModal
-ChannelEmailAddressesDomainAllowlist
 ChannelEmailAddressMultiPaneModal
 ChannelEntity
 ChannelExpertAddSourceButton
@@ -2410,7 +2433,10 @@ ChannelInviteFormRadioGroup
 ChannelInviteFormSearchMultiSelect
 ChannelInviteListRow
 ChannelInviteModal
+ChannelJoinBanner
+ChannelJoinBannerActionButtons
 ChannelJoinButton
+ChannelJoinReasonBanner
 ChannelJoinRequestMessage
 ChannelJoinRequestsBulkConfirmationModal
 ChannelJoinRequestsBulkToast
@@ -2497,6 +2523,7 @@ ChannelPreviewHeader
 ChannelPreviewHeaderDetails
 ChannelPreviewInfoModal
 ChannelPreviewInfoModalLayout
+ChannelPreviewMention
 ChannelPreviewPage
 ChannelPreviewViewComponent
 ChannelPrivacyField
@@ -2810,6 +2837,7 @@ CodingAgentFace
 Collaborator
 Collaborators
 CollaboratorsDialog
+CollapsedBody
 CollapsesResponseModeChangesContext
 CollapsibleCard
 CollapsibleDebugCard
@@ -2827,10 +2855,12 @@ ColumnHit
 ColumnLayoutContext
 ColumnSegment
 ColumnWidthsContext
+CombinedMembersTab
 CombinedSearchFeedbackConfirmationModal
 CombinedSearchFeedbackModal
 CombinedViewFeedbackLink
 ComboSearchSelect
+CommandRow
 CommandSourceMenuImpl
 CommentAvatar
 CommentBody
@@ -2866,6 +2896,7 @@ CompletedItemsSwitch
 CompletedSectionDivider
 CompletionAnimation
 CompletionFadeIn
+ComponentHighlightRow
 ComposeBoard
 ComposeCallouts
 ComposeChoice
@@ -2877,6 +2908,7 @@ ComposeOwners
 Composer
 ComposeRange
 ComposerAppHoverCard
+ComposerAudioClipRecorder
 ComposerButton
 ComposerDestinationAlert
 ComposerDestinationAlertMpdmLimit
@@ -3043,8 +3075,6 @@ ConnectedOrgColumn
 ConnectedPaidFeatureInviteGuestBanner
 ConnectedPaidFeatureInviteMemberBanner
 ConnectedPresence
-ConnectedRecapNuxSortCoachmark
-ConnectedRecapPostPreviewCoachmark
 ConnectedRecordEntityExpandedPreview
 ConnectedRequestToPurchaseCta
 ConnectedSearcherSelect
@@ -3185,7 +3215,9 @@ ConversationIncomingSoundPref
 ConversationList
 ConversationListEntity
 ConversationListItem
+ConversationPinnableActionsMenu
 ConversationResultRow
+ConversationReviewThreads
 ConversationRow
 ConversationsDmRow
 ConversationsDmsList
@@ -3235,6 +3267,7 @@ CopyShareLinkModal
 CopyShareLinkModalContent
 copyTagHandler
 CopyUserGroupId
+CopyValueButton
 CopyWorkflowConfirmToast
 CopyWorkflowManagersButton
 CountBadge
@@ -3330,6 +3363,7 @@ CrmPulseTopOfMind
 CrmPulseViewComponent
 CrmSalesHome
 CrmSalesHomeAgendaCard
+CrmSalesHomeAttentionCard
 CrmSalesHomeEmailSetupModal
 CrmSalesHomeFinishSetup
 CrmSalesHomeFinishSetupArt
@@ -3540,7 +3574,6 @@ DeleteChannelModalContents
 DeleteConfirmationModal
 DeleteConfirmDialog
 DeleteCustomSolutionModal
-DeleteDraftModal
 DeletedStageMoveBlockedModal
 DeleteFileCollectionModal
 DeleteFileDialog
@@ -3551,7 +3584,6 @@ DeleteItemMenuItem
 DeleteMcpServerListModal
 DeleteMemoryConfirmationModal
 DeleteMetricModal
-DeleteOlderDraftsModal
 DeletePanel
 DeleteRecordModal
 DeleteRecordToast
@@ -3616,6 +3648,10 @@ DeviceSelector
 DeviceSettings
 DevicesSection
 DeviceWarningModal
+DevOnlyToolRow
+DevToolsDebugContext
+DevToolsDebugProvider
+DevToolsPanel
 DevToolsPanelContext
 DevToolsPanelProvider
 DiagnosticsErrorBar
@@ -3829,6 +3865,7 @@ DragSourceTooltip
 DragTooltip
 DrawLine
 DrawnLinkUrl
+DrawTarget
 DrillBack
 DrillBackControl
 DrillBackToEntity
@@ -4020,6 +4057,7 @@ EmailImportRow
 EmailImportRowBase
 EmailInput
 EmailInputElement
+EmailInputPane
 EmailInputToken
 EmailInviteList
 EmailInviteNote
@@ -4037,6 +4075,9 @@ EmailRecipient
 EmailSenderAndRecipients
 EmailSentSuccessToast
 EmailTaskHelpLink
+EmailToCaseConfigDialog
+EmailToCaseDialogWrapper
+EmailToCaseErrorDialog
 EmailUserEntity
 EmbeddedAiHuddleFeedbackCard
 EmbeddedAiSectionMenuFromTemplate
@@ -4170,6 +4211,7 @@ EnableChannelJoinExperiencePref
 enabledDescriptionBlockFileDownloads
 enabledDescriptionReqBrowserId
 EnabledFindInChannelPopover
+EnabledPriceHistory
 EnableSpellcheckPref
 EnforcedSettingBadge
 EngagementStatusBadge
@@ -4385,6 +4427,7 @@ ExternalRecordSearchIcon
 ExternalRecordSearchResult
 ExternalRecordSearchResultActionsBar
 ExternalResults
+ExternalResultsCountRow
 ExternalSearchAppAlert
 ExternalSearchConnectState
 ExternalSearchErrorState
@@ -4587,6 +4630,7 @@ FileShareDetailsFileEntity
 FileShareDetailsFolderShares
 FileShareDetailsMessageEntity
 FileShareDetailsTabShare
+FileShareFilesSection
 FileShareRowListItem
 FileShareSpeedBump
 FileShareTabsSection
@@ -4885,6 +4929,7 @@ FullscreenButton
 FullscreenContainer
 FullscreenModal
 FullscreenModalBreadcrumbHeader
+FullWidthVoiceWaveform
 FunnelChart
 GalleryImage
 GalleryLoadingStateWrapper
@@ -5017,6 +5062,7 @@ getErrorBody
 getErrorMessage
 getErrorToast
 getEventIcon
+getEventText
 getEventTypeLabel
 getExpiresIn
 getExtendedStatus
@@ -5186,6 +5232,7 @@ getSlackbotViewsTemplate
 getSlackFunctionStepPreview
 getSolutionsSettingsTemplate
 getSolutionTemplateItemTitle
+getSourcesState
 getSourceTile
 getSpeedBumpDescription
 getSpeedBumpProps
@@ -5288,6 +5335,8 @@ GitHubPrCommentEditor
 GitHubPrCommentsLoadMore
 GitHubPrErrorText
 GitHubPrLink
+GitHubPrReviewEvent
+GitHubPrTimelineEvent
 GiveFeedbackMenuIcon
 GlassesCharacter
 GlobalClassNameImpl
@@ -5372,6 +5421,7 @@ GridRatingField
 GridRow
 GridViewFieldRenderer
 GridViewPasteOptionsMenu
+Group
 GroupBackgroundColorContainer
 GroupByDropdownComponent
 GroupByOptionsMenuComponent
@@ -5484,6 +5534,7 @@ HomeTabContent
 HomeUnreadDotPreferences
 HorizontalContentRule
 HostDrawWindow
+HostDrawWindowWithActiveHuddle
 hostTransients
 HourGlassIllustration
 Hover
@@ -5900,6 +5951,7 @@ ImageFields
 ImageFileEntity
 ImageFileThumbnailImage
 ImagePopout
+ImagePreview
 ImageSegment
 ImageStackedBaseIcon
 ImageThumbnail
@@ -6381,7 +6433,6 @@ ListPicker
 ListPickerSpeedBump
 ListPlaceholders
 ListPreview
-ListPreviewBoard
 ListPreviewGrid
 ListRecord
 ListRecordCreatedSummary
@@ -6455,7 +6506,6 @@ ListsSuccessBookmarkModal
 ListsSuccessModal
 ListsTabbingPref
 ListsTabPeek
-ListsTemplates
 ListStep
 ListStepRenderer
 ListsTitleBadge
@@ -6465,11 +6515,8 @@ ListSuggestedWorkflows
 ListSupervisorConfirmationModal
 ListsUserFilter
 ListTaskCompletionStateTab
-ListTemplateBrowseModal
 ListTemplateConvertSpeedbump
 ListTemplateExplorerItem
-ListTemplatePreview
-ListTemplatePreviewContent
 ListTemplatePreviewModal
 ListTemplatesFooter
 ListUndoToast
@@ -6513,6 +6560,7 @@ LoadingFileUnfurl
 LoadingMessageUnfurl
 LoadingMore
 LoadingMoreThreadsIndicator
+LoadingPane
 LoadingPublicLinkUnfurl
 LoadingShortcutUnfurl
 LoadingSkeleton
@@ -6538,6 +6586,8 @@ LogActivityPanel
 LogActivitySaveErrorToast
 LogActivitySaveSuccessToast
 LoggerContext
+LoggingTab
+Login
 LogoFarm
 LogoUploadModal
 LookbackConditionSection
@@ -7412,12 +7462,13 @@ MPIMMask
 MpimName
 MpimRow
 MrkdwnBroadcastCommand
+MrkdwnChannel
+MrkdwnChannelPreview
 MrkdwnChannelTab
 MrkdwnElement
 MrkdwnLinkTooltip
 MrkdwnSalesforceRecord
 MsaLink
-MsgengagementLocationContext
 MultiChannelGuest
 MultiChannelGuestContainer
 MultiChannelGuestInviteModal
@@ -7520,6 +7571,8 @@ NeedsReviewEmptyState
 NeedsReviewErrorAlert
 NeedsReviewNoMatchesState
 NeedsReviewPage
+NeedsYourAttentionRow
+NeedsYourAttentionTaskRow
 NengajoCardSender
 NengajoCreateCardFooter
 NengajoEmojiPackAnimatedIcon
@@ -7744,6 +7797,7 @@ OpenDesktopAppMenuItem
 openDetails
 openDisconnectSalesforceOrgDialog
 openDuplicateCanvasErrorModal
+OpenedGift
 OpenExternalLinkButton
 OpenInAppActionContent
 OpenInEmailApps
@@ -7865,6 +7919,7 @@ OverflowMenu
 OverflowTabGlow
 OverflowTabsItem
 OverlayContent
+OverlayErrorBoundary
 OverrideAlert
 OverviewCallouts
 OverviewSection
@@ -7898,6 +7953,8 @@ PanelSectionsContainer
 PanelTarget
 PaneTabView
 paragraph
+ParamRow
+ParamsTab
 ParentExcludedNotice
 ParentExecutionLink
 ParentPeopleNotice
@@ -7920,6 +7977,7 @@ PastCloseDateNotificationPreview
 PasteItemsMenuItem
 PasteLimitDialog
 PastHuddleSectionTitle
+PathCrumb
 PauseToggle
 PayloadDraftActionButton
 PayloadDraftActionsMenu
@@ -8153,7 +8211,6 @@ PostingPermissions
 PostingPermissionsModal
 PostingPermissionsModalContents
 PreaddChannelsConfirmationSummary
-PreaddChannelsModal
 PrefColumn
 PrefColumnValue
 PreferenceItem
@@ -8195,6 +8252,8 @@ PreviewBody
 PreviewButton
 PreviewChannel
 PreviewContainer
+PreviewFiles
+PreviewFileText
 PreviewIcon
 PreviewMenu
 PreviewMessage
@@ -8278,10 +8337,12 @@ ProfileLinkElement
 ProfileLongTextElement
 ProfilePeople
 ProfilePhotoExampleItem
+ProfilePhotoReskinned
 ProfilePhotoUpload
 ProfilePreparationContent
 ProfilePreviewMenu
 ProfileSection
+ProfileSectionRow
 ProfileStepContent
 ProfileTag
 ProfileTagsElement
@@ -8388,6 +8449,7 @@ QuestionFileDetails
 QuestionPreview
 QuestionSelectDefaultValue
 QueuedCreateRecordToastItem
+QueuedDraftRecordToastItem
 QueuedEditRecordToastItem
 QueuedSendButton
 QueuedStateIcon
@@ -8563,12 +8625,10 @@ RecapNuxEducationCoachmarkExtendedPreview
 RecapNuxEducationCoachmarkExtendedPreviewDay2
 RecapNuxEducationCoachmarkExtendedPreviewDay3
 RecapNuxEducationCoachmarkExtendedPreviewDayFinal
-RecapNuxSortCoachmark
 RecapOnboardingBanner
 RecapOnboardingTourEducationCoachmark
 RecapPageHeader
 RecapPill
-RecapPostPreviewCoachmark
 RecapPref
 RecapProgressBar
 RecapRealTimeNuxBanner
@@ -8633,6 +8693,7 @@ RecordFormTopLevelErrors
 RecordGhost
 RecordingControls
 recordingIndicator
+RecordLink
 RecordListPeek
 RecordListPeekErrorState
 RecordListPeekHeader
@@ -8669,6 +8730,7 @@ RecordUnfurlSettingsModal
 RedactedToast
 RedactFailedToast
 RedirectUrlField
+ReduxStateEditor
 ReferenceFieldAccessAlert
 ReferenceFieldSchemaInputMulti
 ReferenceLine
@@ -8909,6 +8971,7 @@ renderContainer
 renderContent
 renderContextMenu
 renderContextualFile
+renderControlView
 renderCopyButton
 renderCopyCode
 renderCopyIdentity
@@ -9007,6 +9070,7 @@ renderFieldItems
 renderFieldRenderer
 renderFields
 renderFieldTitleIcon
+renderFieldValueContainer
 renderFile
 renderFileContextMenu
 renderFileGallery
@@ -9019,7 +9083,6 @@ renderFilter
 renderFilterBarRightContent
 renderFilterIcon
 renderFilterMenuTrigger
-renderFilters
 renderFiltersContent
 renderFilterSubmenu
 renderFloatingActions
@@ -9040,6 +9103,7 @@ renderGenericError
 renderGithubMarkdown
 renderGlyph
 renderGradient
+renderGridMigrationCard
 renderGroupsContent
 renderGroupSelect
 renderHeader
@@ -9081,7 +9145,6 @@ renderInput
 renderInputStatusDescription
 renderInteractiveChecklist
 renderInternalAppTransfersPageMenuItem
-renderInvitees
 renderInviteFormHeading
 renderInviteTile
 renderItem
@@ -9115,6 +9178,7 @@ renderListItems
 renderLists
 renderListViewRow
 renderLoader
+renderLoadFailureNote
 renderLoading
 renderLoadingToken
 renderLocationFilter
@@ -9331,6 +9395,7 @@ renderSubsettings
 renderSubtext
 renderSubtitle
 renderSuggestedApps
+renderSuggestions
 renderSummary
 renderSupportEmail
 renderSurfaceSourcesSharingCheckbox
@@ -9426,6 +9491,7 @@ replacementFunc
 replaceSingerCodingHandoff
 replaceTroubleshootingLink
 RepliedBadge
+RepliedTipLine
 RepliedTooltipContent
 ReplyAuthor
 ReplyBar
@@ -9531,6 +9597,7 @@ ReviewPopoverAnchor
 ReviewRequestedAlert
 ReviewRow
 ReviewThread
+ReviewThreadLocation
 ReviewThreadResolveButton
 ReviewVerdictTag
 RevokeAllPasskeysModal
@@ -9634,6 +9701,7 @@ RowHeader
 RowIcon
 RowImpl
 RowItem
+RowList
 RowMergeButton
 RowMrkdwn
 RowPrimary
@@ -9877,6 +9945,7 @@ ScMpdmConversionCore
 ScMpdmConversionPrefOverrideSettingsRow
 ScoopContainer
 ScopeableSelect
+ScopedButtonElement
 ScopeLabel
 ScopeOfRole
 ScopeRatings
@@ -10021,7 +10090,6 @@ SearchWorkflowSkeleton
 SeasonalCardModal
 SeasonalComposerModal
 SecondaryHeaderMore
-SecondaryViewDivider
 Section
 SectionActivityPeek
 SectionActivityPeekContent
@@ -10254,17 +10322,19 @@ SettingsRowActionsV2
 SettingsRowV2
 SettingsSection
 SettingsTabContentWrapper
+SettingSwitch
 SetupAccountSwitcher
 SetupAppsDetail
 SetupAppsModal
 SetupAppsUnsupportedDetail
 SetupBannerAppInstallButton
 SetupBannerButton
-SetupChecklistPopoutPlantIcon
 SetUpDomainWideAuthModal
+SetupForwardingPane
 SetupInviterEmailVerificationSpeedBump
 SetupInvitesEmailInput
 SetupLayout
+SetupLayoutCard
 SetupLayoutCardProgress
 SetupLayoutCardStep
 SetupModalContent
@@ -10292,6 +10362,7 @@ SfdcReference
 SfEmbedRequestToPurchaseCta
 SfEmbedRequestToPurchaseCtaBase
 SfEmbedRequestToPurchaseModal
+Sha
 ShareableFolderDetailView
 ShareAiBlocksModal
 ShareAiBlocksModalAttachment
@@ -11000,6 +11071,7 @@ SkillAgentIcon
 SkillAgentsMenu
 SkillAppChip
 SkillAppSearchRow
+SkillAuthorAgentField
 SkillAutocompleteMenuDispatcher
 SkillAutocompleteMenuItem
 SkillAutoEnableModal
@@ -11025,6 +11097,9 @@ SkillEditForm
 SkillEditSaveButton
 SkillExamplePromptInput
 SkillFieldCaption
+SkillFilePreview
+SkillFilesTree
+SkillFileView
 SkillGeneralAccessSection
 SkillImportModal
 SkillImportPane
@@ -11101,12 +11176,9 @@ SlackAIHuddleRecordingLegalModalSimplifiedContent
 SlackAIHuddleRecordingLegalResumeModal
 SlackAiIcon
 SlackAiMissingText
-SlackAiNewLabel
 SlackAiNuxCoachmark
 SlackAiRecapNuxCoachmarkHero
 SlackAiSearchAnswersNfxBanner
-SlackAiSearchNuxBanner
-SlackAiSearchNuxBannerQuestion
 SlackbotActionCardsBlock
 SlackbotAgentItem
 SlackbotAgentsList
@@ -11235,6 +11307,7 @@ SlackbotEntityPicker
 SlackbotEntryPoint
 SlackbotFocusedComposerWrapper
 SlackbotForeword
+SlackbotHistoryArtifactActionsMenu
 SlackbotHistoryArtifactListItem
 SlackbotHistoryRow
 SlackbotHomeModeSwitch
@@ -11352,6 +11425,7 @@ SlackbotWriteSettingsDescription
 SlackbotWriteSettingsModal
 SlackBrowserPDFViewer
 SlackCheckboxLine
+SlackCommandsTab
 SlackConnectAcceptChannelInviteAction
 SlackConnectAcceptChannelInviteErrorBoundary
 SlackConnectAcceptChannelInviteModal
@@ -11506,6 +11580,8 @@ SlackKitConfigContext
 SlackKitConfigProvider
 SlackKitDebugContext
 SlackKitDebugContextProvider
+SlackKitDebugFloatingPanel
+SlackKitDebugTool
 SlackKitExperimentsContext
 SlackKitExperimentsProvider
 SlackKitProvider
@@ -11580,6 +11656,7 @@ SmallUserGroupListEntity
 SmallViewEntity
 SmartInvitesChannelSuggestionRowElement
 SnapshotConditionSection
+SnippetPreview
 SnowballHit
 SnowballThrows
 SnowballThrowsWhenAnimationsAreOn
@@ -11711,6 +11788,7 @@ StackItem
 StackRow
 StackTaskPill
 Stage
+StageCallout
 StageChangedFlowHeader
 StageChangedFlowPage
 StageFieldLabel
@@ -11727,6 +11805,7 @@ StartMigrationAlert
 StartTrialModalSpeedBump
 StartTrialStartedModalSpeedBump
 StatefulElement
+StateKey
 StaticFile
 StaticOmniswitcher
 StaticSelectElement
@@ -11779,12 +11858,14 @@ StepPlansRightSection
 StepPreview
 StepPreviewLoading
 StepPrivateChannelMessageAlert
+StepProfileReskinned
 StepsAccessPicker
 StepSalesforceChannelDataAlert
 StepsLibraryModal
 StepsLibraryModalContent
 StepsSkeletonContent
 StepTada
+StepTeamNameReskinned
 StepTestModal
 StepTestModalContent
 StepText
@@ -11936,6 +12017,7 @@ SurfaceActionTooltip
 SurfaceActionWrittenTextField
 SurfaceCommentsPanel
 SurfaceCommentThreadRow
+SurfaceEditHint
 SurfaceIcon
 SurfaceListItem
 SurfaceOverflowActions
@@ -12028,6 +12110,7 @@ TabLessRecordOverview
 TableViewHeaderItem
 TableViewRowItem
 TabListRow
+TabPanel
 TabPeekTrigger
 TabRail
 TabRailDragLayer
@@ -12049,6 +12132,7 @@ TargetAvatar
 TaskCard
 TaskContent
 TaskDetailsPane
+TaskDue
 TaskGroupHead
 TaskHistoryGroups
 TaskHistoryItem
@@ -12518,6 +12602,7 @@ TopicActions
 TopicButton
 TopicForm
 TopicItem
+TopicSources
 TopLevelPolicyContentCheckbox
 TopLevelPolicyContentRadio
 TopLevelPolicyContext
@@ -13197,12 +13282,12 @@ Verified
 VerifyDomainError
 VerifyDomainPane
 VerifyEmailModal
+VerifyEmailPane
 VerifyEmailToAcceptButton
 VerifyMcpToolRow
 VerifyMcpToolsList
 VerifyMcpToolsPane
 VersionHistoryInfoBar
-VersionHistoryView
 VersionHistoryViewContext
 VersionHistoryViewProvider
 VersionRow
@@ -13349,7 +13434,6 @@ VoiceWaveform
 VoteComponent
 VoteValue
 waitForContentToResolve
-WarningIcon
 WarnRemapFieldsStep
 WarnSwitchSourceStep
 WaveformBars
@@ -13398,6 +13482,10 @@ WidgetSkeleton
 WidgetSplitViewButton
 WidgetTabView
 WidgetVisual
+WifIntegrationsListView
+WifIntegrationsModal
+WifIntegrationsSetting
+WifStaticUrls
 WikiEmpty
 WikiFactLine
 WikiInfoboxRow

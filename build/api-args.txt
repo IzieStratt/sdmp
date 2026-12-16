@@ -5,8 +5,6 @@ activity.feed: archive_only, channel_ids, cursor, limit, mode, priority_only, ty
 activity.markAllRead: filters, types
 activity.unarchive: key, ts, type
 activity.views.delete: view_id
-activity.views.hide: view_type
-activity.views.unhide: view_type
 admin.advisor.recommendations.list: list_type, locale
 admin.agents.a2a.list: app_id
 admin.analytics.channels.modal.export: channel_id, current_member_count, relative_date_range
@@ -168,6 +166,7 @@ ai.alpha.summarize.feedback: additional_feedback, canvas_id, channel_digest_id, 
 ai.alpha.summarize.thread: channel, initiated_by, latest_ts, thread_ts, variant
 ai.alpha.surfaces.addCommentPin: anchor_path, anchor_x, anchor_y, card_id, card_title, cx, cy, file_id, max_attempts
 ai.alpha.surfaces.deleteVersion: file_id, version_id
+ai.alpha.surfaces.editText: base_version_id, file_id, new_text, old_text
 ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
 ai.alpha.surfaces.getContent: file_id, version_id
 ai.alpha.surfaces.getData: file_id, source
@@ -187,6 +186,7 @@ ai.alpha.translate.fileSummary: file_id, summary_id, target_language
 ai.alpha.translate.promptSummary: summary, target_language
 ai.alpha.widgets.info: widget_id
 ai.channelKnowledge.disable: channel_id
+ai.crm.drafts.save: fields_json
 ai.savedPrompts.addTrigger: saved_prompt_id, trigger
 ai.savedPrompts.create: agent_user_id, name, prompt
 ai.savedPrompts.delete: saved_prompt_id
@@ -282,7 +282,7 @@ canvases.notificationSections: file_id, timestamp
 channelSections.channels.recommend: limit, section_name
 channelSections.recommend: debug_info, limit, query, source
 channelSuggestions.fileCollaborators.info: file_id
-channels.prefs.get: channel_id, pref_name
+channels.prefs.get: channel_id, cursor, filter, include_shares, include_tombstones, limit, pref_name, query
 channels.prefs.set: channel_id, prefs
 chat.action: bot, payload
 chat.attachmentSuggestion: app_id, payload, service_id
@@ -316,6 +316,7 @@ client.codeChannels.getSummary: channel_id
 client.codeChannels.getViewedFiles: cursor, pr_url
 client.codeChannels.join: channel_id, origin_channel_id
 client.codeChannels.listPullRequestComments: comment_kinds, cursor, pr_url
+client.codeChannels.listPullRequestEvents: cursor, pr_url
 client.codeChannels.mergePullRequest: base_branch, channel_id, head_sha, pr_url
 client.codeChannels.requestReviewers: channel_id, invite_to_channel, note_blocks, notify_unlinked, post_mention, pr_url, user_ids
 client.codeChannels.setFileViewed: is_viewed, path, pr_url
@@ -338,6 +339,7 @@ conversations.bulkFetchMetadata: channel_ids
 conversations.bulkLeave: channels
 conversations.bulkReacjiTriggers: channel_ids
 conversations.bulkRejoin: timestamp
+conversations.canCreateFromMessage: channel, ts
 conversations.canCreateSharedInvite: channel_id
 conversations.canSetProperties: channel_id, props
 conversations.channelPrefixes.list: team_id
@@ -353,7 +355,7 @@ conversations.emailaddresses.delete: address, conversation_id
 conversations.emailaddresses.info: conversation_id
 conversations.emailaddresses.update: address, avatar_id, conversation_id, emoji, name, use_default_icon
 conversations.export: channel
-conversations.genericInfo: channels, updated_channels
+conversations.genericInfo: channels, include_discoverable_channels, updated_channels
 conversations.getRetention: channel
 conversations.history: channel, ignore_replies_and_broadcasts, inclusive, limit, oldest, slackbot_filter
 conversations.info: channel, display_counts, return_app_home, timezone_count
@@ -444,7 +446,6 @@ enterprise.usergroups.teams.remove: teams, usergroup
 enterprise.usergroups.teams.setProvisioning: auto_provision, team, usergroup
 enterprise.users.admin.addUser: enterprise_token, team, user_ids
 enterprise.users.admin.setRestricted: user
-enterprise.users.admin.setStatus: status, user
 enterprise.users.admin.setUltraRestricted: user
 enterpriseSearch.getConnectorFilters: app_id
 enterpriseSearch.getEntity: lookup_function, record_id
@@ -669,7 +670,7 @@ promo.campaigns.eligibilityInfo: campaign_sub_type, campaign_type, context
 promo.campaigns.optOut: campaign_type
 promo.campaigns.redeem: campaign_sub_type, campaign_type, context
 quip.cloneCanvas: file_id, keep_original_title, target_file_created, target_file_id, title
-quip.getCanvasBulkSectionIdsData: comment_thread_id, file_id, include_dependent_sections, section_ids
+quip.getCanvasBulkSectionIdsData: file_id, include_dependent_sections, section_ids
 quip.getMentions: channel_ids
 quip.history.getVersions: file_id, limit, newest_created_usec, oldest_created_usec
 quip.history.restoreVersion: file_id, sequence, version_id
@@ -743,11 +744,12 @@ search.modules.channels: browse, channel_type, count, cursor, exclude_my_channel
 search.modules.external: app_id, client_req_id, cursor, highlight, query, query_rewrite_disabled, search_app_args
 search.modules.files: canvas_template_type_filter, count, exclude_org_visible, file_title_only, filters, module, only_org_visible, page, query, search_exclude_bots, skip_excluding_canned_templates, sort, sort_dir
 search.modules.workObjects: client_req_id, highlight, query, query_rewrite_disabled, search_only_my_channels, sort, sort_dir
-search.save: channel_section_id, slackbot_thread_ts, terms, type
+search.save: slackbot_thread_ts, terms, type
 search.team: query
 seasonalDelight.getConfig: data_types
 sfdc.activities.list: item_types, next_limit, owned_by_me, page_key, past_limit, record_id, relative_date_range, salesforce_org_id
 sfdc.activities.listForUser: include_completed, limit, salesforce_org_id
+sfdc.activities.listRecentUpdates: limit, salesforce_org_id
 sfdc.agentforce.channelAgent.configure: channel_id, handoff, knowledge_source
 sfdc.agentforce.channelAgent.requestHelp: channel, message_ts
 sfdc.agentforce.channelAgent.tokenCount: channel
@@ -817,6 +819,7 @@ sfdc.records.performQuickAction: action_api_name, action_type, fields, object_ap
 sfdc.records.undelete: record_id, salesforce_org_id
 sfdc.salesTracker.convertLead: deal_amount, lead_id, sales_opportunity_name, salesforce_org_id
 sfdc.salesTracker.getContent: limit, salesforce_org_id
+sfdc.salesTracker.getPipelineSummary: salesforce_org_id
 sfdc.salesTracker.getSchema: salesforce_org_id
 sfdc.salesTracker.updateStageSettings: lead_statuses, opportunity_stages, salesforce_org_id
 sfdc.searchObjects: optional_enrichments, query, salesforce_org_id, skip_simple_array_serialization_in_get_form_data, sobjects
@@ -853,6 +856,7 @@ slackbot.memories.create: content, name, type
 slackbot.memories.delete: memory_id
 slackbot.memories.import: memories_text
 slackbot.memories.update: content, memory_id, name
+slackbot.memories.updateProfileSection: profile_revision, section
 slackbot.memories.updateSettings: is_distillation_enabled
 slackbot.projects.lookupByThread: channel_id, thread_ts
 slackbot.projects.threads.add: channel_id, project_id, thread_ts, ui_surface
@@ -885,7 +889,6 @@ subteams.validateName: name, target_team
 tableau.embeds.list: entity_ids, view
 tasksV2.info: task_id
 tasksV2.labels.create: name
-tasksV2.labels.delete: label_id
 tasksV2.lists.addTask: list_id, task_id
 tasksV2.lists.info: list_id
 tasksV2.lists.removeTask: list_id, task_id
@@ -946,8 +949,6 @@ users.customStatus.schedule: custom_status_id, date_expire, date_scheduled, dura
 users.delegates.list: role
 users.info: custom_fields_mode, self, team, user, users
 users.inviteRequests.create: channels, requests, restricted, source, team_id, ultra_restricted
-users.invites.addToChannelBulk: channels, invites
-users.invites.lookup: invites
 users.listOutgoingInvites: limit
 users.markAllRead: undo_ts
 users.prefs.get: prefs

@@ -50,7 +50,6 @@ Activation requested
 Acts as an MCP server
 Add Agent To Workspaces
 Add Agent To {workspaceCount} Workspaces
-Add App
 Add Domain
 Add IP Ranges
 Add IP ranges view
@@ -62,7 +61,6 @@ Add To {workspaceCount} Workspaces
 Add a Domain
 Add a Sales Elevate data source
 Add a data source
-Add a member…
 Add a prompt
 Add a workspace to control who can access this server.
 Add an asterisks (*) before the name if it’s a wildcard domain.
@@ -112,6 +110,8 @@ Agentforce agent
 Agentforce tabs
 Agents required for Slack actions
 Agree to continue
+Align with message retention
+Align with message retention, keep deleted files
 All Settings
 All admins, via Slackbot
 All available workspaces
@@ -162,6 +162,7 @@ Allows the app to read the profile of signed-in users. It also allows the app to
 Also reset password
 Also sign user out of Slack
 Always prompt users to add alt text when attaching images
+An integration lets an identity provider manage users through SCIM without a stored token.
 Any change in visibility is forward looking only.
 Any custom setting
 Any messages and files they sent will still be in Slack
@@ -284,6 +285,7 @@ Channel Expert
 Channel Expert added to {teamName}
 Channel Expert unavailable
 Channel Management Table
+Channel Retention
 Channel archived
 Channel configs
 Channel created
@@ -307,7 +309,7 @@ Choose a workspace
 Choose a workspace below to get back to working with your team.
 Choose access
 Choose account type
-Choose how work object previews will appear for members.
+Choose how work object previews appear when shared with people outside of your workspace.
 Choose member access
 Choose servers
 Choose the workspaces where you want access to {appName}—and its AI capabilities—available in Slack’s top bar by default for members.
@@ -324,7 +326,6 @@ Close Without Saving
 Closure Stylesheets (GSS)
 CoffeeScript
 ColdFusion
-Compact preview
 Condition item {index}
 Configured
 Connect Salesforce Org
@@ -359,12 +360,15 @@ Convert {real_name} to a Guest?
 Converted to limited access channel
 Converted to private channel
 Converted to public channel
+Copy SCIM URL
 Copy URL
 Copy server URL
+Copy token URL
 Copying messages on mobile devices disabled
 Copying messages on mobile devices enabled
 Copying messages on mobile devices updated
 Couldn't load results.
+Couldn’t copy to the clipboard. Try again.
 Couldn’t delete profile for {possessiveTargetName} account
 Couldn’t load GitHub organizations.
 Couldn’t load automation rules
@@ -412,6 +416,8 @@ Default tool access
 Default tool permissions
 Default workspaces
 Delete Profile
+Delete messages & revisions after set number of days (History still accessible via Corporate Export)
+Delete messages and their revisions after a set number of days
 Delete messages older than {amount} {amount, plural, =1 {day} other {days}}
 Delete profile
 Delete records
@@ -434,7 +440,6 @@ Descriptions can’t be longer than {num} characters.
 Desktop
 Desktop only
 Detailed preview
-Detailed preview (recommended)
 Details to show in channel message unfurls
 Details to show in record previews
 Details to show in record unfurls
@@ -442,6 +447,7 @@ Developer type
 Didn’t use Slack enough
 Didn’t use the paid features
 Diff
+Direct Message Retention
 Directly to everyone who can manage Slack Connect
 Disable 2FA
 Disable canvas update messages
@@ -681,7 +687,6 @@ Includes external people, guests, and your coworkers
 Install the App on GitHub
 Installation
 Installed Agents
-Installed Apps
 Installing {appName} could take a few moments to complete. You will receive a message from Slackbot when it is finished.
 Internal Apps
 Invalid IP ranges from the uploaded CSV
@@ -721,8 +726,21 @@ Join {teamName} ({memberCount, plural, =1 {# member} other {# members}})
 Joining external workspaces
 Julia
 Keep Requests
+Keep all messages, but don’t track revisions (i.e. edits and deletions)
+Keep all messages, including revision history
+Keep files
+Keep files for {policyDurationValue} days
+Keep files including deleted files
+Keep files including deleted files, but only for a set number of days
+Keep files, but only for a set number of days
 Keep messages forever
 Keep the current limit set by your organization
+Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}}
+Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} including deleted {category, select, lists {lists} canvases {canvases} other {canvases and lists}}
+Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}} including deleted {category, select, lists {lists} canvases {canvases} other {canvases and lists}}, but only for a set number of days
+Keep {category, select, lists {lists} canvases {canvases} other {canvases and lists}}, but only for a set number of days
+Keep {salesHomePluralPrefs}
+Keep {salesHomePluralPrefs}, but only for a set number of days
 Keep {targetName} in {numPrivateChannels, plural, =1 {the private channel} other {the # private channels}} you’re not a member of
 Keeping apps when deactivating members
 Kick things off by creating a workspace for your team.
@@ -735,6 +753,7 @@ Learn more about managing apps
 Learn more about unfurl settings
 Learn more.
 Let Slackbot search {appName} when it answers in channels. It only shares files that everyone in the channel can already open.
+Let your identity provider use SCIM without a stored token.
 Let’s get you set up
 Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
@@ -744,6 +763,7 @@ Limited access group updated
 Lisp
 List Retention
 Literate Haskell
+Loading WIF integrations…
 Loading channels…
 Loading files…
 Loading years…
@@ -774,6 +794,7 @@ Make {memberNewTitle}
 Manage Agent
 Manage Channels
 Manage Salesforce MCP servers connected to your workspace. Add servers to enable Salesforce tools in Slackbot.
+Manage WIF integrations
 Manage agents
 Manage allowed domains
 Manage and monitor Salesforce orgs connected to Slack
@@ -798,6 +819,7 @@ Member access
 Member access updated
 Member profile
 Members can only view lists. They can not create new lists.
+Members can see rich previews for URLs from apps that support rich previews
 Members couldn’t be added.
 Members filter
 Members from your organization can use workflows created by external organizations
@@ -808,6 +830,8 @@ Members to remove
 Members using this domain can only accept Slack Connect invites from {orgName}
 Members who can edit a canvas can export it to Google Docs.
 Members who can edit a canvas can export it to Microsoft Word.
+Members will not see any previews for URLs
+Members will only see compact previews for URLs from apps that support rich previews
 Membership limit updated
 Menu actions for 
 Menu actions for {name}
@@ -837,6 +861,7 @@ Must be between 0 to 80 characters
 Must be between {minLength} to {maxLength} characters
 Must be less than 249 characters
 Must be less than 98 characters
+Muted Apps
 My app configuration lists all of the requested scopes in every step of the OAuth flow, and I have provided detailed reasons for how each scope is used.
 My app does not facilitate financial transactions in Slack.
 My app does not send messages to the #general channel by default or to a user’s Slackbot direct message.
@@ -869,6 +894,8 @@ No GitHub organizations yet
 No IP ranges configured
 No MCP server was found at this URL for the selected organization.
 No Slack Connect invitations yet
+No WIF integrations yet
+No available data
 No connections would be exported. Adjust the selected filtering parameters and try again.
 No custom settings
 No date added
@@ -887,7 +914,6 @@ No one can use this server.
 No one will be able to accept these invitations. If these people need to join a channel in the future, you can send new invitations.
 No open requests at the moment
 No people have been selected
-No preview
 No record found. Make sure the domain was entered correctly. Then try again.
 No requests at the moment
 No sent invitations at the moment
@@ -998,6 +1024,7 @@ Personal Information Required to Create a Workspace Account
 Personal data is collected for specified, explicit, and legitimate purposes and kept for no longer than necessary for the purposes of processing.
 Personal data that is collected and processed is not held or further used unless for reasons that are clearly stated and agreed to in advance to support data privacy.
 Pig
+Plans
 Please add a valid display name.
 Please add at least one Agent manager.
 Please enter a description.
@@ -1017,12 +1044,12 @@ Policies
 Policies (opens in new tab)
 Posting permissions updated
 PowerShell
-Preview Settings
 Preview contains static sample data
 Preview:
 Previous resolution
 Primary Workspace Owner
 Primary organization
+Private Channel Retention
 Private Channels
 Private channels
 Protect your Slack account with a Passkey
@@ -1147,12 +1174,16 @@ Rule descriptions can’t have more than 255 characters
 Rule names can’t have more than 255 characters
 Rules will run in the order they are placed in the list below.
 Rust
+SCIM URL
+SCIM URL copied
 SQL
 SSO
 SSO + Two-Factor (2FA)
 SSO login is required for your account, so you can’t sign in with a passkey.
 SSO required by your admins
 SSO with any provider and SCIM user management
+Sales Elevate Retention
+Sales Elevate records
 Salesforce Organization
 Salesforce Organizations | Slack Admin
 Salesforce org instance URL and ID for {orgName}
@@ -1271,8 +1302,6 @@ Show archived channels
 Show canvas version history and allow restoration
 Show details for {count, plural, =1 {# object} other {# objects}}
 Show fewer workspaces
-Show icon, name and description only
-Show icon, name, description, and all provided fields
 Show in the table…
 Show organizations with these customized settings…
 Show {workspaceCount, plural, =1 {# more workspace} other {# more workspaces}}
@@ -1424,6 +1453,7 @@ Their full and display name will appear as @deactivateduser
 There are errors preventing you from saving changes.
 There are no integrations available.
 There are no logs available to export yet.
+There was a problem loading WIF integrations. Close and reopen this dialog to try again.
 There was a problem loading excluded channels. Give it another try in a few minutes.
 There was a problem loading the automation rules. Give it another try in a few minutes.
 There was a problem loading the scope ratings. Give it another try in a few minutes.
@@ -1518,6 +1548,7 @@ To send service emails and other communications;
 To share information with others including law enforcement and to respond to legal requests;
 To use Asana, you must have a paid account (Starter or above) to use the Asana search integration.
 Toggle tools for {server}
+Token URL copied
 Too expensive
 Too many exports are in progress. Try again when one finishes.
 Too many exports were started recently. Try again later.
@@ -1618,6 +1649,7 @@ View your team invitations
 View {channelCountString} in {name}
 Viewers by department
 Visibility of external organizations
+WIF integrations
 Waiting for approval
 Waiting for you to authorize
 Want advanced AI and security?
@@ -1695,11 +1727,12 @@ Who can use this server?
 Who can use {permissionLocalizedDisplayName}?
 Will be added
 Will not be added
-Work object previews let members see key information from some connected apps like Jira, Google Drive and more — no extra click required.
+Work object previews for Slack Connect
 Workflow Managers can export workflows
 Workflow steps & triggers
 Workflow steps, triggers, & integrations
 Workflows with steps that use {title} will stop working immediately. Are you sure you want to delete this integration?
+Workload identity federation
 Workspace Add Members Table
 Workspace Admins
 Workspace Admins or Owners
@@ -1748,6 +1781,7 @@ You don’t have permission to revoke passkeys.
 You haven’t added any domains yet
 You may refuse to consent to the collection of this personal information by declining to provide it. If you refuse, you will not be able to use the Services.
 You might want to try adjusting your filters.
+Your Full Name
 Your changes weren’t saved. Try again.
 Your current IP isn’t in the allowed ranges. Add your IP address to avoid being locked out.
 Your current IP {ip_address} isn’t in the allowed ranges. Add your IP address to avoid being locked out.
@@ -1790,7 +1824,9 @@ if
 includes any of those in
 includes only those in
 is a connector step
+locked to the org setting
 name@{example_com}
+not locked to the org setting
 of the following conditions are met:
 org
 received by
@@ -1826,6 +1862,7 @@ you@{example_com}
 {appName} is not set as a default {appType} for new workspaces.
 {appName} is set as a default {appType} for new workspaces.
 {appName} steps will be removed from all workflows and will not be available in Workflow Builder. 
+{basePolicy}, {lockedText}
 {browserName} icon
 {browserName} is now mandatory for unmanaged devices
 {channelManagerCount, plural, =1 {Channel Manager} other {Channel Managers}}
@@ -1870,6 +1907,7 @@ you@{example_com}
 {heading}. {body}
 {invalidApprovalsCount, plural, =1 {# request not {invalidApprovalsText}} other {# requests not {invalidApprovalsText}}}
 {ipRangeCount, plural, =1 {range} other {ranges}}
+{language} code block
 {list}, and {last}
 {memberCount, plural, =1 {# member} other {# members}} added to the channel
 {memberCount, plural, =1 {# member} other {# members}} removed from the channel

@@ -277,6 +277,7 @@ ai.alpha.slackbot.skills.browse
 ai.alpha.slackbot.skills.canGrantAdminEditAccess
 ai.alpha.slackbot.skills.createShareLink
 ai.alpha.slackbot.skills.deactivate
+ai.alpha.slackbot.skills.files.list
 ai.alpha.slackbot.skills.files.update
 ai.alpha.slackbot.skills.getAggregateMetrics
 ai.alpha.slackbot.skills.getBuiltinInfo
@@ -317,6 +318,7 @@ ai.alpha.summarize.thread
 ai.alpha.summarize.unreadsSnapshot
 ai.alpha.surfaces.addCommentPin
 ai.alpha.surfaces.deleteVersion
+ai.alpha.surfaces.editText
 ai.alpha.surfaces.generateActionDraft
 ai.alpha.surfaces.getContent
 ai.alpha.surfaces.getData
@@ -340,6 +342,8 @@ ai.alpha.translate.promptSummary
 ai.alpha.widgets.info
 ai.channelKnowledge.disable
 ai.crm.draftEmail
+ai.crm.drafts.get
+ai.crm.drafts.save
 ai.crm.records.create
 ai.crmPulse.feed.info
 ai.crmPulse.feed.markDone
@@ -542,6 +546,7 @@ client.codeChannels.getView
 client.codeChannels.getViewedFiles
 client.codeChannels.join
 client.codeChannels.listPullRequestComments
+client.codeChannels.listPullRequestEvents
 client.codeChannels.listPullRequests
 client.codeChannels.listSupportedApps
 client.codeChannels.mergePullRequest
@@ -559,9 +564,7 @@ client.init
 client.shouldReload
 client.tbd.codeChannels.open
 client.tbd.facts.flag
-client.tbd.facts.forMarking
 client.tbd.facts.list
-client.tbd.facts.mark
 client.tbd.wiki.find
 client.tbd.wiki.list
 client.tbd.wiki.read
@@ -584,6 +587,7 @@ conversations.bulkJoin
 conversations.bulkLeave
 conversations.bulkReacjiTriggers
 conversations.bulkRejoin
+conversations.canCreateFromMessage
 conversations.canCreateSharedInvite
 conversations.canSetProperties
 conversations.channelPrefixes.list
@@ -776,7 +780,6 @@ enterprise.users.admin.setAdmin
 enterprise.users.admin.setOwner
 enterprise.users.admin.setRegular
 enterprise.users.admin.setRestricted
-enterprise.users.admin.setStatus
 enterprise.users.admin.setUltraRestricted
 enterprise.users.profile.set
 enterpriseSearch.getConnectorFilters
@@ -1407,6 +1410,7 @@ slackbot.memories.delete
 slackbot.memories.import
 slackbot.memories.list
 slackbot.memories.update
+slackbot.memories.updateProfileSection
 slackbot.memories.updateSettings
 slackbot.precache
 slackbot.projects.canvases.add
@@ -1469,9 +1473,8 @@ tasksV2.checkAccess
 tasksV2.create
 tasksV2.info
 tasksV2.labels.create
-tasksV2.labels.delete
 tasksV2.labels.list
-tasksV2.labels.update
+tasksV2.labels.save
 tasksV2.lists.addTask
 tasksV2.lists.checkShare
 tasksV2.lists.create
@@ -1603,12 +1606,11 @@ users.info
 users.interactions.list
 users.interactions.set
 users.inviteRequests.create
-users.invites.addToChannelBulk
-users.invites.lookup
 users.list
 users.listIgnoredUsers
 users.listOutgoingInvites
 users.markAllRead
+users.permissions.apps
 users.prefs.get
 users.prefs.set
 users.prefs.setNotifications
