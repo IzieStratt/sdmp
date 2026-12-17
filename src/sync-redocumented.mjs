@@ -61,10 +61,22 @@ for (const [name, e] of Object.entries(state)) {
 
   const o = observed[name];
   if (o && !m.params_known) {
-    const next = o.params;
+    // Names another pass found (a hand edit, jcEntity's local-client pass, ...) that this miner does not see are kept in
+    // params_observed_other with that pass's source, and stay in params_observed, so a sync never drops someone else's work.
+    // A name the miner does see comes from the miner from then on.
+    const mined = o.params, other = { ...(m.params_observed_other ?? {}) };
+    if (m.params_observed && !String(m.params_observed_source ?? '').includes(OURS)) {
+      let took = false;
+      for (const [k, v] of Object.entries(m.params_observed)) if (!(k in mined) && !(k in other)) { other[k] = v; took = true; }
+      if (took && !m.params_observed_other_source) m.params_observed_other_source = m.params_observed_source;
+    }
+    for (const k of Object.keys(other)) if (k in mined) delete other[k];
+    const next = { ...mined, ...other };
     if (JSON.stringify(m.params_observed) !== JSON.stringify(next)) paramsAdded.push(name);
     m.params_observed = next;
     m.params_observed_source = observedSource(o, meta.buildNumber);
+    if (Object.keys(other).length) m.params_observed_other = other;
+    else { delete m.params_observed_other; delete m.params_observed_other_source; }
   }
 }
 
@@ -90,6 +102,7 @@ if (changed) {
     data.schema.fields.not_in_client = "true if the method is no longer found in Slack's web client as of the latest mined build (it needs to be missing from several consecutive builds first). The client no longer references it; that does not mean the API stopped answering. Hidden in the explorer unless 'Show methods not in the current client' is on.";
     data.schema.fields.datamine = '{first_build, first_seen, last_build, last_seen} from the slack-datamine-plus miner and 3kh0/slack-datamine history, when the name appears in them.';
     data.schema.fields.params_observed = '{name: {sites, type}} argument names seen at call sites in the web client. Real but partial and unlabelled as required/optional; NOT a schema. See params_observed_source.';
+    data.schema.fields.params_observed_other = 'The part of params_observed that came from another pass (see params_observed_other_source), not from the daily miner. Kept until the miner sees the same name.';
   }
   fs.writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
 }

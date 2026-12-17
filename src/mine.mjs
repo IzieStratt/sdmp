@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
-import { extractParams, mergeParams, serializeParams } from './params.mjs';
+import { emptyModuleParams, extractParams, finishModuleParams, mergeParams, scanModuleParams, serializeParams } from './params.mjs';
 import { emptyExtras, extractExtras, finishBlockRegistry, finishExperiments, scanExperiments } from './extras.mjs';
 import { emptyIconUsage, extractIconSet, finishIconUsage, scanIconUsage } from './icons.mjs';
 import { checkHealth } from './health.mjs';
@@ -162,7 +162,8 @@ async function main() {
   const presence = emptyPresence();
   const upstream = createUpstream();
   const canvas = emptyCanvas();
-  const collect = (js) => { extractExtras(js, extras); upstream.collect(js); expParts.push(scanExperiments(js)); iconSet ||= extractIconSet(js); scanIconUsage(js, iconUsage); scanFrontend(js, frontend); scanCanvas(js, canvas); if (watch.length) scanWatched(js, watch, presence); };
+  const moduleParams = emptyModuleParams(); // fetchers called from other modules, joined after the crawl (src/params.mjs)
+  const collect = (js) => { extractExtras(js, extras); upstream.collect(js); expParts.push(scanExperiments(js)); iconSet ||= extractIconSet(js); scanIconUsage(js, iconUsage); scanFrontend(js, frontend); scanCanvas(js, canvas); scanModuleParams(js, moduleParams); if (watch.length) scanWatched(js, watch, presence); };
 
   if (arg('from-dir')) {
     buildNumber = arg('build') || 'local';
@@ -265,6 +266,7 @@ async function main() {
   fs.writeFileSync(`${OUT}/api-candidates.txt`, [...candidates].sort().join('\n') + '\n');
   fs.writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n');
   const absent = Object.values(state).filter((e) => e.absent).length;
+  mergeParams(params, finishModuleParams(moduleParams));
   writeParams(params, buildNumber, date);
   const exp = finishExperiments(expParts);
   const counts = {};

@@ -109,3 +109,75 @@ export function serializeParams(keys) {
   }
   return out;
 }
+
+// Fetchers called from other modules. The defining module exports the fetcher under a minified key:
+//   AH2W:(function(e,t,a){let l=(0,a("aMNR").r)("foldersItemsAddFetcher","folders.items.add");a.d(t,{},{Qz:l})})
+// and another module imports it and calls the key:  t1=t("AH2W") ... p((0,t1.Qz)({reason:"...",folderId:i.id,fileIds:[l]}))
+// Export keys are per module and collide freely, so a call only counts when its import alias resolves to the module that
+// exports that key for a fetcher. Importer and exporter are often in different chunks, so calls and exports are collected
+// across the whole crawl and joined in finishModuleParams.
+import { modules } from './extras.mjs';
+
+const EXPORT_MAP_RE = /[\w$]\.d\([\w$]+,\{([^{}]*)\}(?:,\{([^{}]*)\})?\)/g;
+const EXPORT_ENTRY_RE = /(?:^|,)\s*"?([\w$]+)"?\s*:\s*(?:\(\)\s*=>\s*|function\s*\(\)\s*\{\s*return\s+)?([\w$]+)/g;
+const MOD_IMPORT_RE = /(?<![\w$.])([\w$]+)=[\w$]\((?:"([^"\\]+)"|(\d+))\)/g;
+const XCALL_RE = /\(0,(?:([\w$]+)|[\w$]\((?:"([^"\\]+)"|(\d+))\))\.([\w$]+)\)\(\{/g;
+
+// modules() only tries the gantry `id:(function(e,t,a){` shape on large files, so a small gantry chunk can come back as one lump
+// (every export then pointing at the last fetcher). Use whichever split finds more modules.
+const GANTRY_HEAD_RE = /(?:^|[,{])\s*("[^"\\]{4}"|[A-Za-z0-9_$]{4})\s*:\s*\(function\s*\(\w(?:,\w){0,2}\)\s*\{/g; // all-lowercase ids too (kmwy:)
+function moduleList(js) {
+  const found = modules(js);
+  const heads = [...js.matchAll(GANTRY_HEAD_RE)];
+  if (heads.length <= found.length) return found;
+  return heads.map((m, i) => ({ id: m[1].replace(/^"|"$/g, ''), src: js.slice(m.index, heads[i + 1]?.index ?? js.length) }));
+}
+
+export const emptyModuleParams = () => ({ exports: new Map(), calls: new Map() });
+
+export function scanModuleParams(js, acc) {
+  if (!js.includes('Fetcher",') && !js.includes('(0,')) return acc;
+  for (const { id, src } of moduleList(js)) {
+    if (src.includes('Fetcher",')) {
+      // a variable name can be reused by several fetchers in one lump, so an export takes the nearest definition before it
+      const defs = [...src.matchAll(FETCHER_RE)].map((m) => ({ v: m[1], method: m[3], at: m.index }));
+      if (defs.length) for (const m of src.matchAll(EXPORT_MAP_RE)) for (const body of [m[1], m[2]]) {
+        for (const e of (body ?? '').matchAll(EXPORT_ENTRY_RE)) {
+          const def = defs.findLast((d) => d.v === e[2] && d.at < m.index);
+          if (def) acc.exports.set(`${id}.${e[1]}`, def.method);
+        }
+      }
+    }
+    if (!src.includes('(0,')) continue;
+    const alias = new Map([...src.matchAll(MOD_IMPORT_RE)].map((m) => [m[1], m[2] ?? m[3]]));
+    for (const c of src.matchAll(XCALL_RE)) {
+      const mod = c[1] ? alias.get(c[1]) : (c[2] ?? c[3]);
+      if (!mod) continue;
+      const open = c.index + c[0].length - 1, close = matchBrace(src, open);
+      if (close < 0) continue;
+      const keys = topLevelKeys(src.slice(open + 1, close)).filter(({ key }) => !IGNORE_KEYS.has(key));
+      if (!keys.length) continue;
+      const target = `${mod}.${c[4]}`;
+      const list = acc.calls.get(target) ?? [];
+      list.push(keys.map(({ key, value }) => [key, typeHint(value)]));
+      acc.calls.set(target, list);
+    }
+  }
+  return acc;
+}
+
+// Map<method, Map<key, {sites, types}>> for the calls whose target module.key exports a fetcher; same shape as extractParams.
+export function finishModuleParams(acc) {
+  const out = new Map();
+  for (const [target, sites] of acc.calls) {
+    const method = acc.exports.get(target);
+    if (!method) continue;
+    const t = out.get(method) ?? new Map();
+    out.set(method, t);
+    for (const keys of sites) for (const [k, ty] of keys) {
+      const e = t.get(k) ?? { sites: 0, types: new Set() };
+      e.sites++; e.types.add(ty); t.set(k, e);
+    }
+  }
+  return out;
+}
