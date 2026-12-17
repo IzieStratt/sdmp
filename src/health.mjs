@@ -15,6 +15,10 @@ export function checkHealth(prev, cur) {
   // absolute, not a drop: a list that reads 0 for two runs in a row is no longer "dropped", and its files stay frozen at the last good build
   if (cur.mined && !cur.mined.components) problems.push('No React components were found (build/components.* were not refreshed): the `.displayName="Name"` shape probably changed.');
   if (cur.mined && !cur.mined.redux) problems.push('No redux thunks, actions or fetchers were found (build/redux.* were not refreshed): the `.meta={name:...}` shape probably changed.');
+  // ReDocumented's mined canvas/socket page is built from these; an empty list keeps the previous file, so say so
+  for (const [cat, what] of [['canvas-handlers', 'canvas handler ids (`static{this.ENUM=N}` on proto.handlers.*.Request)'], ['rtm-outgoing', 'outgoing realtime frames (the socket send thunk called with {type:"presence_sub"})'], ['gateway-url', 'socket URL parameters (getSocketUrl)']]) {
+    if (cur.mined && cur.mined[cat] === 0) problems.push(`No ${what} were found, so build/${cat}.txt was not refreshed.`);
+  }
   if (prev?.apiMethods && cur.apiMethods < prev.apiMethods * 0.85) problems.push(`API methods dropped from ${prev.apiMethods} to ${cur.apiMethods}.`);
   if (prev?.chunks && cur.chunks < prev.chunks * 0.8) problems.push(`Chunks fetched dropped from ${prev.chunks} to ${cur.chunks}.`);
   for (const [cat, before] of Object.entries(prev?.mined ?? {})) {

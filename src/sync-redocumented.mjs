@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 // SPDX-License-Identifier: AGPL-3.0-only
 // Apply state/ to a ReDocumented checkout (IzieStratt/personal-site).
-//   node src/sync-redocumented.mjs <path-to-personal-site> [--state state/methods.json] [--params state/params.json] [--meta build/meta.json]
+//   node src/sync-redocumented.mjs <path-to-personal-site> [--state state/methods.json] [--params state/params.json] [--meta build/meta.json] [--build build]
+// Also rewrites docs/methods/mined-canvas-gateway-tasks.md from build/ (src/redoc-mined.mjs).
 // Only touches undocumented entries. Every entry gets a `datamine` block (first_*); entries not in the current client also get last_*
 // (frozen, so a name that stays absent never produces a diff). Observed parameters go into `params_observed`, never `params`
 // (which is reserved for complete, sourced schemas). Exits 0 whether or not anything changed; the workflow checks `git status`.
 import fs from 'node:fs';
 import path from 'node:path';
+import { MINED_DOC, renderMined } from './redoc-mined.mjs';
 
 const site = process.argv[2];
 if (!site) { console.error('usage: sync-redocumented.mjs <personal-site checkout>'); process.exit(1); }
@@ -90,6 +92,13 @@ if (changed) {
     data.schema.fields.params_observed = '{name: {sites, type}} argument names seen at call sites in the web client. Real but partial and unlabelled as required/optional; NOT a schema. See params_observed_source.';
   }
   fs.writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
+}
+
+// the generated canvas / realtime socket / Agents Tasks page; skipped while the miner has not produced its lists yet
+const buildDir = arg('build', path.dirname(arg('meta', 'build/meta.json')));
+if (fs.existsSync(path.join(buildDir, 'canvas-handlers.txt'))) {
+  const doc = path.join(site, MINED_DOC), text = renderMined(buildDir, meta);
+  if (!fs.existsSync(doc) || fs.readFileSync(doc, 'utf8') !== text) { fs.writeFileSync(doc, text); console.log(`wrote ${MINED_DOC}`); }
 }
 
 fs.writeFileSync(arg('summary', 'sync-summary.json'), JSON.stringify({ added, newlyAbsent, returned, paramsAdded }, null, 1) + '\n');

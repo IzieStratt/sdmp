@@ -18,6 +18,7 @@ import { diffSources, pageAssets, sourceIds } from './sources.mjs';
 import { buildInfo, chunkFiles, chunkMapFiles, decode, extractMethods, isGrammarChunk, isPhantom, manifestChunks, manifestUrl, mergeState } from './lib.mjs';
 import { createUpstream, loadTranslations, readLines } from './upstream.mjs';
 import { writePluginApi } from './plugin-api.mjs';
+import { emptyCanvas, finishCanvas, scanCanvas } from './canvas.mjs';
 
 const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > -1 ? process.argv[i + 1] : null; };
 const has = (n) => process.argv.includes(`--${n}`);
@@ -160,7 +161,8 @@ async function main() {
   const watch = watchFile && fs.existsSync(watchFile) ? [...new Map(JSON.parse(fs.readFileSync(watchFile, 'utf8')).uses.map((u) => [`${u.kind}:${u.name}`, { kind: u.kind, name: u.name }])).values()] : [];
   const presence = emptyPresence();
   const upstream = createUpstream();
-  const collect = (js) => { extractExtras(js, extras); upstream.collect(js); expParts.push(scanExperiments(js)); iconSet ||= extractIconSet(js); scanIconUsage(js, iconUsage); scanFrontend(js, frontend); if (watch.length) scanWatched(js, watch, presence); };
+  const canvas = emptyCanvas();
+  const collect = (js) => { extractExtras(js, extras); upstream.collect(js); expParts.push(scanExperiments(js)); iconSet ||= extractIconSet(js); scanIconUsage(js, iconUsage); scanFrontend(js, frontend); scanCanvas(js, canvas); if (watch.length) scanWatched(js, watch, presence); };
 
   if (arg('from-dir')) {
     buildNumber = arg('build') || 'local';
@@ -270,6 +272,8 @@ async function main() {
   const outFiles = new Map();
   extras['block-registry'] = new Set(finishBlockRegistry([...extras['block-registry']]));
   for (const [cat, set] of Object.entries(extras)) { counts[cat] = set.size; outFiles.set(`${cat}.txt`, [...set]); }
+  // canvas (Quip) protobufs, handler ids and endpoints, outgoing realtime frames and the socket URL (src/canvas.mjs)
+  for (const [cat, lines] of Object.entries(finishCanvas(canvas))) { counts[cat] = lines.length; outFiles.set(`${cat}.txt`, lines); }
   const up = upstream.finish(readLines(OUT));
   for (const note of up.notes) console.error(`upstream: ${note}`);
   // health-count the deduped lines that actually get written, not raw post() output: a string listed in two copies of the

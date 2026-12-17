@@ -16,6 +16,8 @@ Each run writes to `build/`: `api-methods.txt`, `chunks.txt`, `meta.json` (with 
 
 The rspack-era extractors ported from [3kh0/slack-datamine](https://github.com/3kh0/slack-datamine) (GPL-3.0, see `src/upstream/NOTICE.md`) run on the same chunks and add: `api-args`, `api-errors`, `error-codes`, `rtm-events`, `message-subtypes`, `client-routes`, `deep-links`, `internal-urls`, `oauth-scopes`, `analytics-event-ids`, `analytics-enums`, `key-bindings`, `slack-debug`, `workflow-trigger-types`, `workflow-types`, `slackbot-entry-points`, `plan-features`, `megaphones`, `help-articles`, `lottie-animations`, `sounds`, `assets`, `chunk-names`, `session-toggles`, `feature-access`, `prefs`, `strings-en-US` / `strings-untranslated` (the en-US translation table matched against every string literal), and `api-methods-upstream.txt` / `experiments-upstream.txt` (their method and experiment lists, kept apart from ours). Files this miner also writes (`slash-commands`, `analytics-events`, `trace-spans`, `dev-commands`, `notification-types`, `feature-flags`, `ui-strings`) are unions of both.
 
+Canvas, socket and tasks (`src/canvas.mjs`): `canvas-protos` (the canvas editor's protobuf messages, decoded from the compact and object descriptors in the quip-collab chunks, one line per field), `canvas-handlers` (each `/-/call-handler/` handler name with its numeric id), `canvas-routes` (the editor's `/-/...` endpoints), `rtm-outgoing` (frames the client sends on the realtime socket, with their keys and `subscription_update` subtypes) and `gateway-url` (socket URL query params and flannel `start_args` keys). Request encoding isn't per method: the web client sends every API call as multipart form data, and the one per-method exception (`skip_simple_array_serialization_in_get_form_data`) is already in `api-args`.
+
 Experiments are found like [taut](https://github.com/jeremy46231/taut)'s Experiments plugin does it (`plugins/Experiments.tsx`, `scanCode`): locate the module exporting `getGroupForUser`, map its minified export keys, then regex every `(0,x.key)(state,"name")` call and the group strings it is compared to. Result: `build/experiments.json` (`name -> groups`) and `experiments.txt`. Lists are regex heuristics, so expect some noise (mainly `errors`).
 
 ## Native clients (desktop, Android, iOS)
@@ -46,6 +48,7 @@ The changes feed also lists likely renames per category (a removed value and a v
 
 A run can succeed while a whole source is missing. So every run writes `build/health.json`:
 - `problems`: an expected source was not found (no entry scripts, no icon glyph set, no experiments selector), or methods/chunks/a category dropped sharply against the previous build. The workflow opens a `mine-health` issue and fails the run once per change; it closes by itself when a run is clean.
+- A run also counts as a problem when `canvas-handlers`, `rtm-outgoing` or `gateway-url` comes out empty, since that means the canvas or socket code moved.
 - `notices`: the source inventory (`build/sources.txt`: page assets with their hashes stripped, plus chunk-name families) gained or lost an entry. That opens a `mine-sources` issue (never fails the run). Scripts listed on the public client pages are mined in the same run.
 
 ## Taut watch
@@ -58,6 +61,8 @@ If this helped you in any way, I'd love for you to shoot me an email at SlackDat
 
 ## ReDocumented
 If you're looking for a list of all the weird and badly/undocumented API methods in Slack check out https://vs.izie.top/redocumented.
+
+The `feed` workflow keeps part of it in sync: `src/sync-redocumented.mjs` updates its method list and regenerates `docs/methods/mined-canvas-gateway-tasks.md` (`src/redoc-mined.mjs`) from each build: canvas endpoints and handler ids with their request fields, `quip.*` methods, outgoing socket frames, socket URL params, and the Agents Tasks tab's methods, errors, experiments and components. That page says it is generated; edit `src/redoc-mined.mjs`, not the page.
 
 ## Daily changes feed
 
