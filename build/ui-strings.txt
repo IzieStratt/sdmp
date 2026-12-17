@@ -638,7 +638,7 @@ $ {amount} USD
 :(eB?(0,eN.SR)(z,!1):void 0)??
 :(eG?(0,ex.SR)(Z,eW):void 0)??
 :(ez?(0,eR.SR)(z,eV):void 0)??
-:(x?(0,A.SR)(t,P):void 0)??
+:(x?(0,C.SR)(t,P):void 0)??
 :G instanceof RegExp?
 :H instanceof RegExp?
 :S??(t?w:void 0)??
@@ -2141,6 +2141,7 @@ Add your workspace icon
 Add yourself as an agent manager
 Add {agentName} to a workspace
 Add {agentName} to more workspaces
+Add {agentName} to workspaces
 Add {agentName} to {teamName}
 Add {appName}
 Add {appName} to workspaces
@@ -6033,6 +6034,7 @@ Choose to have members sign back in whenever they close Slack, or after a certai
 Choose to send notifications when a user\u2019s sessions are ended
 Choose up to 10 reactions.
 Choose up to {count} reactions.
+Choose up to {limit, plural, one {# workspace} other {# workspaces}}
 Choose up to {options} options
 Choose view
 Choose view: {selectedViewName}
@@ -6574,7 +6576,6 @@ Comment
 Comment added
 Comment added to your message draft in Messages
 Comment deleted
-Comment filters
 Comment from {name}
 Comment on #{number}
 Comment on GitHub\u2026
@@ -6589,6 +6590,7 @@ Comment only
 Comment posted
 Comment ready to post
 Comment stream received a root comment without the replies
+Comment threads
 Comment toolbar hidden
 Comment toolbar visible
 Comment updated
@@ -7873,6 +7875,7 @@ Couldn\u2019t play this message. Try again.
 Couldn\u2019t post ({error}). Sent to {count, plural, =1 {# owner} other {# owners}} instead.
 Couldn\u2019t prepare the chart. Try again.
 Couldn\u2019t preview this agent card. Try again.
+Couldn\u2019t re-open this thread. Please try again.
 Couldn\u2019t reach an agent at this URL. Check the URL and try again.
 Couldn\u2019t reach the agent. Try again.
 Couldn\u2019t reach the agent. Your draft is saved here.
@@ -7905,6 +7908,7 @@ Couldn\u2019t request a retry.
 Couldn\u2019t request to join the {teamName} workspace
 Couldn\u2019t reset sections.
 Couldn\u2019t reset these settings. Try again.
+Couldn\u2019t resolve this thread. Please try again.
 Couldn\u2019t restore this response. Only the person who removed it, a channel manager, or an admin of this channel\u2019s workspace can restore it.
 Couldn\u2019t retry
 Couldn\u2019t revoke access for {agentName} in this conversation.
@@ -8624,6 +8628,7 @@ Data retention policies and data exports for all messages.
 Data retention policy
 Data scraping
 Data size has to be less than 2048 bytes
+Data source errors
 Data storage policy
 Data storage region
 Data stored in the data region
@@ -13371,6 +13376,7 @@ Go to thread
 Go to variables
 Go to your web browser to sign in, so you can use Google files in Slack.
 Go to {teamName} on Slack
+Go to {time}
 Goal
 Goals
 Goes best with a beverage
@@ -13757,6 +13763,7 @@ Health Plan Summaries
 Healthy team habits start with updating forecasts and end with celebration.
 Hear everyone in the huddle
 Heard Island and Mcdonald Islands
+Heard: \u201C{quote}\u201D
 Hearing computer audio only
 Hearing your mic and computer audio
 Hearing your mic only
@@ -20114,6 +20121,7 @@ Not in channel
 Not in conversation
 Not in list
 Not in this channel
+Not in this meeting
 Not in this workspace
 Not in {channelName}
 Not included
@@ -22340,6 +22348,7 @@ Press Delete to remove the quote
 Press Enter to activate top result.
 Press Enter to comment.
 Press Enter to edit.
+Press Enter to go to {time}
 Press Enter to resolve
 Press Enter to save or Escape to cancel.
 Press Left Arrow to hide kinds of mention
@@ -25515,6 +25524,7 @@ Search tasks
 Search templates
 Search the app directory
 Search the conversations the Pinned picker can list
+Search the transcript
 Search the way you speak
 Search the way you speak, get daily recaps, and more.
 Search the web in your browser
@@ -25533,6 +25543,7 @@ Search views
 Search with AI
 Search with Slackbot like asking a teammate \u2014 the classic who, what, where, or when will do. Just search the way you talk.
 Search without filters
+Search words or a time
 Search workflow steps
 Search workflow triggers
 Search workflows
@@ -27331,6 +27342,7 @@ Showing {count} emails
 Showing {count} imported emails
 Showing {scope}
 Showing {start}-{end} of {totalItems}
+Showing {time}
 Shown Fields
 Shown beside the channel\u2019s name
 Shown fields
@@ -27761,6 +27773,7 @@ Slack can\u2019t find this agent. It may have been removed.
 Slack can\u2019t read this agent\u2019s saved key right now, so the agent can\u2019t be changed here. Try again later.
 Slack can\u2019t read your Gmail yet, so logging didn\u2019t turn on.
 Slack can\u2019t read your email yet, so logging didn\u2019t turn on.
+Slack can\u2019t sign in to this kind of agent yet. Ask whoever runs the agent for another way to sign in, such as a key or token.
 Slack can\u2019t use your mic
 Slack can\u2019t use your mic.
 Slack channel
@@ -29428,6 +29441,7 @@ Suggested: pin {agentName}
 Suggested: {kind}.
 Suggesting a name and description for your workflow\u2026
 Suggestion actions
+Suggestion from Slackbot: {suggestion}
 Suggestion no longer available.
 Suggestion options
 Suggestion: {text}. Press Tab to accept.
@@ -29587,7 +29601,6 @@ Surface not found
 Surface preview unavailable
 Surface the macOS notification permission prompt on desktop clients that have never shown it
 Surface updated
-SurfaceTabView: edit save failed
 Surfaces
 Surfaces can be shared in a maximum of 1,000 conversations. Remove people or channels to share in new conversations.
 Suriname
@@ -30645,6 +30658,7 @@ There aren\u2019t any groups assigned to this role.
 There aren\u2019t any groups assigned to this role. Contact a Roles Admin if you need to assign a group.
 There aren\u2019t any items in this list that you can view.
 There aren\u2019t any members assigned to this role. Contact a Roles Admin if you need to assign members.
+There aren\u2019t any open threads
 There aren\u2019t any related lists assigned to this record
 There aren\u2019t any related lists assigned to this record.
 There aren\u2019t any resolved threads
@@ -30817,6 +30831,7 @@ There\u2019s an issue loading the page.
 There\u2019s no activity to show yet.
 There\u2019s no channel to search here.
 There\u2019s no huddle in {channel} right now
+There\u2019s no room to resolve more threads here.
 There\u2019s one for every emotion
 Theresa Zucha
 These accounts have been deactivated.
@@ -30935,6 +30950,7 @@ This URL doesn\u2019t look quite right. Enter an https URL that ends in .json.
 This URL doesn\u2019t look quite right. Enter an https URL.
 This URL doesn\u2019t point to a valid Agent Card. Check the URL and try again.
 This URL doesn\u2019t point to a valid agent card. Check the URL and try again.
+This URL is a web page, not the agent\u2019s API. Paste the API\u2019s URL instead, which the agent\u2019s docs usually list.
 This URL is not a valid MCP server endpoint.
 This URL is not available. Sorry!
 This URL looks suspicious, so saving it within a placeholder is a security risk. Instead, add it as plain text or code elsewhere in this canvas.
@@ -31127,6 +31143,7 @@ This clip can\u2019t be edited
 This clip isn
 This clip isn\u2019t available
 This command is not available in this channel
+This comment isn\u2019t here anymore.
 This comment no longer exists on GitHub.
 This component cannot be rerendered for security reasons.
 This condition has missing fields.
@@ -31853,6 +31870,7 @@ Thread is resolved {date} at {time}.
 Thread link copied
 Thread moderation
 Thread name
+Thread name:
 Thread names can\u2019t contain the punctuation you included.
 Thread names can\u2019t include symbols like @, #, or $.
 Thread names must include at least one letter or number.
@@ -34510,6 +34528,7 @@ View {channelCountString} in {name}
 View {contacts}
 View {count, plural, =1 {# comment thread} other {# comment threads}}
 View {count, plural, =1 {# data source} other {# data sources}}
+View {count, plural, =1 {# resolved thread} other {# resolved threads}}
 View {count, plural, =1 {join request} other {join requests}}
 View {leads}
 View {memberCount, plural, =1 {# member} other {all # members}}. Includes {users}.
@@ -36172,6 +36191,7 @@ You can\u2019t post in this channel, so remove your message and try again.
 You can\u2019t remove anyone from *{channel}* while it is archived.
 You can\u2019t remove someone from a direct message.
 You can\u2019t remove {member_name} from this channel, because they\u2019re from another organization.
+You can\u2019t resolve threads here anymore.
 You can\u2019t review this app request.
 You can\u2019t schedule a huddle in this conversation.
 You can\u2019t schedule huddles in channels shared with other organizations yet.
@@ -44612,10 +44632,12 @@ zzz
 {count, plural, =0 {{name}} one {{name} and # other} other {{name} and # others}}
 {count, plural, =1 { { teamName } } other {other organizations}}
 {count, plural, =1 {# Channel Manager} other {# Channel Managers}}
+{count, plural, =1 {# Comment Thread} other {# Comment Threads}}
 {count, plural, =1 {# Direct message} other {# Direct messages}}
 {count, plural, =1 {# MCP domain} other {# MCP domains}} already approved
 {count, plural, =1 {# Pinned item} other {# Pinned items}}
 {count, plural, =1 {# RECENT POST} other {# RECENT POSTS}}
+{count, plural, =1 {# Resolved Thread} other {# Resolved Threads}}
 {count, plural, =1 {# agent session found} other {# agent sessions found}}
 {count, plural, =1 {# agent thread found} other {# agent threads found}}
 {count, plural, =1 {# app found} other {# apps found}}
@@ -44638,7 +44660,6 @@ zzz
 {count, plural, =1 {# character} other {# characters}} remaining
 {count, plural, =1 {# code channel found} other {# code channels found}}
 {count, plural, =1 {# column selected} other {# columns selected}}
-{count, plural, =1 {# comment thread} other {# comment threads}}
 {count, plural, =1 {# comment} other {# comments}}
 {count, plural, =1 {# conversation} other {# conversations}}
 {count, plural, =1 {# conversation} other {# conversations}} selected
@@ -44905,6 +44926,7 @@ zzz
 {count, plural, one {# file} other {# files}}
 {count, plural, one {# group found} other {# groups found}}
 {count, plural, one {# group} other {# groups}}
+{count, plural, one {# match} other {# matches}}
 {count, plural, one {# member} other {# members}}
 {count, plural, one {# message} other {# messages}}
 {count, plural, one {# message} other {# messages}} in {conversations, plural, one {# conversation} other {# conversations}}
@@ -45134,6 +45156,7 @@ zzz
 {count}+
 {count}+ channels
 {count}+ files
+{count}+ matches
 {count}+ messages
 {count}+ users
 {cpuPercent}%
@@ -45148,6 +45171,7 @@ zzz
 {current} of {total}+
 {current} of {total}+, related match
 {current} of {total}, related match
+{current} of {total}, {time}
 {dateRange} summary not available
 {dateTime} by {name}
 {date}
@@ -46347,6 +46371,7 @@ zzz
 {title} \xb7 {date} at {time}
 {title} \xb7 {detail}
 {title} \xb7 {minutes}m
+{title} came up.
 {title} canvas.
 {title} event, cancelled.
 {title} event, {date} at {startTime} to {endTime}.

@@ -1707,6 +1707,7 @@ ai-features	left_from_prompt	2026-11-10
 ai-features	list_ask_slackbot_button	2026-11-10		
 ai-features	list_excluded_from_slack_ai	2026-11-10		
 ai-features	lists_supervisor_agent	2026-11-10		
+ai-features	live_prompt	2026-12-17		
 ai-features	llm	2026-11-20		
 ai-features	llm_data_residency_desc	2026-11-10		
 ai-features	llm_data_tenancy_desc	2026-11-10		
@@ -8911,6 +8912,7 @@ analytics-events	entry_point: canvas_list_link_click	2026-11-10
 analytics-events	entry_point: canvas_smart_card	2026-11-10		
 analytics-events	entry_point: canvas_template	2026-11-10		
 analytics-events	entry_point: canvas_trials_awareness_banner	2026-11-10		
+analytics-events	entry_point: capsule	2026-12-17		
 analytics-events	entry_point: caught_up_next_section	2026-12-16		
 analytics-events	entry_point: channel-context-menu	2026-11-10		
 analytics-events	entry_point: channel-context-menu-get-template	2026-11-10		
@@ -11940,6 +11942,7 @@ api-methods	ai.alpha.singer.browsers.info	2026-11-04
 api-methods	ai.alpha.singer.browsers.updateSettings	2026-11-04		
 api-methods	ai.alpha.singer.browsers.viewer	2026-11-04		
 api-methods	ai.alpha.singer.device	2026-10-26		
+api-methods	ai.alpha.singer.meetingPrompts	2026-12-17		
 api-methods	ai.alpha.singer.prepareVoiceCall	2026-11-20		
 api-methods	ai.alpha.singer.remoteResponse	2026-10-26		
 api-methods	ai.alpha.singer.speakMessage	2026-12-15		
@@ -12026,6 +12029,7 @@ api-methods	ai.alpha.surfaces.addCommentPin	2026-12-10
 api-methods	ai.alpha.surfaces.deleteVersion	2026-10-27		
 api-methods	ai.alpha.surfaces.editText	2026-12-16		
 api-methods	ai.alpha.surfaces.generateActionDraft	2026-11-20		
+api-methods	ai.alpha.surfaces.getCommentPin	2026-12-17		
 api-methods	ai.alpha.surfaces.getContent	2026-10-19		
 api-methods	ai.alpha.surfaces.getData	2026-10-19		
 api-methods	ai.alpha.surfaces.getDraft	2026-11-21		
@@ -12036,6 +12040,7 @@ api-methods	ai.alpha.surfaces.removeCommentPin	2026-12-10
 api-methods	ai.alpha.surfaces.rename	2026-11-11		
 api-methods	ai.alpha.surfaces.reportDraftRender	2026-11-21		
 api-methods	ai.alpha.surfaces.restoreVersion	2026-10-22		
+api-methods	ai.alpha.surfaces.setCommentPinResolved	2026-12-17		
 api-methods	ai.alpha.surfaces.setSourcesShared	2026-10-24		
 api-methods	ai.alpha.surfaces.storageGet	2026-11-24		
 api-methods	ai.alpha.surfaces.storageList	2026-11-24		
@@ -13755,6 +13760,7 @@ api-methods-upstream	ai.alpha.singer.browsers.info	2026-11-10
 api-methods-upstream	ai.alpha.singer.browsers.updateSettings	2026-11-10		
 api-methods-upstream	ai.alpha.singer.browsers.viewer	2026-11-10		
 api-methods-upstream	ai.alpha.singer.device	2026-11-10		
+api-methods-upstream	ai.alpha.singer.meetingPrompts	2026-12-17		
 api-methods-upstream	ai.alpha.singer.prepareVoiceCall	2026-11-20		
 api-methods-upstream	ai.alpha.singer.remoteResponse	2026-11-10		
 api-methods-upstream	ai.alpha.singer.speakMessage	2026-12-15		
@@ -13841,6 +13847,7 @@ api-methods-upstream	ai.alpha.surfaces.addCommentPin	2026-12-10
 api-methods-upstream	ai.alpha.surfaces.deleteVersion	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.editText	2026-12-16		
 api-methods-upstream	ai.alpha.surfaces.generateActionDraft	2026-11-20		
+api-methods-upstream	ai.alpha.surfaces.getCommentPin	2026-12-17		
 api-methods-upstream	ai.alpha.surfaces.getContent	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.getData	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.getDraft	2026-11-21		
@@ -13851,6 +13858,7 @@ api-methods-upstream	ai.alpha.surfaces.removeCommentPin	2026-12-10
 api-methods-upstream	ai.alpha.surfaces.rename	2026-11-11		
 api-methods-upstream	ai.alpha.surfaces.reportDraftRender	2026-11-21		
 api-methods-upstream	ai.alpha.surfaces.restoreVersion	2026-11-10		
+api-methods-upstream	ai.alpha.surfaces.setCommentPinResolved	2026-12-17		
 api-methods-upstream	ai.alpha.surfaces.setSourcesShared	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.storageGet	2026-11-24		
 api-methods-upstream	ai.alpha.surfaces.storageList	2026-11-24		
@@ -17548,6 +17556,7 @@ components	A2aInstallInputTabs	2026-12-14
 components	A2aInstallPreviewStep	2026-12-14		
 components	A2aInstallReviewStep	2026-12-14		
 components	A2aInstallUrlStep	2026-12-14		
+components	A2aInstallWorkspacesStep	2026-12-17		
 components	A2aManualOAuthSection	2026-12-14		
 components	A2aOAuthClientFields	2026-12-14		
 components	A2aOAuthOptionalFields	2026-12-14		
@@ -20751,6 +20760,7 @@ components	CommentListToggle	2026-10-23
 components	CommentMessage	2026-10-23		
 components	CommentReactionGutter	2026-10-23		
 components	CommentThreadHovercard	2026-12-14		
+components	CommentThreadList	2026-12-17		
 components	CommentThreadReply	2026-12-14		
 components	CommentThreadRow	2026-10-23		
 components	CommentWithActions	2026-10-23		
@@ -24387,6 +24397,7 @@ components	LiveCallMessagesViewContainer	2026-11-13
 components	LiveHistoryRow	2026-12-14		
 components	LiveHuddleButton	2026-10-23		
 components	LiveLabel	2026-12-14		
+components	LivePromptCard	2026-12-17		
 components	LlmLinkWarning	2026-10-23		
 components	LoadMoreSentinel	2026-10-23		
 components	LoadOlderMessage	2026-10-23		
@@ -25898,6 +25909,7 @@ components	PinItemRow	2026-10-24	2026-11-05	2026-11-06
 components	PinListViewsPanel	2026-10-23		
 components	PinMessageFormStep	2026-10-23		
 components	PinMessageSummary	2026-10-23		
+components	PinResolveButton	2026-12-17		
 components	PinnedActivity	2026-12-14		
 components	PinnedAgentSuggestionRowElement	2026-11-04		
 components	PinnedAgentsCard	2026-12-14		
@@ -26980,6 +26992,7 @@ components	RowTertiary	2026-10-23
 components	RowTime	2026-12-14		
 components	RowTimestamp	2026-12-14		
 components	RsvpStatusIcon	2026-10-23		
+components	RuleNameLink	2026-12-17		
 components	RuleStatusText	2026-12-14		
 components	SCIMAlert	2026-10-23		
 components	SSOAlert	2026-10-23		
@@ -28285,6 +28298,7 @@ components	SingerMeetingConsentNote	2026-12-14
 components	SingerMeetingDetails	2026-11-14		
 components	SingerMeetingDisclosureCaption	2026-12-14		
 components	SingerMeetingDisclosureReminder	2026-12-14		
+components	SingerMeetingLivePrompt	2026-12-17		
 components	SingerMeetingLookingDemo	2026-12-14		
 components	SingerMeetingMore	2026-12-14		
 components	SingerMeetingMoreMenu	2026-12-14		
@@ -29489,12 +29503,14 @@ components	SurfaceActionTextField	2026-12-14
 components	SurfaceActionToast	2026-12-14		
 components	SurfaceActionTooltip	2026-12-14		
 components	SurfaceActionWrittenTextField	2026-12-14		
+components	SurfaceCommentThreadList	2026-12-17		
 components	SurfaceCommentThreadRow	2026-10-23		
 components	SurfaceCommentsPanel	2026-10-23		
 components	SurfaceEditHint	2026-12-16		
 components	SurfaceIcon	2026-10-23		
 components	SurfaceListItem	2026-10-23		
 components	SurfaceOverflowActions	2026-10-23		
+components	SurfacePinResolveButton	2026-12-17		
 components	SurfaceRefreshNotice	2026-10-23		
 components	SurfaceRenameModal	2026-11-11		
 components	SurfaceSourceDetails	2026-10-23		
@@ -40924,8 +40940,10 @@ error-codes	permissions_failed_to_update	2026-11-10
 error-codes	pin_has_replies	2026-12-10		
 error-codes	pin_limit_reached	2026-12-10		
 error-codes	pin_not_found	2026-12-10		
+error-codes	pin_read_failed	2026-12-17		
 error-codes	pin_remove_failed	2026-12-10		
 error-codes	pin_resolved	2026-12-16		
+error-codes	pin_update_failed	2026-12-17		
 error-codes	planner_not_found	2026-11-10		
 error-codes	post_error	2026-11-10		
 error-codes	post_failed	2026-11-10		
@@ -42808,6 +42826,7 @@ experiments	canvas_crdt_engine_load_catch_up	2026-12-12
 experiments	canvas_crdt_fixer_text_guard	2026-12-15		
 experiments	canvas_crdt_last_insert_reset	2026-12-05		
 experiments	canvas_crdt_refused_save_keeps_fields	2026-12-17		
+experiments	canvas_crdt_skip_known_updates	2026-12-17		
 experiments	canvas_crdt_unsaved_text_merge	2026-12-17		
 experiments	canvas_crdts_client_team	2026-10-23		
 experiments	canvas_cursor_awareness	2026-10-23		
@@ -44457,6 +44476,7 @@ experiments-upstream	a11y_decouple_at_keyboard_mode: on	2026-11-10
 experiments-upstream	a11y_message_replay: on	2026-11-10		
 experiments-upstream	a11y_underline_button_link: on	2026-11-10		
 experiments-upstream	a11y_updated_activity_labels: on	2026-11-10		
+experiments-upstream	a2a_admin_app_pages: on	2026-12-17		
 experiments-upstream	a2a_client_entrypoint_fe: on	2026-12-09		
 experiments-upstream	a2a_member_entrypoint_fe: treatment	2026-12-12		
 experiments-upstream	a2a_publish: on	2026-11-10		
@@ -44771,6 +44791,7 @@ experiments-upstream	canvas_crdt_engine_load_catch_up: off	2026-12-12
 experiments-upstream	canvas_crdt_fixer_text_guard: off	2026-12-15		
 experiments-upstream	canvas_crdt_last_insert_reset: off	2026-12-05		
 experiments-upstream	canvas_crdt_refused_save_keeps_fields: off	2026-12-17		
+experiments-upstream	canvas_crdt_skip_known_updates: off	2026-12-17		
 experiments-upstream	canvas_crdt_unsaved_text_merge: off	2026-12-17		
 experiments-upstream	canvas_crdts_client_team: off	2026-11-10		
 experiments-upstream	canvas_cursor_awareness: on	2026-11-10		
@@ -52387,6 +52408,7 @@ prefs	onboarding: user_onboarding_team_size_category	2026-11-10
 prefs	org: admin	2026-12-11	2026-12-13	2026-12-14
 prefs	org: admin_customized_quick_reactions	2026-11-10		
 prefs	org: agent_sandbox_org	2026-12-08		
+prefs	org: agentforce_workspaces	2026-12-17		
 prefs	org: ai_apps_settings	2026-11-10		
 prefs	org: all	2026-11-10		
 prefs	org: allow_account_type_edit_channel_workspaces_override	2026-11-10		
@@ -52444,6 +52466,7 @@ prefs	org: frontline_allowed_workspaces	2026-11-10
 prefs	org: gdrive_enabled_team	2026-11-10		
 prefs	org: hide_person_opt_out	2026-11-10		
 prefs	org: instant_slack_enabled	2026-11-10		
+prefs	org: joiner_onboarding_disabled	2026-12-17		
 prefs	org: list_restricted_sharing_enabled	2026-11-10		
 prefs	org: max_guest_duration	2026-11-10		
 prefs	org: member_analytics_disabled	2026-11-10		
@@ -52557,6 +52580,7 @@ prefs	team: instant_slack_enabled	2026-11-10
 prefs	team: invite_requests_enabled	2026-11-10		
 prefs	team: invited_user_preset	2026-11-10		
 prefs	team: invites_only_admins	2026-11-10		
+prefs	team: joiner_onboarding_disabled	2026-12-17		
 prefs	team: list_column_option_limit	2026-11-10		
 prefs	team: list_restricted_sharing_enabled	2026-11-10		
 prefs	team: locale	2026-11-10		
@@ -61949,6 +61973,7 @@ redux	unknown:fetchStockHistory	2026-12-14
 redux	unknown:fetchStockMetrics	2026-12-14		
 redux	unknown:fetchStockQuotes	2026-12-14		
 redux	unknown:fetchStockSymbols	2026-12-14		
+redux	unknown:fetchSurfaceCommentPinForThread	2026-12-17		
 redux	unknown:fetchTaskV2Info	2026-12-14		
 redux	unknown:fetchTaskV2Labels	2026-12-15		
 redux	unknown:fetchTaskV2ListContents	2026-12-14		
@@ -62470,6 +62495,7 @@ redux	unknown:setSlackiversaryDismissStateFetchFailed	2026-12-14
 redux	unknown:setStoredFlag	2026-12-14		
 redux	unknown:setStpAsymmetricDiscountCosts	2026-12-14		
 redux	unknown:setStpAsymmetricDiscountCostsLoading	2026-12-14		
+redux	unknown:setSurfaceCommentPinResolved	2026-12-17		
 redux	unknown:setSystemAudioShareMuted	2026-12-15		
 redux	unknown:setTabRailChoices	2026-12-14		
 redux	unknown:setTaskV2Info	2026-12-14		
