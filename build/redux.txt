@@ -1282,7 +1282,6 @@ action:setAppRecommendations
 action:setAppRefreshStatus
 action:setApprovedAppsNeedUpdate
 action:setApps
-action:setAppScopesError
 action:setAppsData
 action:setAppsDataAvailableDateRange
 action:setAppsDataComputedTimestamp
@@ -3984,7 +3983,6 @@ thunk:clearAllTodos
 thunk:clearAndEnqueueToast
 thunk:clearAssistantStatusForThread
 thunk:clearChannelMembership
-thunk:clearClientUnreadsInterval
 thunk:clearCompletedTodos
 thunk:clearDegradedMode
 thunk:clearDndDefaultStatus
@@ -4435,7 +4433,6 @@ thunk:dismissCurrentToast
 thunk:dismissDocumentFromRecents
 thunk:dismissHuddleKnockUser
 thunk:dismissJourneyNotification
-thunk:dismissMeetSlackbotNotification
 thunk:dismissNuxCarousel
 thunk:dismissOnboardingTasksLinkFromSidebar
 thunk:dismissPinnedAgentSuggestion
@@ -4988,7 +4985,6 @@ thunk:flagMessage
 thunk:flagMpdmTopic
 thunk:flashProductivityEmojiHighlight
 thunk:flushBufferedRecentEvents
-thunk:focusCanTransitionThunk
 thunk:focusDirectoryPaneSearch
 thunk:focusNextWorkspace
 thunk:focusOpenListRecordThread
@@ -5182,10 +5178,8 @@ thunk:goForwardInWindowHistory
 thunk:goldenGateBizPlusTrialMaybeLogExposure
 thunk:goToAiApp
 thunk:goToNextJpPocketGuideV2FlowStep
-thunk:goToNextPage
 thunk:goToNextSetupPageStep
 thunk:goToPage
-thunk:goToPrevPage
 thunk:grantSkillAdminEditAccess
 thunk:halt
 thunk:handleActiveMigration
@@ -5338,7 +5332,6 @@ thunk:invokeSkill
 thunk:isActivityRowReadyToTakeFocus
 thunk:isEligibleForPaidAcquisitionSelfServe
 thunk:isFileCreatedByAi
-thunk:isFocusTransitioningThunk
 thunk:isMemberOnSomeChannelWorkspace
 thunk:isMessageThreadOpen
 thunk:isTimestampFromChannel
@@ -5622,7 +5615,6 @@ thunk:maybeHideChannelJoinBanner
 thunk:maybeInitiatePermissionDependentThunks
 thunk:maybeJoinHuddleFromOmniswitcher
 thunk:maybeKickOffDndTimer
-thunk:maybeLaunchMeetSlackbotModal
 thunk:maybeLaunchSlackbotBigModeNuxModal
 thunk:maybeLeaveChannel
 thunk:maybeLoadCalendarJitCardWithDayGlancePref
@@ -5641,7 +5633,6 @@ thunk:maybeLogSlackbotBigModeGaExposure
 thunk:maybeLogTractorChannelSimplificationExposure
 thunk:maybeMarkChannelFromThread
 thunk:maybeMarkDay1OnboardingComplete
-thunk:maybeMarkMeetSlackbotAsClicked
 thunk:maybeMarkRestoreViewOnListReturn
 thunk:maybeMarkThreadFromChannel
 thunk:maybeMarkThreadReplyUnread
@@ -5660,9 +5651,7 @@ thunk:maybeNavigateToResurrectedUserWelcome
 thunk:maybeNavigateToSolutionTemplatesBrowser
 thunk:maybeNoteAgentSessionRootChanged
 thunk:maybeNotifySubscribers
-thunk:maybeOpenActivityFlexpane
 thunk:maybeOpenActivityPage
-thunk:maybeOpenActivityWindow
 thunk:maybeOpenAgentConfigModalAfterAdd
 thunk:maybeOpenAgentDmDetails
 thunk:maybeOpenAiMessageInThread
@@ -6620,7 +6609,6 @@ thunk:playSoundOnUserJoin
 thunk:playSoundOnUserLeft
 thunk:playSoundOnYouJoin
 thunk:playSoundOnYouLeft
-thunk:pollClientUnreadsOnInterval
 thunk:pollForFileProcessing
 thunk:popOutBlockKitModal
 thunk:populateMessageComposerWithStashedDraft
@@ -6723,7 +6711,6 @@ thunk:recordEmojiFrecencyEvent
 thunk:recordFastSocketOpened
 thunk:recordFrecencyEvent
 thunk:recordManualSidebarToggle
-thunk:recordMeetSlackbotImpression
 thunk:recordMessageActionFrecencyEvent
 thunk:recordMiniSurvey
 thunk:recordNavigateMetrics
@@ -7272,7 +7259,6 @@ thunk:setListDefaultView
 thunk:setLocaleForTeam
 thunk:setLockedEnterpriseOrgPrefByApi
 thunk:setMainWindowTabbedViews
-thunk:setMeetSlackbotSkillSlotComplete
 thunk:setMemberAccountType
 thunk:setMessageAndFileSearchExcludeBots
 thunk:setMessageDeleted
@@ -7458,7 +7444,6 @@ thunk:showNotification
 thunk:showOfflineChannelToast
 thunk:showOnboardingTasksReminderNotification
 thunk:showOnlyOneTableCanBeAttachedToast
-thunk:showOrFocusActivityFlexPane
 thunk:showOrFocusFlexpane
 thunk:showOrFocusStarredItemsList
 thunk:showOrgChart
@@ -8086,6 +8071,7 @@ unknown:agentWithAccessChanged
 unknown:agentWithAccessEnded
 unknown:agentWithAccessRemoved
 unknown:appendWikiKindList
+unknown:applyActivityUnreadsOnly
 unknown:applyAgentFilteredSessionsFetch
 unknown:applyChannelMgmtAction
 unknown:applyCoveredActivityRead
@@ -8130,6 +8116,7 @@ unknown:checkTaskV2Access
 unknown:checkTaskV2ListShare
 unknown:checkUnreadsAfterSend
 unknown:clearActiveSlackbotChannelNudge
+unknown:clearAllTabFilters
 unknown:clearCanvasSlackbotSelection
 unknown:clearChannelJoinRequestsBulkAction
 unknown:clearChannelPreviewRequestError
@@ -8202,6 +8189,21 @@ unknown:debouncedRefetchChannelJoinRequests
 unknown:deferBrowserSearch
 unknown:deleteUnsentFiles
 unknown:deliverSingerMessage
+unknown:deprecatedRemoveFloatingView
+unknown:deprecatedRemoveSplitViewChildWindow
+unknown:deprecatedRemoveSplitViewInternal
+unknown:deprecatedRemoveViewInternal
+unknown:deprecatedRemoveWindow
+unknown:deprecatedSetChildWindowViewInternal
+unknown:deprecatedSetChildWindowViewSetInternal
+unknown:deprecatedSetFloatingView
+unknown:deprecatedSetMainWindowTabbedViewsInternal
+unknown:deprecatedSetMainWindowViewInternal
+unknown:deprecatedSetMainWindowViewSetInternal
+unknown:deprecatedSetSplitView
+unknown:deprecatedSetSplitViewChildWindow
+unknown:deprecatedSetWindowViewStateInternal
+unknown:deprecatedUpdateParamsForView
 unknown:detectAgentBinding
 unknown:discardAgentTestChannel
 unknown:dismissFocusedSidebarBanner
@@ -8271,6 +8273,7 @@ unknown:fetchNengajoCampaign
 unknown:fetchNengajoCampaignFallback
 unknown:fetchOrgAppNamesByIds
 unknown:fetchPageWithRetries
+unknown:fetchPeekActivitiesWithUnreadsOnlyPref
 unknown:fetchPeekUnreadMessages
 unknown:fetchPlansPageCouponCosts
 unknown:fetchRecordedFile
@@ -8362,6 +8365,7 @@ unknown:legacyRemoveView
 unknown:letOpenViewsMarkConversationRead
 unknown:listArchiveLogExportParts
 unknown:listArchiveLogExports
+unknown:loadActivityUnreadsOnlyPref
 unknown:loadAgenticUxPilotCheck
 unknown:loadAgentsWithAccess
 unknown:loadCanvasCommentContext
@@ -8396,6 +8400,7 @@ unknown:markDaysSettled
 unknown:markExperienceRatingPrompt
 unknown:markExternalFileProvidersStale
 unknown:markFindInChannelJump
+unknown:markMeetingAssistantThreadRead
 unknown:markPeekThreadRead
 unknown:markSalesforceUserOrgsStale
 unknown:markSearchMessageFilesFresh
@@ -8420,6 +8425,7 @@ unknown:maybeLogStudentOnboardingExposure
 unknown:maybeOpenAgentDmTabLink
 unknown:maybeOpenCodeChannelInHuddle
 unknown:maybeOpenCodeChannelViewInHuddle
+unknown:maybeOpenCrmFromTractorSalesCard
 unknown:maybeOpenJpPocketGuideV2FlowAfterStp
 unknown:maybeShowAgentJoinedHuddleToast
 unknown:maybeShowFindTimeNudge
@@ -8494,6 +8500,7 @@ unknown:openPocketGuideTask
 unknown:openRequestCardModal
 unknown:openShare
 unknown:openSidebarHtmlDocument
+unknown:openSigninModalIfNoneOpen
 unknown:openSkillsModal
 unknown:openSlackbotChannelSettingsCircular
 unknown:openSlackbotChannelSettingsHandler
@@ -8556,6 +8563,7 @@ unknown:readSingerAskSlashCommand
 unknown:readSpeckAskFingerprint
 unknown:readStockQuotePreview
 unknown:reapplyPendingMove
+unknown:rebasePersistedConversationMarks
 unknown:recomputeSearchableTextOnHiddenUsersChange
 unknown:reconcileConversationMark
 unknown:reconcileEmptyUnreadThreads
@@ -8661,6 +8669,7 @@ unknown:runSingerSlashCommand
 unknown:salesforceSearchFilterCreatedByMeChanged
 unknown:salesforceSearchFilterOrgIdChanged
 unknown:salesforceSearchFilterRecordTypeChanged
+unknown:saveActivityUnreadsOnly
 unknown:saveAlertSettings
 unknown:saveFiltersPick
 unknown:saveMcpLinkTrustedHost
@@ -8840,6 +8849,7 @@ unknown:showObjectNamesSavedToast
 unknown:showSlackbotChannelNudge
 unknown:showSlackbotThreadOpenInSplitView
 unknown:skipJpPocketGuideV2FlowStep
+unknown:skipMarketSegmentationModal
 unknown:slackbotFreeTeamsSegmentedOfferMaybeLogExposure
 unknown:slackbotPaywallRedesignMaybeLogExposure
 unknown:slackbotSurfaceThreadChanged

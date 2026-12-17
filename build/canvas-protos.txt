@@ -190,6 +190,7 @@ proto.bridge.FromJs.EmbedsAnnotationsUpdate.EmbedAnnotation:
 proto.bridge.FromJs.EmbedsAnnotationsUpdate.EmbedAnnotation: 1 slack_object_id string required
 proto.bridge.FromJs.EmbedsAnnotationsUpdate.EmbedAnnotation: 2 source_section_id string required
 proto.bridge.FromJs.EmbedsAnnotationsUpdate.EmbedAnnotation: 3 comments_count int32 required
+proto.bridge.FromJs.EmbedsAnnotationsUpdate.EmbedAnnotation: 4 reactions_count int32
 proto.bridge.FromJs.EmbedsAnnotationsUpdate:
 proto.bridge.FromJs.EmbedsAnnotationsUpdate: 1 embed_annotations message repeated
 proto.bridge.FromJs.ExportToFile:
@@ -360,6 +361,7 @@ proto.bridge.FromJs.ReadModeSingleTap:
 proto.bridge.FromJs.ReadModeSingleTap: 1 tap_x float required
 proto.bridge.FromJs.ReadModeSingleTap: 2 tap_y float required
 proto.bridge.FromJs.ReadModeSingleTap: 3 section_id string
+proto.bridge.FromJs.ReadModeSingleTap: 4 has_reactions bool
 proto.bridge.FromJs.RecordMetrics:
 proto.bridge.FromJs.RecordMetrics: 1 metrics message repeated
 proto.bridge.FromJs.RecordMetrics: 2 clientperf_metrics message repeated
