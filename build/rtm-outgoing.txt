@@ -1,0 +1,13 @@
+awareness: awareness_state, channel, subtype, user
+document_change: channel, payload, user
+flannel: subtype, <method args>
+ping
+presence_sub: ids
+subscription_update/dnd_invalidated_subscribe_request
+subscription_update/dnd_invalidated_unsubscribe_request
+subscription_update/user_change_subscribe_request
+subscription_update/user_change_unsubscribe_request
+subscription_update: ids, subtype
+temp_channel_sub: channel_id
+temp_channel_unsub: channel_id
+tickle: reason

@@ -159,6 +159,7 @@ Allow automatic AI notes
 Allow automation unfurls to show record details too
 Allow for all objects except excluded ones
 Allow only for some objects
+Allow people to choose
 Allow requests from members
 Allow these people to access this source in AI search
 Allowed IP ranges
@@ -177,6 +178,7 @@ Allows an app to read a channel’s messages in Microsoft Teams, on behalf of th
 Allows the app to read the profile of signed-in users. It also allows the app to read basic company information of signed-in users
 Also reset password
 Alternate email
+Always prompt users to add alt text when attaching images
 An integration lets an identity provider manage users through SCIM without a stored token.
 Any change in visibility is forward looking only.
 Any custom setting
@@ -186,13 +188,13 @@ Any owner or admin
 Any translation
 Anyone will be able to add replies to messages posted in this channel.
 Anyone with @{emailDomain} can join
+Anyone with view or edit access to a canvas can print it.
 App ID
 App ID is
 App access is
 App activity metrics (aggregated only)
 App activity metrics (aggregated)
 App activity metrics (real-time or aggregated)
-App analytics
 App analytics sections
 App category
 App data is available from {firstDate}.
@@ -233,6 +235,7 @@ Archived channels
 Are you sure that address is typed correctly? If there are no mistakes, carry on!
 Are you sure you want to allow this for everyone?
 Are you sure you want to restrict this for everyone?
+Are you sure you’d like to cancel the retention policy update request?
 Audio clip plays
 Audio clips created
 Audit and access logs older than {retentionYears, plural, =1 {# year} other {# years}} will soon be unavailable for export. Download your organization’s archival data now.
@@ -277,6 +280,7 @@ C++
 CSS
 CUSTOMIZED
 Calculating data…
+Calendar huddle privacy
 Callback IDs can’t be longer than {num} characters.
 Can access channel names/metadata
 Can access files
@@ -349,6 +353,7 @@ Check back in 24 hours to see data about your organization’s members
 Check back in 24 hours to see data about your team’s members
 Check punctuation
 Check your email!
+Choose a Workspace Owner
 Choose a channel…
 Choose a limit for how many people are allowed in this specific channel. You can update limits for all private channels from the Channel Management settings.
 Choose a new limit
@@ -357,7 +362,7 @@ Choose a workspace
 Choose a workspace below to get back to working with your team.
 Choose access
 Choose account type
-Choose how work object previews will appear for members.
+Choose an Organization Owner
 Choose member access
 Choose servers
 Choose the workspaces where you want access to {appName}—and its AI capabilities—available in Slack’s top bar by default for members.
@@ -383,6 +388,8 @@ Comments added to lists
 Compares members who posted in the selected month to the previous month.
 Condition item {index}
 Configured
+Confirm Cancellation
+Confirm with Customer
 Connect Salesforce Org
 Connect Slack with Salesforce orgs
 Connect Slack with a Salesforce org
@@ -618,6 +625,7 @@ Error report:
 Everyone except specific people
 Everyone except {counts}
 Everyone in the organization
+Everyone must request to join a calendar huddle, including people in your org. All calendar huddles will have this setting.
 Everyone with server access
 Everyone with server access, except specific people or groups
 Everyone, except guests (default)
@@ -699,6 +707,7 @@ From {orgName} only
 Frontline Members
 Frontline members
 Generally, no one is under a statutory or contractual obligation to provide any Customer Data or Other Information. However, certain Information is collected automatically and, if some Information is not provided, the functionality of the Services may be limited.
+Generate CSV
 Generate a different password
 Generate a temporary password
 Generating CSV…
@@ -769,6 +778,7 @@ In another workspace
 In order to use our services, you must agree to all the Terms of Services and to collection and use of your personal information.
 In workspace
 Inactive ({count})
+Include a link to your organization’s alt text policy
 Included in bill
 Includes external people, guests, and your coworkers
 Install the App on GitHub
@@ -838,7 +848,7 @@ Last used
 Last used on
 Launch {workspaceName}
 Learn how to get started
-Learn how your team is using apps
+Learn how your team is using Slack
 Learn how your team is using channels
 Learn more about managing apps
 Learn more about unfurl settings
@@ -849,6 +859,7 @@ Let’s find your team
 Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
 Limit sharing so only canvas owners can share their canvases with other people and channels.
+Limit sharing so only list owners can share their lists with other people and channels.
 Limited access group updated
 Lisp
 List edits
@@ -919,6 +930,7 @@ Medium Risk
 Medium risk list
 Member access
 Member access updated
+Member analytics
 Member data is available from {firstDate}.
 Member data not available yet
 Member data unavailable
@@ -931,6 +943,8 @@ Members of these workspaces will no longer have access to this {appType}. Org ad
 Members that could not be removed
 Members to remove
 Members using this domain can only accept Slack Connect invites from {orgName}
+Members who can edit a canvas can export it to Google Docs.
+Members who can edit a canvas can export it to Microsoft Word.
 Members who posted
 Members who reacted
 Members who read messages
@@ -1009,6 +1023,7 @@ Need to keep specific apps or integrations up and running? We're happy to help. 
 New channel created
 New servers will use these settings by default. Already connected servers keep their current settings.
 New! Custom settings for external organizations
+New:
 Next-gen app
 Nice, thanks!
 No Channel Managers yet
@@ -1074,6 +1089,7 @@ OR continue to existing workspaces
 OTHER OPTIONS
 Oauth redirect URLs should not contain a fragment component (#)
 Objective-C
+Old:
 On a paid plan, you can explore data on all public channels and members. You can also learn how your members are using apps, files, message reactions, and more.
 On average {selectedTimeRangeText}, at least one AI feature has been used {count} {count, plural, =1 {time} other {times}} per {timeRangeText}.
 On average {selectedTimeRangeText}, this feature has been used {count} {count, plural, =1 {time} other {times}} per {timeRangeText}.
@@ -1162,6 +1178,7 @@ Personal Information Required to Create a Workspace Account
 Personal data is collected for specified, explicit, and legitimate purposes and kept for no longer than necessary for the purposes of processing.
 Personal data that is collected and processed is not held or further used unless for reasons that are clearly stated and agreed to in advance to support data privacy.
 Pig
+Plans
 Please add a valid display name.
 Please add at least one Agent manager.
 Please enter a description.
@@ -1213,6 +1230,7 @@ Read-only tools ({count})
 Read-only tools access
 Read-only tools default access
 Ready to activate
+Ready to confirm with {orgName}?
 Real-time data is available when selecting a range of last 24 hours and is an approximation that may have a small margin of error.
 Recaps viewed
 Received from
@@ -1273,12 +1291,14 @@ Request type
 Request was not {invalidApprovalsText}
 Requested By
 Requested by
+Requester
 Requests to connect Salesforce
 Requests to install or update apps and use connectors will appear here.
 Require approvals
 Require mobile passcode:
 Reset Search
 Resolution
+Respect user-level preferences for alt text reminders
 Restrict AI use of this channel’s content 
 Restrict Access
 Restrict Slackbot edits to assigned layouts
@@ -1431,6 +1451,7 @@ Shell
 Show all record details for these objects
 Show all servers
 Show archived channels
+Show canvas version history and allow restoration
 Show details for {count, plural, =1 {# object} other {# objects}}
 Show fewer workspaces
 Show in the table…
@@ -1646,6 +1667,7 @@ This can’t be undone. This user will be notified their request was cancelled, 
 This can’t be undone. {name} will be notified their request was cancelled, but can request this app again anytime.
 This channel can’t be public because the owning organization set it to private.
 This conversation includes people from another workspace.
+This data set is large, so your CSV will take some time to generate. We’ll send it to you via Slackbot as soon as it’s ready.
 This doesn’t seem like an email address. Sorry!
 This domain has already been added by a different organization. If this doesn’t seem right, contact us.
 This email address is already in use.
@@ -1776,8 +1798,8 @@ Updated channel visibility
 Updating workspaces…
 Upgrade to unlock more insights
 Upgrade your Plan
-Upgrade your plan to see activity and information for all of your apps.
 Upgrade your plan to see activity and information for all of your channels.
+Upgrade your plan to see information about all team members, and learn how they’re using Slack.
 Upload CSV
 Upload CSV view
 Upload a maximum of 1,000 IP ranges in CSV format. The following is required and must be the first column of your file:
@@ -1865,6 +1887,7 @@ When a member requests an app to install, you’ll see their requests here.
 When a member sends a Slack Connect invitation, you’ll see it here.
 When a member sends or receives a Slack Connect invitation, you’ll see it here.
 When an organization installs the Slack Code app, it shows up here for you to approve. Already installed it? Enter the organization’s name below.
+When creating a calendar huddle, people can choose between “Only people in your org“ and “By request only“ for the privacy setting. If a huddle is set to “Only people in your org“, people from your organization can join instantly.
 When enabled, Slackbot can access and use data from this Salesforce organization when generating Al responses.
 When enabled, Slackbot can create new records and update existing records in this Salesforce organization. Requires data access to be enabled.
 When enabled, Slackbot can create, update, and delete records in this Salesforce organization. Requires data access to be enabled.
@@ -1951,6 +1974,7 @@ You don’t have permission to revoke passkeys.
 You haven’t added any domains yet
 You may refuse to consent to the collection of this personal information by declining to provide it. If you refuse, you will not be able to use the Services.
 You might want to try adjusting your filters.
+Your Analytics Export is processing…
 Your changes weren’t saved. Try again.
 Your current IP isn’t in the allowed ranges. Add your IP address to avoid being locked out.
 Your current IP {ip_address} isn’t in the allowed ranges. Add your IP address to avoid being locked out.

@@ -1179,7 +1179,6 @@ AI-powered productivity
 AI-powered work
 ALERT: Audio input will be muted until the start muted barrier is released
 ALT
-API Endpoint
 API description
 API documentation for audit logs
 API key
@@ -2199,6 +2198,8 @@ Added to the pinned items
 Added to your VIP list
 Added to your review
 Added to your saved items
+Added to your to-dos.
+Added to your to-dos. Undo available for 5 seconds.
 Added to your todo list
 Added to {lists}.
 Added window with dimensions: 
@@ -2479,6 +2480,8 @@ Agents are here to help
 Agents aren\u2019t available to you
 Agents aren\u2019t available to you. Your admin hasn\u2019t allowed guests to use agents.
 Agents built with {appName} that run on these hosts are approved without review. Members\u2019 messages to these agents are sent to their hosts, so add only hosts you trust.
+Agents can only be added to workspaces you
+Agents can only be added to workspaces you\u2019re a member of, so this one wasn\u2019t added. Choose other workspaces.
 Agents for {skillName}
 Agents removed from direct messages
 Agents required for Slack actions
@@ -3113,6 +3116,8 @@ Another move from this channel is still in progress. Try again in a bit.
 Another object already uses the name you gave {object}. Try a different name.
 Another restore is already running for this list. Please try again shortly.
 Another sandbox is being created. Try again in a moment.
+Another suggestion from Slackbot: To-do: {todo}
+Another suggestion from Slackbot: {suggestion}
 Another team owns this canvas. It\u2019s only been shared with specific people in your organization.
 Another team owns this list. It\u2019s only been shared with specific people in your organization.
 Another team owns this template. It\u2019s only been shared with specific people in your organization.
@@ -3134,6 +3139,8 @@ Answered
 Answered by {name}
 Answered in Slackbot
 Answered in a new card
+Answered in a private conversation.
+Answered in {place}.
 Answers
 Answers as you
 Answers as you in #{channel}
@@ -4522,6 +4529,7 @@ Bringing {fileName}.{fileType} here so nothing gets buried in email threads and 
 Britannic Bold
 British Indian Ocean Territory
 British Virgin Islands
+Brought up at {time}
 Browse
 Browse AI agents
 Browse Agents
@@ -5188,6 +5196,9 @@ Canvas Inline
 Canvas Retention
 Canvas Templates
 Canvas Title
+Canvas \xb7 Brought up at {time}
+Canvas \xb7 You brought this up at {time}
+Canvas \xb7 {name} brought this up at {time}
 Canvas access updated
 Canvas and List Retention
 Canvas browser icon
@@ -5562,6 +5573,9 @@ Channel Suggestion
 Channel Templates
 Channel Visitor
 Channel Visitors
+Channel \xb7 Brought up at {time}
+Channel \xb7 You brought this up at {time}
+Channel \xb7 {name} brought this up at {time}
 Channel access save blocked: entity-based app has no members
 Channel access settings updated
 Channel activity data is available starting {date}
@@ -7622,6 +7636,7 @@ Couldn\u2019t add the label. Try again.
 Couldn\u2019t add the task. Try again.
 Couldn\u2019t add this agent. Check the URL and try again.
 Couldn\u2019t add this agent. Try again.
+Couldn\u2019t add this to-do.
 Couldn\u2019t add to your to-dos. The description is too long.
 Couldn\u2019t add to your to-dos. The item couldn\u2019t be found.
 Couldn\u2019t add to your to-dos. Try again?
@@ -7633,6 +7648,7 @@ Couldn\u2019t approve requests. Try again.
 Couldn\u2019t approve {appName}
 Couldn\u2019t approve. Try again.
 Couldn\u2019t archive #{channel}. Try again.
+Couldn\u2019t ask Slackbot. Ask again in this thread.
 Couldn\u2019t ask Slackbot. Try again.
 Couldn\u2019t ask Slackbot. Your message is still here.
 Couldn\u2019t ask for the review. Try it in Slack.
@@ -8944,6 +8960,7 @@ Delete summary
 Delete surface
 Delete tab
 Delete task
+Delete task: {taskTitle}
 Delete template
 Delete the search query {query} from your query history
 Delete this channel
@@ -9821,7 +9838,6 @@ During market hours
 During your first hour using a new Windows operating system, you won\u2019t receive any notifications.
 Dutch
 Dynamic Client Registration
-Dynamic Client Registration (DCR)
 Dynamic Client Registration (DCR) was unsuccessful. This may mean the server doesn\u2019t support DCR, or an error occurred.
 Dynamic Client Registration settings
 Dynamic catch values are not supported in JSON Schema
@@ -12013,6 +12029,9 @@ File Link Open Error
 File Retention
 File Storage Used
 File Summary
+File \xb7 Brought up at {time}
+File \xb7 You brought this up at {time}
+File \xb7 {name} brought this up at {time}
 File a support ticket to change or manage plan
 File actions
 File copied; diff unavailable
@@ -13149,8 +13168,8 @@ Get the {appName} mail extension
 Get things done automatically
 Get things set up properly with ease.
 Get this channel ready
-Get to Work Faster by Adding Context to the Channel
 Get to know the benefits of your organization\u2019s Business+ plan.
+Get to work faster by adding context to the channel
 Get unlimited access to your full history.
 Get unlimited apps so your team never misses a beat.
 Get unlimited apps, including AI assistants
@@ -13764,6 +13783,7 @@ Healthy team habits start with updating forecasts and end with celebration.
 Hear everyone in the huddle
 Heard Island and Mcdonald Islands
 Heard: \u201C{quote}\u201D
+Heard: \u201C{quote}\u201D Only you see this.
 Hearing computer audio only
 Hearing your mic and computer audio
 Hearing your mic only
@@ -18524,6 +18544,7 @@ More results loaded
 More room to work
 More sidekicks sidebar
 More skill set actions
+More suggestions
 More than one connected Salesforce org can reach this agent. Try again later.
 More than one list section container
 More thread actions
@@ -20057,6 +20078,7 @@ Not a flow collection!?
 Not a member of this workspace
 Not a valid email
 Not able to mention more than one agent
+Not added. The suggestion is back.
 Not adding Voice Focus to multi-device getUserMedia call.
 Not all assignees have access to the list, so they won\u2019t see their items. Assignees who already have access won\u2019t be affected.
 Not all external organizations allow conversion.
@@ -20616,6 +20638,8 @@ One or more entries are invalid. Choose people from your organization.
 One or more entries are invalid. Enter valid people or email addresses.
 One or more files could not be uploaded. You can attach up to {maxEmailAttachments} files per email.
 One or more of the IP ranges are invalid. Please check your entries and try again.
+One or more of the chosen workspaces don
+One or more of the chosen workspaces don\u2019t allow this agent, so it wasn\u2019t added. Choose other workspaces.
 One or more of these domains are formatted incorrectly. Please update them to the correct format. Example: acmeinc.com
 One or more of your Box files is missing a shared link, which we\u2019ll need to add it to Slack.
 One or more organizations in this channel have turned off canvas sharing, so some people here won\u2019t be able to view this canvas.
@@ -21676,6 +21700,7 @@ Pause replies and reactions
 Pause replies and reactions?
 Pause rule
 Pause task
+Pause task: {taskTitle}
 Pause the thread to lock it and prevent additional replies and reactions. Members can still view the thread, and you can unlock it later if you want.
 Pause this workflow
 Paused
@@ -27287,6 +27312,7 @@ Show template preview
 Show templates in new lists
 Show text previews of linked websites
 Show that moving a message into a thread failed
+Show the answer
 Show the facts
 Show the off-shift blocker without expiring workspace credentials
 Show the work object in a synced state
@@ -29441,6 +29467,7 @@ Suggested: pin {agentName}
 Suggested: {kind}.
 Suggesting a name and description for your workflow\u2026
 Suggestion actions
+Suggestion from Slackbot: To-do: {todo}
 Suggestion from Slackbot: {suggestion}
 Suggestion no longer available.
 Suggestion options
@@ -30666,6 +30693,7 @@ There aren\u2019t any sidekicks matching your search criteria.
 There aren\u2019t any {relatedRecordTypePlural} related to this {recordTypeLabel} that you can view.
 There aren\u2019t enough recent messages to generate focus areas right now. Check back later.
 There is a missing data reference.
+There is a problem with Digital Wallet in the Salesforce org. Please check Data Cloud connectivity and contact Salesforce support if the issue persists. Once it\u2019s fixed, you can turn metered consumption back on in Slackbot settings.
 There is an error in the semantic layer or Tableau Next. Your data admin or architect can help with that.
 There is an issue accessing a connected data source.
 There is no MCP server data in the selected time range.
@@ -32123,6 +32151,9 @@ To {recipients} {date} at {time}: {message}
 To {recipients}: {message} At {time}.
 To {recipients}: {message} {date} at {time}.
 To-do
+To-do \xb7 Brought up at {time}
+To-do \xb7 You brought this up at {time}
+To-do \xb7 {name} brought this up at {time}
 To-do actions
 To-do added
 To-do added, 
@@ -32595,6 +32626,7 @@ Trusted sites
 Try AI Search
 Try AI search
 Try Again
+Try Again to add the to-do
 Try Another File
 Try Another Screenshot
 Try Business+
@@ -35985,6 +36017,7 @@ You are viewing messages from {app_name} which has been removed from your worksp
 You asked
 You asked: {words}
 You both joined
+You brought this up at {time}
 You can add a few people with the button below.
 You can add any channels related to this {lowerCaseObjectLabel}. Messages where this {lowerCaseObjectLabel} has been shared will also show up here.
 You can add them back to this channel later, if you\u2019d like.
@@ -37549,6 +37582,7 @@ ZoomAudioDevice (Virtual)
 \u201C{name}\u201D is used by both a lead status and an opportunity stage. Rename one to save.
 \u201C{name}\u201D is used on both the {leads} and {opportunities} tabs. Rename one to save.
 \u201C{prompt}\u201D
+\u201C{question}\u201D
 \u201C{title}\u201D and the conversation that created it move to a private channel where invited people can view, edit, and keep working with Slackbot.
 \u201C{words}\u201D
 \u201D
@@ -40696,7 +40730,7 @@ in H.insert?
 in a&&a.templateKey?
 in a?a.layouts?.compact?.title?.text:void 0)??
 in e&&e.disallowedFiles?
-in e&&oe.has(e.type??
+in e&&ot.has(e.type??
 in e.insert?
 in e?!!(a&&((0,t9.A)(e.url)||(0,tP.VH)(e?.url??
 in e?!!(r&&((0,G.A)(e.url)||(0,b.VH)(e?.url??
@@ -43371,6 +43405,7 @@ t add one of these canvases. Check that you can still view it.
 t add one of these channels. Check that you still have access to it.
 t add one of these lists. Check that you can still view it.
 t add this agent. Check the URL and try again.
+t added. Choose other workspaces.
 t be able to use it again.
 t be published because the start date has already passed. Edit the date and try publishing again.
 t be undone.
@@ -44934,6 +44969,7 @@ zzz
 {count, plural, one {# min} other {# min}}
 {count, plural, one {# more line shown} other {# more lines shown}}
 {count, plural, one {# more source} other {# more sources}}
+{count, plural, one {# more suggestion} other {# more suggestions}}
 {count, plural, one {# more} other {# more}}
 {count, plural, one {# needs you} other {# need you}}
 {count, plural, one {# new commit} other {# new commits}}
@@ -44966,6 +45002,7 @@ zzz
 {count, plural, one {# skill} other {# skills}}
 {count, plural, one {# source} other {# sources}}
 {count, plural, one {# source} other {# sources}} for {title}
+{count, plural, one {# suggestion shown.} other {# suggestions shown.}}
 {count, plural, one {# task needs your attention} other {# tasks need your attention}}
 {count, plural, one {# task update} other {# task updates}}
 {count, plural, one {# tool} other {# tools}}
@@ -45685,6 +45722,7 @@ zzz
 {name} app notification: {message} {date} at {time}.
 {name} approved
 {name} at {time}.
+{name} brought this up at {time}
 {name} button
 {name} button, {menuName} menu button
 {name} call, {participantCount, plural, =1 {# person} other {# people}} joined.
@@ -46568,6 +46606,7 @@ zzz
 {weekday}, {date}
 {weekday}, {month} {day}
 {whoCanManage} can edit this setting.
+{why}. Heard: \u201C{quote}\u201D Only you see this.
 {word} added to dictionary
 {word}, edit
 {workflowName} Copy
