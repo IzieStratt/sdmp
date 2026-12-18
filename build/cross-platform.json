@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "coverage": {"web":{"apiMethods":1741,"featureFlags":1987},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":617},"ios":{"apiMethods":null,"featureFlags":null}},
+ "coverage": {"web":{"apiMethods":1741,"featureFlags":1989},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":617},"ios":{"apiMethods":null,"featureFlags":null}},
  "notes": {
    "web": "api-methods.txt; flags: feature-flags.txt (prefix dropped) and experiments.txt",
    "desktop": "only the Electron shell's own API calls; the app runs the web client for everything else, which is not repeated here. No flag list is mined.",
    "android": "api-methods.txt; flags: android_* feature flags and the web flag names the app also reads (shared-flags.txt)",
    "ios": "not mined: App Store binaries are FairPlay-encrypted, only store metadata is available. Absent from a row means unknown, not missing."
  },
- "summary": {"apiMethods":{"web":1209,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1959,"android":589,"web+android":28}},
+ "summary": {"apiMethods":{"web":1209,"web+android":532,"android":109,"desktop":2},"featureFlags":{"web":1961,"android":589,"web+android":28}},
  "apiMethods": {
   "activity.archive": ["web","android"],
   "activity.badgeCounts": ["android"],
@@ -2782,6 +2782,7 @@
   "canvas_crdt_fixer_text_guard": ["web"],
   "canvas_crdt_last_insert_reset": ["web"],
   "canvas_crdt_refused_save_keeps_fields": ["web"],
+  "canvas_crdt_save_answer_keeps_unsent_edits": ["web"],
   "canvas_crdt_skip_known_updates": ["web"],
   "canvas_crdt_unsaved_text_merge": ["web"],
   "canvas_crdts_client_team": ["web"],
@@ -2807,6 +2808,7 @@
   "canvas_in_workflow_builder_rich_text": ["web"],
   "canvas_in_workflow_builder_ui_inputs": ["web"],
   "canvas_local_history_layout_fixers": ["web"],
+  "canvas_mermaid_image_only": ["web"],
   "canvas_open_doc_clog_v2": ["web"],
   "canvas_parallel_client_start": ["web"],
   "canvas_partial_rendering": ["web"],

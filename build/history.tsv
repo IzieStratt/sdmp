@@ -1436,6 +1436,7 @@ ai-features	digest_onboarding_banner_turn_on_recaps	2026-12-11	2026-12-13	2026-1
 ai-features	digest_overflow_menu_manage_recap	2026-11-10		
 ai-features	disconnect_salesforce_org_slackbot_rules	2026-11-13		
 ai-features	dismiss_skills_library_hero_banner	2026-11-10		
+ai-features	dismiss_slackbot_ai_previews_admin_banner	2026-12-18		
 ai-features	dismissed_app_launcher_ai_agents_promo	2026-11-10		
 ai-features	dismissed_banner_download_ssb_prompt	2026-11-10		
 ai-features	dismissed_fullscreen_download_ssb_prompt	2026-11-10		
@@ -2585,6 +2586,8 @@ ai-features	slackbot_ai_paywall_redesign	2026-11-20	2026-12-02	2026-12-03
 ai-features	slackbot_ai_paywall_thread_follow_up	2026-11-23		
 ai-features	slackbot_ai_paywall_warning	2026-11-10		
 ai-features	slackbot_ai_per_file_approval_bypass_enabled	2026-11-10		
+ai-features	slackbot_ai_previews_admin_banner_dismissed	2026-12-18		
+ai-features	slackbot_ai_previews_enabled	2026-12-18		
 ai-features	slackbot_ai_project_canvas_modal	2026-11-10		
 ai-features	slackbot_ai_project_channel_modal	2026-11-10		
 ai-features	slackbot_ai_project_context_modal	2026-11-10		
@@ -8925,6 +8928,7 @@ analytics-events	entry_point: bottom_bar	2026-11-10
 analytics-events	entry_point: browse_templates	2026-11-10	2026-12-01	2026-12-02
 analytics-events	entry_point: bulk_grid_list_view	2026-11-10		
 analytics-events	entry_point: bulk_mute_channel	2026-11-10		
+analytics-events	entry_point: business_plus_admin_menu_bottom_banner_trigger	2026-12-18		
 analytics-events	entry_point: business_plus_ai_channel_recaps_banner_trigger	2026-11-10		
 analytics-events	entry_point: business_plus_saml_sso_admin_menu_trigger	2026-11-10		
 analytics-events	entry_point: business_plus_sidebar_header_trigger	2026-11-10		
@@ -16780,7 +16784,7 @@ block-registry	fields: auth_provider: block_kit	2026-12-11	2026-12-13	2026-12-14
 block-registry	fields: auth_provider: name, description, icon_url, auth_url, disconnect_url, is_connected, connected_identity, connected_context, accessory, is_loading, fallback, value	2026-11-20		
 block-registry	fields: call: block_kit	2026-12-11	2026-12-13	2026-12-14
 block-registry	fields: call: call_id	2026-11-20		
-block-registry	fields: canvas_mermaid: source, fallback	2026-11-20		
+block-registry	fields: canvas_mermaid: source, fallback	2026-11-20	2026-12-18	2026-12-18
 block-registry	fields: canvas_table: rows	2026-11-20		
 block-registry	fields: carousel: elements, label, is_label_visible	2026-11-20	2026-12-02	2026-12-03
 block-registry	fields: contact_card: contact_user_id, contact_card_id	2026-11-20		
@@ -24766,7 +24770,8 @@ components	CanvasLinkUrlInput	2026-10-23
 components	CanvasMemberHovercard	2026-11-09		
 components	CanvasMention	2026-10-23		
 components	CanvasMermaid	2026-10-23		
-components	CanvasMermaidPreview	2026-10-23		
+components	CanvasMermaidPreview	2026-10-23	2026-12-18	2026-12-18
+components	CanvasMermaidPreviewImage	2026-12-18		
 components	CanvasMermaidPreviewLazy	2026-11-04		
 components	CanvasMermaidViewerModal	2026-10-23		
 components	CanvasMessageBlocksInput	2026-10-29		
@@ -33651,6 +33656,7 @@ components	SlackbotAiPaywallWarning	2026-10-23
 components	SlackbotAiPendingPanel	2026-10-27		
 components	SlackbotAiPref	2026-10-23		
 components	SlackbotAiPreviewBadge	2026-10-23		
+components	SlackbotAiPreviewsAdminBanner	2026-12-18		
 components	SlackbotAiProjectCanvasModal	2026-10-23		
 components	SlackbotAiProjectChannelModal	2026-10-23		
 components	SlackbotAiProjectChip	2026-10-23		
@@ -46527,6 +46533,7 @@ errors	dismiss_ext_conn_edu_banner	2026-10-21
 errors	dismiss_introductions_education_coachmark	2026-10-23		
 errors	dismiss_joiner_launchpad	2026-10-23		
 errors	dismiss_skills_library_hero_banner	2026-10-21		
+errors	dismiss_slackbot_ai_previews_admin_banner	2026-12-18		
 errors	dismiss_slackiversary_sidebar	2026-10-21		
 errors	dispatch_action_to_developer	2026-10-21		
 errors	display_name_not_allowed	2026-10-23		
@@ -47713,6 +47720,7 @@ experiments	canvas_crdt_engine_load_catch_up	2026-12-12
 experiments	canvas_crdt_fixer_text_guard	2026-12-15		
 experiments	canvas_crdt_last_insert_reset	2026-12-05		
 experiments	canvas_crdt_refused_save_keeps_fields	2026-12-17		
+experiments	canvas_crdt_save_answer_keeps_unsent_edits	2026-12-18		
 experiments	canvas_crdt_skip_known_updates	2026-12-17		
 experiments	canvas_crdt_unsaved_text_merge	2026-12-17		
 experiments	canvas_crdts_client_team	2026-10-23		
@@ -47741,6 +47749,7 @@ experiments	canvas_in_workflow_builder_ui_inputs	2026-11-20
 experiments	canvas_invite_entry_point_new_teams	2026-10-23	2026-11-08	2026-11-09
 experiments	canvas_invite_entry_point_tenured_teams	2026-10-23	2026-11-08	2026-11-09
 experiments	canvas_local_history_layout_fixers	2026-10-23		
+experiments	canvas_mermaid_image_only	2026-12-18		
 experiments	canvas_open_doc_clog_v2	2026-10-23		
 experiments	canvas_parallel_client_start	2026-12-09		
 experiments	canvas_partial_rendering	2026-10-23		
@@ -49700,6 +49709,7 @@ experiments-upstream	canvas_crdt_engine_load_catch_up: off	2026-12-12
 experiments-upstream	canvas_crdt_fixer_text_guard: off	2026-12-15		
 experiments-upstream	canvas_crdt_last_insert_reset: off	2026-12-05		
 experiments-upstream	canvas_crdt_refused_save_keeps_fields: off	2026-12-17		
+experiments-upstream	canvas_crdt_save_answer_keeps_unsent_edits: off	2026-12-18		
 experiments-upstream	canvas_crdt_skip_known_updates: off	2026-12-17		
 experiments-upstream	canvas_crdt_unsaved_text_merge: off	2026-12-17		
 experiments-upstream	canvas_crdts_client_team: off	2026-11-10		
@@ -49730,6 +49740,7 @@ experiments-upstream	canvas_in_workflow_builder_rich_text: on	2026-11-10
 experiments-upstream	canvas_in_workflow_builder_ui_inputs: on	2026-11-20		
 experiments-upstream	canvas_load_recovery: on	2026-12-03		
 experiments-upstream	canvas_local_history_layout_fixers: on	2026-11-10		
+experiments-upstream	canvas_mermaid_image_only: on	2026-12-18		
 experiments-upstream	canvas_open_doc_clog_v2: on	2026-11-10		
 experiments-upstream	canvas_parallel_client_start	2026-12-10		
 experiments-upstream	canvas_parallel_client_start: on	2026-12-09	2026-12-11	2026-12-11
@@ -57355,6 +57366,7 @@ prefs	onboarding: should_preselect_dms_item	2026-11-10
 prefs	onboarding: signup_country_code	2026-11-10	2026-11-12	2026-11-13
 prefs	onboarding: simplified_onboarding_enabled	2026-11-10		
 prefs	onboarding: singer_onboarding_complete	2026-11-11		
+prefs	onboarding: slackbot_ai_previews_admin_banner_dismissed	2026-12-18		
 prefs	onboarding: slackbot_joiner_onboarding_eligible	2026-11-10		
 prefs	onboarding: slackbot_joiner_onboarding_prompts_used	2026-11-10		
 prefs	onboarding: slackbot_joiner_onboarding_redirected_to_big_mode	2026-11-10		
@@ -57583,6 +57595,7 @@ prefs	team: slackbot_ai_channel_settings_access	2026-11-10
 prefs	team: slackbot_ai_fedramp_web_search_consented	2026-11-10		
 prefs	team: slackbot_ai_fedramp_web_search_enabled	2026-11-10		
 prefs	team: slackbot_ai_memory_enabled	2026-12-09		
+prefs	team: slackbot_ai_previews_enabled	2026-12-18		
 prefs	team: slackbot_ai_voice_mode_enabled	2026-11-10		
 prefs	team: slackbot_ai_web_search_enabled	2026-11-10		
 prefs	team: slackbot_ai_web_search_link_speedbump_enabled	2026-11-10		
