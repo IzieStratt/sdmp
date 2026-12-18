@@ -1503,6 +1503,7 @@ BaseContextBarSalesforceChannelLinkedPrivateIcon
 BaseContextBarSharedContent
 BaseContextBarV2
 BaseConvertToPrivateModal
+BaseConvertToPublicModal
 BaseCopyCodeBlockContextMenuTrigger
 BaseCreateRecordView
 BaseCropPreview
@@ -1552,8 +1553,11 @@ BaseEditProfileUploadPreview
 BaseEditRecordView
 BaseEditWorkspacesModal
 BaseEmailInvitesForm
+BaseEmbeddedAttachmentMedia
 BaseEmbedIframeContainer
 BaseEmojiGroup
+BaseEmojiHandyReactions
+BaseEmojiListEmptyState
 BaseEmojiMenuTrigger
 BaseEndDmDialog
 BaseEntity
@@ -1705,6 +1709,7 @@ BaseMissingChannel
 BaseMissingMember
 BaseMissingTeam
 BaseModal
+BaseModalBulkSendDrafts
 BaseModalContainer
 BaseMpimForeword
 BaseMrkdwn
@@ -1836,6 +1841,7 @@ BaseSlackbotSidebarUnreadsToggleButton
 BaseSlackbotSummarizeButton
 BaseSlackbotTabContent
 BaseSlackConnectWelcomeModalNonDismissible
+BaseStaticFile
 BaseStepProfile
 BaseStepTeamName
 BaseSubtaskContextMenu
@@ -2408,7 +2414,6 @@ ChannelAnalyticsExport
 ChannelArchiveMessage
 ChannelArchiveSuggestionBanner
 ChannelAvatarStack
-ChannelCanvasPreviewContext
 ChannelConfigsTable
 ChannelConfigsTableEmptyState
 ChannelConfigsTableHeader
@@ -3304,7 +3309,6 @@ ConvertMpimToPrivateChannelModal
 ConvertMpimToPrivateChannelModalContents
 ConvertToLimitedModal
 ConvertToLimitedModalContents
-ConvertToPublicModal
 CoordinateAudioPlaybackGlobally
 CopyableField
 CopyActionCell
@@ -3616,6 +3620,7 @@ DefaultSender
 DefaultTranslationLanguagePref
 DefaultWorkflowSpeedbumpModal
 DefaultWrappedFormValue
+DeferredChannelPlaceholder
 DegradedBanner
 DegradedBannerLoadMessagesLink
 DelaySummary
@@ -3904,7 +3909,7 @@ DraggableFileGalleryImageFile
 DraggableFolderTabPeek
 DraggableMessageFile
 DraggableMrkdwnLink
-DraggableOverflowMenuTabItem
+DraggableOverflowMenuTabItemBase
 DraggableTabItem
 DraggableUnifiedFileResult
 DraggableWorkObjectEntity
@@ -4135,7 +4140,6 @@ EmailToCaseErrorDialog
 EmailUserEntity
 EmbeddedAiHuddleFeedbackCard
 EmbeddedAiSectionMenuFromTemplate
-EmbeddedAttachmentMedia
 EmbeddedAudioPlaceholder
 EmbeddedAudioUnfurl
 EmbeddedCanvasModalPlaceholder
@@ -4208,13 +4212,11 @@ EmojiAutocompleteWrapper
 EmojiButton
 EmojiDebugScores
 EmojiHandyReaction
-EmojiHandyReactions
 EmojiIcon
 EmojiImpl
 EmojiList
 EmojiListEmojiButton
 EmojiListEmojiItem
-EmojiListEmptyState
 EmojiListGroupItem
 EmojiListNoResults
 EmojiListRow
@@ -4964,6 +4966,8 @@ ForwardingSpeedBump
 ForwardNotificationModal
 ForYouCard
 fragment
+FragmentNudgeButton
+FragmentNudges
 FrameworkContext
 FreemiumPrimaryCTA
 FreeTeamsAllFeaturesModal
@@ -5171,6 +5175,7 @@ getInvalidRecipientTeamCopy
 getInvitationTypeColumnText
 getInviteErrorText
 getInvitesSummaryList
+getLabel
 getLabelText
 getLabsSection
 getLanguageRegionSection
@@ -5894,6 +5899,7 @@ HuddleSwitchModal
 HuddleSystemMessageIcon
 HuddleSystemScreenPickerMenu
 HuddleTabs
+HuddleTabsV2
 HuddleThreadBanner
 HuddleThreadButton
 HuddleThreads
@@ -6247,6 +6253,7 @@ KanbanColumnOrderContext
 KanbanColumnOrderProvider
 keepEmoticonsUnbroken
 KeepHiddenChannelsCheckbox
+KeepWorkflowsPosting
 KeptConversationFace
 KeptConversationIdentity
 KeyboardAccessibleEmojiButton
@@ -6899,6 +6906,7 @@ McpToolSummaryDetails
 McpToolTypeDefaultRow
 McUserInput
 MeasureContainer
+MeasuredScrollbar
 MediaContent
 MediaFileSearchJustification
 MediaFileThumbnail
@@ -7055,6 +7063,7 @@ MemberName
 MemberOrganizationEntity
 MemberOrganizationField
 MemberPile
+MemberPill
 MemberProfileBaseEntity
 MemberProfileButtons
 MemberProfileCard
@@ -7408,7 +7417,6 @@ MobileWorkspaceActionsView
 Modal
 ModalBackButton
 ModalBulkDeleteDrafts
-ModalBulkSendDrafts
 ModalCloseButton
 ModalCloseIconButton
 ModalContainerContext
@@ -8289,6 +8297,7 @@ PrefOverridesSidePanel
 PrefsDialog
 PrefsSchemaPage
 PrefsSearchInput
+PrefsSearchResults
 PrefsSectionAccessibility
 PrefsSectionAdvanced
 PrefsSectionAudioAndVideo
@@ -8366,11 +8375,13 @@ PriorityToast
 PriorityVipBadge
 PrivacyBlurredForeword
 PrivacyMessageScope
+PrivacyModeAudienceSwitch
 PrivacyModeAutoDetectPref
 PrivacyModeAvatarPlaceholder
 PrivacyModeBanner
 PrivacyModeDefaultAudiencePref
 PrivacyModeExternalAckModal
+PrivacyModeMinibar
 PrivacyModeMount
 PrivacyModeRevealContext
 PrivacyModeRevealProvider
@@ -8378,7 +8389,6 @@ PrivacyModeSenderMark
 PrivacyModeSettingsMenu
 PrivacyModeShortcutPref
 PrivacyModeStandInFilters
-PrivacyModeStatusLine
 PrivacyPolicyStatement
 PrivacyRevealScope
 PrivacyUnblurHeaderButton
@@ -9480,12 +9490,12 @@ renderSuggestions
 renderSummary
 renderSupportEmail
 renderSurfaceSourcesSharingCheckbox
-renderSvgFor
 renderTabActions
 renderTabbedContent
 renderTabContents
 renderTable
 renderTabPage
+renderTabs
 renderTagMaybe
 renderTask
 renderTaskRowPreview
@@ -10524,6 +10534,7 @@ ShareSearchAnswerModal
 ShareShortcut
 ShareSkill
 ShareSkillButton
+ShareThreadIntoCanvasButton
 ShareWidgetModalInner
 ShareWorkflowModal
 ShareWorkflowModalPane
@@ -11906,7 +11917,6 @@ StartTrialModalSpeedBump
 StartTrialStartedModalSpeedBump
 StatefulElement
 StateKey
-StaticFile
 StaticOmniswitcher
 StaticSelectElement
 StatsByEntityContainer
@@ -12915,6 +12925,7 @@ UnknownSegmentPreview
 UnknownTypeImpression
 UnlimitedPermissionsSection
 UnmappedBuilderAlert
+UnpinMessagePreview
 UnpublishSpeedbumpModal
 UnpublishWorkflowModal
 UnreadBanner
