@@ -67,3 +67,15 @@ test('ui strings skip minified code caught between two quotes', async () => {
   assert.equal(looksLikeCode(':wave: Hi there, we changed your font to your language\\u2019s default.'), false);
   assert.equal(looksLikeCode('The ReactIs.isAsyncMode() alias has been deprecated, and will be removed in React 17+. Update your code to use ReactIs.isConcurrentMode() instead.'), false);
 });
+
+test('extras: message schema fields from the validator pointers', async () => {
+  const { scanMessageFields } = await import('../src/extras.mjs');
+  const root = '#/additionalProperties/additionalProperties/anyOf/0/anyOf/2';
+  const msg = Array.from({ length: 50 }, (_, i) => `"${root}/properties/attachments/anyOf/0/items/properties/f${i}/type"`).join(',');
+  const js = `${msg},"${root}/properties/attachments/anyOf/0/items/properties/message_blocks/anyOf/0/items/properties/ts/anyOf/1/type","${root}/properties/subtype/type","#/properties/attachments/anyOf/0/items/type","#/properties/files/type"`;
+  const out = new Set(); scanMessageFields(js, (v) => out.add(v));
+  assert.ok(out.has('attachments.message_blocks.ts') && out.has('subtype') && out.has('attachments.f0'));
+  assert.equal(out.has('files') || out.has('attachments'), false); // the file-root schema is not the message schema
+  const few = new Set(); scanMessageFields('"#/a/properties/attachments/type","#/a/properties/ts/type"', (v) => few.add(v));
+  assert.equal(few.size, 0);
+});

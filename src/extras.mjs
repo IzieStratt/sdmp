@@ -108,6 +108,7 @@ const SHORTCUT = /^(?:(?:mod|ctrl|cmd|command|shift|alt|opt|option|meta)\+)+[^"\
 const CATEGORIES = [
   'errors', 'scopes', 'slash-commands', 'dev-commands', 'analytics-events', 'workflow', 'notification-types', 'trace-spans', 'icons',
   'shortcuts', 'feature-flags', 'ui-strings', 'enums', 'ai-enums', 'mcp-enums', 'blockkit-enums', 'block-registry', 'design-tokens', 'paths', 'hosts',
+  'message-fields',
 ];
 // ---- Block Kit renderer registry ------------------------------------------------------------------------------------------------
 // Each renderer is registered as R()({type:"x",component:()=>Comp,processProps:e=>(0,W)(e)}), where W camelCases the block's fields.
@@ -190,6 +191,29 @@ export function finishBlockRegistry(lines) {
   return out;
 }
 
+// ---- message schema fields --------------------------------------------------------------------------------------------------
+// The client checks stored messages with a compiled JSON-schema validator, and every check carries its schema pointer as a string:
+// "#/additionalProperties/additionalProperties/anyOf/0/anyOf/2/properties/attachments/anyOf/0/items/properties/children/type".
+// Other schemas in the same file have an `attachments` property too (files, one at the file's root), each with a handful of checks,
+// so the message schema is the root with the most checks under `attachments`. Every pointer under that root becomes a dotted field
+// path with the anyOf/items/type steps dropped: "subtype", "attachments.children", "attachments.message_blocks.ts" (and the same
+// fields under `whisper_attachments`). A new field on messages or attachments (forwards, unfurls, quotes) shows up here even when no
+// code reads it by name yet.
+const SCHEMA_PTR = /"#((?:\/[\w$-]+)*?)\/properties\/attachments(?:\/[\w$-]+)*"/g;
+export function scanMessageFields(js, add) {
+  if (!js.includes('/properties/attachments/')) return;
+  const count = new Map();
+  for (const m of js.matchAll(SCHEMA_PTR)) count.set(m[1], (count.get(m[1]) ?? 0) + 1);
+  const [root, n] = [...count].sort((a, b) => b[1] - a[1])[0] ?? [];
+  if (!root || n < 50) return; // an empty root would take in every schema in the file
+  const head = `"#${root}/properties/`;
+  for (let i = js.indexOf(head); i !== -1; i = js.indexOf(head, i + 1)) {
+    const parts = js.slice(i + 2 + root.length, js.indexOf('"', i + 2)).split('/');
+    const chain = parts.flatMap((x, j) => (x === 'properties' && parts[j + 1] ? [parts[j + 1]] : []));
+    if (chain.length) add(chain.join('.'));
+  }
+}
+
 export const emptyExtras = () => Object.fromEntries(CATEGORIES.map((c) => [c, new Set()]));
 
 export function extractExtras(js, into = emptyExtras()) {
@@ -227,6 +251,7 @@ export function extractExtras(js, into = emptyExtras()) {
   }
   for (const m of js.matchAll(/\btype:"([a-z_]+)"/g)) if (BLOCK_TYPE.test(m[1]) && m[1].length > 3) add('blockkit-enums', `type=${m[1]}`);
   scanBlockRegistry(js, (v) => add('block-registry', v));
+  scanMessageFields(js, (v) => add('message-fields', v));
   // design-system CSS variables (--dt_color-..., --dt_static_space-...); a trailing '-' is a prefix used to build names, not a token
   for (const m of js.matchAll(/(--dt_[a-z0-9]+(?:[_-][a-z0-9]+)*)(?![\w-])/g)) add('design-tokens', m[1]);
   // quoted internal page/endpoint paths ("/admin/billing", "/customize/slackbot") and the slack-owned hosts the client talks to
