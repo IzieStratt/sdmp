@@ -173,9 +173,10 @@ ai.alpha.surfaces.deleteVersion: file_id, version_id
 ai.alpha.surfaces.editText: base_version_id, file_id, new_text, old_text
 ai.alpha.surfaces.generateActionDraft: action, card_context, file_id
 ai.alpha.surfaces.getCommentPin: file_id, thread_ts
-ai.alpha.surfaces.getContent: file_id, version_id
+ai.alpha.surfaces.getContent: file_id, supports_slack_images, version_id
 ai.alpha.surfaces.getData: file_id, source
 ai.alpha.surfaces.getDraft: thread_ts, version
+ai.alpha.surfaces.getImage: file_id, image_file_id
 ai.alpha.surfaces.getSourcesShared: file_id
 ai.alpha.surfaces.listVersions: file_id
 ai.alpha.surfaces.openCardComment: card_id, card_title, file_id
@@ -451,7 +452,6 @@ enterprise.teams.prefs.get: team
 enterprise.usergroups.teams.get: search_term, sort_dir, usergroup
 enterprise.usergroups.teams.remove: teams, usergroup
 enterprise.usergroups.teams.setProvisioning: auto_provision, team, usergroup
-enterprise.users.admin.addUser: enterprise_token, team, user_ids
 enterprise.users.admin.setRestricted: user
 enterprise.users.admin.setStatus: status, user
 enterprise.users.admin.setUltraRestricted: user
@@ -839,7 +839,6 @@ sharedInvites.getLink: emails, message
 sharedInvites.revoke: id
 signin.confirmCode: code, email, intent, token
 signup.confirmEmail: confirmation_type, email, entry_point, intent, locale
-slackAi.permissions.getForUser: permissions
 slackbot.artifacts.list: cursor
 slackbot.mcp.callTool: arguments, executor_id, service_type, tool_name
 slackbot.mcp.discover: server_url

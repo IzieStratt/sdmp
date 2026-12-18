@@ -611,8 +611,6 @@ AgenticIaFeedbackModal
 AgenticIANav
 AgenticIANavContent
 AgenticIANavListHeader
-AgenticNavDivider
-AgenticNavTitle
 AgentIcon
 AgenticProfileArea
 AgenticProfileButton
@@ -883,7 +881,6 @@ AnimatedLauncherError
 AnimationPref
 AnnotationCanvasReactionBar
 AnnotationGutterViewInner
-AnnounceHuddleReaction
 AnnounceOnMount
 AnnouncerAPIContext
 AnnouncerAPIProvider
@@ -1384,6 +1381,7 @@ BaseAllUnreadsSectionFilter
 BaseAllUnreadsSortMenu
 BaseAnalyticsApps
 BaseAnalyticsChannels
+BaseAnnounceHuddleReaction
 BaseAppActionsDialog
 BaseAppActionsDialogItem
 BaseAppBadge
@@ -1570,6 +1568,7 @@ BaseEmojiGroup
 BaseEmojiHandyReactions
 BaseEmojiListEmptyState
 BaseEmojiMenuTrigger
+BaseEmojiPickerStickyHeader
 BaseEndDmDialog
 BaseEntity
 BaseEntityColumnEditor
@@ -1607,6 +1606,7 @@ BaseFileEntityUserMention
 BaseFileGallerySpan
 BaseFilePreview
 BaseFilePublicUrlDialog
+BaseFileSnippet
 BaseFilesTimeseries
 BaseFileViewer
 BaseFileViewerContainer
@@ -1628,6 +1628,8 @@ BaseGroupByHeaderName
 BaseGroupedFileListSkeleton
 BaseHelpChannelEmailAddressModal
 BaseHuddleAVVideoPane
+BaseHuddleCameraPreviewMenu
+BaseHuddleEmojiMenuTrigger
 BaseHuddleInThreadSpeedBumpModalBase
 BaseHuddleInviteButton
 BaseHuddleMiniplayerHeader
@@ -1635,9 +1637,12 @@ BaseHuddleOverflowButton
 BaseHuddleOverflowTooltip
 BaseHuddlePeerNames
 BaseHuddlePlaceholderForChildWindow
+BaseHuddleQuickEmojiPicker
+BaseHuddleReactionList
 BaseHuddlesPermissionSubtitle
 BaseHuddleStatus
 BaseHuddleThreadBroadcastRow
+BaseHuddleVideoBackgroundMenu
 BaseIcon
 BaseImageCrop
 BaseImageElement
@@ -1647,6 +1652,7 @@ BaseInvitationsExplorer
 BaseInviteButton
 BaseInviteMemberToChannelDialog
 BaseInviteSenderName
+BaseInviteTile
 BaseInviteTypeRadioLabel
 BaseInviteTypeScreen
 BaseKeyboardNavigableList
@@ -1698,6 +1704,7 @@ BaseMediaVideo
 BaseMemberAnalyticsDisabledAlert
 BaseMemberGuestChannelsField
 BaseMemberPhoneField
+BaseMemberProfileFields
 BaseMembersTableHeader
 BaseMessage
 BaseMessageActionsContainer
@@ -1736,6 +1743,7 @@ BaseOnboardingTasksSidebarMenuLink
 BaseOutdatedBrowserBanner
 BaseOutdatedDesktopOsBanner
 BasePasskeyPromoBanner
+BasePeerTile
 BasePeerTileList
 BasePendingRequestAlert
 BasePerformanceMonitor
@@ -1748,6 +1756,7 @@ BasePostingPreferences
 BasePostUnfurl
 BasePrefsSectionSidebar
 BasePresence
+BasePresentedItemsPane
 BasePrivateChannelPrompt
 BaseProfileImagePreview
 BaseQuickReactionActions
@@ -2269,6 +2278,8 @@ CanvasLinkUrlInput
 CanvasMemberHovercard
 CanvasMention
 CanvasMermaid
+CanvasMermaidDrawing
+CanvasMermaidImage
 CanvasMermaidPreviewImage
 CanvasMermaidPreviewLazy
 CanvasMermaidViewerModal
@@ -4249,7 +4260,6 @@ EmojiPickerFooter
 EmojiPickerInput
 EmojiPickerPopover
 EmojiPickerPreview
-EmojiPickerStickyHeader
 EmojiPickerWithContextProvider
 EmojiPref
 EmojiSkinTonePicker
@@ -4590,6 +4600,7 @@ FieldFormatOptions
 FieldGroup
 FieldHints
 FieldLimitAlertBanner
+FieldMultiSelectV2
 FieldNameConflictAlert
 FieldOptionsMenuItem
 FieldRadio
@@ -4718,7 +4729,6 @@ FilesList
 FilesListItem
 FileSlugRichTextLabel
 FilesMetaTextWrapper
-FileSnippet
 FileSource
 FileSourceItem
 FileSourceRow
@@ -5024,7 +5034,6 @@ GantryNavigationMenu
 GdriveCreateModal
 GeneralFolderDetailItem
 GeneralNetworkWarning
-generateCustomTooltipEl
 GeneratedWindowDocumentTitle
 GenerateInsightsButton
 GenerateInsightsCoachmark
@@ -5619,6 +5628,7 @@ HomeHeaderMenuTrigger
 HomeTabContent
 HomeUnreadDotPreferences
 HorizontalContentRule
+HostDrawFrameNudge
 HostDrawWindow
 HostDrawWindowWithActiveHuddle
 hostTransients
@@ -5669,8 +5679,8 @@ HuddleBroadcastMsgText
 HuddleButtonMenu
 HuddleButtonMenuItem
 HuddleCameraButton
-HuddleCameraPreviewMenu
 HuddleCameraPreviewMenuItem
+HuddleCameraToggleButton
 HuddleCanvasFooter
 HuddleChannelHeaderButton
 HuddleChannelHeaderButtonWrapper
@@ -5694,7 +5704,6 @@ HuddleCopyLinkMenuItem
 HuddleDeleteSummaryMenuItemInner
 HuddleDragOverlay
 HuddleEditTopicMenuItem
-HuddleEmojiMenuTrigger
 HuddleErrorBoundary
 HuddleErrorModal
 HuddleEventLog
@@ -5735,11 +5744,6 @@ HuddleInviteNotAMember
 HuddleInviteOrStartModal
 HuddleInviteStartModal
 HuddleInviteSuggestionTabs
-HuddleInviteWindow
-HuddleInviteWindowAvatar
-HuddleInviteWindowContent
-HuddleInviteWindowText
-HuddleInviteWindowTitlebar
 HuddleInviteWindowWithPreview
 HuddleInviteWindowWithPreviewContent
 HuddleInviteWindowWithPreviewDeviceButton
@@ -5776,6 +5780,7 @@ HuddleMeetingReminder
 HuddleMessage
 HuddleMetaEvent
 HuddleMicIcon
+HuddleMicToggleButton
 HuddleMicVolumeIndicator
 HuddleMiniPanel
 HuddleMiniPanelMounter
@@ -5808,13 +5813,11 @@ HuddlePopoverReaction
 HuddlePreviewTitleBar
 HuddlePromptRow
 HuddlePromptRows
-HuddleQuickEmojiPicker
 HuddleQuickSwitcherIcon
 HuddleReactionBubble
 HuddleReactionEffects
 HuddleReactionExplosionLayer
 HuddleReactionFloatUpLayer
-HuddleReactionList
 HuddleReactionsPref
 HuddleReactionsReadOutPref
 HuddleReactionsSoundPref
@@ -5960,7 +5963,6 @@ HuddleTrialEntryPointModal
 HuddleTrialProBanner
 HuddleTrialStartCoachmark
 HuddleUnsupportedAlert
-HuddleVideoBackgroundMenu
 HuddleVideoStrip
 HuddleViewItemHeader
 HuddleViewSwitcher
@@ -6207,7 +6209,6 @@ InvitesSummaryList
 InviteTeamCoachmark
 InviteTeammatesSpeedBump
 InviteTeammatestModalTip
-InviteTile
 InviteTileButton
 InviteToChannelSummary
 InviteToWorkspaceModal
@@ -7095,7 +7096,6 @@ MemberProfileCard
 MemberProfileCardFullProfileLink
 MemberProfileCardVerifiedFooter
 MemberProfileField
-MemberProfileFields
 MemberProfileHoverBanner
 MemberProfileHoverCard
 MemberProfileHoverCardCanvasBanner
@@ -7160,11 +7160,13 @@ MenuItemGroup
 MenuItemHeaderComponent
 MenuItemIconComponent
 MenuItemLabel
+MenuItemWrapper
 MenuSeparatorComponent
 MenuTrigger
 MenuTriggerButton
 MergedByText
 MermaidCardActions
+MermaidPreviewPicture
 MermaidScreenReaderSource
 Message
 MessageActionButton
@@ -8065,6 +8067,7 @@ ParticipantList
 ParticipantListItem
 ParticipantModal
 ParticipantsModalView
+PartnerOnlyInviteNotice
 PartyEmojiAnimation
 PasskeyErrorAlert
 PasskeyPromoBanner
@@ -8105,7 +8108,6 @@ PeekTriggerContext
 PeekTriggerContextProvider
 PeekTriggerContextProviderIfAbsent
 PeekView
-PeerTile
 PeerVideoElementWrapper
 PendingAgentsTable
 PendingAgentsTableEmptyState
@@ -8349,7 +8351,6 @@ PresenceDescription
 PresencePromptDialog
 PresenceToggle
 presentConversationBody
-PresentedItemsPane
 PresetMenu
 PresetOption
 PreviewAttachments
@@ -10071,7 +10072,7 @@ ScheduleMessageTimePicker
 ScheduleSendMenu
 ScheduleSendTrigger
 ScheduleTab
-SchemaObject
+SchemaObjectSelect
 SchemaRenderer
 SCIMAlert
 ScMpdmConversionConnectionBulkModalWrapper
@@ -10654,7 +10655,10 @@ SidebarMenuHeader
 SidebarMenuHeaderCloseButton
 SidebarMenuHeaderMegaphone
 SidebarMenuItem
+SidebarModeBar
+SidebarModeBarContent
 SidebarModeMenu
+SidebarModeTitle
 SidebarNavLink
 SidebarPopout
 SidebarPresetCard
@@ -11053,6 +11057,7 @@ SingerMeetingConsentLine
 SingerMeetingConsentNote
 SingerMeetingDetails
 SingerMeetingDetectionLeadContent
+SingerMeetingDetectionMuted
 SingerMeetingDetectionRing
 SingerMeetingDetectionRow
 SingerMeetingDisclosureCaption
@@ -11295,8 +11300,6 @@ SkillSetSources
 SkillSetTitleEditor
 SkillSetToggleCoachmarkView
 SkillSetVerifiedTitleBadge
-SkillShareConsentCard
-SkillShareConsentModal
 SkillShareLinkFooterButton
 SkillShareLinkModal
 SkillShareSuggestionActions
@@ -12086,6 +12089,7 @@ StyledChannelTabPanel
 SubcomponentPosition
 SubcomponentPositionProvider
 Submenu
+SubmenuWrapper
 SubmitButton
 SubPrefCheckbox
 SubSectionSeparator
@@ -12356,7 +12360,9 @@ TaskV2StateIcon
 TaskV2Title
 TaskV2WaitingActions
 TaskV2WaitingBanner
+TbdChatEarlierMessages
 TbdChatViewSourceLink
+TbdChatWelcome
 TbdClient
 TbdClientOnboarding
 TbdConversation
@@ -14022,6 +14028,7 @@ wrapAppHomeBlock
 wrapChildBlocks
 wrapInPlaceItem
 wrapInProvider
+wrapMenuItem
 WrappedAutoClog
 WrappedConnectAppModal
 WrappedInSalesforceKitContainer
@@ -14033,6 +14040,7 @@ WrappedWithAnnouncerAPI
 Wrapper
 WrapperElement
 wrapRemovable
+wrapSubmenuWithOwnProps
 wrapViewBlock
 wrapWarningText
 wrapWithAppMentionImpression

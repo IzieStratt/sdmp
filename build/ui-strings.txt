@@ -219,7 +219,7 @@ $ {amount} USD
 % in private channels
 % in public channels
 %cTip: This selector is causing unnecessary re-renders. Consider using a shallow equality check or empty constants. Note that deeper equality checks come with added performance cost.
-&&e&&!xs.has(l)&&(xs.add(l),decideSpokenHandoff(i,e,void 0,isSingerCodingHandoffGoAheadWords(e)?
+&&e&&!xg.has(l)&&(xg.add(l),decideSpokenHandoff(i,e,void 0,isSingerCodingHandoffGoAheadWords(e)?
 &Finish signing in
 &Leave
 &Remove
@@ -429,7 +429,7 @@ $ {amount} USD
 , {unreadCount, plural, =1 {# unread} other {# unreads}}
 ,counter:0,seen:new Map,cycles:e?.cycles??
 ,e.includeFieldLabel??!1);break;case l.LS.CONVERT_VARIABLE:this.convertVariable_(e.recordId,e.fieldLabel,e.fieldApiName??
-,onChange:u?V:void 0,placeholder:u?
+,onChange:u?G:void 0,placeholder:u?
 ,onClick:j?b:void 0,onKeyDown:j?N:void 0,role:j?
 ,onClick:k?b:void 0,onKeyDown:k?N:void 0,role:k?
 ,onClickPrimaryAction:a?void 0:t,primaryActionHref:a?
@@ -441,6 +441,7 @@ $ {amount} USD
 . Build with -sASSERTIONS for more info.
 . Is it in a supported JavaScript type (String, Blob, ArrayBuffer, etc) ?
 . Permissions will be applied automatically on this date.
+. Search for them by name.
 . Skipping it!
 . To send only the new message, remove it from the request under Advanced.
 . Use the Call summary skill.
@@ -629,15 +630,14 @@ $ {amount} USD
 9:30
 : Rebooting...
 :(B?(0,x.SR)(i,U):void 0)??
+:(F?(0,x.SR)(t,O):void 0)??
 :(L?(0,S.SR)(t,!1):void 0)??
-:(O?(0,x.SR)(t,F):void 0)??
-:(P?(0,S.SR)(t,!1):void 0)??
 :(U?(0,w.SR)(i,B):void 0)??
 :(ad?(0,eD.SR)(ek,ao):void 0)??
 :(ad?(0,eO.SR)(eA,ac):void 0)??
-:(eB?(0,eN.SR)(z,!1):void 0)??
 :(eG?(0,ex.SR)(Z,eW):void 0)??
-:(ez?(0,eR.SR)(z,eV):void 0)??
+:(eU?(0,eN.SR)(z,!1):void 0)??
+:(eV?(0,eR.SR)(z,ez):void 0)??
 :(x?(0,C.SR)(t,P):void 0)??
 :G instanceof RegExp?
 :H instanceof RegExp?
@@ -682,10 +682,9 @@ $ {amount} USD
 :void 0,role:X?
 :void 0,role:Z?
 :void 0,skipDoneDialog:!0,buttonClassName:t?
-:void 0,skipDoneDialog:!0,buttonClassName:z?
 :void 0,subHeadingClassName:tJ,titleImage:tX,className:tf?
 :void 0,wrapperClassName:eM?
-:void 0,wrapperClassName:tB?
+:void 0,wrapperClassName:tU?
 :void 0:e.header?
 :void 0:isHuddlesBackgroundWorkerSupported()?
 :wave: Hello, all!
@@ -2298,7 +2297,6 @@ Adds or updates an existing Salesforce organization
 Adds org users to a team
 Adds record summaries to the store
 Adds the meeting name and a countdown beside Slack\u2019s icon.
-Adds the next page of one kind
 Adds the next page of the brain
 Adds the workflows in this channel to who can post, up to 100 people and workflows in all. If some workflows don\u2019t fit, make room and add them as specific people.
 Adds you as an editor of this skill.
@@ -7583,6 +7581,7 @@ Could not load more threads for the Find Threads pane
 Could not load notified message
 Could not load preview
 Could not load the demo wiki
+Could not load the full app profile for the agent DM welcome
 Could not load the productivity apps
 Could not load the thread for the media viewer
 Could not load threads for the Find Threads pane
@@ -9640,6 +9639,7 @@ Don\u2019t show me again in this workspace
 Don\u2019t show me this again
 Don\u2019t show this again
 Don\u2019t show this message again.
+Don\u2019t suggest for {app}
 Don\u2019t suggest translating {locale}
 Don\u2019t turn off
 Don\u2019t use
@@ -10593,6 +10593,7 @@ Enter a full email address
 Enter a link to a Google Doc, Google Slides, or uploaded Google Drive file.
 Enter a link to the docs, not a webhook link.
 Enter a message link
+Enter a name
 Enter a name for the agent.
 Enter a name for the category.
 Enter a name or email
@@ -13423,6 +13424,7 @@ Go to Channel
 Go to DM
 Go to Data exports
 Go to Exports
+Go to Fin
 Go to Home
 Go to Lists
 Go to My Tasks
@@ -14156,7 +14158,6 @@ Hold to talk
 Hold {fn} + left {command} to talk
 Hold {fn} + right {command} to talk
 Holding position.
-Holds each kind
 Holds one page read from the brain
 Home
 Home channel
@@ -14726,6 +14727,8 @@ Image overlay text
 Image position canceled; previous position is restored.
 Image position saved.
 Image provided without URL hash:
+Image unavailable
+Image unavailable: {description}
 Image {index}: {altText}
 Image, uploading
 Image: {altText}
@@ -15524,6 +15527,7 @@ Item in
 Item in {name}
 Item limit
 Item must be an object.
+Item navigation
 Item not found
 Item options
 Item removed
@@ -16603,7 +16607,6 @@ Load sorted channel data
 Load the agents with access to a DM or group DM
 Load the apps.profile.check of a DM notification sender other than the DM partner
 Load the asymmetric STP discount plan costs for setup
-Load the huddle runtime
 Load the members named in agent social proof
 Load the oldest unread messages of channels for sorting Unreads oldest first
 Load the sunroof agents and members a $-mention suggests
@@ -16617,7 +16620,6 @@ Loading
 Loading Agentforce agents
 Loading CSS chunk
 Loading Email-to-Case configuration experience\u2026
-Loading Pages of {kind}\u2026
 Loading Pages\u2026
 Loading Salesforce connections
 Loading Salesforce records
@@ -17820,9 +17822,9 @@ May your day be pleasant and productive
 Maybe
 Maybe Later
 Maybe attending
+Maybe automatically redeem a trial during mobile trial team creation
 Maybe automatically redeem a trial for solutions gallery
 Maybe automatically redeem an experiment trial
-Maybe automatically redeem the golden gate Biz+ reverse trial for creator guided setup
 Maybe clog search engagement clickthrough
 Maybe disable screenshare of self
 Maybe hide the green screenshare border on SSB
@@ -19425,6 +19427,7 @@ Next priority
 Next question
 Next quote
 Next recommendation
+Next reminder
 Next request
 Next slide
 Next step
@@ -20532,7 +20535,6 @@ Number-typed values are deprecated for jQuery.fn.css(
 Numbered List
 Numbered list item
 Numbered list style
-Numbers the per-kind call now out
 OAuth 2.0
 OAuth 2.0 settings
 OAuth Scopes
@@ -21052,6 +21054,7 @@ Open a conversation in a new window
 Open a data_visualization block in a new window
 Open a file channel from sidebar
 Open a record to view details and conversations, right in Slack
+Open a rendered canvas mermaid diagram in the full-size viewer
 Open a thread
 Open a window to pick a OneDrive file, either in a channel or composer
 Open a workspace
@@ -22573,6 +22576,7 @@ Previous priority
 Previous question
 Previous quote
 Previous recommendation
+Previous reminder
 Previous request
 Previous resolution
 Previous slide
@@ -23445,7 +23449,6 @@ Records a mounted remote camera video element and its rendered width
 Records created
 Records tab switches and navigations within those tab switches
 Records that a page could not be read from the brain
-Records that the next page of one kind
 Records that the next page of the brain
 Records the Slackbot conversation a navigation landed on
 Records the calendar-first onboarding kickoff thread for this session
@@ -24493,7 +24496,7 @@ Resolve Conversation
 Resolve all threads
 Resolve all threads and reactions?
 Resolve or unresolve a review thread on a loaded code channel pull request
-Resolve the SSB screen thumbnails and the index of the screen being shared
+Resolve surface image
 Resolve the merge conflicts between {prUrl} and its base branch, then push the fix.
 Resolve thread
 Resolve threads that aren\u2019t needed anymore. Once you do, they\u2019ll end up right here.
@@ -24508,6 +24511,7 @@ Resolved {date} at {time}.
 Resolving channel name to ID
 Resolving conversation
 Resource A says X, but Resource B says Y, so you should understand that there is no definite answer.
+Resource not found
 Resources
 Resources in this channel can only be updated by a Channel Manager.
 Resources in this channel can only be updated by the Channel Creator or Workspace Admins/Owner.
@@ -25366,7 +25370,6 @@ Screens could not be fetched
 Screenshare
 Screenshare border added
 Screenshare border removed
-Screenshare stop: stream ended
 Screenshare zoom controls
 Screensharing didn\u2019t work well
 Screenshot
@@ -25854,6 +25857,9 @@ See what\u2019s available to make your workday more pleasant and productive.
 See what\u2019s been going on since you joined.
 See what\u2019s happening in your workspace
 See what\u2019s next and get help preparing for meetings, right from Slackbot.
+See where this came from
+See where this came from: {fact}
+See where this came from: {fact} (opens in a new tab)
 See why businesses trust Slack over other collaboration tools
 See yesterday
 See your daily schedule from Slack
@@ -27210,7 +27216,6 @@ Show More Files
 Show More Pages
 Show More Skills
 Show More Tabs
-Show More {kind}
 Show New Activity
 Show Pinned
 Show Reply
@@ -27292,6 +27297,7 @@ Show deleted statuses and stages
 Show description
 Show details
 Show details for {count, plural, =1 {# object} other {# objects}}
+Show earlier messages
 Show edits
 Show email preview
 Show everything
@@ -27403,6 +27409,7 @@ Show text previews of linked websites
 Show that moving a message into a thread failed
 Show the answer
 Show the facts
+Show the main chat
 Show the off-shift blocker without expiring workspace credentials
 Show the work object in a synced state
 Show thread
@@ -27466,7 +27473,6 @@ Shows a Slackbot-in-channels educational nudge under a channel message, if the u
 Shows a verified badge in the skill directory.
 Shows a verified badge on this skill set.
 Shows the flexpane profile for humans or messages for bots
-Shows the next few pages of a group in the wiki side column, past the ones it shows
 Showtime
 Shutter priority
 Side effect from processChanges caused TextChangeQueue to rerun unexpectedly (non-fatal)
@@ -28065,6 +28071,7 @@ Slackbot (personal AI companion)
 Slackbot (personal AI teammate)
 Slackbot AI
 Slackbot AI permission not granted after provisioning; falling back to legacy
+Slackbot AI permission resolve failed
 Slackbot Chime session stopped
 Slackbot MCP connect start failed
 Slackbot MCP discover probe failed
@@ -29171,7 +29178,6 @@ Starts on a schedule, when Salesforce records change
 Starts on a schedule, when out-of-date Salesforce records are found
 Starts reading one page from the brain
 Starts reading the first page of the brain
-Starts reading the next page of one kind
 Starts reading the next page of the brain
 Starts when Do Not Disturb status is changed
 Starts when a Salesforce channel is created
@@ -30502,7 +30508,7 @@ The file type you attempted to upload is not supported
 The finish line: deals you\u2019ve signed and won with your team.
 The first row of your .csv file should be the name of each column.
 The first row of your file should be column names. Be sure to include 
-The flagged fact and its message go to {agentName}\u2019s test set.
+The flagged fact, where it came from and the items around it go to {agentName}\u2019s test set.
 The floor is yours, {firstName}.
 The following actions will be performed:
 The following categories of customer data will be stored at rest in a data center within the customer\u2019s selected region as of the date data residency is enabled:
@@ -30983,6 +30989,7 @@ These checks failed on #{number}: {failing}. Please fix them.
 These columns can\u2019t be used as variables: {columnList}.
 These commits can\u2019t be shown apart from changes merged in from {base}.
 These commits don\u2019t change any files.
+These email addresses
 These fields can\u2019t be shown while the field they depend on is set to a variable. To map them, select a specific value instead.
 These fields must be filled out by your prospective leads. Last name is always a required field.
 These files couldn\u2019t be uploaded. Try again: {names}.
@@ -34632,9 +34639,6 @@ View skill
 View skill details
 View skill set
 View skill set details
-View source message
-View source message: {fact}
-View source message: {fact} (opens in a new tab)
 View sources
 View state has been transformed
 View subtask details
@@ -35748,6 +35752,7 @@ Without signing in
 Witty
 Woman waving hello
 Won stage
+Won\u2019t suggest for {app}
 Word file icon
 Word or phrase
 Words go here 
@@ -37136,6 +37141,7 @@ Your admin has restricted who can create canvases, so you can\u2019t make a copy
 Your admin has restricted who can create skills, so you can\u2019t make a copy of this skill.
 Your admin has restricted who can edit canvases.
 Your admin has restricted who can edit lists.
+Your admin has restricted who can leave this type of channel.
 Your admin has to review this first.
 Your admin has to review this invite to {name} first.
 Your admin has turned off adding skills from share links, so you can\u2019t add this skill.
@@ -37747,7 +37753,7 @@ ZoomAudioDevice (Virtual)
 \xd7{multiplier, number}
 \xf7
 ]:void 0)??(t?P[e??
-]:void 0)??(z?eU[H??
+]:void 0)??(z?eB[H??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
 _blank_
 _finalizeFirstBoot called, but we have already done this before. This is a progamming error.
@@ -40847,9 +40853,9 @@ in H.insert?
 in a&&a.templateKey?
 in a?a.layouts?.compact?.title?.text:void 0)??
 in e&&e.disallowedFiles?
-in e&&lF.has(e.type??
+in e&&lH.has(e.type??
 in e.insert?
-in e?!!(a&&((0,t6.A)(e.url)||(0,tP.VH)(e?.url??
+in e?!!(a&&((0,t7.A)(e.url)||(0,tL.VH)(e?.url??
 in e?!!(r&&((0,G.A)(e.url)||(0,b.VH)(e?.url??
 in ev&&ev.is_shared?
 in n&&n.templateKey?
@@ -45040,6 +45046,7 @@ zzz
 {count, plural, =1 {The step is done} other {All # steps done}}
 {count, plural, =1 {The transcript will also be shared with an app.} other {The transcript will also be shared with # apps.}}
 {count, plural, =1 {They\u2019re not on this workspace, so they\u2019ll be added as a channel visitor.} other {They\u2019re not on this workspace, so they\u2019ll be added as channel visitors.}}
+{count, plural, =1 {This email address} other {These email addresses}} can\u2019t be invited here. Search for people from approved organizations by name.
 {count, plural, =1 {This member} other {These # members}} will have the {roleName} role in:
 {count, plural, =1 {This person hasn\u2019t} other {None of these people have}} connected their GitHub account to Slack.
 {count, plural, =1 {This person looks like they\u2019re a coworker} other {These people look like they\u2019re coworkers}}:
@@ -46116,9 +46123,9 @@ zzz
 {numberUnreads} new replies
 {numberUnreads} new {numberUnreads, plural, =1 {reply} other {replies}}
 {numberUnreads} new {numberUnreads, plural, =1 {reply} other {replies}}, show thread
-{number}, View source message: {fact}
-{number}, View source message: {fact} (opens in a new tab)
 {number}, line: {line}
+{number}, see where this came from: {fact}
+{number}, see where this came from: {fact} (opens in a new tab)
 {num} characters maximum
 {n} of {m}
 {objectLabel} configuration was added

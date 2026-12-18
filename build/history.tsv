@@ -426,7 +426,7 @@ ai-features	agent_card_url	2026-12-10
 ai-features	agent_channel	2026-11-10		
 ai-features	agent_channel_agent_mention	2026-12-01		
 ai-features	agent_channel_header	2026-11-10		
-ai-features	agent_channel_origin_status_	2026-12-16	2026-12-17	2026-12-17
+ai-features	agent_channel_origin_status_	2026-12-16		
 ai-features	agent_channel_thread_naming	2026-11-10		
 ai-features	agent_channel_unfurl	2026-11-10	2026-12-17	2026-12-17
 ai-features	agent_channel_welcome	2026-11-10		
@@ -1415,7 +1415,7 @@ ai-features	create_skill_set	2026-11-10
 ai-features	create_task_with_slackbot	2026-11-10		
 ai-features	create_with_slackbot	2026-11-10		
 ai-features	crm_assistant	2026-11-10		
-ai-features	crm_onboarding_resolve_slackbot_permission	2026-11-10		
+ai-features	crm_onboarding_resolve_slackbot_permission	2026-11-10	2026-12-18	2026-12-18
 ai-features	custom_agents_browser	2026-12-02		
 ai-features	custom_prompt	2026-11-10		
 ai-features	custom_prompt_feedback_button	2026-11-10	2026-11-20	2026-11-20
@@ -4416,7 +4416,13 @@ analytics-event-ids	263: external_limited_members_modal	2026-11-10
 analytics-event-ids	263: share_channel_modal	2026-11-10		
 analytics-event-ids	264	2026-11-10		
 analytics-event-ids	265	2026-11-10		
+analytics-event-ids	2655	2026-12-18		
+analytics-event-ids	2656	2026-12-18		
+analytics-event-ids	2657	2026-12-18		
+analytics-event-ids	2658	2026-12-18		
+analytics-event-ids	2659	2026-12-18		
 analytics-event-ids	266	2026-11-10		
+analytics-event-ids	2660	2026-12-18		
 analytics-event-ids	2661	2026-12-16		
 analytics-event-ids	2662	2026-12-16		
 analytics-event-ids	2663	2026-12-16		
@@ -5075,6 +5081,11 @@ analytics-event-ids	700473	2026-12-11
 analytics-event-ids	700486	2026-12-15		
 analytics-event-ids	700487	2026-12-15		
 analytics-event-ids	700488	2026-12-15		
+analytics-event-ids	700493	2026-12-18		
+analytics-event-ids	700494	2026-12-18		
+analytics-event-ids	700495	2026-12-18		
+analytics-event-ids	700496	2026-12-18		
+analytics-event-ids	700497	2026-12-18		
 analytics-event-ids	7226	2026-11-10	2026-11-30	2026-12-01
 analytics-event-ids	730	2026-11-10		
 analytics-event-ids	750	2026-11-10		
@@ -12076,6 +12087,7 @@ api-methods	ai.alpha.surfaces.getCommentPin	2026-12-17
 api-methods	ai.alpha.surfaces.getContent	2026-10-19		
 api-methods	ai.alpha.surfaces.getData	2026-10-19		
 api-methods	ai.alpha.surfaces.getDraft	2026-11-21		
+api-methods	ai.alpha.surfaces.getImage	2026-12-18		
 api-methods	ai.alpha.surfaces.getSourcesShared	2026-10-24		
 api-methods	ai.alpha.surfaces.listVersions	2026-10-22		
 api-methods	ai.alpha.surfaces.openCardComment	2026-10-19		
@@ -13254,7 +13266,7 @@ api-methods	signup.confirmCode	2026-10-23
 api-methods	signup.confirmEmail	2026-10-19		
 api-methods	signup.createTeam	2026-10-23		
 api-methods	signup.getGroup	2026-10-23		
-api-methods	slackAi.permissions.getForUser	2026-10-23		
+api-methods	slackAi.permissions.getForUser	2026-10-23	2026-12-18	2026-12-18
 api-methods	slackConnect.domain.setPrimary	2026-10-23		
 api-methods	slackbot.artifacts.list	2026-12-08		
 api-methods	slackbot.mcp.callTool	2026-10-19		
@@ -13900,6 +13912,7 @@ api-methods-upstream	ai.alpha.surfaces.getCommentPin	2026-12-17
 api-methods-upstream	ai.alpha.surfaces.getContent	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.getData	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.getDraft	2026-11-21		
+api-methods-upstream	ai.alpha.surfaces.getImage	2026-12-18		
 api-methods-upstream	ai.alpha.surfaces.getSourcesShared	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.listVersions	2026-11-10		
 api-methods-upstream	ai.alpha.surfaces.openCardComment	2026-11-10		
@@ -14376,7 +14389,7 @@ api-methods-upstream	enterprise.tos.admin.get	2026-11-10
 api-methods-upstream	enterprise.usergroups.teams.get	2026-11-10		
 api-methods-upstream	enterprise.usergroups.teams.remove	2026-11-10		
 api-methods-upstream	enterprise.usergroups.teams.setProvisioning	2026-11-10		
-api-methods-upstream	enterprise.users.admin.addUser	2026-12-15		
+api-methods-upstream	enterprise.users.admin.addUser	2026-12-15	2026-12-18	2026-12-18
 api-methods-upstream	enterprise.users.admin.removeUser	2026-11-10		
 api-methods-upstream	enterprise.users.admin.setAdmin	2026-11-10		
 api-methods-upstream	enterprise.users.admin.setOwner	2026-11-10		
@@ -15012,7 +15025,7 @@ api-methods-upstream	signup.checkSignupDomains	2026-11-10
 api-methods-upstream	signup.confirmEmail	2026-11-10		
 api-methods-upstream	signup.createTeam	2026-11-10		
 api-methods-upstream	signup.getGroup	2026-11-10	2026-12-04	2026-12-05
-api-methods-upstream	slackAi.permissions.getForUser	2026-11-10		
+api-methods-upstream	slackAi.permissions.getForUser	2026-11-10	2026-12-18	2026-12-18
 api-methods-upstream	slackConnect.domain.setPrimary	2026-11-10		
 api-methods-upstream	slackbot.artifacts.list	2026-12-08		
 api-methods-upstream	slackbot.mcp.callTool	2026-11-10		
@@ -23019,8 +23032,8 @@ components	AgenticIANav	2026-10-23
 components	AgenticIANavContent	2026-10-23		
 components	AgenticIANavListHeader	2026-12-14		
 components	AgenticIaFeedbackModal	2026-12-14		
-components	AgenticNavDivider	2026-12-14		
-components	AgenticNavTitle	2026-12-14		
+components	AgenticNavDivider	2026-12-14	2026-12-18	2026-12-18
+components	AgenticNavTitle	2026-12-14	2026-12-18	2026-12-18
 components	AgenticProfileArea	2026-10-23		
 components	AgenticProfileButton	2026-10-23		
 components	AgenticRequestsSection	2026-12-14		
@@ -23194,7 +23207,7 @@ components	AnimatedLauncherError	2026-12-14
 components	AnimationPref	2026-10-23		
 components	AnnotationCanvasReactionBar	2026-10-23		
 components	AnnotationGutterViewInner	2026-10-23		
-components	AnnounceHuddleReaction	2026-10-23		
+components	AnnounceHuddleReaction	2026-10-23	2026-12-18	2026-12-18
 components	AnnounceOnMount	2026-12-14		
 components	AnnouncerAPIContext	2026-10-23		
 components	AnnouncerAPIProvider	2026-10-23		
@@ -23769,6 +23782,7 @@ components	BaseAllUnreadsSectionFilter	2026-10-23
 components	BaseAllUnreadsSortMenu	2026-10-23		
 components	BaseAnalyticsApps	2026-10-23		
 components	BaseAnalyticsChannels	2026-10-23		
+components	BaseAnnounceHuddleReaction	2026-12-18		
 components	BaseAppActionsDialog	2026-10-23		
 components	BaseAppActionsDialogItem	2026-10-23		
 components	BaseAppBadge	2026-10-23		
@@ -23971,6 +23985,7 @@ components	BaseEmojiGroup	2026-10-23
 components	BaseEmojiHandyReactions	2026-12-18		
 components	BaseEmojiListEmptyState	2026-12-18		
 components	BaseEmojiMenuTrigger	2026-12-17		
+components	BaseEmojiPickerStickyHeader	2026-12-18		
 components	BaseEndDmDialog	2026-10-23		
 components	BaseEnterpriseSearchHeroBanner	2026-10-23	2026-11-07	2026-11-07
 components	BaseEntity	2026-10-23		
@@ -24010,6 +24025,7 @@ components	BaseFileEntityUserMention	2026-10-23
 components	BaseFileGallerySpan	2026-12-17		
 components	BaseFilePreview	2026-12-18		
 components	BaseFilePublicUrlDialog	2026-10-23		
+components	BaseFileSnippet	2026-12-18		
 components	BaseFileUploadBannerCancelButton	2026-10-23	2026-11-02	2026-11-03
 components	BaseFileViewer	2026-10-23		
 components	BaseFileViewerContainer	2026-10-23		
@@ -24032,6 +24048,8 @@ components	BaseGroupByHeaderName	2026-12-14
 components	BaseGroupedFileListSkeleton	2026-11-09		
 components	BaseHelpChannelEmailAddressModal	2026-10-23		
 components	BaseHuddleAVVideoPane	2026-12-14		
+components	BaseHuddleCameraPreviewMenu	2026-12-18		
+components	BaseHuddleEmojiMenuTrigger	2026-12-18		
 components	BaseHuddleInThreadSpeedBumpModalBase	2026-10-23		
 components	BaseHuddleInviteButton	2026-10-23		
 components	BaseHuddleMilesDavisCoachmark	2026-10-23	2026-12-13	2026-12-14
@@ -24040,12 +24058,15 @@ components	BaseHuddleOverflowButton	2026-12-14
 components	BaseHuddleOverflowTooltip	2026-12-14		
 components	BaseHuddlePeerNames	2026-12-14		
 components	BaseHuddlePlaceholderForChildWindow	2026-12-14		
+components	BaseHuddleQuickEmojiPicker	2026-12-18		
+components	BaseHuddleReactionList	2026-12-18		
 components	BaseHuddleReactjiExplosionCoachmark	2026-10-23	2026-11-07	2026-11-07
 components	BaseHuddleRemoveAgentMenuItem	2026-11-11	2026-12-13	2026-12-14
 components	BaseHuddleScheduleExternalEduBanner	2026-10-23	2026-11-07	2026-11-07
 components	BaseHuddleStatus	2026-11-03		
 components	BaseHuddleThreadAiNotesAutostartNudge	2026-10-23	2026-11-07	2026-11-07
 components	BaseHuddleThreadBroadcastRow	2026-12-18		
+components	BaseHuddleVideoBackgroundMenu	2026-12-18		
 components	BaseHuddlesPermissionSubtitle	2026-12-14		
 components	BaseIcon	2026-10-23		
 components	BaseImForeword	2026-10-23		
@@ -24058,6 +24079,7 @@ components	BaseInvitationsExplorer	2026-10-23
 components	BaseInviteButton	2026-10-23		
 components	BaseInviteMemberToChannelDialog	2026-10-23		
 components	BaseInviteSenderName	2026-10-23		
+components	BaseInviteTile	2026-12-18		
 components	BaseInviteTypeRadioLabel	2026-10-23		
 components	BaseInviteTypeScreen	2026-10-23		
 components	BaseKeyboardNavigableList	2026-10-23		
@@ -24112,6 +24134,7 @@ components	BaseMeetSlackbotModalContents	2026-10-23	2026-12-17	2026-12-17
 components	BaseMemberAnalyticsDisabledAlert	2026-10-23		
 components	BaseMemberGuestChannelsField	2026-12-14		
 components	BaseMemberPhoneField	2026-12-14		
+components	BaseMemberProfileFields	2026-12-18		
 components	BaseMembersTableHeader	2026-11-04		
 components	BaseMessage	2026-10-23		
 components	BaseMessageActionsContainer	2026-10-23		
@@ -24154,6 +24177,7 @@ components	BaseOnedriveErrorModals	2026-10-23	2026-12-18	2026-12-18
 components	BaseOutdatedBrowserBanner	2026-12-14		
 components	BaseOutdatedDesktopOsBanner	2026-12-14		
 components	BasePasskeyPromoBanner	2026-11-07		
+components	BasePeerTile	2026-12-18		
 components	BasePeerTileList	2026-12-14		
 components	BasePendingRequestAlert	2026-12-14		
 components	BasePerformanceMonitor	2026-10-23		
@@ -24172,6 +24196,7 @@ components	BasePostingPermissionsSubtitle	2026-12-14
 components	BasePostingPreferences	2026-12-14		
 components	BasePrefsSectionSidebar	2026-10-23		
 components	BasePresence	2026-11-03		
+components	BasePresentedItemsPane	2026-12-18		
 components	BasePrivateChannelPrompt	2026-10-23		
 components	BaseProfileImagePreview	2026-10-23		
 components	BasePromoDiscountEndModal	2026-10-23	2026-11-07	2026-11-07
@@ -24770,6 +24795,8 @@ components	CanvasLinkUrlInput	2026-10-23
 components	CanvasMemberHovercard	2026-11-09		
 components	CanvasMention	2026-10-23		
 components	CanvasMermaid	2026-10-23		
+components	CanvasMermaidDrawing	2026-12-18		
+components	CanvasMermaidImage	2026-12-18		
 components	CanvasMermaidPreview	2026-10-23	2026-12-18	2026-12-18
 components	CanvasMermaidPreviewImage	2026-12-18		
 components	CanvasMermaidPreviewLazy	2026-11-04		
@@ -26983,7 +27010,7 @@ components	EmojiPickerFooter	2026-10-23
 components	EmojiPickerInput	2026-10-23		
 components	EmojiPickerPopover	2026-10-23		
 components	EmojiPickerPreview	2026-10-23		
-components	EmojiPickerStickyHeader	2026-10-23		
+components	EmojiPickerStickyHeader	2026-10-23	2026-12-18	2026-12-18
 components	EmojiPickerWithContextProvider	2026-10-23		
 components	EmojiPref	2026-10-23		
 components	EmojiSkinTonePicker	2026-10-23		
@@ -27348,6 +27375,7 @@ components	FieldFormatOptions	2026-10-23
 components	FieldGroup	2026-10-23		
 components	FieldHints	2026-10-23		
 components	FieldLimitAlertBanner	2026-10-23		
+components	FieldMultiSelectV2	2026-12-18		
 components	FieldNameConflictAlert	2026-10-23		
 components	FieldOptionsMenuItem	2026-10-23		
 components	FieldRadio	2026-10-23		
@@ -27473,7 +27501,7 @@ components	FileShareTabsSection	2026-11-14
 components	FileSidebarContextMenu	2026-10-23		
 components	FileSize	2026-10-23		
 components	FileSlugRichTextLabel	2026-10-23		
-components	FileSnippet	2026-10-23		
+components	FileSnippet	2026-10-23	2026-12-18	2026-12-18
 components	FileSource	2026-12-14		
 components	FileSourceItem	2026-10-23		
 components	FileSourceRow	2026-10-23		
@@ -28066,6 +28094,7 @@ components	HomeTabNudge	2026-10-23	2026-11-07	2026-11-07
 components	HomeTabNudgeCoachmark	2026-10-23	2026-11-07	2026-11-07
 components	HomeUnreadDotPreferences	2026-10-23		
 components	HorizontalContentRule	2026-10-23		
+components	HostDrawFrameNudge	2026-12-18		
 components	HostDrawWindow	2026-10-23		
 components	HostDrawWindowWithActiveHuddle	2026-12-16		
 components	HourGlassIllustration	2026-10-23		
@@ -28118,8 +28147,9 @@ components	HuddleBroadcastMsgText	2026-10-23
 components	HuddleButtonMenu	2026-10-23		
 components	HuddleButtonMenuItem	2026-10-23		
 components	HuddleCameraButton	2026-10-23		
-components	HuddleCameraPreviewMenu	2026-10-23		
+components	HuddleCameraPreviewMenu	2026-10-23	2026-12-18	2026-12-18
 components	HuddleCameraPreviewMenuItem	2026-10-23		
+components	HuddleCameraToggleButton	2026-12-18		
 components	HuddleCanvasFooter	2026-10-23		
 components	HuddleChannelHeaderButton	2026-10-23		
 components	HuddleChannelHeaderButtonWrapper	2026-10-23		
@@ -28143,7 +28173,7 @@ components	HuddleCopyLinkMenuItem	2026-10-23
 components	HuddleDeleteSummaryMenuItemInner	2026-10-23		
 components	HuddleDragOverlay	2026-10-23		
 components	HuddleEditTopicMenuItem	2026-10-23		
-components	HuddleEmojiMenuTrigger	2026-10-23		
+components	HuddleEmojiMenuTrigger	2026-10-23	2026-12-18	2026-12-18
 components	HuddleEmojiMenuTriggerAbsoluteBottomPosition	2026-10-23	2026-12-16	2026-12-16
 components	HuddleErrorBoundary	2026-10-23		
 components	HuddleErrorModal	2026-10-23		
@@ -28187,11 +28217,11 @@ components	HuddleInviteNotAMember	2026-10-23
 components	HuddleInviteOrStartModal	2026-10-23		
 components	HuddleInviteStartModal	2026-10-23		
 components	HuddleInviteSuggestionTabs	2026-10-23		
-components	HuddleInviteWindow	2026-10-23		
-components	HuddleInviteWindowAvatar	2026-10-23		
-components	HuddleInviteWindowContent	2026-10-23		
-components	HuddleInviteWindowText	2026-10-23		
-components	HuddleInviteWindowTitlebar	2026-10-23		
+components	HuddleInviteWindow	2026-10-23	2026-12-18	2026-12-18
+components	HuddleInviteWindowAvatar	2026-10-23	2026-12-18	2026-12-18
+components	HuddleInviteWindowContent	2026-10-23	2026-12-18	2026-12-18
+components	HuddleInviteWindowText	2026-10-23	2026-12-18	2026-12-18
+components	HuddleInviteWindowTitlebar	2026-10-23	2026-12-18	2026-12-18
 components	HuddleInviteWindowWithPreview	2026-10-23		
 components	HuddleInviteWindowWithPreviewContent	2026-10-23		
 components	HuddleInviteWindowWithPreviewDeviceButton	2026-10-23		
@@ -28230,6 +28260,7 @@ components	HuddleMeetingReminder	2026-12-14
 components	HuddleMessage	2026-10-23		
 components	HuddleMetaEvent	2026-10-23		
 components	HuddleMicIcon	2026-10-23		
+components	HuddleMicToggleButton	2026-12-18		
 components	HuddleMicVolumeIndicator	2026-10-23		
 components	HuddleMilesDavisCoachmark	2026-10-23	2026-12-13	2026-12-14
 components	HuddleMiniPanel	2026-10-23		
@@ -28268,13 +28299,13 @@ components	HuddlePopoverReaction	2026-10-23
 components	HuddlePreviewTitleBar	2026-10-23		
 components	HuddlePromptRow	2026-12-14		
 components	HuddlePromptRows	2026-12-14		
-components	HuddleQuickEmojiPicker	2026-10-23		
+components	HuddleQuickEmojiPicker	2026-10-23	2026-12-18	2026-12-18
 components	HuddleQuickSwitcherIcon	2026-10-23		
 components	HuddleReactionBubble	2026-10-23		
 components	HuddleReactionEffects	2026-10-23		
 components	HuddleReactionExplosionLayer	2026-10-23		
 components	HuddleReactionFloatUpLayer	2026-10-23		
-components	HuddleReactionList	2026-10-23		
+components	HuddleReactionList	2026-10-23	2026-12-18	2026-12-18
 components	HuddleReactionsPref	2026-10-23		
 components	HuddleReactionsReadOutPref	2026-12-14		
 components	HuddleReactionsSoundPref	2026-12-14		
@@ -28380,7 +28411,7 @@ components	HuddleTrialEntryPointModal	2026-10-23
 components	HuddleTrialProBanner	2026-10-23		
 components	HuddleTrialStartCoachmark	2026-10-23		
 components	HuddleUnsupportedAlert	2026-10-23		
-components	HuddleVideoBackgroundMenu	2026-10-23		
+components	HuddleVideoBackgroundMenu	2026-10-23	2026-12-18	2026-12-18
 components	HuddleVideoStrip	2026-10-23		
 components	HuddleViewItemHeader	2026-10-23		
 components	HuddleViewSwitcher	2026-10-23		
@@ -28680,7 +28711,7 @@ components	InviteTeamCoachmark	2026-12-14
 components	InviteTeammatesBanner	2026-10-23	2026-11-07	2026-11-07
 components	InviteTeammatesSpeedBump	2026-10-23		
 components	InviteTeammatestModalTip	2026-10-23		
-components	InviteTile	2026-10-23		
+components	InviteTile	2026-10-23	2026-12-18	2026-12-18
 components	InviteTileButton	2026-10-23		
 components	InviteToChannelSummary	2026-10-23		
 components	InviteToWorkspaceModal	2026-10-23		
@@ -29601,7 +29632,7 @@ components	MemberProfileCard	2026-10-23
 components	MemberProfileCardFullProfileLink	2026-10-23		
 components	MemberProfileCardVerifiedFooter	2026-10-23		
 components	MemberProfileField	2026-10-23		
-components	MemberProfileFields	2026-10-23		
+components	MemberProfileFields	2026-10-23	2026-12-18	2026-12-18
 components	MemberProfileHoverBanner	2026-10-23		
 components	MemberProfileHoverCard	2026-10-23		
 components	MemberProfileHoverCardCanvasBanner	2026-10-23		
@@ -29668,12 +29699,14 @@ components	MenuItemGroup	2026-10-23
 components	MenuItemHeaderComponent	2026-10-23		
 components	MenuItemIconComponent	2026-10-23		
 components	MenuItemLabel	2026-10-23		
+components	MenuItemWrapper	2026-12-18		
 components	MenuOptionButton	2026-10-23	2026-12-18	2026-12-18
 components	MenuSeparatorComponent	2026-10-23		
 components	MenuTrigger	2026-10-23		
 components	MenuTriggerButton	2026-10-23		
 components	MergedByText	2026-12-14		
 components	MermaidCardActions	2026-10-23		
+components	MermaidPreviewPicture	2026-12-18		
 components	MermaidScreenReaderSource	2026-10-23		
 components	Message	2026-10-23		
 components	MessageActionButton	2026-10-23		
@@ -30577,6 +30610,7 @@ components	ParticipantList	2026-10-23
 components	ParticipantListItem	2026-10-23		
 components	ParticipantModal	2026-10-23		
 components	ParticipantsModalView	2026-10-23		
+components	PartnerOnlyInviteNotice	2026-12-18		
 components	PartyEmojiAnimation	2026-10-23		
 components	PassThrough	2026-10-23		
 components	PasskeyErrorAlert	2026-10-23		
@@ -30619,7 +30653,7 @@ components	PeekTriggerContext	2026-10-23
 components	PeekTriggerContextProvider	2026-10-23		
 components	PeekTriggerContextProviderIfAbsent	2026-11-07		
 components	PeekView	2026-10-23		
-components	PeerTile	2026-10-23		
+components	PeerTile	2026-10-23	2026-12-18	2026-12-18
 components	PeerTileList	2026-10-23	2026-12-13	2026-12-14
 components	PeerVideoElementWrapper	2026-10-23		
 components	PendingAgentsTable	2026-10-23		
@@ -30900,7 +30934,7 @@ components	Presence	2026-10-23	2026-11-02	2026-11-03
 components	PresenceDescription	2026-12-14		
 components	PresencePromptDialog	2026-10-23		
 components	PresenceToggle	2026-11-10		
-components	PresentedItemsPane	2026-10-23		
+components	PresentedItemsPane	2026-10-23	2026-12-18	2026-12-18
 components	PresetMenu	2026-12-15		
 components	PresetOption	2026-12-17		
 components	PrevIcon	2026-10-23	2026-10-29	2026-10-29
@@ -32082,7 +32116,8 @@ components	ScheduledStatusToast	2026-10-23
 components	ScheduledTriggerForm	2026-10-23		
 components	ScheduledTriggerRunAccessHelpText	2026-10-23		
 components	ScheduledTriggerSummary	2026-10-23		
-components	SchemaObject	2026-10-23		
+components	SchemaObject	2026-10-23	2026-12-18	2026-12-18
+components	SchemaObjectSelect	2026-12-18		
 components	SchemaRenderer	2026-10-23		
 components	ScoopContainer	2026-10-23		
 components	ScopeLabel	2026-10-23		
@@ -32698,7 +32733,10 @@ components	SidebarMenuHeaderMegaphone	2026-12-14
 components	SidebarMenuHeaderPromoCta	2026-10-23	2026-11-07	2026-11-07
 components	SidebarMenuHeaderUpgradeCta	2026-10-23	2026-11-07	2026-11-07
 components	SidebarMenuItem	2026-10-23		
+components	SidebarModeBar	2026-12-18		
+components	SidebarModeBarContent	2026-12-18		
 components	SidebarModeMenu	2026-12-15		
+components	SidebarModeTitle	2026-12-18		
 components	SidebarNavLink	2026-10-23		
 components	SidebarPopout	2026-10-23		
 components	SidebarPopoutPrompt	2026-10-23	2026-11-07	2026-11-07
@@ -33123,6 +33161,7 @@ components	SingerMeetingConsentLine	2026-12-14
 components	SingerMeetingConsentNote	2026-12-14		
 components	SingerMeetingDetails	2026-11-14		
 components	SingerMeetingDetectionLeadContent	2026-12-18		
+components	SingerMeetingDetectionMuted	2026-12-18		
 components	SingerMeetingDetectionRing	2026-12-18		
 components	SingerMeetingDetectionRow	2026-12-18		
 components	SingerMeetingDisclosureCaption	2026-12-14		
@@ -33365,8 +33404,8 @@ components	SkillSetTitle	2026-10-23	2026-12-16	2026-12-16
 components	SkillSetTitleEditor	2026-12-14		
 components	SkillSetToggleCoachmarkView	2026-10-23		
 components	SkillSetVerifiedTitleBadge	2026-12-15		
-components	SkillShareConsentCard	2026-10-23		
-components	SkillShareConsentModal	2026-10-23		
+components	SkillShareConsentCard	2026-10-23	2026-12-18	2026-12-18
+components	SkillShareConsentModal	2026-10-23	2026-12-18	2026-12-18
 components	SkillShareLinkFooterButton	2026-10-23		
 components	SkillShareLinkModal	2026-10-23		
 components	SkillShareSuggestionActions	2026-11-14		
@@ -34260,6 +34299,7 @@ components	SubText	2026-10-23
 components	SubcomponentPosition	2026-10-23		
 components	SubcomponentPositionProvider	2026-10-23		
 components	Submenu	2026-10-23		
+components	SubmenuWrapper	2026-12-18		
 components	SubmitButton	2026-10-23		
 components	SubtaskContextMenu	2026-10-23	2026-11-03	2026-11-04
 components	SubtaskLimitBanner	2026-10-23		
@@ -34537,7 +34577,9 @@ components	TasksPage	2026-10-23
 components	TasksTab	2026-10-23		
 components	TasksTabContentBase	2026-12-14		
 components	TasksV2ViewHeader	2026-12-14		
+components	TbdChatEarlierMessages	2026-12-18		
 components	TbdChatViewSourceLink	2026-11-20		
+components	TbdChatWelcome	2026-12-18		
 components	TbdClient	2026-10-28		
 components	TbdClientOnboarding	2026-12-18		
 components	TbdConversation	2026-10-28		
@@ -36084,7 +36126,7 @@ components	formatTruncatedObjectList	2026-10-23
 components	formatValue	2026-10-23		
 components	formatWorkspaceNameText	2026-10-23		
 components	fragment	2026-12-14		
-components	generateCustomTooltipEl	2026-10-23		
+components	generateCustomTooltipEl	2026-10-23	2026-12-18	2026-12-18
 components	generatePillValuePreface	2026-10-23		
 components	generateRatingText	2026-10-23		
 components	generateSelectText	2026-10-23		
@@ -37816,7 +37858,9 @@ components	wrapAppHomeBlock	2026-10-23
 components	wrapChildBlocks	2026-10-23		
 components	wrapInPlaceItem	2026-11-04		
 components	wrapInProvider	2026-12-14		
+components	wrapMenuItem	2026-12-18		
 components	wrapRemovable	2026-12-16		
+components	wrapSubmenuWithOwnProps	2026-12-18		
 components	wrapViewBlock	2026-10-23		
 components	wrapWarningText	2026-10-23		
 components	wrapWithAppMentionImpression	2026-10-23		
@@ -45939,6 +45983,7 @@ error-codes	scheduling_huddle_in_past	2026-11-10
 error-codes	schema_translation_missing_primary_column	2026-11-10		
 error-codes	scope_group_not_found	2026-11-10		
 error-codes	scopes_not_allowed_on_managed_app	2026-12-12		
+error-codes	seamless_app_scopes_not_approved	2026-12-18		
 error-codes	search_failed	2026-11-10		
 error-codes	section_not_found	2026-11-10		
 error-codes	seed_failed	2026-12-10		
@@ -46389,6 +46434,7 @@ errors	cant_invite_self	2026-10-22
 errors	cant_invite_to_managed_channel	2026-10-21		
 errors	cant_leave_general	2026-10-23		
 errors	cant_leave_mandatory_shared_channel	2026-10-23		
+errors	cant_leave_permission_denied	2026-12-18		
 errors	cant_move_message	2026-12-12		
 errors	cant_move_thread_root	2026-12-12		
 errors	canvas_ai_slackbot_thread	2026-10-23	2026-10-31	2026-10-31
@@ -46506,7 +46552,7 @@ errors	create_record_view	2026-10-21
 errors	creator_guided_setup_biz_plus_day_0	2026-10-23		
 errors	creator_guided_setup_day_0	2026-10-23		
 errors	creator_setup_flow_finished	2026-10-23		
-errors	crm_onboarding_resolve_slackbot_permission	2026-10-23		
+errors	crm_onboarding_resolve_slackbot_permission	2026-10-23	2026-12-18	2026-12-18
 errors	crm_provisioning_core_completed	2026-12-18		
 errors	crm_provisioning_not_eligible	2026-10-21		
 errors	custom_message_not_allowed	2026-10-21		
@@ -46660,7 +46706,7 @@ errors	github_api_error	2026-11-24
 errors	global_login_setting_updated	2026-10-23		
 errors	gmail_send_timed_out	2026-10-21		
 errors	gmail_sender_changed	2026-10-21		
-errors	golden_gate_biz_plus_trial_redeemed	2026-11-11		
+errors	golden_gate_biz_plus_trial_redeemed	2026-11-11	2026-12-18	2026-12-18
 errors	golden_gate_plans_comparison_select	2026-10-30	2026-12-17	2026-12-17
 errors	google_auth_missing	2026-10-23		
 errors	greeting_card_modal_opened	2026-10-21		
@@ -47027,7 +47073,7 @@ errors	review_pending	2026-11-20
 errors	revise_canvas_content_creation_sources	2026-10-23		
 errors	revoke_permission_error	2026-10-21		
 errors	row_count_exceeded	2026-10-21	2026-10-27	2026-10-27
-errors	rtm_account_type_permissions_refreshed	2026-10-23		
+errors	rtm_account_type_permissions_refreshed	2026-10-23	2026-12-18	2026-12-18
 errors	sales_home_user_config_not_found	2026-10-21		
 errors	sales_hub_report_banner_click	2026-12-02		
 errors	sales_list_view_explorer_object_type_search	2026-10-23		
@@ -47376,7 +47422,7 @@ errors	workspace_directory_request_new_workspace	2026-10-23
 errors	workspace_members_export	2026-10-23		
 errors	workspace_name_step_completed	2026-10-21		
 errors	workspace_not_allowed	2026-10-23		
-experiments	a11y_bk_file_input	2026-10-23		
+experiments	a11y_bk_file_input	2026-10-23	2026-12-18	2026-12-18
 experiments	a11y_block_summary_in_label	2026-10-23		
 experiments	a11y_carousel	2026-10-23		
 experiments	a11y_decouple_at_keyboard_mode	2026-10-23		
@@ -48135,6 +48181,7 @@ experiments	hall_pass	2026-10-23
 experiments	hall_pass_sc	2026-12-05		
 experiments	happy_emails	2026-10-24		
 experiments	hash_highlight_keywords	2026-12-08		
+experiments	help_sidebar_show_go_to_fin	2026-12-18		
 experiments	hermes_3p_auth_callback_sfdc_org_validation	2026-10-23	2026-11-30	2026-12-01
 experiments	hermes_3p_auth_manage_auth_entrypoint	2026-10-23	2026-12-13	2026-12-14
 experiments	hermes_3p_data_sources	2026-10-23		
@@ -48221,6 +48268,7 @@ experiments	huddles_raised_hand_queue	2026-10-23
 experiments	huddles_recording_type	2026-10-23		
 experiments	huddles_sales_effects	2026-10-23		
 experiments	huddles_screen_picker_app_groups	2026-11-06		
+experiments	huddles_screenshare_frame_nudge	2026-12-18		
 experiments	huddles_screenshare_max_width	2026-10-23	2026-10-29	2026-10-29
 experiments	huddles_screenshare_min_frame_rate	2026-12-10	2026-12-14	2026-12-15
 experiments	huddles_screenshare_permission_refresh	2026-10-23		
@@ -48627,6 +48675,7 @@ experiments	sc_external_profile_photo	2026-11-07
 experiments	sc_guest_accept_error_copy	2026-10-23	2026-11-07	2026-11-07
 experiments	sc_invites_better_error_code	2026-12-05		
 experiments	sc_mpdm_naming	2026-10-23		
+experiments	sc_partner_only_workspaces	2026-12-18		
 experiments	sc_remove_full_access_user	2026-10-23		
 experiments	sc_thread_naming	2026-12-16		
 experiments	scdm_invite_custom_message	2026-10-23		
@@ -49104,6 +49153,7 @@ experiments	surface_external_links	2026-12-12
 experiments	surface_links	2026-10-23		
 experiments	surface_opaque_view	2026-12-09		
 experiments	surface_skill_links	2026-10-23		
+experiments	surface_slack_images	2026-12-18		
 experiments	surface_source_i18n	2026-10-23		
 experiments	surfaces_skills_unipicker	2026-10-23		
 experiments	surfaces_synth_view	2026-10-23		
@@ -49316,6 +49366,7 @@ experiments	wfb_enforce_slackbot_tasks_limit_in_dev	2026-10-23
 experiments	wfb_ergo_builder_whats_new_section	2026-12-03		
 experiments	wfb_error_messaging_ux_improvements	2026-10-23		
 experiments	wfb_export_activity_log_as_csv	2026-10-23	2026-12-03	2026-12-04
+experiments	wfb_external_trigger_templates	2026-12-18		
 experiments	wfb_hermes_trials	2026-10-23	2026-11-23	2026-11-24
 experiments	wfb_huddle_trigger	2026-10-23		
 experiments	wfb_link_preview_toggle	2026-10-23	2026-12-11	2026-12-11
@@ -49385,7 +49436,7 @@ experiments	workspace_modal_shared_invite_link_tenured_teams	2026-10-23	2026-12-
 experiments	workspace_signin_redirect	2026-10-23		
 experiments	workspace_switcher_improvements	2026-10-23		
 experiments	xhp_to_react_team_service_export	2026-10-23		
-experiments-upstream	a11y_bk_file_input: on	2026-11-10		
+experiments-upstream	a11y_bk_file_input: on	2026-11-10	2026-12-18	2026-12-18
 experiments-upstream	a11y_block_summary_in_label: on	2026-11-10		
 experiments-upstream	a11y_carousel: on	2026-11-10		
 experiments-upstream	a11y_decouple_at_keyboard_mode: on	2026-11-10		
@@ -49766,7 +49817,8 @@ experiments-upstream	canvas_table_freeze_headers: on	2026-11-10
 experiments-upstream	canvas_table_of_contents: on	2026-11-10		
 experiments-upstream	canvas_type_change_under_typing: off	2026-12-17		
 experiments-upstream	canvas_unified_file_picker: on	2026-11-10		
-experiments-upstream	canvas_version_document_mismatch: on	2026-11-10		
+experiments-upstream	canvas_version_document_mismatch: on	2026-11-10	2026-12-18	2026-12-18
+experiments-upstream	canvas_version_document_mismatch: treatment	2026-12-18		
 experiments-upstream	canvas_web_perf_engine: on	2026-11-10	2026-11-13	2026-11-13
 experiments-upstream	canvas_windows_scroll_to: on	2026-11-10		
 experiments-upstream	cbm_app_details_page: on	2026-11-10		
@@ -50098,6 +50150,7 @@ experiments-upstream	hall_pass: on	2026-11-10
 experiments-upstream	hall_pass_sc: on	2026-12-05		
 experiments-upstream	happy_emails: on	2026-11-10		
 experiments-upstream	hash_highlight_keywords: on	2026-12-08		
+experiments-upstream	help_sidebar_show_go_to_fin: on	2026-12-18		
 experiments-upstream	hermes_3p_auth_callback_sfdc_org_validation: on	2026-11-10	2026-11-30	2026-12-01
 experiments-upstream	hermes_3p_auth_manage_auth_entrypoint: on	2026-11-10		
 experiments-upstream	hermes_3p_data_sources: on	2026-11-10		
@@ -50172,6 +50225,7 @@ experiments-upstream	huddles_raised_hand_queue: on	2026-11-10
 experiments-upstream	huddles_recording_type: admin_enforced_type	2026-11-10		
 experiments-upstream	huddles_sales_effects: on	2026-11-10		
 experiments-upstream	huddles_screen_picker_app_groups: on	2026-11-10		
+experiments-upstream	huddles_screenshare_frame_nudge: on	2026-12-18		
 experiments-upstream	huddles_screenshare_min_frame_rate: on	2026-12-10	2026-12-14	2026-12-15
 experiments-upstream	huddles_screenshare_permission_refresh: on	2026-11-10		
 experiments-upstream	huddles_screenshare_popout: on	2026-11-10		
@@ -50535,6 +50589,7 @@ experiments-upstream	sc_cls_inviter_error: on	2026-11-10
 experiments-upstream	sc_external_profile_photo: on	2026-11-10		
 experiments-upstream	sc_invites_better_error_code: on	2026-12-05		
 experiments-upstream	sc_mpdm_naming: on	2026-11-10		
+experiments-upstream	sc_partner_only_workspaces: on	2026-12-18		
 experiments-upstream	sc_remove_full_access_user: on	2026-11-10		
 experiments-upstream	sc_thread_naming: on	2026-12-16		
 experiments-upstream	scdm_invite_custom_message: on	2026-11-10		
@@ -50976,6 +51031,7 @@ experiments-upstream	surface_external_links: on	2026-12-12
 experiments-upstream	surface_links: on	2026-11-10		
 experiments-upstream	surface_opaque_view: on	2026-12-09		
 experiments-upstream	surface_skill_links: on	2026-11-10		
+experiments-upstream	surface_slack_images: on	2026-12-18		
 experiments-upstream	surface_source_i18n: on	2026-11-10		
 experiments-upstream	surfaces_skills_unipicker: on	2026-11-10		
 experiments-upstream	surfaces_synth_view: on	2026-11-10		
@@ -51178,6 +51234,7 @@ experiments-upstream	wfb_enforce_slackbot_tasks_limit_in_dev: on	2026-11-10
 experiments-upstream	wfb_ergo_builder_whats_new_section: on	2026-12-03		
 experiments-upstream	wfb_error_messaging_ux_improvements: treatment	2026-11-10		
 experiments-upstream	wfb_export_activity_log_as_csv: on	2026-11-10	2026-12-03	2026-12-04
+experiments-upstream	wfb_external_trigger_templates: on	2026-12-18		
 experiments-upstream	wfb_hermes_trials: on	2026-11-10	2026-11-23	2026-11-24
 experiments-upstream	wfb_huddle_trigger: on	2026-11-10		
 experiments-upstream	wfb_link_preview_toggle: on	2026-11-10	2026-12-11	2026-12-11
@@ -53298,7 +53355,7 @@ lottie-animations	lottie-huddles-confetti.json	2026-11-10
 lottie-animations	lottie-huddles-dolphin.json	2026-11-10		
 lottie-animations	lottie-huddles-duck.json	2026-11-10		
 lottie-animations	lottie-huddles-eight-ball.json	2026-12-18		
-lottie-animations	lottie-huddles-fireworks.json	2026-11-10	2026-12-09	2026-12-10
+lottie-animations	lottie-huddles-fireworks.json	2026-11-10		
 lottie-animations	lottie-huddles-gavel.json	2026-11-10		
 lottie-animations	lottie-huddles-gift.json	2026-11-10		
 lottie-animations	lottie-huddles-gong.json	2026-11-10		
@@ -53310,7 +53367,7 @@ lottie-animations	lottie-huddles-mic-drop.json	2026-11-10	2026-11-25	2026-11-25
 lottie-animations	lottie-huddles-mic_drop.json	2026-11-10	2026-11-25	2026-11-25
 lottie-animations	lottie-huddles-moneybag.json	2026-11-10		
 lottie-animations	lottie-huddles-mummy.json	2026-11-10		
-lottie-animations	lottie-huddles-new_year.json	2026-11-10	2026-12-09	2026-12-10
+lottie-animations	lottie-huddles-new_year.json	2026-11-10		
 lottie-animations	lottie-huddles-rocket.json	2026-11-10		
 lottie-animations	lottie-huddles-slackvot.json	2026-11-10		
 lottie-animations	lottie-huddles-snowball.json	2026-11-10		
@@ -53320,15 +53377,15 @@ lottie-animations	lottie-huddles-trophy.json	2026-11-10
 lottie-animations	lottie-huddles-unicorn.json	2026-11-10		
 lottie-animations	lottie-huddles-winter-clap.json	2026-11-10		
 lottie-animations	lottie-huddles-winter-dolphin.json	2026-11-10		
-lottie-animations	lottie-huddles-winter_clap.json	2026-11-10	2026-12-09	2026-12-10
-lottie-animations	lottie-huddles-winter_dolphin.json	2026-11-10	2026-12-09	2026-12-10
+lottie-animations	lottie-huddles-winter_clap.json	2026-11-10		
+lottie-animations	lottie-huddles-winter_dolphin.json	2026-11-10		
 lottie-animations	lottie-huddles-zombie-dolphin.json	2026-11-10		
 lottie-animations	lottie-huddles-zombie-ducks.json	2026-11-10		
 lottie-animations	lottie-huddles-zombie-puffy.json	2026-11-10		
 lottie-animations	lottie-huddles-zombie.json	2026-11-10		
-lottie-animations	lottie-huddles-zombie_dolphin.json	2026-11-10	2026-12-09	2026-12-10
-lottie-animations	lottie-huddles-zombie_ducks.json	2026-11-10	2026-12-09	2026-12-10
-lottie-animations	lottie-huddles-zombie_puffy.json	2026-11-10	2026-12-09	2026-12-10
+lottie-animations	lottie-huddles-zombie_dolphin.json	2026-11-10		
+lottie-animations	lottie-huddles-zombie_ducks.json	2026-11-10		
+lottie-animations	lottie-huddles-zombie_puffy.json	2026-11-10		
 lottie-animations	lottie-huddles.json	2026-11-10		
 lottie-animations	lottie-inviter-joiner-first-dm-welcome-card.json	2026-11-10	2026-11-12	2026-11-13
 lottie-animations	lottie-invites-animations.json	2026-11-10		
@@ -54370,6 +54427,525 @@ megaphones	space: workspace_menu_primary_plan_info	2026-11-10
 megaphones	space: workspace_menu_secondary_plan_info	2026-11-10		
 megaphones	space: workspace_menu_upsell	2026-11-10		
 megaphones	space: workspace_team_switcher_menu	2026-11-10		
+message-fields	_ephemeral_type	2026-12-18		
+message-fields	_hidden_reply	2026-12-18		
+message-fields	_hidden_stub	2026-12-18		
+message-fields	_ignore_dnd	2026-12-18		
+message-fields	_rxn_key	2026-12-18		
+message-fields	agentSessionTs	2026-12-18		
+message-fields	agent_session	2026-12-18		
+message-fields	agentforce_auto_reply_status	2026-12-18		
+message-fields	agentforce_help_request	2026-12-18		
+message-fields	ai_context	2026-12-18		
+message-fields	alert_type	2026-12-18		
+message-fields	app_id	2026-12-18		
+message-fields	assistant_app_thread	2026-12-18		
+message-fields	assistant_app_thread.artifacts	2026-12-18		
+message-fields	assistant_app_thread.artifacts.file_id	2026-12-18		
+message-fields	assistant_app_thread.artifacts.ts	2026-12-18		
+message-fields	assistant_app_thread.context	2026-12-18		
+message-fields	assistant_app_thread.context.canvas_id	2026-12-18		
+message-fields	assistant_app_thread.context.is_session_expired	2026-12-18		
+message-fields	assistant_app_thread.context.session_id	2026-12-18		
+message-fields	assistant_app_thread.context.thread_entry_point	2026-12-18		
+message-fields	assistant_app_thread.title	2026-12-18		
+message-fields	assistant_app_thread.title_blocks	2026-12-18		
+message-fields	attachments	2026-12-18		
+message-fields	attachments.actions	2026-12-18		
+message-fields	attachments.app_attribution	2026-12-18		
+message-fields	attachments.app_id	2026-12-18		
+message-fields	attachments.app_suggestions_app_id	2026-12-18		
+message-fields	attachments.app_unfurl_url	2026-12-18		
+message-fields	attachments.attachment_type	2026-12-18		
+message-fields	attachments.audio_duration	2026-12-18		
+message-fields	attachments.audio_html	2026-12-18		
+message-fields	attachments.audio_html_height	2026-12-18		
+message-fields	attachments.audio_html_width	2026-12-18		
+message-fields	attachments.audio_url	2026-12-18		
+message-fields	attachments.author_icon	2026-12-18		
+message-fields	attachments.author_id	2026-12-18		
+message-fields	attachments.author_link	2026-12-18		
+message-fields	attachments.author_name	2026-12-18		
+message-fields	attachments.author_subname	2026-12-18		
+message-fields	attachments.blocks	2026-12-18		
+message-fields	attachments.bot_id	2026-12-18		
+message-fields	attachments.bot_team_id	2026-12-18		
+message-fields	attachments.calendar_event	2026-12-18		
+message-fields	attachments.calendar_event.entity_id	2026-12-18		
+message-fields	attachments.calendar_event.event_link_id	2026-12-18		
+message-fields	attachments.calendar_event.icaluid	2026-12-18		
+message-fields	attachments.callback_id	2026-12-18		
+message-fields	attachments.canvas_update_canvas_id	2026-12-18		
+message-fields	attachments.canvas_update_section_ids	2026-12-18		
+message-fields	attachments.canvas_update_user_ids	2026-12-18		
+message-fields	attachments.celebration	2026-12-18		
+message-fields	attachments.celebration.date	2026-12-18		
+message-fields	attachments.celebration.user	2026-12-18		
+message-fields	attachments.channel_folder_tab_id	2026-12-18		
+message-fields	attachments.channel_folder_user_id	2026-12-18		
+message-fields	attachments.channel_id	2026-12-18		
+message-fields	attachments.channel_name	2026-12-18		
+message-fields	attachments.channel_team	2026-12-18		
+message-fields	attachments.children	2026-12-18		
+message-fields	attachments.color	2026-12-18		
+message-fields	attachments.date_unfurl_skeleton_expire	2026-12-18		
+message-fields	attachments.description	2026-12-18		
+message-fields	attachments.document_section	2026-12-18		
+message-fields	attachments.document_section.section_id	2026-12-18		
+message-fields	attachments.document_section.snippet	2026-12-18		
+message-fields	attachments.document_section.snippet.authors	2026-12-18		
+message-fields	attachments.document_section.snippet.file_ids	2026-12-18		
+message-fields	attachments.document_section.snippet.section_edited_ts	2026-12-18		
+message-fields	attachments.entity_id	2026-12-18		
+message-fields	attachments.fallback	2026-12-18		
+message-fields	attachments.fallback_to_legacy	2026-12-18		
+message-fields	attachments.fields	2026-12-18		
+message-fields	attachments.fields.short	2026-12-18		
+message-fields	attachments.fields.title	2026-12-18		
+message-fields	attachments.fields.value	2026-12-18		
+message-fields	attachments.file	2026-12-18		
+message-fields	attachments.file_access_level	2026-12-18		
+message-fields	attachments.file_id	2026-12-18		
+message-fields	attachments.files	2026-12-18		
+message-fields	attachments.filetype	2026-12-18		
+message-fields	attachments.folder_id	2026-12-18		
+message-fields	attachments.folder_ids	2026-12-18		
+message-fields	attachments.folder_item_id	2026-12-18		
+message-fields	attachments.folder_type	2026-12-18		
+message-fields	attachments.footer	2026-12-18		
+message-fields	attachments.footer_icon	2026-12-18		
+message-fields	attachments.from_hidden_wksp	2026-12-18		
+message-fields	attachments.from_url	2026-12-18		
+message-fields	attachments.guest_from_diff_wksp	2026-12-18		
+message-fields	attachments.hidden	2026-12-18		
+message-fields	attachments.hide_color	2026-12-18		
+message-fields	attachments.huddle	2026-12-18		
+message-fields	attachments.huddle.channel_id	2026-12-18		
+message-fields	attachments.huddle.team_id	2026-12-18		
+message-fields	attachments.id	2026-12-18		
+message-fields	attachments.image_bytes	2026-12-18		
+message-fields	attachments.image_height	2026-12-18		
+message-fields	attachments.image_url	2026-12-18		
+message-fields	attachments.image_width	2026-12-18		
+message-fields	attachments.invocation_id	2026-12-18		
+message-fields	attachments.is_agentforce_answer_artifacts	2026-12-18		
+message-fields	attachments.is_animated	2026-12-18		
+message-fields	attachments.is_app_unfurl	2026-12-18		
+message-fields	attachments.is_file_attachment	2026-12-18		
+message-fields	attachments.is_file_channel	2026-12-18		
+message-fields	attachments.is_forwarded	2026-12-18		
+message-fields	attachments.is_msg_unfurl	2026-12-18		
+message-fields	attachments.is_preview_pending	2026-12-18		
+message-fields	attachments.is_reply_unfurl	2026-12-18		
+message-fields	attachments.is_revoked	2026-12-18		
+message-fields	attachments.is_share	2026-12-18		
+message-fields	attachments.is_thread_root_unfurl	2026-12-18		
+message-fields	attachments.is_unfurl_skeleton	2026-12-18		
+message-fields	attachments.item_added_user_ids	2026-12-18		
+message-fields	attachments.list	2026-12-18		
+message-fields	attachments.list_record	2026-12-18		
+message-fields	attachments.list_record_id	2026-12-18		
+message-fields	attachments.list_records	2026-12-18		
+message-fields	attachments.list_schema	2026-12-18		
+message-fields	attachments.list_tombstone	2026-12-18		
+message-fields	attachments.list_view	2026-12-18		
+message-fields	attachments.list_view_id	2026-12-18		
+message-fields	attachments.mcp_app	2026-12-18		
+message-fields	attachments.media_reactions_summary	2026-12-18		
+message-fields	attachments.media_type	2026-12-18		
+message-fields	attachments.message_blocks	2026-12-18		
+message-fields	attachments.message_blocks.channel	2026-12-18		
+message-fields	attachments.message_blocks.message	2026-12-18		
+message-fields	attachments.message_blocks.team	2026-12-18		
+message-fields	attachments.message_blocks.ts	2026-12-18		
+message-fields	attachments.more	2026-12-18		
+message-fields	attachments.more_hidetext	2026-12-18		
+message-fields	attachments.more_showtext	2026-12-18		
+message-fields	attachments.mrkdwn_in	2026-12-18		
+message-fields	attachments.msg_subtype	2026-12-18		
+message-fields	attachments.original_request_id	2026-12-18		
+message-fields	attachments.original_url	2026-12-18		
+message-fields	attachments.pretext	2026-12-18		
+message-fields	attachments.preview	2026-12-18		
+message-fields	attachments.private_channel_prompt	2026-12-18		
+message-fields	attachments.prompt_app_install	2026-12-18		
+message-fields	attachments.quote	2026-12-18		
+message-fields	attachments.quote.attachment_metadata	2026-12-18		
+message-fields	attachments.quote.author_bot_id	2026-12-18		
+message-fields	attachments.quote.author_user_id	2026-12-18		
+message-fields	attachments.quote.channel_id	2026-12-18		
+message-fields	attachments.quote.is_partial	2026-12-18		
+message-fields	attachments.quote.message_ts	2026-12-18		
+message-fields	attachments.record_channel_id	2026-12-18		
+message-fields	attachments.reply_count	2026-12-18		
+message-fields	attachments.rotation	2026-12-18		
+message-fields	attachments.sales_hub	2026-12-18		
+message-fields	attachments.sales_tracker	2026-12-18		
+message-fields	attachments.salesforce_record	2026-12-18		
+message-fields	attachments.search_summary_id	2026-12-18		
+message-fields	attachments.service_icon	2026-12-18		
+message-fields	attachments.service_name	2026-12-18		
+message-fields	attachments.service_url	2026-12-18		
+message-fields	attachments.skeleton_type	2026-12-18		
+message-fields	attachments.skill	2026-12-18		
+message-fields	attachments.skill.attribution	2026-12-18		
+message-fields	attachments.skill.attribution.creator_id	2026-12-18		
+message-fields	attachments.skill.attribution.kind	2026-12-18		
+message-fields	attachments.skill.description	2026-12-18		
+message-fields	attachments.skill.id	2026-12-18		
+message-fields	attachments.skill.name	2026-12-18		
+message-fields	attachments.summary_type	2026-12-18		
+message-fields	attachments.team_name	2026-12-18		
+message-fields	attachments.text	2026-12-18		
+message-fields	attachments.thread_ts	2026-12-18		
+message-fields	attachments.thumb_height	2026-12-18		
+message-fields	attachments.thumb_tiny	2026-12-18		
+message-fields	attachments.thumb_url	2026-12-18		
+message-fields	attachments.thumb_width	2026-12-18		
+message-fields	attachments.title	2026-12-18		
+message-fields	attachments.title_link	2026-12-18		
+message-fields	attachments.ts	2026-12-18		
+message-fields	attachments.type	2026-12-18		
+message-fields	attachments.unfurl_state	2026-12-18		
+message-fields	attachments.url	2026-12-18		
+message-fields	attachments.user_auth_required	2026-12-18		
+message-fields	attachments.verbatim	2026-12-18		
+message-fields	attachments.video_html	2026-12-18		
+message-fields	attachments.video_html_height	2026-12-18		
+message-fields	attachments.video_html_width	2026-12-18		
+message-fields	attachments.video_url	2026-12-18		
+message-fields	attachments.welcome_channel_ids	2026-12-18		
+message-fields	attachments.work_object_entity	2026-12-18		
+message-fields	blocks	2026-12-18		
+message-fields	bot_id	2026-12-18		
+message-fields	bot_profile	2026-12-18		
+message-fields	canvas_original_message_ts	2026-12-18		
+message-fields	canvas_root_thread_channel_id	2026-12-18		
+message-fields	canvas_root_thread_ts	2026-12-18		
+message-fields	canvas_update_ai_summary_blocks	2026-12-18		
+message-fields	canvas_update_canvas_id	2026-12-18		
+message-fields	canvas_update_section_ids	2026-12-18		
+message-fields	canvas_update_user_ids	2026-12-18		
+message-fields	channel	2026-12-18		
+message-fields	client_msg_id	2026-12-18		
+message-fields	comment	2026-12-18		
+message-fields	content	2026-12-18		
+message-fields	crm_signal	2026-12-18		
+message-fields	delegate_sender_user_id	2026-12-18		
+message-fields	dlpCustomMessage	2026-12-18		
+message-fields	dnd_suppressed	2026-12-18		
+message-fields	document_comment	2026-12-18		
+message-fields	document_comment.authors	2026-12-18		
+message-fields	document_comment.is_archived	2026-12-18		
+message-fields	document_comment.is_visible	2026-12-18		
+message-fields	document_comment.last_seen	2026-12-18		
+message-fields	document_comment.most_recent_editor	2026-12-18		
+message-fields	document_comment.object_stubs	2026-12-18		
+message-fields	document_comment.object_stubs.channel_id	2026-12-18		
+message-fields	document_comment.object_stubs.id	2026-12-18		
+message-fields	document_comment.object_stubs.section_id	2026-12-18		
+message-fields	document_comment.object_stubs.team_id	2026-12-18		
+message-fields	document_comment.object_stubs.type	2026-12-18		
+message-fields	document_comment.section_created_ts	2026-12-18		
+message-fields	document_comment.section_edited_ts	2026-12-18		
+message-fields	document_comment.thread_id	2026-12-18		
+message-fields	document_mention	2026-12-18		
+message-fields	document_mention.file_id	2026-12-18		
+message-fields	document_mention.mentioning_user_ids	2026-12-18		
+message-fields	document_mention.section_id	2026-12-18		
+message-fields	document_unfurl	2026-12-18		
+message-fields	document_unfurl.canvas_unfurl_state	2026-12-18		
+message-fields	document_unfurl.is_unfurled	2026-12-18		
+message-fields	edited	2026-12-18		
+message-fields	file	2026-12-18		
+message-fields	file_annotation	2026-12-18		
+message-fields	file_annotation.annotation	2026-12-18		
+message-fields	file_annotation.coordinates	2026-12-18		
+message-fields	file_annotation.coordinates.x	2026-12-18		
+message-fields	file_annotation.coordinates.y	2026-12-18		
+message-fields	file_annotation.file_id	2026-12-18		
+message-fields	file_annotation.message_ts	2026-12-18		
+message-fields	file_annotation.type	2026-12-18		
+message-fields	file_annotation.user	2026-12-18		
+message-fields	file_annotation.video_timestamp	2026-12-18		
+message-fields	file_permission_status	2026-12-18		
+message-fields	files	2026-12-18		
+message-fields	folder_id	2026-12-18		
+message-fields	folder_ids	2026-12-18		
+message-fields	folder_item_id	2026-12-18		
+message-fields	function_execution_id	2026-12-18		
+message-fields	huddle_call_id	2026-12-18		
+message-fields	icons	2026-12-18		
+message-fields	icons.emoji	2026-12-18		
+message-fields	icons.image_36	2026-12-18		
+message-fields	icons.image_48	2026-12-18		
+message-fields	icons.image_64	2026-12-18		
+message-fields	icons.image_72	2026-12-18		
+message-fields	id	2026-12-18		
+message-fields	inviter	2026-12-18		
+message-fields	isDLPUserWarningError	2026-12-18		
+message-fields	isEKMError	2026-12-18		
+message-fields	isNonExistent	2026-12-18		
+message-fields	isUnhidden	2026-12-18		
+message-fields	isUnknown	2026-12-18		
+message-fields	is_auto_send	2026-12-18		
+message-fields	is_beyond_free_limit	2026-12-18		
+message-fields	is_ephemeral	2026-12-18		
+message-fields	is_locked	2026-12-18		
+message-fields	is_muted_for_bot	2026-12-18		
+message-fields	is_pending	2026-12-18		
+message-fields	is_starred	2026-12-18		
+message-fields	item_added_user_id	2026-12-18		
+message-fields	item_added_user_ids	2026-12-18		
+message-fields	join_request_id	2026-12-18		
+message-fields	join_request_user_id	2026-12-18		
+message-fields	language	2026-12-18		
+message-fields	language.is_reliable	2026-12-18		
+message-fields	language.locale	2026-12-18		
+message-fields	latest_reply	2026-12-18		
+message-fields	list_edit	2026-12-18		
+message-fields	locked_by_team_id	2026-12-18		
+message-fields	markdown_text	2026-12-18		
+message-fields	mcp_app	2026-12-18		
+message-fields	media_reactions_summary	2026-12-18		
+message-fields	media_reactions_summary.count	2026-12-18		
+message-fields	media_reactions_summary.name	2026-12-18		
+message-fields	metadata	2026-12-18		
+message-fields	moved	2026-12-18		
+message-fields	mpdm_move	2026-12-18		
+message-fields	mrkdwn	2026-12-18		
+message-fields	msg	2026-12-18		
+message-fields	name	2026-12-18		
+message-fields	no_display	2026-12-18		
+message-fields	no_notifications	2026-12-18		
+message-fields	old_name	2026-12-18		
+message-fields	pendingFiles	2026-12-18		
+message-fields	pinned_info	2026-12-18		
+message-fields	pinned_info.channel	2026-12-18		
+message-fields	pinned_info.pinned_by	2026-12-18		
+message-fields	pinned_info.pinned_ts	2026-12-18		
+message-fields	pinned_to	2026-12-18		
+message-fields	purpose	2026-12-18		
+message-fields	reactions	2026-12-18		
+message-fields	record_context	2026-12-18		
+message-fields	reminder	2026-12-18		
+message-fields	replies	2026-12-18		
+message-fields	reply_count	2026-12-18		
+message-fields	reply_user_icons	2026-12-18		
+message-fields	reply_user_icons.icon_emoji	2026-12-18		
+message-fields	reply_user_icons.icon_url	2026-12-18		
+message-fields	reply_user_icons.id	2026-12-18		
+message-fields	reply_users	2026-12-18		
+message-fields	reply_users_count	2026-12-18		
+message-fields	room_id	2026-12-18		
+message-fields	root	2026-12-18		
+message-fields	root.text	2026-12-18		
+message-fields	root.ts	2026-12-18		
+message-fields	root.type	2026-12-18		
+message-fields	saved	2026-12-18		
+message-fields	schedule	2026-12-18		
+message-fields	scheduled_huddle_id	2026-12-18		
+message-fields	showResend	2026-12-18		
+message-fields	show_agentforce_feedback	2026-12-18		
+message-fields	show_delegate_attribution	2026-12-18		
+message-fields	skipSendFailedNotification	2026-12-18		
+message-fields	slack_list	2026-12-18		
+message-fields	slack_list.list_id	2026-12-18		
+message-fields	slack_list.list_record_id	2026-12-18		
+message-fields	source_team_id	2026-12-18		
+message-fields	story_description	2026-12-18		
+message-fields	story_topic	2026-12-18		
+message-fields	story_topic.emoji	2026-12-18		
+message-fields	story_topic.label	2026-12-18		
+message-fields	streaming_state	2026-12-18		
+message-fields	subtype	2026-12-18		
+message-fields	suppress_notification	2026-12-18		
+message-fields	tab_added_user_id	2026-12-18		
+message-fields	tab_id	2026-12-18		
+message-fields	task	2026-12-18		
+message-fields	team	2026-12-18		
+message-fields	text	2026-12-18		
+message-fields	thread_name	2026-12-18		
+message-fields	thread_ts	2026-12-18		
+message-fields	topic	2026-12-18		
+message-fields	trigger_id	2026-12-18		
+message-fields	ts	2026-12-18		
+message-fields	type	2026-12-18		
+message-fields	user	2026-12-18		
+message-fields	username	2026-12-18		
+message-fields	version	2026-12-18		
+message-fields	welcome_party_user_id	2026-12-18		
+message-fields	whisper_attachments	2026-12-18		
+message-fields	whisper_attachments.actions	2026-12-18		
+message-fields	whisper_attachments.app_attribution	2026-12-18		
+message-fields	whisper_attachments.app_id	2026-12-18		
+message-fields	whisper_attachments.app_suggestions_app_id	2026-12-18		
+message-fields	whisper_attachments.app_unfurl_url	2026-12-18		
+message-fields	whisper_attachments.attachment_type	2026-12-18		
+message-fields	whisper_attachments.audio_duration	2026-12-18		
+message-fields	whisper_attachments.audio_html	2026-12-18		
+message-fields	whisper_attachments.audio_html_height	2026-12-18		
+message-fields	whisper_attachments.audio_html_width	2026-12-18		
+message-fields	whisper_attachments.audio_url	2026-12-18		
+message-fields	whisper_attachments.author_icon	2026-12-18		
+message-fields	whisper_attachments.author_id	2026-12-18		
+message-fields	whisper_attachments.author_link	2026-12-18		
+message-fields	whisper_attachments.author_name	2026-12-18		
+message-fields	whisper_attachments.author_subname	2026-12-18		
+message-fields	whisper_attachments.blocks	2026-12-18		
+message-fields	whisper_attachments.bot_id	2026-12-18		
+message-fields	whisper_attachments.bot_team_id	2026-12-18		
+message-fields	whisper_attachments.calendar_event	2026-12-18		
+message-fields	whisper_attachments.calendar_event.entity_id	2026-12-18		
+message-fields	whisper_attachments.calendar_event.event_link_id	2026-12-18		
+message-fields	whisper_attachments.calendar_event.icaluid	2026-12-18		
+message-fields	whisper_attachments.callback_id	2026-12-18		
+message-fields	whisper_attachments.canvas_update_canvas_id	2026-12-18		
+message-fields	whisper_attachments.canvas_update_section_ids	2026-12-18		
+message-fields	whisper_attachments.canvas_update_user_ids	2026-12-18		
+message-fields	whisper_attachments.celebration	2026-12-18		
+message-fields	whisper_attachments.celebration.date	2026-12-18		
+message-fields	whisper_attachments.celebration.user	2026-12-18		
+message-fields	whisper_attachments.channel_folder_tab_id	2026-12-18		
+message-fields	whisper_attachments.channel_folder_user_id	2026-12-18		
+message-fields	whisper_attachments.channel_id	2026-12-18		
+message-fields	whisper_attachments.channel_name	2026-12-18		
+message-fields	whisper_attachments.channel_team	2026-12-18		
+message-fields	whisper_attachments.children	2026-12-18		
+message-fields	whisper_attachments.color	2026-12-18		
+message-fields	whisper_attachments.date_unfurl_skeleton_expire	2026-12-18		
+message-fields	whisper_attachments.description	2026-12-18		
+message-fields	whisper_attachments.document_section	2026-12-18		
+message-fields	whisper_attachments.document_section.section_id	2026-12-18		
+message-fields	whisper_attachments.document_section.snippet	2026-12-18		
+message-fields	whisper_attachments.document_section.snippet.authors	2026-12-18		
+message-fields	whisper_attachments.document_section.snippet.file_ids	2026-12-18		
+message-fields	whisper_attachments.document_section.snippet.section_edited_ts	2026-12-18		
+message-fields	whisper_attachments.entity_id	2026-12-18		
+message-fields	whisper_attachments.fallback	2026-12-18		
+message-fields	whisper_attachments.fallback_to_legacy	2026-12-18		
+message-fields	whisper_attachments.fields	2026-12-18		
+message-fields	whisper_attachments.fields.short	2026-12-18		
+message-fields	whisper_attachments.fields.title	2026-12-18		
+message-fields	whisper_attachments.fields.value	2026-12-18		
+message-fields	whisper_attachments.file	2026-12-18		
+message-fields	whisper_attachments.file_access_level	2026-12-18		
+message-fields	whisper_attachments.file_id	2026-12-18		
+message-fields	whisper_attachments.files	2026-12-18		
+message-fields	whisper_attachments.filetype	2026-12-18		
+message-fields	whisper_attachments.folder_id	2026-12-18		
+message-fields	whisper_attachments.folder_ids	2026-12-18		
+message-fields	whisper_attachments.folder_item_id	2026-12-18		
+message-fields	whisper_attachments.folder_type	2026-12-18		
+message-fields	whisper_attachments.footer	2026-12-18		
+message-fields	whisper_attachments.footer_icon	2026-12-18		
+message-fields	whisper_attachments.from_hidden_wksp	2026-12-18		
+message-fields	whisper_attachments.from_url	2026-12-18		
+message-fields	whisper_attachments.guest_from_diff_wksp	2026-12-18		
+message-fields	whisper_attachments.hidden	2026-12-18		
+message-fields	whisper_attachments.hide_color	2026-12-18		
+message-fields	whisper_attachments.huddle	2026-12-18		
+message-fields	whisper_attachments.huddle.channel_id	2026-12-18		
+message-fields	whisper_attachments.huddle.team_id	2026-12-18		
+message-fields	whisper_attachments.id	2026-12-18		
+message-fields	whisper_attachments.image_bytes	2026-12-18		
+message-fields	whisper_attachments.image_height	2026-12-18		
+message-fields	whisper_attachments.image_url	2026-12-18		
+message-fields	whisper_attachments.image_width	2026-12-18		
+message-fields	whisper_attachments.invocation_id	2026-12-18		
+message-fields	whisper_attachments.is_agentforce_answer_artifacts	2026-12-18		
+message-fields	whisper_attachments.is_animated	2026-12-18		
+message-fields	whisper_attachments.is_app_unfurl	2026-12-18		
+message-fields	whisper_attachments.is_file_attachment	2026-12-18		
+message-fields	whisper_attachments.is_file_channel	2026-12-18		
+message-fields	whisper_attachments.is_forwarded	2026-12-18		
+message-fields	whisper_attachments.is_msg_unfurl	2026-12-18		
+message-fields	whisper_attachments.is_preview_pending	2026-12-18		
+message-fields	whisper_attachments.is_reply_unfurl	2026-12-18		
+message-fields	whisper_attachments.is_revoked	2026-12-18		
+message-fields	whisper_attachments.is_share	2026-12-18		
+message-fields	whisper_attachments.is_thread_root_unfurl	2026-12-18		
+message-fields	whisper_attachments.is_unfurl_skeleton	2026-12-18		
+message-fields	whisper_attachments.item_added_user_ids	2026-12-18		
+message-fields	whisper_attachments.list	2026-12-18		
+message-fields	whisper_attachments.list_record	2026-12-18		
+message-fields	whisper_attachments.list_record_id	2026-12-18		
+message-fields	whisper_attachments.list_records	2026-12-18		
+message-fields	whisper_attachments.list_schema	2026-12-18		
+message-fields	whisper_attachments.list_tombstone	2026-12-18		
+message-fields	whisper_attachments.list_view	2026-12-18		
+message-fields	whisper_attachments.list_view_id	2026-12-18		
+message-fields	whisper_attachments.mcp_app	2026-12-18		
+message-fields	whisper_attachments.media_reactions_summary	2026-12-18		
+message-fields	whisper_attachments.media_type	2026-12-18		
+message-fields	whisper_attachments.message_blocks	2026-12-18		
+message-fields	whisper_attachments.message_blocks.channel	2026-12-18		
+message-fields	whisper_attachments.message_blocks.message	2026-12-18		
+message-fields	whisper_attachments.message_blocks.team	2026-12-18		
+message-fields	whisper_attachments.message_blocks.ts	2026-12-18		
+message-fields	whisper_attachments.more	2026-12-18		
+message-fields	whisper_attachments.more_hidetext	2026-12-18		
+message-fields	whisper_attachments.more_showtext	2026-12-18		
+message-fields	whisper_attachments.mrkdwn_in	2026-12-18		
+message-fields	whisper_attachments.msg_subtype	2026-12-18		
+message-fields	whisper_attachments.original_request_id	2026-12-18		
+message-fields	whisper_attachments.original_url	2026-12-18		
+message-fields	whisper_attachments.pretext	2026-12-18		
+message-fields	whisper_attachments.preview	2026-12-18		
+message-fields	whisper_attachments.private_channel_prompt	2026-12-18		
+message-fields	whisper_attachments.prompt_app_install	2026-12-18		
+message-fields	whisper_attachments.quote	2026-12-18		
+message-fields	whisper_attachments.quote.attachment_metadata	2026-12-18		
+message-fields	whisper_attachments.quote.author_bot_id	2026-12-18		
+message-fields	whisper_attachments.quote.author_user_id	2026-12-18		
+message-fields	whisper_attachments.quote.channel_id	2026-12-18		
+message-fields	whisper_attachments.quote.is_partial	2026-12-18		
+message-fields	whisper_attachments.quote.message_ts	2026-12-18		
+message-fields	whisper_attachments.record_channel_id	2026-12-18		
+message-fields	whisper_attachments.reply_count	2026-12-18		
+message-fields	whisper_attachments.rotation	2026-12-18		
+message-fields	whisper_attachments.sales_hub	2026-12-18		
+message-fields	whisper_attachments.sales_tracker	2026-12-18		
+message-fields	whisper_attachments.salesforce_record	2026-12-18		
+message-fields	whisper_attachments.search_summary_id	2026-12-18		
+message-fields	whisper_attachments.service_icon	2026-12-18		
+message-fields	whisper_attachments.service_name	2026-12-18		
+message-fields	whisper_attachments.service_url	2026-12-18		
+message-fields	whisper_attachments.skeleton_type	2026-12-18		
+message-fields	whisper_attachments.skill	2026-12-18		
+message-fields	whisper_attachments.skill.attribution	2026-12-18		
+message-fields	whisper_attachments.skill.attribution.creator_id	2026-12-18		
+message-fields	whisper_attachments.skill.attribution.kind	2026-12-18		
+message-fields	whisper_attachments.skill.description	2026-12-18		
+message-fields	whisper_attachments.skill.id	2026-12-18		
+message-fields	whisper_attachments.skill.name	2026-12-18		
+message-fields	whisper_attachments.summary_type	2026-12-18		
+message-fields	whisper_attachments.team_name	2026-12-18		
+message-fields	whisper_attachments.text	2026-12-18		
+message-fields	whisper_attachments.thread_ts	2026-12-18		
+message-fields	whisper_attachments.thumb_height	2026-12-18		
+message-fields	whisper_attachments.thumb_tiny	2026-12-18		
+message-fields	whisper_attachments.thumb_url	2026-12-18		
+message-fields	whisper_attachments.thumb_width	2026-12-18		
+message-fields	whisper_attachments.title	2026-12-18		
+message-fields	whisper_attachments.title_link	2026-12-18		
+message-fields	whisper_attachments.ts	2026-12-18		
+message-fields	whisper_attachments.type	2026-12-18		
+message-fields	whisper_attachments.unfurl_state	2026-12-18		
+message-fields	whisper_attachments.url	2026-12-18		
+message-fields	whisper_attachments.user_auth_required	2026-12-18		
+message-fields	whisper_attachments.verbatim	2026-12-18		
+message-fields	whisper_attachments.video_html	2026-12-18		
+message-fields	whisper_attachments.video_html_height	2026-12-18		
+message-fields	whisper_attachments.video_html_width	2026-12-18		
+message-fields	whisper_attachments.video_url	2026-12-18		
+message-fields	whisper_attachments.welcome_channel_ids	2026-12-18		
+message-fields	whisper_attachments.work_object_entity	2026-12-18		
+message-fields	whisper_blocks	2026-12-18		
+message-fields	whisper_recipient_ids	2026-12-18		
+message-fields	whisper_text	2026-12-18		
+message-fields	workflow_id	2026-12-18		
+message-fields	x_files	2026-12-18		
 message-subtypes	a2a_card_auth_failed	2026-12-04		
 message-subtypes	a2a_credential_incomplete	2026-12-04		
 message-subtypes	a2a_credential_invalid	2026-12-04		
@@ -54437,7 +55013,7 @@ message-subtypes	agent	2026-11-10
 message-subtypes	agent_card	2026-11-10		
 message-subtypes	agent_disabled	2026-11-14		
 message-subtypes	agent_hover_card	2026-11-10		
-message-subtypes	agent_mcp_deep_link	2026-11-24		
+message-subtypes	agent_mcp_deep_link	2026-11-24	2026-12-18	2026-12-18
 message-subtypes	agent_view_added	2026-11-10		
 message-subtypes	agent_whisper	2026-11-11		
 message-subtypes	agent_whisper_attachment	2026-11-14		
@@ -54472,7 +55048,7 @@ message-subtypes	allow_channel_workspaces	2026-11-10
 message-subtypes	allow_slack_connect_channels	2026-11-10		
 message-subtypes	allowfullscreen	2026-11-10		
 message-subtypes	alpha	2026-11-10		
-message-subtypes	already_in_call	2026-12-02		
+message-subtypes	already_in_call	2026-12-02	2026-12-18	2026-12-18
 message-subtypes	already_in_workspace	2026-11-10		
 message-subtypes	already_licensed	2026-11-10		
 message-subtypes	alt	2026-11-10		
@@ -54512,7 +55088,7 @@ message-subtypes	app_unfurl_url	2026-11-10
 message-subtypes	apple	2026-11-10		
 message-subtypes	applet	2026-11-10		
 message-subtypes	approval	2026-11-24		
-message-subtypes	approve	2026-12-08		
+message-subtypes	approve	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	apps	2026-12-03		
 message-subtypes	apps_coachmark	2026-11-20		
 message-subtypes	apps_uninstalled	2026-11-10		
@@ -54543,7 +55119,7 @@ message-subtypes	audio_and_video_clips	2026-11-10
 message-subtypes	audio_connected_time	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	audio_init_possibly_failed	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	audio_init_time	2026-11-10	2026-12-01	2026-12-02
-message-subtypes	audioplace	2026-11-10		
+message-subtypes	audioplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	auth_route_creator_fallback	2026-11-10		
 message-subtypes	auth_route_email_first_create	2026-11-10		
 message-subtypes	auth_route_email_first_signin	2026-11-10		
@@ -54606,7 +55182,7 @@ message-subtypes	black	2026-11-10
 message-subtypes	black_square	2026-11-10		
 message-subtypes	blank_state_button	2026-11-10		
 message-subtypes	blob	2026-12-16		
-message-subtypes	block_id	2026-11-10		
+message-subtypes	block_id	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	blocked_by_admin	2026-11-13		
 message-subtypes	blocked_file_type	2026-12-10		
 message-subtypes	blocked_from_channel	2026-12-10		
@@ -54677,7 +55253,7 @@ message-subtypes	c50	2026-11-10	2026-12-08	2026-12-09
 message-subtypes	ca_central_1	2026-11-10		
 message-subtypes	cake	2026-11-10		
 message-subtypes	calendar	2026-11-10		
-message-subtypes	calendar_not_connected	2026-11-25		
+message-subtypes	calendar_not_connected	2026-11-25	2026-12-18	2026-12-18
 message-subtypes	calendar_upcoming_event	2026-11-10		
 message-subtypes	call_id	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	callout	2026-11-10		
@@ -54704,14 +55280,14 @@ message-subtypes	canvas_table	2026-11-24	2026-12-03	2026-12-04
 message-subtypes	canvas_update_content	2026-11-10		
 message-subtypes	canvas_update_content_v2	2026-11-10		
 message-subtypes	canvas_update_variables	2026-11-10		
-message-subtypes	canvasplace	2026-11-10		
+message-subtypes	canvasplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	caption	2026-11-10		
 message-subtypes	captions	2026-11-11	2026-11-20	2026-11-20
 message-subtypes	car	2026-11-10		
 message-subtypes	carousel	2026-11-10		
 message-subtypes	carousel_horse	2026-11-10		
 message-subtypes	carrot	2026-11-10		
-message-subtypes	catch_up	2026-12-05		
+message-subtypes	catch_up	2026-12-05	2026-12-18	2026-12-18
 message-subtypes	cc	2026-11-10		
 message-subtypes	cdc	2026-11-10		
 message-subtypes	ceil	2026-11-10		
@@ -54720,7 +55296,7 @@ message-subtypes	cell	2026-11-10
 message-subtypes	cent	2026-11-10	2026-12-11	2026-12-11
 message-subtypes	center	2026-11-10		
 message-subtypes	champagne	2026-11-10		
-message-subtypes	changed	2026-12-08		
+message-subtypes	changed	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	channel	2026-11-10		
 message-subtypes	channel_archive	2026-11-10		
 message-subtypes	channel_canvas_create	2026-11-10		
@@ -54786,7 +55362,7 @@ message-subtypes	city_sunset	2026-11-10
 message-subtypes	cityscape	2026-11-10		
 message-subtypes	cjs	2026-11-10		
 message-subtypes	clap	2026-11-10		
-message-subtypes	class	2026-12-12		
+message-subtypes	class	2026-12-12	2026-12-18	2026-12-18
 message-subtypes	classical_building	2026-11-10		
 message-subtypes	classify_text	2026-12-16		
 message-subtypes	clean	2026-11-10		
@@ -54797,7 +55373,7 @@ message-subtypes	click_channel_section_context	2026-11-10
 message-subtypes	click_page	2026-11-10		
 message-subtypes	client_logs_request	2026-11-10		
 message-subtypes	clinking_glasses	2026-11-10		
-message-subtypes	clip	2026-12-04		
+message-subtypes	clip	2026-12-04	2026-12-18	2026-12-18
 message-subtypes	clj	2026-11-10		
 message-subtypes	clock1	2026-11-10		
 message-subtypes	clock10	2026-11-10		
@@ -54846,7 +55422,7 @@ message-subtypes	combobox	2026-11-10
 message-subtypes	comet	2026-11-10		
 message-subtypes	command	2026-11-10	2026-12-11	2026-12-11
 message-subtypes	commands_changed	2026-11-10		
-message-subtypes	comment	2026-12-08		
+message-subtypes	comment	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	comment_stream	2026-11-10		
 message-subtypes	comment_thread	2026-11-10		
 message-subtypes	comments	2026-11-10		
@@ -54882,7 +55458,7 @@ message-subtypes	connect_ai_tools	2026-11-20
 message-subtypes	connect_apps	2026-11-20		
 message-subtypes	connect_tools	2026-11-20		
 message-subtypes	connected_apps_coachmark	2026-11-20		
-message-subtypes	connected_source_not_connected	2026-12-01		
+message-subtypes	connected_source_not_connected	2026-12-01	2026-12-18	2026-12-18
 message-subtypes	connectors	2026-12-03		
 message-subtypes	console	2026-11-10		
 message-subtypes	construction	2026-11-10		
@@ -54902,7 +55478,7 @@ message-subtypes	conversations	2026-11-10
 message-subtypes	conversations_select	2026-11-10		
 message-subtypes	convo	2026-11-10		
 message-subtypes	cookie	2026-11-10		
-message-subtypes	copied	2026-12-08		
+message-subtypes	copied	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	copy	2026-11-10	2026-12-11	2026-12-11
 message-subtypes	copy_image	2026-11-10		
 message-subtypes	copy_link_to_file	2026-11-10		
@@ -54937,7 +55513,7 @@ message-subtypes	cubimal_chick	2026-11-10
 message-subtypes	cucumber	2026-11-10		
 message-subtypes	cup_with_straw	2026-11-10		
 message-subtypes	cupcake	2026-11-10		
-message-subtypes	currency	2026-11-10		
+message-subtypes	currency	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	current	2026-11-20		
 message-subtypes	curry	2026-11-10		
 message-subtypes	cursing_face	2026-11-20		
@@ -55047,7 +55623,7 @@ message-subtypes	drop	2026-11-10
 message-subtypes	droplet	2026-11-10		
 message-subtypes	dsa_restricted	2026-11-10		
 message-subtypes	dt	2026-11-20		
-message-subtypes	duck	2026-11-10		
+message-subtypes	duck	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	dumpling	2026-11-10		
 message-subtypes	duplicate	2026-11-10		
 message-subtypes	duplicate_request	2026-11-10		
@@ -55194,12 +55770,12 @@ message-subtypes	file_permissions	2026-11-10
 message-subtypes	file_public	2026-11-10		
 message-subtypes	file_remove_preview_action	2026-11-10		
 message-subtypes	file_share	2026-11-10		
-message-subtypes	file_share_limit_reached	2026-11-10		
+message-subtypes	file_share_limit_reached	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	file_shared	2026-11-10		
 message-subtypes	file_too_large	2026-11-10		
 message-subtypes	file_unshared	2026-11-10		
 message-subtypes	file_upload	2026-11-10		
-message-subtypes	fileplace	2026-11-10		
+message-subtypes	fileplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	files	2026-11-10		
 message-subtypes	filespane	2026-11-10		
 message-subtypes	filesystem	2026-12-16		
@@ -55215,7 +55791,7 @@ message-subtypes	first_presence_time	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	first_quarter_moon	2026-11-10		
 message-subtypes	first_quarter_moon_with_face	2026-11-10		
 message-subtypes	fish_cake	2026-11-10		
-message-subtypes	five	2026-11-10		
+message-subtypes	five	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	flag_dialog	2026-11-10		
 message-subtypes	flamingo	2026-11-10		
 message-subtypes	flatbread	2026-11-10		
@@ -55246,7 +55822,7 @@ message-subtypes	fork_and_knife	2026-11-10
 message-subtypes	form	2026-11-10		
 message-subtypes	fortune_cookie	2026-11-10		
 message-subtypes	fountain	2026-11-10		
-message-subtypes	four	2026-11-10		
+message-subtypes	four	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	fr_fr	2026-11-10	2026-11-20	2026-11-20
 message-subtypes	frame	2026-11-10		
 message-subtypes	frameborder	2026-11-10		
@@ -55269,7 +55845,7 @@ message-subtypes	full_moon	2026-11-10
 message-subtypes	full_moon_with_face	2026-11-10		
 message-subtypes	fullscreen	2026-11-10		
 message-subtypes	garlic	2026-11-10		
-message-subtypes	gavel	2026-11-10		
+message-subtypes	gavel	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	gd	2026-11-10		
 message-subtypes	gdoc	2026-11-10		
 message-subtypes	generate_transcript	2026-11-10		
@@ -55278,7 +55854,7 @@ message-subtypes	generic_system_alert	2026-11-10
 message-subtypes	georgia	2026-11-10		
 message-subtypes	get_started_signup_google_fallback	2026-11-10		
 message-subtypes	gif	2026-11-10		
-message-subtypes	gift	2026-11-10		
+message-subtypes	gift	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	ginger_root	2026-11-10		
 message-subtypes	github_api_error	2026-11-24		
 message-subtypes	github_connector_not_available	2026-11-10		
@@ -55293,8 +55869,8 @@ message-subtypes	glass_of_milk	2026-11-10
 message-subtypes	glitch_crab	2026-11-10		
 message-subtypes	globalcreatekeyboardshortcut	2026-11-10		
 message-subtypes	globe_with_meridians	2026-11-10		
-message-subtypes	gong	2026-11-10		
-message-subtypes	gongg	2026-11-10		
+message-subtypes	gong	2026-11-10	2026-12-18	2026-12-18
+message-subtypes	gongg	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	google_drive	2026-12-10		
 message-subtypes	google_meet	2026-11-11		
 message-subtypes	gov_slack	2026-11-20		
@@ -55344,8 +55920,8 @@ message-subtypes	headline	2026-11-10
 message-subtypes	headphones	2026-11-10		
 message-subtypes	hearts	2026-11-10		
 message-subtypes	heavy_plus_sign	2026-11-10		
-message-subtypes	heic	2026-11-10		
-message-subtypes	heif	2026-11-10		
+message-subtypes	heic	2026-11-10	2026-12-18	2026-12-18
+message-subtypes	heif	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	height	2026-11-10		
 message-subtypes	helicopter	2026-11-10		
 message-subtypes	help	2026-11-10		
@@ -55393,7 +55969,7 @@ message-subtypes	huddle	2026-11-10
 message-subtypes	huddle_channel_id	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	huddle_id	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	huddle_message	2026-11-10		
-message-subtypes	huddle_not_found	2026-12-02		
+message-subtypes	huddle_not_found	2026-12-02	2026-12-18	2026-12-18
 message-subtypes	huddle_notes_started	2026-11-10		
 message-subtypes	huddle_thread	2026-11-10		
 message-subtypes	huddle_transcript	2026-11-20		
@@ -55416,14 +55992,14 @@ message-subtypes	iid	2026-11-10	2026-12-07	2026-12-08
 message-subtypes	im	2026-11-10		
 message-subtypes	im_deleted	2026-11-10		
 message-subtypes	im_marked	2026-11-10		
-message-subtypes	im_mpim_ids	2026-11-10		
+message-subtypes	im_mpim_ids	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	image	2026-11-10		
 message-subtypes	image_32	2026-11-11		
 message-subtypes	image_36	2026-11-11		
 message-subtypes	image_48	2026-11-11		
 message-subtypes	image_64	2026-11-11		
 message-subtypes	image_72	2026-11-11		
-message-subtypes	imageplace	2026-11-10		
+message-subtypes	imageplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	images	2026-11-10		
 message-subtypes	img	2026-11-10		
 message-subtypes	important	2026-11-10		
@@ -55441,8 +56017,8 @@ message-subtypes	inline	2026-11-10
 message-subtypes	inline_search_button	2026-11-10		
 message-subtypes	input	2026-11-10		
 message-subtypes	inputmode	2026-11-10		
-message-subtypes	inserted	2026-11-10		
-message-subtypes	inserting	2026-11-10		
+message-subtypes	inserted	2026-11-10	2026-12-18	2026-12-18
+message-subtypes	inserting	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	inspect	2026-11-10		
 message-subtypes	installed_agents	2026-11-10		
 message-subtypes	instant_slack_channel_foreword	2026-11-10		
@@ -55471,7 +56047,7 @@ message-subtypes	invalid_timestamp	2026-11-30
 message-subtypes	invite	2026-11-10		
 message-subtypes	invite_coachmark	2026-11-20		
 message-subtypes	invite_failed	2026-12-10		
-message-subtypes	invite_not_found	2026-12-02		
+message-subtypes	invite_not_found	2026-12-02	2026-12-18	2026-12-18
 message-subtypes	invite_user_to_channel	2026-11-10		
 message-subtypes	is	2026-11-10		
 message-subtypes	is_app_unfurl	2026-11-10		
@@ -55491,7 +56067,7 @@ message-subtypes	isolationchange	2026-11-10	2026-12-08	2026-12-09
 message-subtypes	italic	2026-11-10		
 message-subtypes	items	2026-11-10		
 message-subtypes	ja_jp	2026-11-10	2026-11-20	2026-11-20
-message-subtypes	jack_o_lantern	2026-11-10		
+message-subtypes	jack_o_lantern	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	jade	2026-11-10		
 message-subtypes	japan	2026-11-10		
 message-subtypes	japanese_castle	2026-11-10		
@@ -55514,7 +56090,7 @@ message-subtypes	json	2026-11-10
 message-subtypes	justification	2026-11-10	2026-11-20	2026-11-20
 message-subtypes	justify	2026-11-10		
 message-subtypes	kaaba	2026-11-10		
-message-subtypes	key	2026-11-10		
+message-subtypes	key	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	key_button	2026-11-10		
 message-subtypes	key_f	2026-11-10		
 message-subtypes	key_g	2026-11-10		
@@ -55556,7 +56132,7 @@ message-subtypes	latest_unread_and_activity	2026-11-20
 message-subtypes	layout	2026-11-10		
 message-subtypes	leafy_green	2026-11-10		
 message-subtypes	lean4	2026-11-10		
-message-subtypes	leave	2026-12-05		
+message-subtypes	leave	2026-12-05	2026-12-18	2026-12-18
 message-subtypes	left	2026-11-10		
 message-subtypes	lemon	2026-11-10		
 message-subtypes	li	2026-11-20		
@@ -55567,7 +56143,7 @@ message-subtypes	lightning	2026-11-10
 message-subtypes	lime	2026-11-10		
 message-subtypes	line	2026-11-10		
 message-subtypes	link	2026-11-10		
-message-subtypes	linkplace	2026-11-10		
+message-subtypes	linkplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	linux	2026-11-10		
 message-subtypes	lion	2026-11-20		
 message-subtypes	lion_face	2026-11-20		
@@ -55581,7 +56157,7 @@ message-subtypes	list_edit	2026-11-10
 message-subtypes	list_id	2026-12-10		
 message-subtypes	list_id_value	2026-12-10		
 message-subtypes	list_mention	2026-11-10		
-message-subtypes	list_not_found	2026-11-10		
+message-subtypes	list_not_found	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	list_numbered	2026-11-10		
 message-subtypes	list_record_assigned	2026-11-10		
 message-subtypes	list_record_comment	2026-11-10		
@@ -55590,7 +56166,7 @@ message-subtypes	list_todo_notification	2026-11-10
 message-subtypes	list_user_mentioned	2026-11-10		
 message-subtypes	listbox	2026-11-10		
 message-subtypes	listitem	2026-11-10		
-message-subtypes	listplace	2026-11-10		
+message-subtypes	listplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	lists	2026-11-10		
 message-subtypes	lists_activity_feed	2026-11-10		
 message-subtypes	lists_fetch_columns	2026-11-10		
@@ -55642,7 +56218,7 @@ message-subtypes	margin	2026-11-10
 message-subtypes	markdown	2026-11-10		
 message-subtypes	mass	2026-11-10		
 message-subtypes	mate_drink	2026-11-10		
-message-subtypes	max_potential_participants	2026-12-02		
+message-subtypes	max_potential_participants	2026-12-02	2026-12-18	2026-12-18
 message-subtypes	mbt	2026-11-10		
 message-subtypes	mbti	2026-11-10		
 message-subtypes	md	2026-11-10		
@@ -55715,11 +56291,11 @@ message-subtypes	mobile_team_setup_invite_step	2026-11-25
 message-subtypes	mobile_web_create	2026-11-10		
 message-subtypes	mod	2026-11-10		
 message-subtypes	modal	2026-11-10		
-message-subtypes	modified	2026-12-08		
+message-subtypes	modified	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	mojito	2026-11-10		
 message-subtypes	mon	2026-11-10		
 message-subtypes	monday	2026-11-21		
-message-subtypes	moneybag	2026-11-10		
+message-subtypes	moneybag	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	monocle_face	2026-11-20		
 message-subtypes	monorail	2026-11-10		
 message-subtypes	monospace	2026-11-10		
@@ -55764,7 +56340,7 @@ message-subtypes	multi_external_select	2026-11-11
 message-subtypes	multi_static_select	2026-11-11		
 message-subtypes	multi_users_select	2026-11-11		
 message-subtypes	multiple	2026-11-10	2026-12-11	2026-12-11
-message-subtypes	mummy	2026-11-10		
+message-subtypes	mummy	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	musical_note	2026-11-10	2026-11-25	2026-11-25
 message-subtypes	mute	2026-11-10	2026-12-08	2026-12-09
 message-subtypes	muted	2026-11-10		
@@ -55797,7 +56373,7 @@ message-subtypes	nope	2026-11-10
 message-subtypes	noscript	2026-11-10		
 message-subtypes	not	2026-11-10		
 message-subtypes	not_a_file	2026-11-10		
-message-subtypes	not_a_skill	2026-11-10		
+message-subtypes	not_a_skill	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	not_agent_app	2026-11-14		
 message-subtypes	not_albert_message	2026-11-10		
 message-subtypes	not_allowed	2026-12-04		
@@ -55883,7 +56459,7 @@ message-subtypes	over_limit	2026-11-10
 message-subtypes	overconstrained	2026-11-10	2026-12-08	2026-12-09
 message-subtypes	overdue	2026-11-10		
 message-subtypes	overflow	2026-11-10		
-message-subtypes	overlay	2026-12-04		
+message-subtypes	overlay	2026-12-04	2026-12-18	2026-12-18
 message-subtypes	overrides	2026-11-11	2026-11-20	2026-11-20
 message-subtypes	owner	2026-11-10		
 message-subtypes	p10001l	2026-11-10	2026-12-08	2026-12-09
@@ -55923,7 +56499,7 @@ message-subtypes	pear	2026-11-10
 message-subtypes	pending	2026-11-10		
 message-subtypes	pending_install	2026-11-10		
 message-subtypes	pending_scsc_trigger_scdm	2026-11-10		
-message-subtypes	percent	2026-11-10		
+message-subtypes	percent	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	performance	2026-11-10		
 message-subtypes	perl6	2026-11-10		
 message-subtypes	permissions	2026-11-10		
@@ -56006,9 +56582,9 @@ message-subtypes	private_exclude	2026-11-10
 message-subtypes	private_exclude_archived	2026-11-10		
 message-subtypes	processing	2026-11-10		
 message-subtypes	professional	2026-11-10		
-message-subtypes	profile	2026-11-10		
-message-subtypes	profile_field_options	2026-11-10		
-message-subtypes	profplace	2026-11-10		
+message-subtypes	profile	2026-11-10	2026-12-18	2026-12-18
+message-subtypes	profile_field_options	2026-11-10	2026-12-18	2026-12-18
+message-subtypes	profplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	prompt	2026-12-11		
 message-subtypes	properties	2026-11-10		
 message-subtypes	protobuf	2026-11-10		
@@ -56096,7 +56672,7 @@ message-subtypes	remove_broadcast_dialog	2026-11-10
 message-subtypes	remove_pin	2026-11-10		
 message-subtypes	remove_reaction	2026-11-10		
 message-subtypes	removed	2026-12-12		
-message-subtypes	renamed	2026-12-08		
+message-subtypes	renamed	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	replace	2026-11-10		
 message-subtypes	replies	2026-11-10		
 message-subtypes	reply	2026-11-10		
@@ -56107,7 +56683,7 @@ message-subtypes	reply_users	2026-11-10
 message-subtypes	reply_users_count	2026-11-10		
 message-subtypes	report	2026-11-10		
 message-subtypes	request	2026-11-10		
-message-subtypes	request_changes	2026-12-08		
+message-subtypes	request_changes	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	request_timeout	2026-11-20		
 message-subtypes	requested	2026-11-10		
 message-subtypes	reset	2026-11-10		
@@ -56119,7 +56695,7 @@ message-subtypes	retention	2026-11-10
 message-subtypes	retention_threshold	2026-11-10		
 message-subtypes	retrieve	2026-11-10		
 message-subtypes	return	2026-11-10		
-message-subtypes	review_comment	2026-12-08		
+message-subtypes	review_comment	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	reviewer	2026-12-05		
 message-subtypes	rice	2026-11-10		
 message-subtypes	rice_ball	2026-11-10		
@@ -56168,7 +56744,7 @@ message-subtypes	sales	2026-11-10
 message-subtypes	salesforce	2026-11-10		
 message-subtypes	salesforce__access	2026-11-10		
 message-subtypes	salesforce_app	2026-11-10		
-message-subtypes	salesforce_not_connected	2026-11-25		
+message-subtypes	salesforce_not_connected	2026-11-25	2026-12-18	2026-12-18
 message-subtypes	salesforce_seamless_auth__access	2026-11-10		
 message-subtypes	salesforce_task	2026-11-10		
 message-subtypes	salt	2026-11-10		
@@ -56190,7 +56766,7 @@ message-subtypes	school	2026-11-10
 message-subtypes	school_satchel	2026-11-10		
 message-subtypes	scooter	2026-11-10		
 message-subtypes	score	2026-11-10	2026-11-20	2026-11-20
-message-subtypes	screen	2026-11-10		
+message-subtypes	screen	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	screenshots	2026-11-10		
 message-subtypes	script	2026-11-10		
 message-subtypes	scripted	2026-11-23		
@@ -56259,12 +56835,12 @@ message-subtypes	service_unavailable	2026-11-20
 message-subtypes	session_id	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	set	2026-11-10		
 message-subtypes	settings	2026-11-10		
-message-subtypes	setup_apps_modal	2026-11-24		
+message-subtypes	setup_apps_modal	2026-11-24	2026-12-18	2026-12-18
 message-subtypes	setup_coachmark	2026-11-20		
 message-subtypes	severity	2026-11-10		
 message-subtypes	sf_pricing_page	2026-11-10		
-message-subtypes	sfrecord	2026-11-10		
-message-subtypes	sfrecordplace	2026-11-10		
+message-subtypes	sfrecord	2026-11-10	2026-12-18	2026-12-18
+message-subtypes	sfrecordplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	sftp	2026-11-10		
 message-subtypes	sh	2026-11-10		
 message-subtypes	sh_room_created	2026-11-10		
@@ -56279,10 +56855,10 @@ message-subtypes	share_list	2026-11-10
 message-subtypes	share_list_channels	2026-11-10		
 message-subtypes	share_list_users	2026-11-10		
 message-subtypes	shared	2026-11-24		
-message-subtypes	shared_channels	2026-11-10		
+message-subtypes	shared_channels	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	shared_files	2026-11-10		
 message-subtypes	shared_message	2026-11-10		
-message-subtypes	sharing_restricted	2026-11-10		
+message-subtypes	sharing_restricted	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	shaved_ice	2026-11-10		
 message-subtypes	shell	2026-11-10		
 message-subtypes	shift	2026-11-10		
@@ -56300,7 +56876,7 @@ message-subtypes	sign_in_to_your_workspace	2026-11-10
 message-subtypes	signin_send_error	2026-12-15		
 message-subtypes	simple_smile	2026-11-10		
 message-subtypes	singer_voice	2026-11-24		
-message-subtypes	six	2026-11-10		
+message-subtypes	six	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	size	2026-11-10		
 message-subtypes	skateboard	2026-11-10		
 message-subtypes	sketch	2026-11-10		
@@ -56337,7 +56913,7 @@ message-subtypes	slackopaqueblock	2026-11-10
 message-subtypes	slacksearchfilter	2026-12-02		
 message-subtypes	slacksearchfiltervalue	2026-12-02		
 message-subtypes	slackslug	2026-11-10		
-message-subtypes	slackvot	2026-11-10		
+message-subtypes	slackvot	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	slide_left	2026-11-10		
 message-subtypes	slide_up	2026-11-10		
 message-subtypes	slider	2026-11-10		
@@ -56348,7 +56924,7 @@ message-subtypes	small_airplane	2026-11-10
 message-subtypes	snippet	2026-11-10		
 message-subtypes	snow_capped_mountain	2026-11-10		
 message-subtypes	snow_cloud	2026-11-10		
-message-subtypes	snowball	2026-11-10		
+message-subtypes	snowball	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	snowflake	2026-11-10		
 message-subtypes	snowman	2026-11-10		
 message-subtypes	snowman_without_snow	2026-11-10		
@@ -56366,7 +56942,7 @@ message-subtypes	specialist	2026-11-24
 message-subtypes	speedboat	2026-11-10		
 message-subtypes	spellcheck	2026-11-10		
 message-subtypes	spellout	2026-11-10		
-message-subtypes	spider	2026-11-10		
+message-subtypes	spider	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	spinbutton	2026-11-10		
 message-subtypes	spl	2026-11-10		
 message-subtypes	splice	2026-11-10		
@@ -56525,7 +57101,7 @@ message-subtypes	thumbsup	2026-11-10
 message-subtypes	thumbsup_all	2026-11-10		
 message-subtypes	thunder_cloud_and_rain	2026-11-10		
 message-subtypes	thursday	2026-11-21		
-message-subtypes	tif	2026-11-10		
+message-subtypes	tif	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	tiff	2026-11-10		
 message-subtypes	tile	2026-11-10		
 message-subtypes	time	2026-11-10		
@@ -56550,7 +57126,7 @@ message-subtypes	top_nav_bg	2026-11-10
 message-subtypes	top_nav_text	2026-11-10		
 message-subtypes	topic	2026-11-10		
 message-subtypes	tornado	2026-11-10		
-message-subtypes	touchmove	2026-12-08		
+message-subtypes	touchmove	2026-12-08	2026-12-18	2026-12-18
 message-subtypes	touchstart	2026-11-10		
 message-subtypes	trace_name	2026-11-10	2026-12-01	2026-12-02
 message-subtypes	track	2026-11-10	2026-12-11	2026-12-11
@@ -56673,11 +57249,11 @@ message-subtypes	vertical	2026-11-10
 message-subtypes	vertical_traffic_light	2026-11-10		
 message-subtypes	video	2026-11-10		
 message-subtypes	video_call_participants	2026-11-10		
-message-subtypes	videoplace	2026-11-10		
+message-subtypes	videoplace	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	videos	2026-11-10		
 message-subtypes	view_file_details	2026-11-10		
 message-subtypes	view_id	2026-11-10		
-message-subtypes	view_not_found	2026-11-10		
+message-subtypes	view_not_found	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	vim	2026-11-10		
 message-subtypes	vimscript	2026-11-10		
 message-subtypes	vip_name	2026-11-10		
@@ -56706,7 +57282,7 @@ message-subtypes	webex	2026-11-11
 message-subtypes	webhook	2026-11-10		
 message-subtypes	webkit	2026-11-10		
 message-subtypes	webm	2026-11-10		
-message-subtypes	webp	2026-11-10		
+message-subtypes	webp	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	wed	2026-11-10		
 message-subtypes	wedding	2026-11-10		
 message-subtypes	wednesday	2026-11-21		
@@ -56715,8 +57291,8 @@ message-subtypes	weekly	2026-12-17
 message-subtypes	welcome_party	2026-11-10		
 message-subtypes	wf_function_step_unknown_reference	2026-11-10		
 message-subtypes	wfb_preview	2026-11-10		
-message-subtypes	wftemplate	2026-11-10		
-message-subtypes	what_did_i_miss	2026-12-05		
+message-subtypes	wftemplate	2026-11-10	2026-12-18	2026-12-18
+message-subtypes	what_did_i_miss	2026-12-05	2026-12-18	2026-12-18
 message-subtypes	what_needs_my_attention	2026-12-09		
 message-subtypes	whats_new	2026-11-10		
 message-subtypes	wheel	2026-11-10		
@@ -56777,7 +57353,7 @@ message-subtypes	zap	2026-11-10
 message-subtypes	zen	2026-11-10		
 message-subtypes	zip	2026-11-10		
 message-subtypes	zohoshow	2026-11-10		
-message-subtypes	zombie_puffy	2026-11-10		
+message-subtypes	zombie_puffy	2026-11-10	2026-12-18	2026-12-18
 message-subtypes	zoom	2026-11-10		
 message-subtypes	zsh	2026-11-10		
 notification-types	activity_notification	2026-10-21		
@@ -57589,6 +58165,7 @@ prefs	team: slack_ai_image_alt_text_automatic_opt_out	2026-11-10
 prefs	team: slack_ai_opt_out	2026-11-10		
 prefs	team: slack_ai_slackiversary_sharing_opt_out	2026-11-10		
 prefs	team: slack_connect_account_visibility	2026-11-10		
+prefs	team: slack_connect_allowed_partner_orgs	2026-12-18		
 prefs	team: slack_connect_straight_to_paid	2026-11-20		
 prefs	team: slackbot_ai_calendar_tools_enabled	2026-12-10		
 prefs	team: slackbot_ai_channel_settings_access	2026-11-10		
@@ -66747,7 +67324,7 @@ redux	unknown:appProfileReadsExpired	2026-12-14
 redux	unknown:appProfileRequestsLoaded	2026-12-14		
 redux	unknown:appProfileShowingRequestsClosed	2026-12-14		
 redux	unknown:appProfileShowingRequestsOpened	2026-12-14		
-redux	unknown:appendWikiKindList	2026-12-14		
+redux	unknown:appendWikiKindList	2026-12-14	2026-12-18	2026-12-18
 redux	unknown:applyActivityUnreadsOnly	2026-12-17		
 redux	unknown:applyAgentFilteredSessionsFetch	2026-12-14		
 redux	unknown:applyChannelMgmtAction	2026-12-14		
@@ -66915,7 +67492,7 @@ redux	unknown:exitSidebarEditOutsideFocused	2026-12-14
 redux	unknown:exploreAgentsFromChannel	2026-12-14		
 redux	unknown:externalHuddlesExperimentMaybeLogExposure	2026-12-14		
 redux	unknown:failSidebarFollowedThreadsLoad	2026-12-14		
-redux	unknown:failWikiKindList	2026-12-14		
+redux	unknown:failWikiKindList	2026-12-14	2026-12-18	2026-12-18
 redux	unknown:fastReconnectDroppedSubscriptions	2026-12-14		
 redux	unknown:fetchA2aAgent	2026-12-14		
 redux	unknown:fetchA2aAgents	2026-12-14		
@@ -66983,7 +67560,7 @@ redux	unknown:fetchWifIntegrations	2026-12-16	2026-12-17	2026-12-17
 redux	unknown:fileSearchSortChanged	2026-12-14		
 redux	unknown:findTaskForReport	2026-12-14		
 redux	unknown:finishChannelPreviewRequestAction	2026-12-14		
-redux	unknown:finishWikiPerKind	2026-12-14		
+redux	unknown:finishWikiPerKind	2026-12-14	2026-12-18	2026-12-18
 redux	unknown:flushDelayedMark	2026-12-14		
 redux	unknown:focusForwardedMessage	2026-12-14		
 redux	unknown:focusPreaddChannelsMessage	2026-12-14	2026-12-15	2026-12-16
@@ -67047,6 +67624,7 @@ redux	unknown:letOpenViewsMarkConversationRead	2026-12-14
 redux	unknown:listArchiveLogExportParts	2026-12-14		
 redux	unknown:listArchiveLogExports	2026-12-14		
 redux	unknown:loadActivityUnreadsOnlyPref	2026-12-17		
+redux	unknown:loadAgentDmFullAppProfile	2026-12-18		
 redux	unknown:loadAgenticUxPilotCheck	2026-12-14		
 redux	unknown:loadAgentsWithAccess	2026-12-14		
 redux	unknown:loadCanvasCommentContext	2026-12-14		
@@ -67348,6 +67926,7 @@ redux	unknown:resolveChannelIdsForPreviewDiscovery	2026-12-16
 redux	unknown:resolveDateJumpTarget	2026-12-14		
 redux	unknown:resolvePendingTripWindowId	2026-12-14		
 redux	unknown:resolveSavedMessageTarget	2026-12-14		
+redux	unknown:resolveSurfaceImage	2026-12-18		
 redux	unknown:restampPendingPlaceholders	2026-12-14		
 redux	unknown:restartEchoGraceAfterReconnect	2026-12-16		
 redux	unknown:restoreAgentFilteredSession	2026-12-14		
@@ -67545,13 +68124,15 @@ redux	unknown:showExportToast	2026-12-14
 redux	unknown:showFieldsNotInListViewToast	2026-12-18		
 redux	unknown:showFiltersPick	2026-12-14		
 redux	unknown:showMcpConnectRetryToast	2026-12-14		
-redux	unknown:showMoreWikiGroup	2026-12-14		
+redux	unknown:showMoreWikiGroup	2026-12-14	2026-12-18	2026-12-18
 redux	unknown:showMoveErrorToast	2026-12-14		
 redux	unknown:showObjectNamesSavedToast	2026-12-14		
 redux	unknown:showPreaddChannelsAddedEphemeral	2026-12-14	2026-12-15	2026-12-16
 redux	unknown:showPreaddChannelsNobodyLeftEphemeral	2026-12-14	2026-12-15	2026-12-16
 redux	unknown:showSlackbotChannelNudge	2026-12-14		
 redux	unknown:showSlackbotThreadOpenInSplitView	2026-12-14		
+redux	unknown:showTbdChatEarlierMessages	2026-12-18		
+redux	unknown:showTbdChatWelcomeMessage	2026-12-18		
 redux	unknown:skipJpPocketGuideV2FlowStep	2026-12-14		
 redux	unknown:skipMarketSegmentationModal	2026-12-17		
 redux	unknown:slackbotFreeTeamsSegmentedOfferMaybeLogExposure	2026-12-14		
@@ -67569,8 +68150,8 @@ redux	unknown:startLiveVoiceWithNux	2026-12-14
 redux	unknown:startPendingMove	2026-12-14		
 redux	unknown:startSearchRetry	2026-12-14		
 redux	unknown:startThemePreview	2026-12-15		
-redux	unknown:startWikiKindList	2026-12-14		
-redux	unknown:startWikiPerKind	2026-12-14		
+redux	unknown:startWikiKindList	2026-12-14	2026-12-18	2026-12-18
+redux	unknown:startWikiPerKind	2026-12-14	2026-12-18	2026-12-18
 redux	unknown:stopNudges	2026-12-14		
 redux	unknown:stopOpenViewsMarkingConversationRead	2026-12-14		
 redux	unknown:stopSpeckTask	2026-12-14		
@@ -68089,7 +68670,7 @@ session-toggles	full_jitter_api_retry_backoff	2026-12-16
 session-toggles	gantry_skip_redundant_users_info	2026-11-10		
 session-toggles	gs_member_subscribe_refusals	2026-11-10		
 session-toggles	hot_path_stable_shapes	2026-11-10	2026-11-24	2026-11-24
-session-toggles	huddles_lazy_media_runtime: treatment_idle, treatment_on_demand	2026-12-10		
+session-toggles	huddles_lazy_media_runtime: treatment_idle, treatment_on_demand	2026-12-10	2026-12-18	2026-12-18
 session-toggles	keyed_message_pane_caches	2026-11-20		
 session-toggles	kill_backgroundable_connect	2026-11-10		
 session-toggles	lazy_styles	2026-11-10		
@@ -69591,6 +70172,7 @@ workflow	wfb_error_messaging_ux_improvements	2026-10-21
 workflow	wfb_explorer_managed_by_you	2026-10-21		
 workflow	wfb_explorer_workflows_tab	2026-10-21		
 workflow	wfb_export_activity_log_as_csv	2026-10-23	2026-12-03	2026-12-04
+workflow	wfb_external_trigger_templates	2026-12-18		
 workflow	wfb_feedback	2026-10-21		
 workflow	wfb_freemium_dismissible_limit_banner	2026-10-21		
 workflow	wfb_freemium_persistent_limit_banner	2026-10-21		
