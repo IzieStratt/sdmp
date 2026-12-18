@@ -6344,7 +6344,6 @@ thunk:openMultiChannelGuestInviteModal
 thunk:openMuteCanvasTabUpdatesModalFromMsg
 thunk:openMuteRecapEducationModal
 thunk:openNativeAiSummaryFeedbackModal
-thunk:openNewBrowseDm
 thunk:openNonDismissibleWelcomeModal
 thunk:openNotifications
 thunk:openOnboardingCompletionModal
@@ -8248,7 +8247,6 @@ unknown:fetchA2aAgents
 unknown:fetchAdminSuggestedListsForSidebar
 unknown:fetchAgentTaskTriggerTypes
 unknown:fetchAlertSettings
-unknown:fetchAllSkillFiles
 unknown:fetchAndSetUserAppPermissions
 unknown:fetchAndUpsertFileShareCounts
 unknown:fetchCanvasCommentContext
@@ -8288,7 +8286,6 @@ unknown:fetchSearchPeopleModule
 unknown:fetchSearchTriggersModule
 unknown:fetchSessionsListPage
 unknown:fetchSidebarSectionChannels
-unknown:fetchSkillFile
 unknown:fetchStockEarnings
 unknown:fetchStockHistory
 unknown:fetchStockMetrics
@@ -8312,6 +8309,8 @@ unknown:finishWikiPerKind
 unknown:flushDelayedMark
 unknown:focusForwardedMessage
 unknown:focusQuipEmbed
+unknown:forgetDeletedTaskV2List
+unknown:forgetMyTasksV2
 unknown:forgetNoSharedContentForRoomId
 unknown:forgetRemovedTaskV2
 unknown:forgetSlackbotCalendarCardFocus
@@ -8416,6 +8415,7 @@ unknown:markSlackbotThreadDeleted
 unknown:markTaskV2InfoStale
 unknown:markTaskV2ListContentsStale
 unknown:markTaskV2ListsStaleAfterChange
+unknown:markTaskV2ListTasksStale
 unknown:markTbdTaskRead
 unknown:markThreadCardRead
 unknown:markThreadReplyUnread
@@ -8621,6 +8621,7 @@ unknown:removeInvitedHuddleAgents
 unknown:removeJoinedHuddleAgent
 unknown:removeReplacedDraftFiles
 unknown:removeStaleDraftRecordToasts
+unknown:removeStoredTaskV2List
 unknown:removeSuggestMessageTipMaybeLogExposure
 unknown:removeTaskV2
 unknown:removeTaskV2FromList
@@ -8628,6 +8629,8 @@ unknown:removeTaskV2FromStore
 unknown:removeTaskV2FromStoredList
 unknown:removeTaskV2Label
 unknown:removeWebhookLeadIntegration
+unknown:renameStoredTaskV2List
+unknown:renameTaskV2List
 unknown:renderRefusedPromptFilesToast
 unknown:reopenGreetingCardDraft
 unknown:replaceOmniswitcher
@@ -8849,6 +8852,7 @@ unknown:showCanvasContentDraftToast
 unknown:showConversationOpenInSplitView
 unknown:showDraftRecordClosedToast
 unknown:showExportToast
+unknown:showFieldsNotInListViewToast
 unknown:showFiltersPick
 unknown:showMcpConnectRetryToast
 unknown:showMoreWikiGroup

@@ -326,6 +326,7 @@ AddEmojiPackDialogContent
 AddEphemeralEntityToSidebarBanner
 AddExternalFileConfirmationModal
 AddFieldButton
+AddFieldPopover
 AddFileButton
 AddFileModal
 AddFileTabToast
@@ -404,6 +405,12 @@ AdminModalContainer
 AdminModalWarning
 AdminNavigationContext
 AdminNavigationProvider
+AdminOnboarding
+AdminOnboardingAppApprovals
+AdminOnboardingBuilding
+AdminOnboardingCollisions
+AdminOnboardingInstructions
+AdminOnboardingSetupScreen
 AdminPage
 AdminPageLink
 AdminPageSection
@@ -944,6 +951,7 @@ AppExternalHuddleGuestBanner
 AppExternalTeamBanner
 AppFilterChipButton
 AppFunctions
+AppGroup
 AppHelpButton
 AppHistoryTabView
 AppHomeBlocks
@@ -1020,6 +1028,7 @@ AppResolutionColumn
 AppResolutionStatus
 ApproachingLimitBanner
 ApprovalDetailsSection
+ApprovalRow
 ApprovalStageTracker
 ApprovalStatusDetail
 ApprovalWorkItemRow
@@ -1345,6 +1354,7 @@ BannerDownloadBlocked
 BannerDownloadSsb
 BannerEnableNotifications
 BannerSection
+Bar
 BarChart
 BarControl
 BarRow
@@ -1409,6 +1419,7 @@ BaseAppsSectionItem
 BaseAppsTable
 BaseAppsTableHeader
 BaseArchiveChannel
+BaseArchiveChannelModal
 BaseArchiveConfirmationModal
 BaseArchiveDialog
 BaseArchiveView
@@ -1594,6 +1605,7 @@ BaseFieldRenderer
 BaseFieldRendererFactory
 BaseFileEntityUserMention
 BaseFileGallerySpan
+BaseFilePreview
 BaseFilePublicUrlDialog
 BaseFilesTimeseries
 BaseFileViewer
@@ -1625,6 +1637,7 @@ BaseHuddlePeerNames
 BaseHuddlePlaceholderForChildWindow
 BaseHuddlesPermissionSubtitle
 BaseHuddleStatus
+BaseHuddleThreadBroadcastRow
 BaseIcon
 BaseImageCrop
 BaseImageElement
@@ -1720,7 +1733,6 @@ BaseMultiSelectField
 BaseNotConnectedSection
 BaseNumberColumnEditor
 BaseOnboardingTasksSidebarMenuLink
-BaseOnedriveErrorModals
 BaseOutdatedBrowserBanner
 BaseOutdatedDesktopOsBanner
 BasePasskeyPromoBanner
@@ -2059,6 +2071,8 @@ BuilderLitePromptCanvasInput
 BuilderLitePromptTitle
 buildFileContextMenuItems
 buildFlattenedNotificationMenuItems
+BuildLineRow
+BuildLineStatus
 buildMarkImportantMenuItem
 buildMeetingGroupedRows
 buildMeetingTitle
@@ -2123,7 +2137,6 @@ BulletRow
 BusinessPlusEntryPointBanner
 BusinessPlusEntryPointBannerContainer
 BusinessPlusOfferModal
-BusinessTypeChip
 button
 Button
 ButtonAutoClogAction
@@ -2577,6 +2590,7 @@ ChannelPreviewInfoModal
 ChannelPreviewInfoModalLayout
 ChannelPreviewMention
 ChannelPreviewPage
+ChannelPreviewSourceName
 ChannelPreviewViewComponent
 ChannelPrivacyField
 ChannelPrivacyPane
@@ -3136,6 +3150,7 @@ ConnectedPaidFeatureInviteMemberBanner
 ConnectedPresence
 ConnectedRecordEntityExpandedPreview
 ConnectedRequestToPurchaseCta
+ConnectedRow
 ConnectedSearcherSelect
 ConnectedSearchRow
 ConnectedSectionShowMoreRow
@@ -3593,7 +3608,6 @@ DayPickerSection
 DaysOfWeek
 DbscEnforceAllSessionsModal
 DbscEnforcementSetting
-DeactivatedNotice
 DeactivatedTag
 DeactivateSkillModal
 DeadEndLinkDialog
@@ -3606,6 +3620,8 @@ DebugInterceptorImpl
 DebugModeResult
 DebugReasoningDropdown
 DebugReasoningStepItem
+DecideDebugPanel
+DecideDebugToggle
 DecisionRow
 DecodeContext
 DecorateGeneralRandomForeword
@@ -4069,6 +4085,7 @@ EducationManageAutomaticStatusesCoachmark
 EducationTag
 EducationTile
 EducationTiles
+EightBallEffect
 EinsteinFace
 EinsteinSkin
 EisenhowerMatrix
@@ -4443,6 +4460,7 @@ ExternalFileTabPendingToast
 ExternalFileTabPermissionWarningToast
 ExternalFileTabSuccessToast
 ExternalFileThumbnailPreviewSettingForm
+ExternalFileView
 ExternalFilterSearchableMultiSelect
 ExternalFiltersRenderer
 ExternalGuestHuddleWindow
@@ -4576,10 +4594,12 @@ FieldNameConflictAlert
 FieldOptionsMenuItem
 FieldRadio
 FieldReferenceSelectOption
+FieldRow
 Fields
 FieldSearchContext
 FieldSelect
 FieldSet
+FieldsNotInListViewToast
 FieldTitle
 FieldValue
 File
@@ -4890,6 +4910,7 @@ FolderListDraggableBookmark
 FolderListLink
 FolderMention
 FolderPendingUploadFile
+FolderRow
 FoldersOrganizedMessage
 FolderTabDragOverlay
 FolderTabEmptyFolder
@@ -4901,6 +4922,7 @@ FollowUpPrompt
 FontSelectionLink
 Footer
 FooterActionButton
+FooterActions
 FooterButton
 FooterSteps
 FooterWithSender
@@ -5845,6 +5867,7 @@ HuddleSidebarTrialFeatureTooltip
 HuddleSignoutSpeedbumpModal
 HuddlesInformationalBanner
 HuddlesLinkCTAs
+HuddlesListFilterButton
 HuddlesListRow
 HuddlesListRowMarkedWhenOpen
 HuddlesNewMeetingMenuButton
@@ -6247,6 +6270,7 @@ JpPocketGuideV2FlowIntro
 JpPocketGuideV2FlowPage
 JpPocketGuideV2FlowViewComponent
 JsStackImpl
+Judgement
 JumpToDateModal
 JumpToSectionButton
 KanbanColumnOrderContext
@@ -6437,6 +6461,7 @@ LinksFields
 LinkSourceEntity
 LinkSurfaceContext
 LinkToken
+LinkToPlansPage
 LinkToSlackAIPermissions
 linkTransform
 LinkUnfurlPreview
@@ -7135,7 +7160,6 @@ MenuItemGroup
 MenuItemHeaderComponent
 MenuItemIconComponent
 MenuItemLabel
-MenuOptionButton
 MenuSeparatorComponent
 MenuTrigger
 MenuTriggerButton
@@ -7675,6 +7699,7 @@ NewOpportunityFlowPage
 NewRecordBoardLaneButton
 NewRecordButton
 NewTabViewSourceLink
+NewTaskV2ListDialog
 NewTeamLaunchpad
 NewTeamLaunchpadStpPlansModal
 NewViewModal
@@ -7774,8 +7799,10 @@ OAuthAccountRadioRow
 OAuthAccountSelect
 OAuthAccountSelectModal
 oauthErrorCodeToMessageMapper
+ObjectFieldsTab
 ObjectNamesSavedToast
 ObjectRow
+ObjectRowButton
 ObjectTypeSearchSelect
 Observed
 OfferedSkillAdminEditAccessButton
@@ -7831,6 +7858,7 @@ OnboardingTasksPopoverTrigger
 OnboardingTasksSidebarMenuLink
 OnboardingThreadComplete
 OnboardingVideoModal
+OnboardingWithArt
 onClick
 onDuplicate
 onDuplicateCanvas
@@ -8052,6 +8080,7 @@ PasteItemsMenuItem
 PasteLimitDialog
 PastHuddleSectionTitle
 PathCrumb
+PathCrumbs
 PauseToggle
 PayloadDraftActionButton
 PayloadDraftActionsMenu
@@ -8107,6 +8136,7 @@ PeopleEntity
 PeopleFilterPill
 PeopleGrid
 PeopleGridSkeleton
+PeoplePicker
 PeopleResults
 PeopleSearch
 PeopleTopResult
@@ -8522,6 +8552,7 @@ PushedDownInviterSubText
 QrCodeAction
 QrCodePreview
 QRCodeSigninModal
+QueryDecisions
 QueryFailed
 QueryInterpretationLabel
 QueryPending
@@ -8530,6 +8561,8 @@ QuestionDefaultValue
 QuestionEditModal
 QuestionFileDetails
 QuestionPreview
+QuestionRow
+Questions
 QuestionSelectDefaultValue
 QueuedCreateRecordToastItem
 QueuedDraftRecordToastItem
@@ -8618,6 +8651,7 @@ QuoteReplyFirstLine
 QuoteReplyFrame
 QuoteReplyHeader
 QuoteReplyHeaderContent
+QuoteReplyMessagePreview
 QuoteReplyPreview
 QuoteReplyPreviewLabel
 QuoteReplyTombstone
@@ -8859,6 +8893,7 @@ RefreshLabel
 refreshTooltip
 registerEmbeddedUiProvider
 registerStatefulElement
+RejectedAlert
 RelatedAutomationDecorator
 RelatedChannelListItemActionsMenu
 RelatedChannelPeek
@@ -8933,6 +8968,7 @@ RenameDialog
 RenameMpdmDialog
 RenameSalesforceListTabModal
 RenameTabModal
+RenameTaskV2ListDialog
 render
 renderAccessories
 renderAccountTypeFilter
@@ -8974,12 +9010,14 @@ renderAttachment
 renderAttachmentMentionHoverTrigger
 renderAttachments
 renderAttachmentsSection
+renderAuthRequiredError
 renderAutoSlackPostTrialCta
 renderAvatar
 renderBadge
 renderBadgeElement
 renderBadgeMaybe
 renderBadgeOrPresence
+renderBadResponseError
 renderBanner
 renderBarActions
 renderBaseRequestCta
@@ -9066,6 +9104,7 @@ renderCopyButton
 renderCopyCode
 renderCopyIdentity
 renderCopyLinkButton
+renderCorrectError
 renderCountdownLabel
 renderCountOrConnectButton
 renderCountStatus
@@ -9953,6 +9992,7 @@ SalesHomeViewContent
 SalesMyListsGroup
 SalesMyListsPage
 SalesMyListsRow
+SalesStagesTab
 SalesTracker
 SalesTrackerBackButton
 SalesTrackerBoard
@@ -10661,6 +10701,7 @@ SidekickPreviewEmptyState
 SidekicksAutoEnhanceInstructionsErrorBanner
 SidePanel
 SignedInWorkspaces
+SignInAgainAlert
 SignInMethod
 SigninSettings
 SignInSuccess
@@ -11011,6 +11052,9 @@ SingerMeetingConsentFact
 SingerMeetingConsentLine
 SingerMeetingConsentNote
 SingerMeetingDetails
+SingerMeetingDetectionLeadContent
+SingerMeetingDetectionRing
+SingerMeetingDetectionRow
 SingerMeetingDisclosureCaption
 SingerMeetingDisclosureReminder
 SingerMeetingLiveEdge
@@ -11130,9 +11174,11 @@ SingerVoiceWorkItem
 SingerVoiceWorkList
 SingerWelcomeAgentsDemo
 SingerWelcomeApps
+SingerWelcomeAskDemo
 SingerWelcomeAskStatus
 SingerWelcomeBarTips
 SingerWelcomeCapsule
+SingerWelcomeKeepDemo
 SingerWelcomeNotices
 SingerWelcomeOpenDemo
 SingerWelcomeSpeckDemo
@@ -11181,6 +11227,7 @@ SkillAutoEnableModal
 SkillAutoEnableScopePane
 SkillAutoEnableUsergroupsPane
 SkillAutoEnableVisibilityPane
+SkillCanvasEmbedFrame
 SkillCard
 SkillCardAgentsButton
 SkillCategoryManageLink
@@ -11190,7 +11237,6 @@ SkillCommandAutocompleteMenu
 SkillCompleterInputContainer
 SkillCompleterMessageInput
 SkillCount
-SkillDeactivatedNotice
 SkillDeactivatedTag
 SkillDescriptionEditor
 SkillDetailsViewInner
@@ -11199,9 +11245,12 @@ SkillEditForm
 SkillEditSaveButton
 SkillExamplePromptInput
 SkillFieldCaption
-SkillFilePreview
+SkillFilesAddMenu
+SkillFilesFolderList
+SkillFilesPanel
+SkillFilesTabs
 SkillFilesTree
-SkillFileView
+SkillFilesUnsupportedAlert
 SkillGeneralAccessSection
 SkillImportModal
 SkillImportPane
@@ -11910,6 +11959,7 @@ StandaloneSetUpDomainWideAuthModal
 StandardResult
 StartButtonLabel
 StartCallConfirmationModal
+StarterButton
 StartFreeTrialCta
 StartHuddleSummary
 StartMigrationAlert
@@ -12013,6 +12063,7 @@ StopConfirm
 StopMark
 StoppedLabel
 StoryRow
+StpAsymmetricDiscountFooterActions
 StpBizplusProEscapeHatchModal
 STPPlanCard
 StreamingBlockRenderer
@@ -12284,6 +12335,7 @@ TaskV2HandoffMessage
 TaskV2IssueRowBase
 TaskV2Labels
 TaskV2LabelsPicker
+TaskV2ListActions
 TaskV2ListFields
 TaskV2ListLink
 TaskV2ListsField
@@ -12305,6 +12357,7 @@ TaskV2WaitingActions
 TaskV2WaitingBanner
 TbdChatViewSourceLink
 TbdClient
+TbdClientOnboarding
 TbdConversation
 TbdProfileButton
 TbdProjectsView
@@ -13397,6 +13450,7 @@ VerbosityResetProvider
 VerbositySettings
 VerbositySettingsPreview
 VerbositySyncButton
+Verdict
 Verified
 VerifyDomainError
 VerifyDomainPane
