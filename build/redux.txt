@@ -4543,7 +4543,6 @@ thunk:ensureBuiltinSkillMetadata
 thunk:ensureCanvasContentDraftDiff
 thunk:ensureCanvasSections
 thunk:ensureCanvasTemplatesAreFetchedForSolution
-thunk:ensureChannelActionsArePresent
 thunk:ensureChannelMembershipKnownForFirstNMembers
 thunk:ensureChannelsArePresent
 thunk:ensureCopyIpCheck
@@ -4568,7 +4567,6 @@ thunk:ensureProjectThreadsLoaded
 thunk:ensureSlackbotAiSessionId
 thunk:ensureThreadProjectLoaded
 thunk:ensureUserGroupsArePresent
-thunk:ensureWorkObjectsIsPresentForChannelTab
 thunk:enterTerminalState
 thunk:enterWorkObjectEditMode
 thunk:evaluateExtractionNudge
@@ -5080,7 +5078,6 @@ thunk:getFilePermissionsForMessageSend
 thunk:getFilePrivateShareDetailsForQuipEphemeralNotification
 thunk:getFilePublicShareDetailsForQuipEphemeralNotification
 thunk:getFocusMetadata
-thunk:getFolderMediaGalleryOptions
 thunk:getFormattedChannelList
 thunk:getFormattedChannelName
 thunk:getFormattedFilePermissions
@@ -5477,7 +5474,6 @@ thunk:makeRegular
 thunk:makeSalesforceTaskSummary
 thunk:makeSavedReminderSummary
 thunk:makeStringForMessageAnnouncement
-thunk:markActivityComplete
 thunk:markActivityItemAsRead
 thunk:markActivityItemAsUnread
 thunk:markAgendaTaskComplete
@@ -7764,7 +7760,6 @@ thunk:undeleteFile
 thunk:undo
 thunk:undoAgendaTaskComplete
 thunk:undoDismissedReadMessages
-thunk:undoMarkActivityComplete
 thunk:undoPendingClear
 thunk:undoSendLastMessageInChannel
 thunk:undoSendLastMessageInChannelHelper
@@ -8131,6 +8126,7 @@ unknown:clearHasFetchedSlackConnectDmEligibility
 unknown:clearOtherSsoAuthIdpConfigDefaults
 unknown:clearPendingMark
 unknown:clearPendingPrompt
+unknown:clearPreferenceCardUndo
 unknown:clearReadOnlyOnClose
 unknown:clearSavedItemImmediately
 unknown:clearSharedContentCheckFailedForRoomId
@@ -8180,6 +8176,7 @@ unknown:copyLinkToCodeChannelArtifact
 unknown:copyStockSnapshot
 unknown:countStaleCanvasAutomationsFlag
 unknown:createAgentTestChannel
+unknown:createSkillCodeChannel
 unknown:createTaskV2
 unknown:createTaskV2Label
 unknown:createTaskV2List
@@ -8210,6 +8207,7 @@ unknown:dismissFocusedSidebarBanner
 unknown:dismissJpPocketGuideV2FlowStep
 unknown:dismissSlackbotChannelNudge
 unknown:dismissSlackbotPromptDraftRequest
+unknown:dismissToastsOfType
 unknown:dockSidebarAgent
 unknown:dockSlackbotForCanvasContentDraft
 unknown:draftAgentBinding
@@ -8225,6 +8223,8 @@ unknown:enqueueAgentInviteFailedToast
 unknown:enqueueAgentSkillLimitReachedToast
 unknown:enqueueAgentTestChannelFailedToast
 unknown:enqueueSkillEnabledForOtherAgentToast
+unknown:enqueueSkillRunAgentUnavailableToast
+unknown:enqueueSkillRunErrorToast
 unknown:ensureExternalFileProviders
 unknown:ensureListSubscribed
 unknown:ensureMyTasksV2
@@ -8236,6 +8236,7 @@ unknown:enterSidebarArrangeMode
 unknown:eoyBizPlusGiftTrialMaybeLogExposure
 unknown:exitSidebarArrangeMode
 unknown:exitSidebarEditOutsideFocused
+unknown:expirePreferenceCardEchoes
 unknown:exploreAgentsFromChannel
 unknown:externalHuddlesExperimentMaybeLogExposure
 unknown:failSidebarFollowedThreadsLoad
@@ -8246,7 +8247,9 @@ unknown:fetchAdminSuggestedListsForSidebar
 unknown:fetchAgentTaskTriggerTypes
 unknown:fetchAlertSettings
 unknown:fetchAndSetUserAppPermissions
+unknown:fetchAndUpsertChannelsWithPreviews
 unknown:fetchAndUpsertFileShareCounts
+unknown:fetchApprovalPendingStatus
 unknown:fetchCanvasCommentContext
 unknown:fetchCanvasThumbnails
 unknown:fetchChannelJoinReason
@@ -8300,6 +8303,7 @@ unknown:fetchTrustedHosts
 unknown:fetchUnknownChannelMembershipForUser
 unknown:fetchUntilReadable
 unknown:fetchViewerUnfurlPreview
+unknown:fetchVIPThreadFeedEntries
 unknown:fileSearchSortChanged
 unknown:findTaskForReport
 unknown:finishChannelPreviewRequestAction
@@ -8318,6 +8322,7 @@ unknown:getArchiveLogExportableYears
 unknown:getBrowserSearchModuleArgs
 unknown:getCellFileIds
 unknown:getClearedFromFilteredView
+unknown:getComposerCatalog
 unknown:getFileSharingBlockedReason
 unknown:getFocusedSectionQuickReadMenuTemplate
 unknown:getFreshJpPocketGuideV2PrimaryTask
@@ -8331,7 +8336,9 @@ unknown:getSavedTabIdBefore
 unknown:getSearchAndQuerySessionIds
 unknown:getSingerFilesToRetry
 unknown:getSubscribedBatch
+unknown:getUnreadsViewChannelIds
 unknown:getUnreadsViewChannels
+unknown:getUnreadsViewLastRead
 unknown:getVoiceSessionClientContext
 unknown:goldenGateBizPlusTrialV2MaybeLogExposure
 unknown:goToPreviousJpPocketGuideV2FlowStep
@@ -8433,6 +8440,8 @@ unknown:maybeOpenJpPocketGuideV2FlowAfterStp
 unknown:maybeShowAgentJoinedHuddleToast
 unknown:maybeShowFindTimeNudge
 unknown:maybeShowSlackbotCopyPasteNudge
+unknown:mcpSelectionSaveFinished
+unknown:mcpSelectionSaveStarted
 unknown:messageAndFileSearchExcludeBotsChanged
 unknown:messageSearchSortChanged
 unknown:moreRequestedAppsLoadStarted
@@ -8542,12 +8551,14 @@ unknown:pickSavedItemOpenVisit
 unknown:postHeadingOutInHuddleThread
 unknown:postHeadingOutOnceSwitched
 unknown:preaddChannelsToChannelInvitesMaybeLogExposure
+unknown:preferenceCardUndoReducer
 unknown:prefetchAgentSocialProof
 unknown:prefetchCalendarEventsForDays
 unknown:prefetchCanvasCommentContext
 unknown:prefetchReplies
 unknown:prefetchThreadRepliesOnNavigate
 unknown:preloadConnectorsForThirdPartyFiles
+unknown:prepareChannelPreviewSearch
 unknown:preparePromptLinkSendLog
 unknown:prepareSingerActivityDmRead
 unknown:prepareSingerVoiceCall
@@ -8559,11 +8570,11 @@ unknown:promptFileShareChoice
 unknown:promptSlackbotForApp
 unknown:provideSingerVoiceWindow
 unknown:queueCodeChannelPullRequestListRead
+unknown:readCatalog
 unknown:readFiltersLoadResult
 unknown:readFiltersPref
 unknown:readPinToggle
 unknown:readSingerAskSlashCommand
-unknown:readSpeckAskFingerprint
 unknown:readStockQuotePreview
 unknown:reapplyPendingMove
 unknown:rebasePersistedConversationMarks
@@ -8574,6 +8585,7 @@ unknown:reconcileVIPThreadUnreadsOnReconnect
 unknown:recordAgendaMovedSidebarCoachmarkImpression
 unknown:recordExternalGuestInHuddleSurvey
 unknown:recordJpPocketGuideCreatedChannel
+unknown:recordPreferenceCardWrite
 unknown:recordResolvedChannelPreviewRequest
 unknown:recordSlackbotMessageCopy
 unknown:recordSocketDropForEchoGrace
@@ -8583,6 +8595,7 @@ unknown:refetchChannelCustomRetentionIfStale
 unknown:refetchChannelJoinRequests
 unknown:refetchCodeChannelsSessionsFirstPageAfterReconnect
 unknown:refetchHuddleHistoryItem
+unknown:refetchHuddleOnChannelJoin
 unknown:refetchObjectLabelsAfterChange
 unknown:refetchObjectLabelsAfterConnect
 unknown:refetchOpenChannelJoinRequestsOnReconnect
@@ -8626,6 +8639,7 @@ unknown:removeTaskV2FromList
 unknown:removeTaskV2FromStore
 unknown:removeTaskV2FromStoredList
 unknown:removeTaskV2Label
+unknown:removeViewerUnfurlPreview
 unknown:removeWebhookLeadIntegration
 unknown:renameStoredTaskV2List
 unknown:renameTaskV2List
@@ -8669,6 +8683,7 @@ unknown:resumeFocusedHistoryPrewarm
 unknown:retireAgendaMovedNewBadge
 unknown:retryFailedChannelMembershipLookups
 unknown:revertMove
+unknown:reviewApproval
 unknown:runAddReminder
 unknown:runAddSavedFile
 unknown:runAddSavedListRecord
@@ -8683,6 +8698,7 @@ unknown:saveFiltersPick
 unknown:saveMcpLinkTrustedHost
 unknown:saveNudgePrefState
 unknown:saveSidebarEdit
+unknown:saveSlackbotMcpServers
 unknown:saveTaskV2Labels
 unknown:scanCrmPulseFeed
 unknown:scheduleClearCommitDeadline
@@ -8692,8 +8708,8 @@ unknown:scheduleHeldMessageRetryCircularHandler
 unknown:scheduleStaleOmniswitcherQueryClear
 unknown:scrollConversationToLatest
 unknown:searchAllInChannel
+unknown:searchCatalog
 unknown:searchChannelMgmtOrgMembers
-unknown:searchMcpSkillsThunk
 unknown:searchOnceWithMetadata
 unknown:searchOnlyByEnterpriseTeamId
 unknown:searchOnlyMyChannelsChanged
@@ -8751,6 +8767,7 @@ unknown:setCodeChannelPullRequestMergeStatus
 unknown:setCodeChannelPullRequestViewerLogin
 unknown:setCodeChannelsBrowserFilters
 unknown:setCodeChannelsSupportedApps
+unknown:setComposerSkillCatalog
 unknown:setDaysFetchedAt
 unknown:setFilesShowBadge
 unknown:setFileUploadConnectNudgeFile
@@ -8812,6 +8829,7 @@ unknown:setSharedInviteShortLink
 unknown:setSidebarEditDraft
 unknown:setSidebarFollowedThreadsStatus
 unknown:setSingerCodePrState
+unknown:setSlackbotChannelNudgePrefFetchedAt
 unknown:setSlackbotChannelNudgePrefState
 unknown:setSlackbotNoResultsComposerRequestId
 unknown:setSlackbotSurfaceThread
@@ -8839,7 +8857,6 @@ unknown:setWritableCalendars
 unknown:shareChecklist
 unknown:shareFileFromDeepLink
 unknown:shareFilesWithSlackbot
-unknown:shareSpeckFinalMessage
 unknown:shareStockChart
 unknown:shareTaskV2
 unknown:shipAgentFromTestChannel
@@ -8849,6 +8866,7 @@ unknown:showAppsInstallFailedToast
 unknown:showCanvasContentDraftStaleToast
 unknown:showCanvasContentDraftToast
 unknown:showConversationOpenInSplitView
+unknown:showCrmPulseUndoToast
 unknown:showDraftRecordClosedToast
 unknown:showExportToast
 unknown:showFieldsNotInListViewToast
@@ -8860,6 +8878,7 @@ unknown:showSlackbotChannelNudge
 unknown:showSlackbotThreadOpenInSplitView
 unknown:showTbdChatEarlierMessages
 unknown:showTbdChatWelcomeMessage
+unknown:showUnansweredQuestionNudge
 unknown:skipJpPocketGuideV2FlowStep
 unknown:skipMarketSegmentationModal
 unknown:slackbotFreeTeamsSegmentedOfferMaybeLogExposure
@@ -8879,6 +8898,7 @@ unknown:startThemePreview
 unknown:stopNudges
 unknown:stopOpenViewsMarkingConversationRead
 unknown:stopSpeckTask
+unknown:storeChannelSearchPreviews
 unknown:storeDiscoverableChannelPreviews
 unknown:studentUseCaseOnboardingMaybeLogExposure
 unknown:submitPrivateChannelMembershipLimit
@@ -8936,10 +8956,12 @@ unknown:updateFindInChannelSearch
 unknown:updateFindInChannelSession
 unknown:updateProfileSection
 unknown:updateSlackCrmTipsStateMachine
+unknown:updateStalledStatus
 unknown:updateTaskV2
 unknown:updateViews
 unknown:uploadFilesToCollection
 unknown:uploadMeetingRecording
+unknown:upsertApprovalPending
 unknown:upsertConnectInvites
 unknown:upsertConnectInviteSignature
 unknown:upsertFetchedWorkflows
@@ -8948,6 +8970,7 @@ unknown:upsertHasSharedContentByRoomId
 unknown:upsertSalesforceObjectLabelMaps
 unknown:upsertTasksV2
 unknown:upsertTaskV2Label
+unknown:watchViewerUnfurlPreview
 unknown:wikiPageWritten
 unknown:wikiPieceDropped
 unknown:wikiSentenceWritten

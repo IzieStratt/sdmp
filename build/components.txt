@@ -544,6 +544,7 @@ AgentDmDetailsAbout
 AgentDmDetailsActivity
 AgentDmDetailsContent
 AgentDmDetailsHeader
+AgentDmDetailsHuddleInfo
 AgentDmDetailsHuddleRemoveButton
 AgentDmDetailsProfile
 AgentDmDetailsProfileActions
@@ -713,7 +714,6 @@ AgentSunroofMenuItem
 AgentSunroofMenuItemActionMenu
 AgentSunroofReorderableMenu
 AgentSunroofReorderableMenuItem
-AgentSwitchRow
 AgentsWithAccessButton
 AgentsWithAccessSection
 AgentTabContent
@@ -730,12 +730,10 @@ AgentTasksTabCoachmarkOnTab
 AgentTasksTabEmptyState
 AgentTasksTabViewContent
 AgentTestChannelBanner
-AgentText
 AgentThreadPeekItem
 AgentThreadTitle
 AgentTypePicker
 AgentUninstallModal
-AgentViewTabPeek
 AgentViewTabView
 AgentWhisperLabel
 AgentWithAccessRow
@@ -1012,6 +1010,7 @@ AppRequestMetadata
 AppRequestReviewAlert
 AppRequestReviewFlow
 AppRequestReviewFooter
+AppRequestReviewPanels
 AppRequestReviewStep
 AppRequestRow
 AppRequestsCard
@@ -1025,6 +1024,7 @@ AppResolutionColumn
 AppResolutionStatus
 ApproachingLimitBanner
 ApprovalDetailsSection
+ApprovalResponseToast
 ApprovalRow
 ApprovalStageTracker
 ApprovalStatusDetail
@@ -1294,10 +1294,7 @@ AutomationsPeekViewTabs
 AutomationsTabButton
 AutomationsTabContent
 AutomationsTabHeader
-AutomationsTabPeek
 AutomationTableEmptyState
-AutomationTaskRow
-AutomationWorkflowRow
 AutoSizer
 AutoSlackForeword
 AutoSlackPostTrialCta
@@ -1447,6 +1444,7 @@ BaseButtonInternal
 BaseCalendarAuthLauncher
 BaseCallButton
 BaseCanvasFieldCard
+BaseCanvasQuipThread
 BaseCanvasSearchInput
 BaseCanvasSearchInputWithAutocomplete
 BaseCatchupList
@@ -1628,6 +1626,7 @@ BaseGroupByHeaderName
 BaseGroupedFileListSkeleton
 BaseHelpChannelEmailAddressModal
 BaseHuddleAVVideoPane
+BaseHuddleBackgroundMenu
 BaseHuddleCameraPreviewMenu
 BaseHuddleEmojiMenuTrigger
 BaseHuddleInThreadSpeedBumpModalBase
@@ -1638,10 +1637,12 @@ BaseHuddleOverflowTooltip
 BaseHuddlePeerNames
 BaseHuddlePlaceholderForChildWindow
 BaseHuddleQuickEmojiPicker
+BaseHuddleReactionBubble
 BaseHuddleReactionList
 BaseHuddlesPermissionSubtitle
 BaseHuddleStatus
 BaseHuddleThreadBroadcastRow
+BaseHuddleThreadButton
 BaseHuddleVideoBackgroundMenu
 BaseIcon
 BaseImageCrop
@@ -1705,6 +1706,7 @@ BaseMemberAnalyticsDisabledAlert
 BaseMemberGuestChannelsField
 BaseMemberPhoneField
 BaseMemberProfileFields
+BaseMemberProfileName
 BaseMembersTableHeader
 BaseMessage
 BaseMessageActionsContainer
@@ -1734,6 +1736,7 @@ BaseModalContainer
 BaseMpimForeword
 BaseMrkdwn
 BaseMrkdwnChannel
+BaseMrkdwnChannelComponent
 BaseMrkdwnLink
 BaseMultiSelectElementDialog
 BaseMultiSelectField
@@ -1759,6 +1762,7 @@ BasePresence
 BasePresentedItemsPane
 BasePrivateChannelPrompt
 BaseProfileImagePreview
+BasePromoteScdmModal
 BaseQuickReactionActions
 BaseQuickReactionsExample
 BaseRatingColumnEditor
@@ -1774,6 +1778,7 @@ BaseRecordChannelCreationParentNudgeModal
 BaseRecordChannelCreationStartModal
 BaseRecordContextMenu
 BaseRecordFooter
+BaseRecordFooterActionsMenu
 BaseRecordFooterQuickActionsMenu
 BaseRecordQuickActionChangeOwnerMenuItem
 BaseRecordQuickActionCloseCaseMenuItem
@@ -1785,6 +1790,7 @@ BaseRecordQuickActionSendEmailMenuItem
 BaseRecordRelatedConversations
 BaseRecordRelatedConversationsRefreshToast
 BaseRecordRichTextInput
+BaseRecordSecondaryView
 BaseRecordSummary
 BaseRecordSummaryCard
 BaseRecordSummaryCardHeader
@@ -1795,6 +1801,9 @@ BaseRecordSummaryPageHeader
 BaseRecordSummaryTopic
 BaseRecordTypeBadge
 BaseRecordUnlinkModal
+BaseRecordViewHeaderActions
+BaseRecordViewHeaderOpenInWindow
+BaseRecordViewHeaderSync
 BaseReferenceField
 BaseRefreshUnreadMessagesButton
 BaseRelatedChannelEntityMetadata
@@ -1869,6 +1878,7 @@ BaseSubtaskContextMenu
 BaseSuggestionAskSlackbot
 BaseTable
 BaseTabsRevealCoachmark
+BaseTaskApprovalSecondaryView
 BaseTeamIcon
 BaseTeamPickerMenu
 BaseTemplatePreview
@@ -1955,7 +1965,6 @@ BlockKitModalError
 BlockKitModalSubmitCompleteToast
 BlockKitMultiSelectComponent
 BlockKitProvider
-BlockKitViewPeek
 BlockMessageSourceProvider
 Blocks
 BlocksAttachments
@@ -2297,7 +2306,6 @@ CanvasPickerSelectedTokens
 CanvasPreview
 CanvasPrintErrorModal
 CanvasPrintingEnabledSetting
-CanvasQuipThread
 CanvasReactionBar
 CanvasRevokeAccessSpeedBump
 CanvasRichTextField
@@ -2328,7 +2336,6 @@ CanvasSlugContextMenu
 CanvasSlugRichTextLabel
 CanvasTable
 CanvasTableCellBlocks
-CanvasTabPeekContent
 CanvasTabUpdatesMessage
 CanvasTemplateConvertSpeedbump
 CanvasTemplateFooter
@@ -2599,8 +2606,10 @@ ChannelPreviewHeader
 ChannelPreviewHeaderDetails
 ChannelPreviewInfoModal
 ChannelPreviewInfoModalLayout
+ChannelPreviewListItem
 ChannelPreviewMention
 ChannelPreviewPage
+ChannelPreviewSearchResult
 ChannelPreviewSourceName
 ChannelPreviewViewComponent
 ChannelPrivacyField
@@ -2633,6 +2642,7 @@ ChannelSectionCardList
 ChannelSectionCardWithErrorBoundary
 ChannelSectionConfirmationToast
 ChannelSectionList
+ChannelSectionListItem
 ChannelSectionModalSpeedBump
 ChannelSectionMoveToMenu
 ChannelSectionNameInput
@@ -2677,7 +2687,9 @@ ChannelTabLabelWithPeek
 ChannelTabListRow
 ChannelTabPanelBase
 ChannelTabPreview
+ChannelTabsList
 ChannelTabsListEmptyState
+ChannelTabsListPage
 ChannelTabSlugPeekTrigger
 ChannelTabsSpeedBump
 ChannelTabUnifiedFilePicker
@@ -2690,6 +2702,7 @@ ChannelTitle
 ChannelTopicField
 ChannelTopResult
 ChannelUnarchiveMessage
+ChannelViewHeader
 ChannelVisibilitySelect
 ChannelVisitorsFilesSpeedBump
 ChannelVisitorTerm
@@ -2768,13 +2781,8 @@ ChecksMark
 ChevronIcon
 ChildAutoInstallCheckbox
 ChildCodeChannelCards
-ChildCodeChannelEntityRow
-ChildCodeChannelLegacyRow
-ChildCodeChannelMenuButton
-ChildCodeChannelPeekRow
 ChildCodeChannelsArtifactsList
 ChildCodeChannelsList
-ChildCodeChannelsTabPeek
 ChildExecutionLink
 ChildFieldMessage
 ChildRecipientSelection
@@ -2912,7 +2920,6 @@ CodePrRow
 CodeReviewMergeButton
 CodeReviewSubmitForm
 CodeReviewSuccessToast
-CodeTabPeek
 CodeTabView
 CodingAgentFace
 Collaborator
@@ -3311,6 +3318,7 @@ ConversationsDmsList
 ConversationsEmpty
 ConversationSentSoundPref
 ConversationsList
+ConversationsLoader
 ConversationsPage
 ConversationsPeekUnreadsToggle
 ConversationsSelectElementInner
@@ -3444,6 +3452,7 @@ CrmPulseSlackbotMessage
 CrmPulseStepRow
 CrmPulseStepStatus
 CrmPulseTopOfMind
+CrmPulseUndoToast
 CrmPulseViewComponent
 CrmSalesHome
 CrmSalesHomeAgendaCard
@@ -3933,7 +3942,6 @@ DraggableDroppableTabs
 DraggableExplorerFile
 DraggableExplorerLink
 DraggableFileGalleryImageFile
-DraggableFolderTabPeek
 DraggableMessageFile
 DraggableMrkdwnLink
 DraggableOverflowMenuTabItemBase
@@ -4444,7 +4452,6 @@ ExpressTemplateScheduledTriggerRenderer
 ExpressTemplateTriggerRenderingEngine
 ExpressTemplateWorkflowStepRenderingEngine
 ExternalAndSlackFileAccessState
-ExternalAndSlackFilesTabPeek
 ExternalAttachmentButton
 ExternalAwarenessContextBar
 ExternalAwarenessVisibilityConnectionWrapper
@@ -4915,17 +4922,11 @@ FolderDetailView
 FolderErrorState
 FolderItem
 FolderItemAddedMessage
-FolderListBookmarkMenu
 FolderListDraggableBookmark
-FolderListLink
 FolderMention
-FolderPendingUploadFile
 FolderRow
 FoldersOrganizedMessage
 FolderTabDragOverlay
-FolderTabEmptyFolder
-FolderTabEmptyState
-FolderTabPeek
 FolderTabView
 FolderTabViewHeader
 FollowUpPrompt
@@ -5653,7 +5654,6 @@ HtmlFileViewer
 HtmlFileViewerSpinner
 HtmlSurfaceIframe
 HtmlSurfaceIframeInner
-HtmlViewPeek
 HubSearchEmptyState
 HuddleActivity
 HuddleActivityIcon
@@ -5668,7 +5668,6 @@ HuddleAVDevicesCombinedItemsMenu
 HuddleAVPane
 HuddleBackground
 HuddleBackgroundForActiveCall
-HuddleBackgroundMenu
 HuddleBackgroundPickerDialog
 HuddleBackgroundPref
 HuddleBaseCard
@@ -5720,6 +5719,7 @@ HuddleGridContainer
 HuddleGuestListItem
 HuddleHistoryOverflowMenu
 HuddleHostDrawMounter
+HuddleInfoInHuddle
 HuddleInThreadSpeedBumpModal
 HuddleInThreadSpeedBumpModalBase
 HuddleInvite
@@ -5814,7 +5814,6 @@ HuddlePreviewTitleBar
 HuddlePromptRow
 HuddlePromptRows
 HuddleQuickSwitcherIcon
-HuddleReactionBubble
 HuddleReactionEffects
 HuddleReactionExplosionLayer
 HuddleReactionFloatUpLayer
@@ -5927,7 +5926,6 @@ HuddleSystemScreenPickerMenu
 HuddleTabs
 HuddleTabsV2
 HuddleThreadBanner
-HuddleThreadButton
 HuddleThreads
 HuddleThreadZeroState
 HuddleTileList
@@ -6360,6 +6358,7 @@ LaterTombstone
 LatestMessagePreview
 LatestUnreadsCard
 LatestUnreadsLoading
+LaunchableWorkspaceRow
 LauncherModal
 LaunchMarketSegmentationModal
 LaunchpadActionItem
@@ -6598,7 +6597,6 @@ ListsSortPill
 ListsSuccessBookmarkModal
 ListsSuccessModal
 ListsTabbingPref
-ListsTabPeek
 ListStep
 ListStepRenderer
 ListsTitleBadge
@@ -6610,6 +6608,7 @@ ListsUserFilter
 ListTaskCompletionStateTab
 ListTemplateConvertSpeedbump
 ListTemplateExplorerItem
+ListTemplatePreviewTextAlternative
 ListTemplatesFooter
 ListUndoToast
 ListUserAvatar
@@ -6766,9 +6765,6 @@ MarkdownPreview
 MarkdownViewer
 MarketplaceListingAppDetails
 MarkIncomplete
-MarkTaskCompleteFailedToast
-MarkTaskCompleteToast
-MarkTaskCompleteToastContent
 MaskedEmoji
 Match
 MatchCount
@@ -6776,6 +6772,7 @@ MatchingDomainWorkspaceSuggestion
 MatchNav
 MatchRects
 MatchRectsViewInner
+MathFormula
 MaxSelectedItemsAlert
 maybeAddResultSummary
 MaybeAnimateHeightWrapper
@@ -7099,7 +7096,6 @@ MemberProfileField
 MemberProfileHoverBanner
 MemberProfileHoverCard
 MemberProfileHoverCardCanvasBanner
-MemberProfileName
 MemberProfilePicture
 MemberProfilePreviewButton
 MemberProfileRestriction
@@ -7632,6 +7628,7 @@ MutuallyExclusiveButtonConfig
 MyAgents
 MyAgentsList
 MyAgentsListItem
+MyApprovalNoAccessComponent
 MyStuffOverviewPeekView
 MyStuffPeekDraftsTab
 MyStuffPeekMyDayTab
@@ -7641,6 +7638,7 @@ MyStuffPeekTabContent
 MyStuffPeekTodosTab
 MyStuffPeekView
 MyStuffViewSidebar
+MyTaskApprovalFooterComponent
 MyTasksRowMenu
 MyTasksRowMenuTrigger
 Name
@@ -8102,7 +8100,6 @@ PeekItemClickContext
 PeekMessageRow
 PeekMessageRowContent
 PeekSection
-PeekSectionBody
 PeekTrigger
 PeekTriggerContext
 PeekTriggerContextProvider
@@ -8207,15 +8204,11 @@ PinnedPickerModal
 PinnedPickerRow
 PinnedRemoveZoneRowElement
 PinnedThreadRoot
-PinnedThreadRootListMask
 PinResolveButton
 PinsListFile
 PinsListHeading
 PinsListMessage
 PinsListMessageContextMenu
-PinsSkeleton
-PinsSkeletonList
-PinsTabPeekV2
 PipButton
 PipContainerContent
 PipContainerInner
@@ -8320,12 +8313,17 @@ PostingPermissionsModalContents
 PreaddChannelsConfirmationSummary
 PrefColumn
 PrefColumnValue
+PreferenceCard
+PreferenceCardContent
+PreferenceCardsProvider
 PreferenceItem
+PreferenceOption
 PreferenceRow
 Prefix
 PrefOverrideCore
 PrefOverrideSettingsRow
 PrefOverridesSidePanel
+PrefSchemaSectionsProvider
 PrefsDialog
 PrefsSchemaPage
 PrefsSearchInput
@@ -8358,6 +8356,7 @@ PreviewAttachmentText
 PreviewBlockText
 PreviewBody
 PreviewButton
+PreviewCellValue
 PreviewChannel
 PreviewContainer
 PreviewFiles
@@ -8480,7 +8479,6 @@ ProjectsIntroBanner
 ProjectThreadRow
 ProjectTrackerCoachmark
 PromoTerms
-PromoteScdmModal
 PromoteScdmScreen
 PromptAction
 PromptAnalysisDisplay
@@ -8802,6 +8800,7 @@ RecordChannelNewBadgeWrapper
 RecordChannelNoAccessModal
 RecordChannelPeekEmptyState
 RecordChannelTriggerRelatedObjectSection
+RecordContactActions
 RecordDetailsBase
 RecordDetailsFields
 RecordDetailsTitle
@@ -8815,12 +8814,8 @@ RecordGhost
 RecordingControls
 recordingIndicator
 RecordLink
-RecordListPeek
-RecordListPeekErrorState
-RecordListPeekHeader
 RecordListView
 RecordListViewHeader
-RecordLoadingSkeleton
 RecordOverviewDetailsSection
 RecordOverviewHeading
 RecordOverviewPeek
@@ -8848,6 +8843,8 @@ RecordTeam
 RecordTextInput
 RecordUnfurlSettings
 RecordUnfurlSettingsModal
+RecordView
+RecordViewHeaderActionButtons
 RedactedToast
 RedactFailedToast
 RedirectUrlField
@@ -8966,11 +8963,13 @@ RemoveWorkspacesPickerModal
 RenameChannelModal
 RenameChannelModalContents
 RenameDialog
+RenameField
 RenameMpdmDialog
 RenameSalesforceListTabModal
 RenameTabModal
 RenameTaskV2ListDialog
 render
+renderAccessCheckRequiredRecordChannel
 renderAccessories
 renderAccountTypeFilter
 renderAction
@@ -9032,6 +9031,7 @@ renderBotLabel
 renderBox
 renderBtn
 renderBubbles
+renderBulkSpeedbumpHeadingTag
 renderButton
 renderButtonMaybe
 renderButtons
@@ -9055,6 +9055,7 @@ renderChannelCanvasNewEditsPill
 renderChannelCounts
 renderChannelDropdown
 renderChannelEntity
+renderChannelHoverCardTrigger
 renderChannelOption
 renderChannelPicker
 renderChannelSectionsSubmenu
@@ -9124,6 +9125,7 @@ renderCustomMessage
 renderDateFilter
 renderDay
 renderDebuggerBody
+renderDeck
 renderDefaultActionButtons
 renderDefaultLink
 renderDefaultOverlayInfo
@@ -9241,6 +9243,7 @@ renderHeaderActions
 renderHeaderAppInfo
 renderHeaderToolbar
 renderHelpArticleLink
+renderHelpLink
 renderHero
 renderHeroAsset
 renderHiddenUserRow
@@ -9322,6 +9325,7 @@ renderMemberEntity
 renderMemberErrorToken
 renderMembers
 renderMemberToken
+renderMention
 renderMenu
 RenderMenu
 renderMenuFromTemplate
@@ -9704,6 +9708,7 @@ RestoreConfirmationModal
 RestoreFailedToast
 RestoreRestrictedToast
 RestrictedWorkspacePermalinkDialog
+ResurrectedChannelListItem
 ResurrectedChannelSection
 ResurrectedUserActivityItem
 ResurrectedUserChannelAvatar
@@ -9723,6 +9728,7 @@ ReviewChanges
 ReviewChangesChannelRow
 ReviewChangesEmptyState
 ReviewConnectionUpdateDialog
+ReviewPanel
 ReviewPopoverAnchor
 ReviewRequestedAlert
 ReviewRow
@@ -9935,6 +9941,7 @@ SalesforceRecordAttachmentMention
 SalesforceRecordAutoscroll
 SalesforceRecordConditionsSection
 SalesforceRecordEntityActionsBar
+SalesforceRecordFlexpaneOverview
 SalesforceRecordForm
 SalesforceRecordHovercard
 SalesforceRecordHoverCard
@@ -10018,6 +10025,7 @@ SalesTrackerNewRecordMenu
 SalesTrackerOnboardingSplash
 SalesTrackerOnboardingZeroState
 SalesTrackerRecordContextMenu
+SalesTrackerRecordDetailNux
 SalesTrackerRefreshButton
 SalesTrackerSearchRefinementButton
 SalesTrackerShareButton
@@ -10224,6 +10232,7 @@ SearchView
 SearchWorkflowSkeleton
 SeasonalCardModal
 SeasonalComposerModal
+SeasonalSidebarLinkWrapper
 SecondaryHeaderMore
 Section
 SectionActivityPeek
@@ -10488,6 +10497,7 @@ SetupSidebarSeeMoreItem
 SetupStepButton
 SetupStepContainer
 SetupStepErrorToast
+SetupTemplateDetailItem
 SetupTemplateDetails
 SeverityChip
 SeverTeamModal
@@ -10552,6 +10562,7 @@ SharedInviteVerifyEmailToAcceptError
 SharedInviteWorkspace
 SharedInviteWorkspacesGroup
 SharedInviteWorkspacesList
+SharedPreferenceCard
 SharedWorkflowMCPConnectionWrapper
 ShareEmbeddedCanvasModal
 ShareEmbeddedPromptButton
@@ -11222,7 +11233,6 @@ SkillActionsCell
 SkillAdminEditAccessButton
 SkillAgentFacepile
 SkillAgentIcon
-SkillAgentsMenu
 SkillAppChip
 SkillAppSearchRow
 SkillAuthorAgentField
@@ -11240,7 +11250,6 @@ SkillCategoryPickerModal
 SkillCategorySection
 SkillCommandAutocompleteMenu
 SkillCompleterInputContainer
-SkillCompleterMessageInput
 SkillCount
 SkillDeactivatedTag
 SkillDescriptionEditor
@@ -11578,6 +11587,10 @@ SlackbotWelcomeMatRecentSessions
 SlackbotWelcomeMatRecentSessionsContent
 SlackbotWriteSettingsDescription
 SlackbotWriteSettingsModal
+SlackbotYearbookIntroPeek
+SlackbotYearbookIntroPeekHero
+SlackbotYearbookModal
+SlackbotYearbookSidebarLink
 SlackBrowserPDFViewer
 SlackCheckboxLine
 SlackCommandsTab
@@ -11899,7 +11912,6 @@ SpeckPocketList
 SpeckPocketListRow
 SpeckPrStrip
 SpeckPrStripView
-SpeckRingView
 SpeckSkin
 SpeckStack
 SpeckStackChip
@@ -12120,6 +12132,7 @@ SuggestionAgent
 SuggestionAppAction
 SuggestionChannel
 SuggestionChannelAction
+SuggestionChannelPreview
 SuggestionChip
 SuggestionCreateChannel
 SuggestionCreateMpdm
@@ -12235,6 +12248,7 @@ TabbedChannelContext
 TabbedChannelProvider
 TabbedViewHeader
 TabDeleteConfirmationModal
+TabDragTarget
 TabLabel
 Table
 TableauAnalyticsEmbedEntity
@@ -12300,6 +12314,7 @@ TabViewWrapper
 Tag
 TagBlock
 TargetAvatar
+TaskApprovalView
 TaskCard
 TaskContent
 TaskDetailsPane
@@ -12483,6 +12498,7 @@ TextSelect
 TextSelectionContextMenu
 TextSelectionContextMenuListener
 TextSelectionFloatingMenu
+TextSelectionScope
 TextTrack
 TextWithTooltip
 TextWithWorkflowVariables
@@ -12609,6 +12625,7 @@ ThreadsFlexpane
 ThreadShareEntity
 ThreadShareErrorDialog
 ThreadsTabLabel
+ThreadsTabListRow
 ThreadsTabView
 ThreadSubtitle
 ThreadsView
@@ -12889,7 +12906,6 @@ TrustedHostRow
 TryDifferentEmail
 TryNewSlackButton
 TrySlackProCta
-TurnOffForAllButton
 TurnOffRecapToast
 TurnOffSidebarConfirmationAppModal
 TurnOffSidebarConfirmationModal
@@ -12899,7 +12915,7 @@ TwoColumnModalBody
 TwoColumnModalPane
 TwoFactorBlockerView
 TwoFactorCodeInput
-TwoFactorDigitInput
+TwoFactorDigitInputComponent
 TwoFAModal
 TypeaheadEmptyResult
 TypeaheadField
@@ -13105,7 +13121,6 @@ useChannelName
 useChannelPurposeInput
 useChannelTabIdsForSalesforceLists
 useChannelTopicInput
-useChannelWorkflowsExplorer
 useCheckDomainVerificationStatus
 useCoachmark
 useCodeChannelMenuTemplate
@@ -13256,7 +13271,6 @@ useOpenRemoveWorkspacesConfirmationModal
 useOpenRemoveWorkspacesPickerModal
 useOpenReviewConnectionUpdateDialog
 useOpenSfdcFilePreview
-useOpenTimelineActivity
 useOpenToolAccessModal
 useOpenUpcomingHuddleParticipantModal
 useOverlayCutout
@@ -13524,6 +13538,7 @@ VideoThumbnailTimeline
 ViewAllInvitationsButton
 ViewAllowedChannelPermission
 ViewBlocks
+ViewChannelButton
 ViewChannelPermissions
 ViewCloseButton
 ViewContainer
@@ -13548,6 +13563,7 @@ ViewHeaderChannelSectionSelector
 ViewHeaderCodeIcon
 ViewHeaderEntitySectionSelector
 ViewHeaderIconButton
+ViewHeaderMainIcon
 ViewHeaderMore
 ViewHeaderPrimaryButton
 ViewHeaderPrimaryDropdownButton
@@ -13555,6 +13571,7 @@ ViewHeaderRecordType
 ViewHeaderSearch
 ViewHeaderStar
 ViewHeaderStarButton
+ViewHeaderTitle
 ViewHeaderTopic
 ViewHistoryMenuItem
 ViewIcon
@@ -13705,6 +13722,7 @@ withFileSubscription
 WithFormattingStyles
 withGetStartedNavigation
 WithheldTopicItem
+withHighlightedContext
 withHover
 WithKeyboardFocusListItem
 withKeyboardFocusProps
@@ -13776,7 +13794,6 @@ WorkflowComposerWorkflowSkeleton
 WorkflowConfigurationModal
 WorkflowConfirmationModalPane
 WorkflowContext
-WorkflowContextMenu
 WorkflowCreationModal
 WorkflowDeleteSuccessToast
 WorkflowDestinationSelect
@@ -13836,11 +13853,9 @@ WorkflowsEntityFields
 WorkflowsFlatList
 WorkflowsInFolderAlert
 WorkflowsMoreActionsMenu
-WorkflowsPeek
 WorkflowsPreview
 WorkflowsRow
 WorkflowsSectionItemV2
-WorkflowsTabFooterContent
 WorkflowStartButton
 WorkflowStatusToast
 WorkflowsTemplatePreviews
@@ -13848,7 +13863,6 @@ WorkflowStepEntity
 WorkflowStepSpeedbumpModal
 WorkflowSuggestionsErrorToast
 WorkflowSuggestionStepperButtons
-WorkflowTabCTACard
 WorkflowTemplateContext
 WorkflowTemplateEditorView
 WorkflowTemplateListItem
@@ -13857,6 +13871,7 @@ WorkflowTemplatePickerForCustomSolutions
 WorkflowTemplatePreview
 WorkflowTemplatePreviewItem
 WorkflowTemplatePreviewSteps
+WorkflowTemplateRow
 WorkflowTemplatesGridSkeleton
 WorkflowTemplateTitleDescription
 WorkflowTemplateViewOnlyContext
@@ -14024,6 +14039,7 @@ WorkspaceUnavailable
 WorkspaceWeaverMenuTrigger
 WorkspaceWorkflowExportSettings
 WorkStateTag
+WorkWithSlackbotButton
 wrapAppHomeBlock
 wrapChildBlocks
 wrapInPlaceItem
@@ -14064,7 +14080,7 @@ YourWorkflowTemplateDeleteModal
 YourWorkflowTemplateItem
 YourWorkflowTemplateItemActionsMenu
 YourWorkspaces
-YourWorkspacesError
+YourWorkspacesErrorComponent
 YoutubeViewer
 ZendeskAppDisclaimer
 ZeroStateRow

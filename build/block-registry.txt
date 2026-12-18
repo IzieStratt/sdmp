@@ -30,6 +30,7 @@ fields: prototype/inline_form: mode, title, subtitle, submit_label, cancel_label
 fields: prototype/key_value: pairs, direction
 fields: prototype/list_diff: contents, child_blocks
 fields: prototype/mcp_app: service_type, executor_id, app_id, tool_name, tool_use_id, uri, mime_type
+fields: prototype/preference_card: query, fallback
 fields: prototype/slide_template_picker: title, template_options, default_template_id, child_blocks
 fields: prototype/suggested_prompts_button: text, prompt, privately, style, accessibility_label
 fields: prototype/tag: text, tag_style
@@ -68,6 +69,7 @@ prototype: inline_form (experiment bk_prototype_next)
 prototype: key_value (experiment bk_prototype_next)
 prototype: list_diff
 prototype: mcp_app (experiment bk_prototype_next)
+prototype: preference_card
 prototype: slide_template_picker
 prototype: suggested_prompts_button (experiment bk_prototype_next)
 prototype: tag (experiment bk_prototype_next)
