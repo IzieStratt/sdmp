@@ -156,6 +156,7 @@ ActivityFilterByMenu
 ActivityFilterBySpecific
 ActivityFilterLayoutToggle
 ActivityFilterPill
+ActivityFilterRowChip
 ActivityFilterRowUnreadsToggle
 ActivityFilterSaveButton
 ActivityFilterSaveViewConfirmationModal
@@ -683,6 +684,7 @@ AgentSessionMenuButton
 AgentSessionPeekItemLayout
 AgentSessionPrefixIcon
 AgentSessionsEditPanel
+AgentSessionsFilterRowControls
 AgentSessionsListScroller
 AgentSessionsPeekList
 AgentSessionsRowElement
@@ -1745,7 +1747,6 @@ BaseNumberColumnEditor
 BaseOnboardingTasksSidebarMenuLink
 BaseOutdatedBrowserBanner
 BaseOutdatedDesktopOsBanner
-BasePasskeyPromoBanner
 BasePeerTile
 BasePeerTileList
 BasePendingRequestAlert
@@ -2283,6 +2284,7 @@ CanvasHyperlinkModal
 CanvasLimitedBlocksEditor
 CanvasLimitedBlocksInput
 CanvasLinkContextMenu
+CanvasLinkTextInput
 CanvasLinkUrlInput
 CanvasMemberHovercard
 CanvasMention
@@ -2823,6 +2825,7 @@ ClickPreferenceCoachmarkContainer
 ClickPreferenceSettingChangeConfirmationCoachmark
 ClickPreferenceSettingChangeSuggestionCoachmark
 Client
+ClientCornerPopout
 ClientFooter
 ClientKeyboardShortcuts
 ClientKeyboardShortcutsActivity
@@ -3401,6 +3404,7 @@ createMenu
 CreateMenu
 CreateMenuPeekContent
 CreateMenuTrigger
+createNengajoComposerConfig
 CreateNewCanvasOrListMenu
 CreateNewWorkspaceAlert
 createParticipantsAnchor
@@ -3512,6 +3516,7 @@ CustomizeCrmModalContents
 CustomizedRequestAccessModal
 CustomizedTagItem
 CustomizeSectionSettingsMenu
+CustomizeSuggestionsModal
 CustomMessage
 CustomPromptInput
 CustomResponseTeamName
@@ -3622,6 +3627,8 @@ DayGlanceFirstMeeting
 DayGlanceHeader
 DayGlanceNudge
 DayGlanceNudgeSpace
+DayGlancePeekCard
+DayGlancePeekHuddlesLoading
 DayGlanceSettingsButton
 DayNavButtons
 DayPickerSection
@@ -4096,7 +4103,6 @@ EditViewMenuComponent
 EditWorkspaceIconModal
 EditWorkspaceInfoModal
 EditWorkspacesSelect
-EducationBanner
 EducationBannerBase
 EducationCard
 EducationInlineBanner
@@ -4787,6 +4793,7 @@ FillParentContainer
 FillViewport
 FilmstripItem
 FilterButton
+FilterChipAnchor
 FilterConditionDateOffsetTargetValueInput
 FilterConditionDateValueInput
 FilterConditionField
@@ -4806,6 +4813,7 @@ FilterHuddleWithUsers
 FilterInput
 FilterInputBase
 FilterMenu
+FilterOption
 FilterPill
 FilterPillConversationName
 FilterPillMemberName
@@ -5430,6 +5438,10 @@ GitHubPrCommentEditor
 GitHubPrCommentsLoadMore
 GitHubPrErrorText
 GitHubPrLink
+GitHubPrLinkContextMenu
+GitHubPrLinkHoverCardContent
+GitHubPrLinkHoverCardTrigger
+GitHubPrLinkWithoutHoverCard
 GitHubPrReviewEvent
 GitHubPrTimelineEvent
 GiveFeedbackMenuIcon
@@ -5822,6 +5834,7 @@ HuddleReactionsReadOutPref
 HuddleReactionsSoundPref
 HuddleReadinessChecker
 HuddleRecordingIndicator
+HuddleRecordingTypeIcon
 HuddlesActiveCompactRow
 HuddlesActiveCompactSection
 HuddlesActiveSection
@@ -6559,6 +6572,7 @@ ListRowOnBadge
 ListRowSwitchTooltip
 ListsAccessIndicator
 ListsAddConditionMenu
+ListsAddFilterGroupPill
 ListsArchiveCompletedItemsNudge
 ListsCheckboxFilter
 ListsCheckboxFilterMenuItemComponent
@@ -6567,7 +6581,7 @@ ListsDisabledDialog
 ListSection
 ListsFilterGroup
 ListsFilterGroupsBuilder
-ListsFilterMatchSelect
+ListsFilterGroupSeparator
 ListsFilterMenuHeader
 ListsFilterOverviewPill
 ListsFilterPanelSection
@@ -7051,6 +7065,7 @@ MeetingReminderChip
 MeetingReminderContent
 MeetingRow
 MeetingSilenceDialog
+MeetingsPeekCard
 MeetingSuggestedActionChip
 MeetingTimeBadge
 MeetingTooltipContent
@@ -7404,6 +7419,7 @@ MigrationInProgress
 MigrationPartialSuccess
 MigrationPartialSuccessAlert
 MigrationReloadBanner
+MinimizedCommentNote
 MinimizedSelfLayoutComponent
 MiniPanelButtonHint
 MiniSideBySideLayoutComponent
@@ -7675,10 +7691,12 @@ NeedsReviewPage
 NeedsYourAttentionRow
 NeedsYourAttentionTaskRow
 NengajoCardSender
+NengajoComposerModalComponent
 NengajoCreateCardFooter
 NengajoEmojiPackAnimatedIcon
 NengajoEmojiPackBanner
 NengajoEmojiPackEntryPointIcon
+NengajoSlackbotCard
 NestedActivityViewHeader
 NestedBlocks
 NestedTriageTabs
@@ -7926,6 +7944,7 @@ OpenRecordFlexpaneLink
 openSalesforceInsertRecordModal
 OpenSignoutModal
 OpenSubtaskBtn
+OpenSubtaskBtnContainer
 openSummary
 openUserPicker
 OpenWFBInNewWindowButton
@@ -8068,7 +8087,6 @@ ParticipantsModalView
 PartnerOnlyInviteNotice
 PartyEmojiAnimation
 PasskeyErrorAlert
-PasskeyPromoBanner
 PasskeySignInButton
 PassThrough
 PasswordElement
@@ -8095,6 +8113,7 @@ PeekAgendaLayout
 PeekArtifact
 PeekBody
 PeekContext
+PeekDayRow
 PeekHeaderLink
 PeekItemClickContext
 PeekMessageRow
@@ -10431,6 +10450,7 @@ SessionChannelRow
 SessionDurationInfo
 SessionEntity
 SessionFacepile
+SessionFilterRowChips
 SessionListFilterBar
 SessionListFilterMenu
 SessionListRow
@@ -11139,6 +11159,8 @@ SingerPocketIcon
 SingerPocketListEnd
 SingerPocketListHeader
 SingerPocketRows
+SingerPopUpDismiss
+SingerPopUpsOffRow
 SingerRailCharacter
 SingerRailDayBody
 SingerRailDayHeader
@@ -12049,8 +12071,10 @@ StepText
 StepWelcome
 StockCashtagChips
 StockCashtagLink
+StockChartInspectionProvider
 StockChartShare
 StockChartShareDialogContent
+StockComparisonControls
 StockDetails
 StockDetailsAction
 StockDetailsBody
@@ -12069,6 +12093,7 @@ StockPriceRange
 StockQuotePreview
 StockQuoteRetry
 StockQuoteTiming
+StockQuoteValue
 StockSnapshotCopy
 StockSnapshotRefresh
 StockSnapshotRefreshProvider
@@ -13213,6 +13238,7 @@ useHideSelfMenuItem
 useHuddleArtifactActions
 useHuddleInviteProps
 useHuddleRecordingButtonTip
+useInspectedPrice
 useInvitationsExplorer
 useJoinPreviewCameraUI
 useJumpToConversationMenu

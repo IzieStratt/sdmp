@@ -27,10 +27,12 @@ A count of total messages posted, including messages from apps and integrations
 A keyword search summary is counted when (1) a person’s search meets criteria that triggers a suggested question and the person clicks to view it, or (2) a person’s search meets criteria that triggers an AI answer to be displayed and the person clicks to expand the answer. A natural language search summary is counted when a person searches using natural language and views the AI answer.
 A member is active if they’ve posted a message or read at least one channel or direct message.
 A member is active if they’ve posted a message or read at least one channel or direct message. Last activity is measured over the last 90 days.
+A member is active if they’ve posted a message or read at least one channel or direct message. This may also include Single-Channel Guests and deactivated members.
 A member of the Slack support team will contact you shortly. Please check out our <a href="{link}" target="_blank">Help Center article</a> for more information.
 A new tab will be opened for you to complete the installation process.
 A new temporary password was generated
 A quick note about analytics
+A specific channel
 A step that has been added to a workflow from a 3rd party connector.
 AI Features
 AI analytics
@@ -132,6 +134,7 @@ Align with message retention, keep deleted files
 All AI Usage
 All AI uses
 All Settings
+All admins, via Slackbot
 All available workspaces
 All default
 All domains are allowed.
@@ -318,7 +321,6 @@ Can’t have special characters (e.g. @, $, %, =) or emojis
 Can’t load scope descriptions. Refresh to try again.
 Can’t reach the MCP server to check its tools. Try again in a few minutes.
 Categories of Personal Information
-Certain people and groups
 Change access?
 Change account type
 Change email?
@@ -381,6 +383,7 @@ Choose whether users in your organization can view thumbnail previews in file un
 Choose which audit log anomalies you want to detect in your organization and immediately terminate user sessions when detected.
 Choose which workspaces to connect to this channel:
 City
+Claimed
 Claimed date
 Clear Search and Filters
 Clip plays
@@ -400,12 +403,12 @@ Condition item {index}
 Configured
 Confirm Cancellation
 Confirm with Customer
+Connect Organization
 Connect Salesforce Org
 Connect Slack with Salesforce orgs
 Connect Slack with a Salesforce org
 Connect an existing org
 Connect an organization to get started.
-Connect organization
 Connect to a new org
 Connect to external apps
 Connected Salesforce orgs are always included in search and AI answers. Manage this in Salesforce settings.
@@ -554,13 +557,16 @@ Didn’t use Slack enough
 Didn’t use the paid features
 Diff
 Direct Message Retention
+Directly to everyone who can manage Slack Connect
 Disable 2FA
+Disable canvas update messages
 Disable two-factor authentication?
 Disabling Member Overrides will remove all overrides currently in place on DMs, MPDMs and channels. When disabled they will default to the Org wide policy (or Workspace policy). Verify the customer has been informed and the appropriate actions have been taken. The customer can run a channel audit export to review all current member overrides.
 Disallowed objects
 Discard entered ranges?
 Disclaimer: Generative AI can produce inaccurate or harmful responses. Make sure people review the output for accuracy and safety. They assume responsibility for how the outcomes of this agent are applied.
 Disconnecting
+Distributed
 Django Template
 Docker
 Domain Validation
@@ -734,6 +740,7 @@ From {orgName} only
 Frontline Members
 Frontline members
 Generally, no one is under a statutory or contractual obligation to provide any Customer Data or Other Information. However, certain Information is collected automatically and, if some Information is not provided, the functionality of the Services may be limited.
+Generate CSV
 Generate a different password
 Generate a temporary password
 Generating…
@@ -892,6 +899,7 @@ Last used
 Last used on
 Launch {workspaceName}
 Learn how to get started
+Learn how your team is using Slack
 Learn how your team is using channels
 Learn more about managing apps
 Learn more about unfurl settings
@@ -901,6 +909,8 @@ Let your identity provider use SCIM without a stored token.
 Let’s find your team
 Limit of {limit} addresses exceeded
 Limit of {limit} addresses exceeeded
+Limit sharing so only canvas owners can share their canvases with other people and channels.
+Limit sharing so only list owners can share their lists with other people and channels.
 Limited access group updated
 Lisp
 List Retention
@@ -972,10 +982,12 @@ Medium Risk
 Medium risk list
 Member access
 Member access updated
+Member analytics
 Member data is available from {firstDate}.
 Member data not available yet
 Member data unavailable
 Member profile
+Members and user groups
 Members can only view lists. They can not create new lists.
 Members can see rich previews for URLs from apps that support rich previews
 Members couldn’t be added.
@@ -986,6 +998,8 @@ Members of these workspaces will no longer have access to this {appType}. Org ad
 Members that could not be removed
 Members to remove
 Members using this domain can only accept Slack Connect invites from {orgName}
+Members who can edit a canvas can export it to Google Docs.
+Members who can edit a canvas can export it to Microsoft Word.
 Members who posted
 Members who reacted
 Members who read messages
@@ -994,6 +1008,8 @@ Members who viewed
 Members will not see any previews for URLs
 Members will only see compact previews for URLs from apps that support rich previews
 Members with automations
+Membership - All time
+Membership - Last 30 Days
 Membership limit updated
 Menu actions for 
 Menu actions for {name}
@@ -1026,6 +1042,7 @@ Mobile passcode disabled
 Mobile passcode enabled
 Mobile passcode updated
 Mobile phone
+Monthly active
 More options for {channelName}
 Move {ruleName} rule one row down
 Move {ruleName} rule one row up
@@ -1079,6 +1096,7 @@ No Slack Connect invitations yet
 No WIF integrations yet
 No app data
 No available data
+No change over the last 28 days.
 No connections would be exported. Adjust the selected filtering parameters and try again.
 No custom settings
 No data available yet
@@ -1124,6 +1142,9 @@ Number of accepted invites
 Number of days that a member posted a message or read a message from a conversation that is shared with an external organization.
 Number of days that a member ran at least one workflow or interacted with a workflow or message from a workflow.
 Number of days that a member used an app or an app performed an action on behalf of that member.
+Number of full members and guests with a provisioned account, claimed account, or an outstanding invitation. This number does not include deactivated members.
+Number of full members or guests who have signed into your Organization at least once. This number does not include deactivated members.
+Number of full members or guests who have signed into your workspace or org at least once. This number does not include deactivated members.
 Number of people using AI
 Number of people using feature
 Number of searches a member has made in Slack.
@@ -1191,7 +1212,6 @@ Org-Wide Channels Table
 Org-wide channel analytics
 Org-wide channel data not available yet
 Org-wide channels
-Organization overview
 Organization search
 Organizations Table
 Other Notes
@@ -1256,6 +1276,7 @@ Primary Workspace Owner
 Primary organization
 Primary phone
 Private Channel Retention
+Private Channels
 Private channels
 Pro plan
 Protect your Slack account with a Passkey
@@ -1345,6 +1366,7 @@ Requested by
 Requester
 Requests to connect Salesforce
 Requests to install or update apps and use connectors will appear here.
+Require admin approval
 Require approvals
 Require mobile passcode:
 Reset Search
@@ -1392,7 +1414,6 @@ Salesforce Organizations | Slack Admin
 Salesforce org instance URL and ID for {orgName}
 Salesforce orgs table
 Same as default for this tool type
-Sample items
 Sass
 Save Slackbot write settings
 Save as default for future use
@@ -1419,7 +1440,6 @@ Search for a member…
 Search for an app to approve
 Search for an app to restrict
 Search for an app…
-Search for members or groups
 Search for someone to add…
 Search for workspaces
 Search summaries
@@ -1437,7 +1457,6 @@ Select Account Type
 Select Channel Guest
 Select a Salesforce org to use
 Select a rule type
-Select a time range to view analytics for
 Select an organization
 Select at least one member or user group, then try again.
 Select at least one person or group, or choose a different option.
@@ -1471,6 +1490,8 @@ Select {workspaceName}
 Select {workspaceName} ({memberCount, plural, =1 {# member} other {# members}})
 Send Feedback
 Send a password reset email
+Send invitation requests to...
+Sending invitations with permission to post only
 Sending invitations with permission to post, invite, and more.
 Sent by
 Sent invitations
@@ -1528,6 +1549,7 @@ Sign user out of
 Single-Channel Guest already in a channel
 Single-Channel Guests
 Single-channel guests
+Skip this
 Slack Calls 
 Slack Connect Open Requests table
 Slack Connect Requests & Invitations table
@@ -1722,7 +1744,9 @@ This can’t be undone. People who sent a request will be notified and can send 
 This can’t be undone. This user will be notified their request was cancelled, but can request this app again anytime.
 This can’t be undone. {name} will be notified their request was cancelled, but can request this app again anytime.
 This channel can’t be public because the owning organization set it to private.
+This channel:
 This conversation includes people from another workspace.
+This data set is large, so your CSV will take some time to generate. We’ll send it to you via Slackbot as soon as it’s ready.
 This doesn’t seem like an email address. Sorry!
 This domain has already been added by a different organization. If this doesn’t seem right, contact us.
 This email address is already in use.
@@ -1742,6 +1766,7 @@ This invitation may have been canceled. You may want to ask the person who sent 
 This is a shared channel.
 This is how people refer to this agent in Slack.
 This is just a preview — you haven’t been charged yet. When you move to Enterprise+, select apps already installed across your organization will automatically enable unless you take action below.
+This is just an example — no real data here!
 This is locked by the org and cannot be changed.
 This is required — you’ll need to enter an email.
 This is the agent name synced from Agentforce.
@@ -1855,6 +1880,7 @@ Updating workspaces…
 Upgrade to unlock more insights
 Upgrade your Plan
 Upgrade your plan to see activity and information for all of your channels.
+Upgrade your plan to see information about all team members, and learn how they’re using Slack.
 Upload CSV
 Upload CSV view
 Upload a maximum of 1,000 IP ranges in CSV format. The following is required and must be the first column of your file:
@@ -1958,6 +1984,7 @@ When someone installs the Slack Code app on a GitHub organization, it shows up h
 When you archive recommendations from the admin advisor, they will show up here.
 When you remove {appName}, all workflows that use {appName} steps will stop working.
 When you work with other organizations in channels or DMs, those organizations will appear here.
+Where are requests sent for approval
 Where can new channels live when MPDMs are changed to a private channel?
 Which objects Slackbot can create records for
 Which objects Slackbot can delete records for
@@ -1967,6 +1994,7 @@ Who can access?
 Who can approve requests and manage Slack Connect Channels?
 Who can create
 Who can delete
+Who can join external channels?
 Who can read
 Who can send and accept DM invitations?
 Who can send invitations with these permissions?
@@ -1982,7 +2010,6 @@ Will not be added
 Work object previews
 Work object previews for Slack Connect
 Work object previews let members see key information from some connected apps like Jira, Google Drive and more — no extra click required.
-Workflow Managers can export workflows
 Workflow runs
 Workflow steps & triggers
 Workflow steps, triggers, & integrations
@@ -1993,7 +2020,9 @@ Workspace Admins
 Workspace Admins or Owners
 Workspace Admins or Owners, as well as…
 Workspace Owners
+Workspace Owners and Admins only
 Workspace Owners and Admins only (default)
+Workspace Owners and Admins, as well as…
 Workspace Owners only
 Workspace Primary Owner
 Workspace Select
@@ -2026,6 +2055,7 @@ You can only add {managerLimitCount} more Channel Managers to this channel. Chan
 You can only create private channels in this workspace
 You can only create public channels in this workspace
 You can remove up to {max} members at a time. Deselect some members to select others.
+You can’t send requests to this channel. Please choose another one instead.
 You do not have permission to create channels
 You do not have permission to manage this type of channel
 You don’t have permission to add domains.
@@ -2034,6 +2064,7 @@ You don’t have permission to start direct messages with Slack Connect.
 You haven’t added any domains yet
 You may refuse to consent to the collection of this personal information by declining to provide it. If you refuse, you will not be able to use the Services.
 You might want to try adjusting your filters.
+Your Analytics Export is processing…
 Your Full Name
 Your changes weren’t saved. Try again.
 Your current IP isn’t in the allowed ranges. Add your IP address to avoid being locked out.
@@ -2088,7 +2119,6 @@ not locked to the org setting
 of the following conditions are met:
 org
 received by
-replied to the thread:
 restricted
 scope_ratings
 sent by
@@ -2097,7 +2127,6 @@ submenu
 submitted for approval
 team
 unresolved
-uses
 you@{example_com}
 {actionableApprovalsCount, plural, =1 {# request to review} other {# requests to review}}
 {actionablePendingInvitesCount, plural, =1 {# sent invitation to review} other {# sent invitations to review}}
@@ -2122,6 +2151,7 @@ you@{example_com}
 {appName} is not set as a default {appType} for new workspaces.
 {appName} is set as a default {appType} for new workspaces.
 {appName} steps will be removed from all workflows and will not be available in Workflow Builder. 
+{appTypeCount} categories
 {appsCount, plural, =1 {# app} other {# apps}}
 {basePolicy}, {lockedText}
 {browserName} icon
@@ -2151,19 +2181,16 @@ you@{example_com}
 {count, plural, =1 {# person} other {# people}} used keyword search
 {count, plural, =1 {# person} other {# people}} used message translation
 {count, plural, =1 {# person} other {# people}} used natural language search
-{count, plural, =1 {# person} other {# people}} used {columnName}
 {count, plural, =1 {# request} other {# requests}}
 {count, plural, =1 {# rule} other {# rules}}
 {count, plural, =1 {# scope} other {# scopes}}
 {count, plural, =1 {# server is not available to connect and will be skipped.} other {# servers are not available to connect and will be skipped.}}
-{count, plural, =1 {# use} other {# uses}}
 {count, plural, =1 {# use} other {# uses}} of all search
 {count, plural, =1 {# use} other {# uses}} of any translation
 {count, plural, =1 {# use} other {# uses}} of file summary translation
 {count, plural, =1 {# use} other {# uses}} of keyword search
 {count, plural, =1 {# use} other {# uses}} of message translation
 {count, plural, =1 {# use} other {# uses}} of natural language search
-{count, plural, =1 {# use} other {# uses}} of {columnName}
 {count, plural, =1 {# viewer} other {# viewers}} in {departmentName}
 {count, plural, =1 {1 workspace removed from {serverName}} other {# workspaces removed from {serverName}}}
 {count, plural, =1 {MCP server enabled successfully.} other {# MCP servers enabled successfully.}}
@@ -2234,10 +2261,23 @@ you@{example_com}
 {targetDomain}.slack.com doesn’t appear to be in use.
 {targetMemberName} has been changed too many times in the last 5 minutes. Please try again later.
 {teamCount} workspaces
+{teamName} Analytics Prior 28 Days - {formattedDate}.csv
+{teamName} Analytics {formattedStartDate} to {formattedEndDate} - {formattedDate}.csv
+{teamName} Channel Analytics All Time - {formattedDate}.csv
+{teamName} Channel Analytics Prior 30 Days - {formattedDate}.csv
+{teamName} Enterprise Analytics All Time - {formattedDate}.csv
+{teamName} Enterprise Analytics Prior 28 Days - {formattedDate}.csv
+{teamName} Enterprise Analytics Prior 30 Days - {formattedDate}.csv
+{teamName} Enterprise Analytics {formattedStartDate} to {formattedEndDate} - {formattedDate}.csv
+{teamName} Enterprise Channel Analytics All Time - {formattedDate}.csv
+{teamName} Enterprise Channel Analytics Prior 30 Days - {formattedDate}.csv
+{teamName} Enterprise Member Analytics Prior 30 Days - {formattedDate}.csv
+{teamName} Enterprise Workspace Analytics All Time - {formattedDate}.csv
+{teamName} Enterprise Workspace Analytics Prior 30 Days - {formattedDate}.csv
+{teamName} Member Analytics Prior 30 Days - {formattedDate}.csv
 {teamName} — passkey authentication failed.
 {teamName} — passkey challenge expired, please try again.
 {teamName} — we couldn’t verify that passkey. It may have been removed from your account. Try another passkey or sign in another way.
-{templateName} preview
 {totalApprovalCount, plural, =1 {# invitation} other {# invitations}}
 {totalCount, plural, =0 {No channels} =1 {# channel} other {# channels}}
 {typeLabel}: download expired

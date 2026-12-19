@@ -3,9 +3,11 @@
 a11y.00255ae: has unread messages and notifications, not a member, muted, starred
 a11y.0031eb0: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, starred, has a draft message
 a11y.00822e8: current channel, private, starred
+a11y.0086d46: New external invitation, at {time}: {message}
 a11y.00a4e6c: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, has a draft message
 a11y.00ceeaf: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted, has a draft message
 a11y.0131aeb: Added you to {channelNameorId} (private channel).
+a11y.0159f2f: {notificationType}: {message} At {time}.
 a11y.016162f: private, is a member, {channelPurpose}, {orgName}
 a11y.01c4ce0: current channel, has unread messages, starred, has a draft message
 a11y.0247174: current channel, has notifications, private, muted, starred, has a draft message
@@ -25,6 +27,7 @@ a11y.0769c64: has unread messages and {countNotifications, plural, =1 {# notific
 a11y.077b528: has unread messages, private, not a member, muted
 a11y.07bb25d: {channelName}, {workspaceDescription} ({context})
 a11y.0827d97: has notifications, not a member
+a11y.08389a9: New, {notificationType}: {message} {date} at {time}.
 a11y.0897f2d: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted, starred, has a draft message
 a11y.08c4cc0: current conversation, has {countNotifications, plural, =1 {# notification} other {# notifications}}
 a11y.08ea652: has unread messages and notifications, muted
@@ -35,8 +38,11 @@ a11y.0bd3556: current channel, has unread messages, private, not a member, has a
 a11y.0be2d9e: has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted
 a11y.0c1cc9e: starred
 a11y.0c274b1: private, has a draft message
+a11y.0c93dae: New mention from {name} in {channelName}, {date} at {time}: {message}
 a11y.0ca6df6: has unread messages, private, starred, has a draft message
 a11y.0cd6faa: {name}, {purpose} ({ memberCount, plural, =1 {# member} other {# members}}, {teamName})
+a11y.0cd83a9: {notificationType}, {date} at {time}: {message}
+a11y.0d439e0: New, {notificationType}: {message}
 a11y.0d984b7: current channel, has unread messages and notifications
 a11y.0ddacf6: current channel, starred
 a11y.0e49292: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted
@@ -66,6 +72,7 @@ a11y.18cb408: current conversation, starred, has a draft message
 a11y.195fba1: {channelName}, {workspaceDescription}
 a11y.1b7e1d2: muted, has a draft message
 a11y.1b9c6b0: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, has a draft message
+a11y.1bbba31: {invitingMemberName} from {invitingTeamName} invited you to {channelName}.
 a11y.1c3f9f0: current channel, has unread messages, private, starred
 a11y.1c45427: New, {name} app notification, at {time}: {message}
 a11y.1d7810f: {name}, {purpose} (deactivated, {teamName})
@@ -80,17 +87,21 @@ a11y.20e6be4: not in channel
 a11y.2108e32: has unread messages and notifications, starred
 a11y.21215c1: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, starred
 a11y.2133be0: private, muted
+a11y.21ed163: New reply, {name} in {channel}, at {time}: {message}
 a11y.22a716b: has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, has a draft message
 a11y.2306a1a: current channel, has unread messages and notifications, has a draft message
 a11y.2306b3c: has notifications, private, not a member
 a11y.2327a03: has notifications, private
+a11y.2345fa8: {invitingMemberName} from {invitingTeamName} invited you to {channelName}: {message}.
 a11y.23816f4: current conversation
+a11y.23d1617: New, Slack: {message}
 a11y.253bea9: {teamName}, away
 a11y.25eeb5f: current channel, has notifications, muted, starred
 a11y.2639de5: current channel, has unread messages, not a member, muted, starred
 a11y.265038f: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, starred, has a draft message
 a11y.2653498: private, muted, has a draft message
 a11y.269649a: has unread messages and notifications, not a member
+a11y.27151f4: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName}, at {time}, reacted with {reaction} to: {message}
 a11y.2728c2d: {teamName}, notifications snoozed
 a11y.27312b3: {name}, @{handle}, {purpose} ({teamName})
 a11y.2770edf: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, muted
@@ -102,6 +113,7 @@ a11y.2882b49: starred, has a draft message
 a11y.28eb8e2: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted
 a11y.290f939: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, muted, starred
 a11y.2993c91: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted
+a11y.2a789b9: New external invitation: {message}
 a11y.2a978e8: has notifications, starred
 a11y.2b529f1: archived channel
 a11y.2b79e7a: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, muted, starred
@@ -109,8 +121,10 @@ a11y.2bb6b98: active
 a11y.2bcf8dd: has unread messages, not a member, muted
 a11y.2bda462: muted, starred, has a draft message
 a11y.2cad8a2: current channel, has unread messages, private, muted
+a11y.2cc6bf5: Slack: {message} At {time}.
 a11y.2d930d3: hidden by you
 a11y.2dbc20d: current channel, has unread messages, private
+a11y.2dcdb56: {name} in {channelName}, {date} at {time}, reacted with {reaction} to: {message}
 a11y.2ddeb73: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, starred
 a11y.2f4b05f: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}
 a11y.305b8eb: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted
@@ -128,13 +142,17 @@ a11y.35675e6: guest
 a11y.35ace68: not a member, muted, starred
 a11y.35e35c7: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, starred, has a draft message
 a11y.36799b0: current channel, private, starred, has a draft message
+a11y.378dcb8: {invitingMemberName} from {invitingTeamName} invited you to direct message: {message}.
 a11y.378fe8b: {name}, @{handle}, {purpose} (deactivated, { memberCount, plural, =1 {# member} other {# members}}, {teamName})
 a11y.37b9398: has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, starred, has a draft message
 a11y.3987d19: {name}, @{handle}
 a11y.39c3718: Loading messages for conversation with {memberNames}…
+a11y.39ea943: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName}, at {time}, reacted with {reaction} and other reactions to: {message}
 a11y.3a71bbb: has unread messages and notifications
 a11y.3a8a4a3: current conversation, muted, starred
+a11y.3ab7f4a: {notificationType}: {message} {date} at {time}.
 a11y.3abd523: current channel, has notifications, has a draft message
+a11y.3ad2fd4: New mention from {name} in {channelName}: {message}
 a11y.3b2b6ce: has notifications, private, starred, has a draft message
 a11y.3c6bea1: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, muted, starred, has a draft message
 a11y.3ca74c7: has unread messages and notifications, private, muted, starred, has a draft message
@@ -146,6 +164,7 @@ a11y.3f47fd5: has notifications, not a member, muted, starred, has a draft messa
 a11y.3fe8a19: New, {name} app notification: {message} {date} at {time}.
 a11y.41171c6: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted, has a draft message
 a11y.4122461: has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member
+a11y.41fbf05: {name} in {channelName} reacted with {reaction} and {secondReaction} to: {message} {date} at {time}.
 a11y.4233617: has unread messages, muted, starred
 a11y.430ae7f: has notifications, not a member, starred, has a draft message
 a11y.4370f5c: current channel, private, not a member, has a draft message
@@ -176,8 +195,10 @@ a11y.4e15823: current channel, has {countNotifications, plural, =1 {# notificati
 a11y.4e57d92: has unread messages, private, not a member, starred, has a draft message
 a11y.4ee1e1f: current channel, private, muted, starred
 a11y.4ef0a5a: current channel, has unread messages, not a member, has a draft message
+a11y.4f12fbc:  {count} unread messages. Selecting will open at the newest reply.
 a11y.4f607e6: current channel, has notifications, not a member
 a11y.4f68bc7: notifications snoozed
+a11y.4fccdd7: Slack: {message}
 a11y.503ab35: has notifications, muted, has a draft message
 a11y.5067f9d: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, starred
 a11y.507ea4d: current channel, has unread messages, private, starred, has a draft message
@@ -197,18 +218,23 @@ a11y.5638c73: current channel, has unread messages and {countNotifications, plur
 a11y.565aeb4: current conversation, has a draft message
 a11y.56aebac: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private
 a11y.5738479: has notifications, private, not a member, starred, has a draft message
+a11y.58de996: New, Slack: {message} {date} at {time}.
 a11y.5a1cda8: has unread messages, muted
 a11y.5b7afb9: current channel, private, not a member, muted
 a11y.5caac54: New channel invitation, {name}: {message} {date} at {time}.
 a11y.5ce2e6f: Agent
 a11y.5ce53f1: has unread messages and notifications, private, not a member, muted, has a draft message
+a11y.5d7e240: New, Slack, {date} at {time}: {message}
 a11y.5dd33fa: you, active
+a11y.5f2439e: New, Slack: {message} At {time}.
 a11y.5f24c06: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, starred
+a11y.5f25291: New mention from {name} in {channelName}: {message} {date} at {time}.
 a11y.5f47dd9: {teamName}, do not disturb
 a11y.5f634ed: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private
 a11y.60bd253: current channel, not a member, muted, starred
 a11y.60e4ecc: current channel, has unread messages and notifications, not a member, has a draft message
 a11y.6142ff4: private, muted, starred, has a draft message
+a11y.61cddf9: Slack: {message} {date} at {time}.
 a11y.621c728: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, starred, has a draft message
 a11y.6232f1c: has unread messages, private
 a11y.6245117: has unread messages and notifications, private, not a member, starred, has a draft message
@@ -278,9 +304,11 @@ a11y.7d90c37: current channel, has unread messages and notifications, private
 a11y.7e42044: has {countNotifications, plural, =1 {# notification} other {# notifications}}, starred
 a11y.7eea03b: current channel, has unread messages, muted, starred
 a11y.800bb87: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted
+a11y.8080de3: New reply, {name} in {channel}: {message} At {time}.
 a11y.80f69f4: has unread messages and notifications, private, starred
 a11y.81331b6: has unread messages and notifications, private, muted
 a11y.817f468: current channel, has notifications, not a member, starred
+a11y.8214a24: Slack, {date} at {time}: {message}
 a11y.82517ec: has unread messages, private, not a member, muted, has a draft message
 a11y.82a850d: has notifications, private, not a member, starred
 a11y.82c7710: current channel, has unread messages, not a member
@@ -289,6 +317,7 @@ a11y.83ed29c: current channel, not a member, muted
 a11y.84873d1: you, do not disturb
 a11y.84b9575: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, starred
 a11y.85043db: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, muted, has a draft message
+a11y.863907a: New, Slack, at {time}: {message}
 a11y.870cf05: not a member, starred
 a11y.8726b9d: has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, starred
 a11y.879f506: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted, starred, has a draft message
@@ -297,11 +326,16 @@ a11y.87f1b7e: current channel, has unread messages, private, not a member, muted
 a11y.880dd9a: {name}, {purpose}
 a11y.8af56de: you
 a11y.8b17ddd: has unread messages, not a member, muted, starred, has a draft message
+a11y.8b638b5: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName} reacted with {reaction} and {secondReaction} to: {message}
+a11y.8bdc13f: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName} reacted with {reaction} and other reactions to: {message} {date} at {time}.
 a11y.8c2fdef: current channel, has unread messages and notifications, private, muted, starred, has a draft message
+a11y.8c3621c: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName}, at {time}, reacted with {reaction} and {secondReaction} to: {message}
 a11y.8cc1acd: you, away, notifications snoozed
 a11y.8d42e0b: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted
 a11y.8edba14: has unread messages and notifications, private, not a member, muted, starred
 a11y.8f47c1b: Sorted into {section}
+a11y.8f78fc4: New mention from {name} in {channelName}, at {time}: {message}
+a11y.904f011: New reply, {name} in {channel}: {message}
 a11y.905cb32: You
 a11y.90940d2: private, not a member, has a draft message
 a11y.90c5cc5: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, starred
@@ -326,11 +360,15 @@ a11y.9a65a56: New channel invitation, {name}: {message}
 a11y.9b43a71: {channelName}, previously {previousChannelName}, {workspaceDescription} ({context})
 a11y.9b8b2c6: {name}, {purpose} (deactivated, { memberCount, plural, =1 {# member} other {# members}})
 a11y.9ba93e9: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted, has a draft message
+a11y.9bcb98f: {name} in {channelName} reacted with {reaction} to: {message} {date} at {time}.
 a11y.9c0819f: has unread messages and notifications, muted, starred, has a draft message
+a11y.9c274da: New external invitation, {date} at {time}: {message}
 a11y.9c7e7b0: current channel, has unread messages and notifications, muted
 a11y.9d689d3: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted, has a draft message
 a11y.9d6e871: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, starred, has a draft message
+a11y.9db1322: {name} in {channelName} reacted with {reaction} and other reactions to: {message} At {time}.
 a11y.9e1cded: {channelName}, previously {previousChannelName} ({context})
+a11y.9eac90a: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName} reacted with {reaction} and {secondReaction} to: {message} {date} at {time}.
 a11y.9ec4c73: has unread messages and notifications, starred, has a draft message
 a11y.9f0af0e: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}
 a11y.9f17ae6: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, has a draft message
@@ -338,21 +376,27 @@ a11y.9f434db: has unread messages and {countNotifications, plural, =1 {# notific
 a11y.a121574: has unread messages, starred
 a11y.a1e63f9: {name} (deactivated)
 a11y.a3a403d: not a member, muted
+a11y.a3d97b3: {notificationType}: {message}
 a11y.a3ed3e7: {name}, @{handle}, {purpose} (deactivated, {teamName})
+a11y.a48cb7b: New external invitation: {message} At {time}.
 a11y.a54500e: current channel, has unread messages, not a member, starred, has a draft message
 a11y.a692653: has unread messages and notifications, private, not a member
 a11y.a6de9bf: current conversation, has notifications, muted
+a11y.a7fddcf: New, {notificationType}: {message} At {time}.
 a11y.a856fed: has unread messages, has a draft message
 a11y.a919796: New channel invitation, {name}: {message} At {time}.
 a11y.a9ce16e: has unread messages and notifications, private, muted, starred
 a11y.aa16061: APP
+a11y.ab0bfb0: {name} in {channelName} reacted with {reaction} to: {message} At {time}.
 a11y.ab267db: current channel, not a member, starred
 a11y.ab46b86: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, muted
 a11y.ab4d406: current channel
+a11y.ab8bd89: {name} in {channelName} reacted with {reaction} and other reactions to: {message} {date} at {time}.
 a11y.ac6908a: private, not a member, muted, has a draft message
 a11y.ac9a7a7: has notifications, private, muted, starred, has a draft message
 a11y.ad684fe: current channel, not a member, muted, starred, has a draft message
 a11y.adfe2b3:  {count} unread messages. Selecting will open at the oldest unread message.
+a11y.ae5851d: {name} in {channelName}, {date} at {time}, reacted with {reaction} and {secondReaction} to: {message}
 a11y.af07f8a: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member
 a11y.af35984: has unread messages and notifications, not a member, has a draft message
 a11y.aff7e2d: you, away
@@ -361,6 +405,7 @@ a11y.b08d11d: current conversation, starred
 a11y.b149a74: has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, has a draft message
 a11y.b1500b1: {name}, @{handle} ({ memberCount, plural, =1 {# member} other {# members}}, {teamName})
 a11y.b176fd8: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, starred, has a draft message
+a11y.b1d8614: New, {notificationType}, at {time}: {message}
 a11y.b1f2e9f: current channel, has unread messages and notifications, private, muted, has a draft message
 a11y.b21e6ea: has unread messages
 a11y.b242055: has unread messages and notifications, private, not a member, muted
@@ -368,6 +413,7 @@ a11y.b266109: current channel, has {countNotifications, plural, =1 {# notificati
 a11y.b349c2e: current channel, has notifications
 a11y.b454568: has notifications, private, starred
 a11y.b4cf32e: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, starred
+a11y.b593a19: {invitingMemberName} from {invitingTeamName} invited you to direct message.
 a11y.b7bf589: has unread messages, not a member
 a11y.b7cbd8c: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted, starred, has a draft message
 a11y.b80e824: current channel, has unread messages, private, muted, has a draft message
@@ -376,11 +422,13 @@ a11y.b85c819: private, not a member, muted
 a11y.b8f6343: has notifications, private, muted, has a draft message
 a11y.b9b5c47: current channel, has unread messages and notifications, private, not a member, has a draft message
 a11y.ba2f98e: has unread messages and notifications, not a member, muted, starred, has a draft message
+a11y.bc32541: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName} reacted with {reaction} and {secondReaction} to: {message} At {time}.
 a11y.bce5149: current channel, has unread messages, private, muted, starred, has a draft message
 a11y.bdc8bd1: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, has a draft message
 a11y.be90d66: has notifications, not a member, muted
 a11y.bea125e: has unread messages, muted, starred, has a draft message
 a11y.bec9043: current channel, private, not a member, muted, has a draft message
+a11y.bf1de2c: Slack, at {time}: {message}
 a11y.bf334d8: private, muted, starred
 a11y.bf35d59: {name} ({userInfo}), status: {status}
 a11y.bf809e5: has notifications, not a member, has a draft message
@@ -395,8 +443,11 @@ a11y.c29b09f: current channel, has {countNotifications, plural, =1 {# notificati
 a11y.c3cbbaf: has unread messages, muted, has a draft message
 a11y.c470eca: current conversation, has notifications, starred, has a draft message
 a11y.c4cd9b9: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, has a draft message
+a11y.c4e395c: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName} reacted with {reaction} to: {message} At {time}.
 a11y.c6418a3: has unread messages, private, not a member, starred
+a11y.c65341f: {name} in {channelName} reacted with {reaction} and {secondReaction} to: {message} At {time}.
 a11y.c699433: {name}, @{handle}, {purpose} (deactivated)
+a11y.c73c707: {name} in {channelName}, at {time}, reacted with {reaction} and {secondReaction} to: {message}
 a11y.c7b0d42: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted, starred, has a draft message
 a11y.c7c5eec: {name}, @{handle}, {purpose} ({ memberCount, plural, =1 {# member} other {# members}}, {teamName})
 a11y.c7dc284: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted, starred
@@ -405,6 +456,7 @@ a11y.c812215: current channel, has {countNotifications, plural, =1 {# notificati
 a11y.c9e3fc5: current channel, private, is a member, {channelMemberCount, plural, =1 {# member} other {# members}}, {channelPurpose}, {orgName}
 a11y.ca830f3: current channel, has notifications, muted
 a11y.cb4deb5: private, not a member, starred
+a11y.cbd6b18: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName} reacted with {reaction} to: {message} {date} at {time}.
 a11y.cc67b63: current channel, private, is a member, {channelMemberCount, plural, =1 {# member} other {# members}}, {orgName}
 a11y.cdcf7bc: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, muted, starred, has a draft message
 a11y.ce595c6: has notifications, muted, starred, has a draft message
@@ -416,7 +468,9 @@ a11y.d18ec1d: current channel, has unread messages and notifications, not a memb
 a11y.d2fe474: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted
 a11y.d384f31: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, starred
 a11y.d3ec25c: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, has a draft message
+a11y.d43d581: {name} in {channelName}, at {time}, reacted with {reaction} to: {message}
 a11y.d4afd40: has unread messages and notifications, private, has a draft message
+a11y.d4f2384: {name} in {channelName}, {date} at {time}, reacted with {reaction} and other reactions to: {message}
 a11y.d6a79bd: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted, starred
 a11y.d6e6dae: has unread messages, not a member, muted, starred
 a11y.d71d48d: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, starred, has a draft message
@@ -439,6 +493,7 @@ a11y.dffeba5: private, is a member, {channelMemberCount, plural, =1 {# member} o
 a11y.e00a1b0: has unread messages, not a member, has a draft message
 a11y.e04f39e: current channel, has notifications, not a member, starred, has a draft message
 a11y.e093310: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted, starred
+a11y.e1d5058: New mention from {name} in {channelName}: {message} At {time}.
 a11y.e346767: {statusEmoji} {statusText}
 a11y.e36cc92: private, not a member, starred, has a draft message
 a11y.e3808bd: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member
@@ -451,8 +506,10 @@ a11y.e6a7e85: current channel, has {countNotifications, plural, =1 {# notificati
 a11y.e71c579: not a member
 a11y.e7f7bdf: has {countNotifications, plural, =1 {# notification} other {# notifications}}
 a11y.e807217: private
+a11y.e807692: New external invitation: {message} {date} at {time}.
 a11y.e8336a2: has unread messages, private, has a draft message
 a11y.e87e21c: current conversation, has notifications
+a11y.e89d4b1: {notificationType}, at {time}: {message}
 a11y.e907dce: current channel, has {countNotifications, plural, =1 {# notification} other {# notifications}}, muted
 a11y.e9158e4: has unread messages, not a member, starred
 a11y.e95c117: current conversation, has notifications, muted, starred, has a draft message
@@ -462,6 +519,7 @@ a11y.ea28993: private, is a member, {channelMemberCount, plural, =1 {# member} o
 a11y.ea7903a: current conversation, has {countNotifications, plural, =1 {# notification} other {# notifications}}, muted, starred
 a11y.eaa756a: has {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, starred, has a draft message
 a11y.eacc7b6: not a member, starred, has a draft message
+a11y.eb36300: New, {notificationType}, {date} at {time}: {message}
 a11y.ebbe37e: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, muted, has a draft message
 a11y.ec01afe: current channel, has unread messages
 a11y.ec93a91: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted, starred, has a draft message
@@ -471,13 +529,16 @@ a11y.ed19dee: private, starred
 a11y.ee5401f: current conversation, has {countNotifications, plural, =1 {# notification} other {# notifications}}, has a draft message
 a11y.ef271d0: has {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, has a draft message
 a11y.ef5aac2: current channel, has unread messages and notifications, private, muted
+a11y.ef5c798: New reply, {name} in {channel}, {date} at {time}: {message}
 a11y.ef76f55: Added you to {channelNameorId}.
 a11y.ef96abf: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, not a member, muted, has a draft message
 a11y.efeb4db: current channel, has unread messages and notifications, not a member, muted, starred
 a11y.f02d7cf: current channel, has unread messages and notifications, starred, has a draft message
 a11y.f04df52: SlackConnectInstructionSection
 a11y.f04df52: {teamName}, away, notifications snoozed
+a11y.f0d5e51: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName} reacted with {reaction} and other reactions to: {message} At {time}.
 a11y.f0f1f06: has unread messages and notifications, private, not a member, starred
+a11y.f125727: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName}, {date} at {time}, reacted with {reaction} and {secondReaction} to: {message}
 a11y.f14aeed: has notifications, private, muted
 a11y.f160cfd: New, {name} app notification: {message}
 a11y.f299e22: has notifications, private, has a draft message
@@ -491,10 +552,13 @@ a11y.f51f8bd: current channel, has unread messages and notifications, not a memb
 a11y.f592db2: current channel, has unread messages, not a member, starred
 a11y.f595247: has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, not a member, starred, has a draft message
 a11y.f5bbc7c: has unread messages and notifications, not a member, muted
+a11y.f5f470d: New reply, {name} in {channel}: {message} {date} at {time}.
 a11y.f641b7f: New channel invitation, {name}, {date} at {time}: {message}
 a11y.f7345ee: current channel, private, is a member, {channelPurpose}, {orgName}
+a11y.f7d0813: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName}, {date} at {time}, reacted with {reaction} and other reactions to: {message}
 a11y.f888df7: has unread messages and notifications, private
 a11y.f8c575c: current conversation, has notifications, muted, has a draft message
+a11y.f8d9400: {name} and {otherReactionersCount, plural, =1 {# other} other {# others}} in {channelName}, {date} at {time}, reacted with {reaction} to: {message}
 a11y.f8dfb9b: has unread messages and notifications, not a member, starred
 a11y.f8fd9d8: has {countNotifications, plural, =1 {# notification} other {# notifications}}, muted, starred
 a11y.f9ecef2: shared channel
@@ -505,6 +569,7 @@ a11y.fc3ad82: {channelName} ({context})
 a11y.fc865bc: current channel, has unread messages and {countNotifications, plural, =1 {# notification} other {# notifications}}, private, muted, starred
 a11y.fd3e3d9: loading…
 a11y.fd81a18: has {countNotifications, plural, =1 {# notification} other {# notifications}}, starred, has a draft message
+a11y.fe46640: {name} in {channelName}, at {time}, reacted with {reaction} and other reactions to: {message}
 a11y.ff85b73: current channel, has unread messages, has a draft message
 a11y.ff9303d: current channel, private, not a member, muted, starred, has a draft message
 a11y.ffb3c89: current channel, has unread messages, private, not a member, starred
@@ -583,10 +648,6 @@ about_page_security.ebfe638: Third party services used by this app
 about_page_security.f25ce1b: Security
 about_page_security.f42de12: App/service has sub-processors
 about_page_security.fdfa165: Data hosting company
-access_limited.34ac7fd: Your current network has blocked this workspace.
-access_limited.5774fbf: Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work).
-access_limited.6934343: <strong>Your current network has blocked this workspace.</strong> Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work). To get connected, change networks and <a>try again</a>.
-access_limited.a0fded3: To get connected, change networks and try again.
 access_limited.cef2fe0: Try Again
 activate_solution_gallery.0323bf6: Invite teammates
 activate_solution_gallery.1e67887: Examine {content}
@@ -649,6 +710,7 @@ activity.1c2464e: Activity item cleared
 activity.1cd1bda: Scheduled
 activity.1e0ab05: <span>Mention in</span> {channel}
 activity.1e57e5e: 1 unread reaction
+activity.1e92c6b: Type to filter
 activity.1f5a1ab: Complete
 activity.1ff7777: Filtering from recent notifications.
 activity.204ffe0: Never miss an important message
@@ -705,10 +767,12 @@ activity.3713807: Mention in {channel}
 activity.378cbbf: Learn More
 activity.38405cc: {threadName} · <span>Thread in</span> {channel}
 activity.387fd1b: Incomplete
+activity.38ada9f: Keyword filter
 activity.399d490: Feed Layout
 activity.39fc721: Undo
 activity.3a4727a: Mute channel
 activity.3a608ea: Edited {listName}: {columnName}
+activity.3b46b46: Select all notifications
 activity.3b4dfc9: Working
 activity.3be626d: Remove to-do
 activity.3c8d8b8: In:
@@ -845,6 +909,7 @@ activity.8598222: Select
 activity.85e12bc: Mentions
 activity.861edba: Suggestions
 activity.86339bd: Accepted your invitation to join Slack — take a second to say hello.
+activity.8659d73: Keyword filter: {query}
 activity.86d7caa: This view will be removed from Activity.
 activity.8703a74: Catch up
 activity.870984d: {date} at {time}
@@ -876,6 +941,7 @@ activity.9427904: Default views can’t be deleted.
 activity.944b88d: VIP
 activity.94a06d9: Are you sure you want to clear everything matching this filter?
 activity.94c0515: 1 unread invitation
+activity.962b751: Press Left Arrow to hide options
 activity.96e5782: Filters
 activity.9723544: Thread actions
 activity.972ad8d: Layout
@@ -892,6 +958,7 @@ activity.9a9dd4a: Cleared items live here
 activity.9c2449d: Dense view
 activity.9c4dd46: Notifications cleared.
 activity.9c7b544: User group
+activity.9d90e43: Press Right Arrow to show options
 activity.9dadc8b: Couldn’t load pull requests from {host}
 activity.9ebf85a: {filterLabel} filter on
 activity.9fbb94b: Slackbot
@@ -1020,6 +1087,7 @@ activity.d7a4841: Workflow
 activity.d7decf1: Filter
 activity.d7fc2f5: This will clear all notifications older than this one from your activity feed.
 activity.d843905: Only include unreads
+activity.d85a8c2: All notifications are selected.
 activity.d882158: Save for later
 activity.d966de9: {memberA} and several others reacted to your reply
 activity.d9a3685: Apps
@@ -1161,8 +1229,10 @@ advanced-search.0385c3e: Channel types
 advanced-search.04bd039: Only show channels linked to Salesforce
 advanced-search.0760524: Organizations
 advanced-search.0e2e5d3: ex. canvases
+advanced-search.118ebb5: Learn more about search
 advanced-search.18e03e2: Channels
 advanced-search.19b9b46: ex. Zoe Maxwell
+advanced-search.1c915d9: Clear Filters ({filterCount})
 advanced-search.205b456: Workspaces
 advanced-search.264f1bf: In {teamName}
 advanced-search.2c3cafa: File
@@ -1613,6 +1683,7 @@ agents.a2bd913: Folder actions
 agents.a314389: Use {skill}
 agents.a3a3431: Unsaved agent
 agents.a3c686e: Category
+agents.a3c6cdb: Automate for others
 agents.a3e0872: +{count}
 agents.a3f80b8: Canvas
 agents.a4ad3a2: Import skills
@@ -1870,7 +1941,6 @@ ai_apps.202fbc0: Recent agents
 ai_apps.2120b9d: Delete sandbox?
 ai_apps.22e3fb7: All workspaces
 ai_apps.237907b: Search agents, {count, plural, =1 {# result} other {# results}} listed below
-ai_apps.28efb42: Pinned by admin
 ai_apps.2b76d52: This tool uses generative AI, which can produce inaccurate or harmful responses. Review for accuracy and safety before using.
 ai_apps.2c37bbe: Try these prompts:
 ai_apps.2f2bbaa: {isConnecting, select, true {Connecting…} other {Connect}}
@@ -1880,7 +1950,6 @@ ai_apps.2fd97f5: Add agent
 ai_apps.316aae9: Search sidekicks
 ai_apps.3396883: {appName} is working with limited access. You can <update-access-link>update access</update-access-link> anytime.
 ai_apps.33ce417: Loading…
-ai_apps.35c58ac: Toggle all agents
 ai_apps.3606365: More about {appName}
 ai_apps.364e701: New Chat
 ai_apps.381c4bf: Clear Filters
@@ -1909,7 +1978,6 @@ ai_apps.5ce2e6f: Agent
 ai_apps.5d49f85: Agents aren’t available to you
 ai_apps.5e8a899: No sidekicks created by you
 ai_apps.60971a2: More actions for {sandboxName}
-ai_apps.60a9601: {visible} of {total} Agents
 ai_apps.613852c: What can {appName} do?
 ai_apps.61cc55a: Add
 ai_apps.620581f: Slack Marketplace
@@ -1925,7 +1993,6 @@ ai_apps.6ee3ea5: Could not open the sandbox. Try again.
 ai_apps.6fe36ed: Popular agents
 ai_apps.6fed52a: How to use {appName}?
 ai_apps.709a232: Name
-ai_apps.70e99c7: Add Agents
 ai_apps.71b35d4: Most relevant
 ai_apps.7541648: Configuration
 ai_apps.760c8e6: Installed agents
@@ -2210,6 +2277,7 @@ app_action_picker.522d603: Followed thread
 app_action_picker.524932e: Browse files
 app_action_picker.5944ae2: keys
 app_action_picker.5b7111c: Manage apps
+app_action_picker.633b813: Set yourself a reminder
 app_action_picker.67786fd: Opening {connector_name} settings
 app_action_picker.685677b: invite_people
 app_action_picker.6ac4a1e: Create a canvas
@@ -3450,6 +3518,7 @@ assistant.edb4ee9: Here for your breakthroughs — or breaks.
 assistant.ee0d9dc: Stop recording
 assistant.eedc053: Inactive topics ({count})
 assistant.ef37e17: Ready to get started?
+assistant.ef8521c: Recording ends in {seconds}…
 assistant.efc007a: Save
 assistant.f006879: Slack picked a few channels to summarize for you. To start getting the real deal once a day, choose which ones you want to stay in the loop on — you know your channels best.
 assistant.f03b60f: Beta
@@ -3987,6 +4056,7 @@ bookmarks-bar.ca3cddd: Bookmarks
 bookmarks-bar.d051707: Link
 bookmarks-bar.d371a4a: Edit bookmark
 bookmarks-bar.d6943c1: To add this file, you’ll need to connect to {provider_name}.
+bookmarks-bar.df680dd: Message from {authorName}
 bookmarks-bar.e963907: Remove
 bookmarks-bar.e97f15f: Add a bookmark
 bookmarks-bar.eb20283: Channel and DM tabs can have up to 100 total folders, folder items, pins, or workflows. To add another, remove one of those items from the conversation’s tabs or folders.
@@ -4531,13 +4601,10 @@ channel-agent-sessions.44c57ab: Reset
 channel-agent-sessions.5655310: Reset filters
 channel-agent-sessions.5ce2e6f: Agent
 channel-agent-sessions.5f0500c: Recently updated
-channel-agent-sessions.61e19c3: Creator: {name}
 channel-agent-sessions.6a5f390: All sessions
 channel-agent-sessions.7fd246c: Filter by creator
 channel-agent-sessions.817b79b: Creator
 channel-agent-sessions.886cbff: Priority
-channel-agent-sessions.8d3d657: Agent: {agent}
-channel-agent-sessions.9b6f8fb: Creator: You
 channel-agent-sessions.a215144: No matching agent sessions
 channel-agent-sessions.bb12e8a: Threads
 channel-agent-sessions.bce0641: Search
@@ -5041,6 +5108,7 @@ channel_details.61cc55a: Add
 channel_details.621521f: Untitled
 channel_details.6292a4c: There was a problem updating Slackbot for this channel. Give it another try.
 channel_details.62f2fcc: Skill set · stays in sync with the set
+channel_details.633b813: Set yourself a reminder
 channel_details.634b067: Members in this channel
 channel_details.636f603: Stop sharing <span>{channelName}</span> with {teamNames}.
 channel_details.63dfd96: {ura_list} { uras_length, plural, =1 { is a Single-Channel Guest. They are already a member } other { are Single-Channel Guests. They are already members }} of one channel, and will not have access to this new private channel.
@@ -5743,6 +5811,7 @@ channel_details_browse_apps.4f39aae: Install these approved apps to use them wit
 channel_details_browse_apps.580bfa9: Custom MCP servers
 channel_details_browse_apps.61cc55a: Add
 channel_details_browse_apps.6eae554: These apps require admin approval to be used with Slackbot
+channel_details_browse_apps.7252233: There are no apps named “{query}” that can be connected to Slackbot.
 channel_details_browse_apps.7b032a5: Connect a custom MCP server to Slackbot
 channel_details_browse_apps.89b41d5: No apps available yet.
 channel_details_browse_apps.96cd776: Request install
@@ -6656,6 +6725,7 @@ channel_sidebar.98d183e: Move to section
 channel_sidebar.996dba8: Sidebar modes
 channel_sidebar.9a6dcfb: Star channel {channelName}
 channel_sidebar.9a9d664: Needs input
+channel_sidebar.9b502f1: {count, plural, =1 {# needs input} other {# need input}}
 channel_sidebar.9b5641a: Anyone
 channel_sidebar.9b62b01: You talk with this person often.
 channel_sidebar.9ba0201: Open {agentName} on the side
@@ -6804,6 +6874,7 @@ channel_sidebar.e3d3a57: Added {item} to {section}.
 channel_sidebar.e4b074a: muted
 channel_sidebar.e525974: Hide Muted Channels
 channel_sidebar.e61561a: Starred
+channel_sidebar.e656cee: {count, plural, other {# working}}
 channel_sidebar.e6ab798: Baseline
 channel_sidebar.e7596a0: Direct messages
 channel_sidebar.e7eaff7: Remove section
@@ -7155,6 +7226,7 @@ classic_nav.29c148c: Clear status
 classic_nav.2bb6b98: active
 classic_nav.2dacf65: Submit
 classic_nav.2e29f8d: How would you describe the search results you’re seeing?
+classic_nav.35857fb: Back in history
 classic_nav.37431c9: {articleName}, Help Article
 classic_nav.386167c: The results are helpful
 classic_nav.3876de2: Start trial
@@ -7167,6 +7239,7 @@ classic_nav.464058a: Search is broken
 classic_nav.46b5b15: {name}, {presence}
 classic_nav.48f88ac: Something else
 classic_nav.49bcd35: Code channel
+classic_nav.4bab2d8: More
 classic_nav.4c71b7b: This workspace is part of the <strong>{orgName}</strong> organization.
 classic_nav.4cb51ea: Track and manage projects
 classic_nav.4fae892: Away
@@ -7180,9 +7253,9 @@ classic_nav.5cce8e6: Get up to {discountPercent}% off {discountDuration, plural,
 classic_nav.5ccecb7: Automate everyday tasks
 classic_nav.5ce2e6f: Agent
 classic_nav.5f7537c: Trial
-classic_nav.615e0f7: History Navigation
 classic_nav.6228be0: {messageAndFileCount} messages and files are hidden.
 classic_nav.68872b6: VIPs only
+classic_nav.68d9b38: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}}, {second, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}, and {third, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}
 classic_nav.68f4145: Message
 classic_nav.6e157c5: Create
 classic_nav.6e6a6f2: Other
@@ -7193,9 +7266,9 @@ classic_nav.72eafe8: Messages and files sent more than {limitInDays} days ago ar
 classic_nav.74c0075: Describe what you are looking for
 classic_nav.753a22b: Notifications
 classic_nav.764b61b: Your workspace is currently on the free version of Slack.
+classic_nav.76cbf56: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}}
 classic_nav.77dfd21: Cancel
 classic_nav.78b4e85: Type of feedback
-classic_nav.78d6972: Canvases, lists, surfaces, skills, and more
 classic_nav.7979bb8: Get {discountOfferPercent}% off a premium plan for your first {discountDuration, plural, =1 {month} other {# months}}.
 classic_nav.7b5ea92: Start a new chat
 classic_nav.7d1a496: Something is missing
@@ -7208,6 +7281,7 @@ classic_nav.823116e: Get {discountPercent}% off {discountDuration, plural, =1 {#
 classic_nav.824d76b: Learn more
 classic_nav.82cf8a5: Account settings
 classic_nav.82f7a72: Show Workspace Switcher
+classic_nav.83cd89b: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}} and {second, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}
 classic_nav.851d8dd: Your team is scheduled to be upgraded to <strong>Pro</strong> once your trial ends on {trialExpirationDate}.
 classic_nav.86d6db3: Status cleared
 classic_nav.879f0b1: Channel
@@ -7219,9 +7293,11 @@ classic_nav.90ccd64: History
 classic_nav.91c6fa7: Start a group conversation by topic
 classic_nav.925f24d: {discountOfferNumDaysRemaining, plural, =1 {# day} other {# days}} left to get this offer
 classic_nav.935af2c: Upgrade Now
+classic_nav.94a6af8: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}}, {second, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}, {third, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}, and more
 classic_nav.9521879: {daysRemaining, plural, =1 {# day} other {# days}} left to view full history
 classic_nav.9587e27: {daysRemaining, plural, =1 {# day} other {# days}} left to view your history
 classic_nav.96eb7a6: Your team’s <strong>Pro trial</strong> lasts through {trialExpiryDate}.
+classic_nav.97302de: Forward in history
 classic_nav.9bf58f2: On the free version of Slack, messages and files older than {limitInDays} days will be hidden. To access your history, <Link>upgrade now.</Link>
 classic_nav.9ce3bd4: OK
 classic_nav.9db108b: Privacy Policy
@@ -7246,7 +7322,6 @@ classic_nav.b318b8b: Show workspace switcher
 classic_nav.b3b2105: Remove {teamName}
 classic_nav.b52b36b: Back
 classic_nav.b98795a: View profile
-classic_nav.ba2714e: Files & more
 classic_nav.ba4e722: Forward
 classic_nav.ba7f41e: Note: some extra information will be included, including your search query and the results it brought up. If you’re looking to send feedback unrelated to search, <contact>contact our Support team</contact> or visit our <helpCenter>Help Center</helpCenter>.
 classic_nav.bb12e8a: Threads
@@ -7272,7 +7347,6 @@ classic_nav.dc1649a: Sign out
 classic_nav.dc8650f: Create and share content
 classic_nav.dcabd72: Edit status: {emoji}, {status}
 classic_nav.de33883: Has new messages
-classic_nav.df839bd: Canvases, lists, workflows, and huddles
 classic_nav.dfbc285: Add a topic
 classic_nav.e0049a6: On
 classic_nav.e0250a7: {productName} Trial
@@ -7301,7 +7375,6 @@ classic_nav.ff420bf: Your workspace is currently on Slack’s <strong>{productNa
 classic_nav.ff4fc02: Profile
 client-v2.04e7217: See what you can do
 client-v2.90e40d5: Get started
-client.003c810: You have been removed from <strong>{team_name}</strong>.
 client.026938c: Setup Contact Import
 client.0415ed2: Public code channel
 client.04da529: *{command}* is not supported in threads. Sorry!
@@ -7425,7 +7498,6 @@ client.fd49d0d: {groupName} User Group
 client.fdebf66: Todo
 client.ff4fc02: Profile
 client.ffe8c7c: Thread in conversation with {memberName}
-client_error_screens.34ac7fd: Your current network has blocked this workspace.
 client_error_screens.34b1507: Reload Slack
 client_error_screens.cce7155: Reload
 cmd_handlers.00b20f7: Your admins have limited who can rename multi-workspace channels.
@@ -7616,7 +7688,6 @@ code-channels-browser.5b121ce: Channel link copied
 code-channels-browser.5c91419: Loading more code channels
 code-channels-browser.5ce2e6f: Agent
 code-channels-browser.5ddd0af: In: #{channel}
-code-channels-browser.61e19c3: Creator: {name}
 code-channels-browser.629191d: No code channels yet
 code-channels-browser.631a915: {count, plural, =1 {# more session loaded} other {# more sessions loaded}}
 code-channels-browser.6403f2b: New
@@ -7656,7 +7727,6 @@ code-channels-browser.8b54d1b: Your channel was created, but it couldn’t be op
 code-channels-browser.8b64d91: Thread in {location} · {ago}
 code-channels-browser.8c0db2c: by {initiator}
 code-channels-browser.8c29271: Created by you
-code-channels-browser.8d3d657: Agent: {agent}
 code-channels-browser.8e01e6c: {count, plural, =1 {# more code channel loaded} other {# more code channels loaded}}
 code-channels-browser.8e389b3: 1. Select an agent
 code-channels-browser.8fc7e38: Copy thread link
@@ -7664,7 +7734,6 @@ code-channels-browser.91ebb55: PR open
 code-channels-browser.92d5954: Upload to prompt
 code-channels-browser.95a9a7e: e.g. Add dark mode
 code-channels-browser.978e585: There was a problem loading these channels. Give it another try.
-code-channels-browser.9b6f8fb: Creator: You
 code-channels-browser.9c7483f: Search channels
 code-channels-browser.9f5cd8a: Retry
 code-channels-browser.9f738ce: HTML
@@ -7829,6 +7898,7 @@ code-review-submit-button.ffc937a: Submit general feedback without explicit appr
 code-review-success-toast.4198d85: View Message
 code-review-success-toast.47d34f2: View in channel
 code-tab.01beb79: Diff truncated — too many files or changes to display
+code-tab.03a322d: Open in split view
 code-tab.042c862: Try again
 code-tab.0443378: Couldn’t load pull request
 code-tab.0678753: {actor} requested a review from {reviewer} {time}
@@ -7838,6 +7908,7 @@ code-tab.07c59b4: Conversations
 code-tab.08b90ac: This is a merge commit.
 code-tab.08ff359: Collapse all files
 code-tab.0925258: This pull request has already merged.
+code-tab.0a63247: This comment was marked as a duplicate.
 code-tab.0acfd24: Checking merge status…
 code-tab.0b92124: Checks failing
 code-tab.0c44559: Merged
@@ -7888,23 +7959,28 @@ code-tab.32a5d2e: Reviewers: {reviewers}
 code-tab.3306e33: {author} requested changes {time}
 code-tab.334d9a1: View Comments
 code-tab.35b46ef: This conversation no longer exists on GitHub.
+code-tab.36defb4: Hide Comment
 code-tab.3818423: If you add a comment, it’s posted on the pull request on GitHub.
 code-tab.38c1b65: Diff display options
 code-tab.3a25ab1: Loading the commits’ changes
 code-tab.3b16825: Edit comment
+code-tab.3c74d00: Opens in Slack
 code-tab.405caa1: Opened by: {author}
 code-tab.41a5c16: Loading diff
 code-tab.41b81eb: Approved
 code-tab.41cf5dd: Couldn’t load pull request details
 code-tab.42f4a89: Resolving conversation
+code-tab.45e1f89: This comment was hidden.
 code-tab.4b6d6a3: Important
 code-tab.4bab2d8: More
 code-tab.4be7edc: Delete comment
 code-tab.4c39728: Couldn’t load the changes. Try again.
 code-tab.4c852b2: Show less
+code-tab.4f182af: Clicking a GitHub PR link…
 code-tab.5098dd1: Checks
 code-tab.51d4d66: {filename}, added
 code-tab.525dedc: {count, plural, one {# file changed} other {# files changed}}
+code-tab.55661aa: GitHub pull request #{prNumber} actions
 code-tab.556c939: Description updated
 code-tab.55a8952: Caution
 code-tab.5643f7d: {count, plural, one {# comment} other {# comments}}
@@ -7918,6 +7994,7 @@ code-tab.5a5a12d: Awaiting review
 code-tab.5cf20eb: Checks passing
 code-tab.5d1a23a: Can’t load this pull request from {provider}. Make sure the <link>Slack Code app</link> is installed for this organization and you have access to the repository.
 code-tab.5eb9d05: Commits to show
+code-tab.5f6e802: Show Comment
 code-tab.60e49fd: {sha} · {time}
 code-tab.614f319: Connect your GitHub account to edit this comment.
 code-tab.686d4da: Find in diff
@@ -7929,6 +8006,7 @@ code-tab.6a80f44: Pending review
 code-tab.6c4b0bb: Your GitHub account doesn’t have permission to edit this description.
 code-tab.6fc0529: Change status
 code-tab.70859e0: Couldn’t load the changes in these commits.
+code-tab.71a56fd: This comment was marked as spam.
 code-tab.73989d9: Running
 code-tab.73ea9a9: Comparing {base} ← {head}
 code-tab.74536b5: Commits
@@ -7949,12 +8027,15 @@ code-tab.881e743: Pull request
 code-tab.88cab05: Unresolve Conversation
 code-tab.88d86b7: Closed
 code-tab.8c0451d: Copy GitHub link
+code-tab.8c92a59: Opens in browser
 code-tab.8eccf13: Your GitHub account doesn’t have permission to change this pull request’s status.
 code-tab.91ebb55: PR open
+code-tab.9546b19: This comment was marked as off-topic.
 code-tab.9606d0b: Show Resolved
 code-tab.96f608c: Pending
 code-tab.972ad8d: Layout
 code-tab.972d57d: More comments loaded in Conversation.
+code-tab.976096c: This comment was marked as resolved.
 code-tab.97d3b45: {count, plural, one {Files Changed, # file} other {Files Changed, # files}}
 code-tab.97e5ac0: Unresolving conversation
 code-tab.986c321: GitHub couldn’t change this pull request’s status. Check it on GitHub.
@@ -7977,6 +8058,8 @@ code-tab.aad611d: GitHub isn’t available for your organization.
 code-tab.abb61cd: Your GitHub account doesn’t have permission to delete this comment.
 code-tab.abbdfd9: Pull request sections
 code-tab.ad56995: We’re having trouble connecting to {provider} right now. Give it another try in a bit.
+code-tab.ad9d174: Clicking GitHub PR links
+code-tab.aee0587: This comment was marked as outdated.
 code-tab.aee50c1: {current} of {total}+
 code-tab.afb69e8: Close this pull request?
 code-tab.b024afd: Comment updated
@@ -8018,6 +8101,7 @@ code-tab.d7f82ab: Required checks passing
 code-tab.d98bec1: Hide Resolved
 code-tab.db03f19: {count, plural, =1 {Review changes (1 pending comment)} other {Review changes (# pending comments)}}
 code-tab.db4dc7f: More file options
+code-tab.db781f4: Your GitHub PR link preference has been saved.
 code-tab.dd7e868: {count, plural, one {# earlier commit isn’t included because it comes before a merge commit.} other {# earlier commits aren’t included because they come before a merge commit.}}
 code-tab.dd9e2fa: PR queued
 code-tab.ddeb750: {sha} · Merged {base} · {time}
@@ -8294,8 +8378,6 @@ contextual_help.c8a4874: Got It
 contextual_help.d2b7376: F6
 contextual_help.f39b8ff: {ctrlKey}+{f6Key}
 conversations_archive.2aac3a4: Channel archive suggestion
-conversations_leave_recommendations_api.6eb8af0: Your list looks fresh! <clap></clap>
-conversations_leave_recommendations_api.8f0c948: No new recommendations right now, but check back later for updates.
 countries.00f33fc: Antarctica
 countries.027a12c: Belarus
 countries.027ed37: Bermuda
@@ -9343,6 +9425,7 @@ date_picker.24345a1: Today
 date_picker.247fd63: Clear selection
 date_picker.41547e8: Open calendar
 date_picker.77dfd21: Cancel
+date_picker.783717c: {startDate} to {endDate}
 date_picker.b84a6ec: Select date
 date_picker.eb9a4bc: Date
 date_picker.efc007a: Save
@@ -9394,6 +9477,12 @@ deeplink_creator_onboarding.c48a1ab: Track and triage bugs
 deeplink_creator_onboarding.cc16164: Add tech specs
 deeplink_creator_onboarding.e6fb16a: 'Project Plan' canvas template with sections for Team, Documents, and Milestones
 deeplink_creator_onboarding.ffb0ff2: Build a partner kit
+depreactions_banners.1413d89: Your app and operating system versions won’t be supported starting {date}. Update them to continue using Slack without interruption. <HelpLink>Learn more</HelpLink>
+depreactions_banners.1c129e0: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}.
+depreactions_banners.d08fb57: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}. Contact your admins for more details.
+depreactions_banners.d4cfda8: This version of the app won’t be supported starting {date}. To continue using Slack, update to the latest version. <HelpLink>Update now</HelpLink>
+depreactions_banners.f70ec00: Your app and operating system versions won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
+depreactions_banners.fe40da6: This version of the app won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
 depreactions_browser_banners.5ef18ab: This browser won’t be supported starting {date}. Ask your admins for help getting up to date. <Link>Learn more</Link>
 depreactions_browser_banners.97082d2: This browser won’t be supported starting {date}. Update your browser to keep using Slack. <Link>Learn more</Link>
 depreactions_modals.1e27c65: Get the Slack App
@@ -9442,6 +9531,7 @@ desktop-app-menu.c0ae8f6: Saved
 desktop-app-menu.c47ae15: Help
 desktop-app-menu.d90ec0b: Workspace Settings
 desktop-app-menu.f16d095: Give Feedback
+desktop-app-menu.fce2175: Show full history
 desktop-app-menu.ff4fc02: Profile
 dev_build_link_popover.3e44c92: Switch
 dev_build_link_popover.56c9779: Switch to dev build
@@ -17000,7 +17090,6 @@ files.58d1b81: {shortSummary} {addtlText}
 files.5ae3e84: Double check that this is not a personal account. Slack enterprise search only supports accounts associated with your organization.
 files.5b2c642: This canvas was not found.
 files.5b716f3: Google Doc
-files.5be6985: Reset Filters
 files.5c0c8d7: Prototype
 files.5c6032b: We couldn’t load the {tableauSubtype}. Try again later.
 files.5cd8e8e: No links found for this channel.
@@ -18421,6 +18510,7 @@ huddles.4b311b2: {hostName} (host) will see your request when they start the hud
 huddles.4b56c03: Huddles actions
 huddles.4bba5a7: 15 minutes before
 huddles.4bba5c1: Join huddle with {senderName}
+huddles.4bd1809: Last month and older
 huddles.4bd35b6: Hear everyone in the huddle
 huddles.4c1b393: Art by Luis Mendo
 huddles.4c4530e: I can’t share my screen
@@ -18571,7 +18661,6 @@ huddles.68305d2: More Huddles options
 huddles.683cd65: You are not a member of this channel and therefore cannot see any thread messages.
 huddles.684fb4d: {name1} is not a member of {channel}.
 huddles.68b16a6: Video background
-huddles.68c1c5a: Start typing a name…
 huddles.690d19f: You’re the only one here
 huddles.692582e: Mummy
 huddles.6975e2b: Command + Shift + Option + H
@@ -19058,7 +19147,6 @@ huddles.bee54c9: Something went wrong.
 huddles.bee8760: DJ’ing
 huddles.bef0133: Choose if all huddles in this channel will be transcribed by default. {whoCanManage} can change this setting.
 huddles.bf40dea: Start AI notes automatically for every huddle in {channelDisplayName}
-huddles.bf8ab34: Your speaker switched to <strong>{deviceName}.</strong> <l>Choose a different speaker</l>.
 huddles.bf926f3: A huddle happened in <a>a thread</a>
 huddles.c03d710: <b>Want to schedule this huddle?</b> An invitation will be sent to your guests, and you’ll get a reminder when it’s time to join. <a>Schedule huddle</a>.
 huddles.c04888d: Unicorn
@@ -19123,7 +19211,6 @@ huddles.cb1eb55: Always start transcription
 huddles.cb3439d: This person isn’t in your workspace
 huddles.cb67499: Schedule Huddle
 huddles.cb8caea: You look nice today
-huddles.cb8e399: Accept All Requests
 huddles.cbb0f2f: No files or links shared in this huddle
 huddles.cca1b33: Just you in the huddle #{channelName}
 huddles.cccdf10: {filterCount, plural, =0 {Filter} other {Filter (#)}}
@@ -19296,7 +19383,6 @@ huddles.eb27a19: Unverified
 huddles.eb83381: Video was low quality (e.g., slow, not in sync with audio, or pixelated)
 huddles.eb9a4bc: Date
 huddles.ec21b7d: Play music
-huddles.ec63992:  Your network may be affecting huddle quality. Contact your IT team or check out the <link>network configuration guide</link>.
 huddles.ec734b6: verified
 huddles.ec9311b: {hours, plural, =1 {{hours} hour} other {{hours} hours}} {minutes, plural, =1 {{minutes} minute} other {{minutes} minutes}}
 huddles.ecb165c: Stop music
@@ -19391,7 +19477,6 @@ huddles.fb28c69: Microphone permission denied
 huddles.fb65e3e: Stop AI Notes
 huddles.fb6cbe5: Lite Mode
 huddles.fb8f00c: Once your request has been approved, you can join the huddle
-huddles.fbb12cc: Couldn’t let {count, plural, =1 {# person} other {# people}} into the huddle. They may have left.
 huddles.fbb9e44: Audio & video preferences
 huddles.fc23278: Outlook Calendar
 huddles.fc29d0a: Unable to request access to the Huddle
@@ -19427,6 +19512,7 @@ huddles_audio_video_prefs.d890e6d: Test Speaker
 huddles_audio_video_prefs.ec21b7d: Play music
 huddles_audio_video_prefs.f57b6ea: Animations are turned off in {accessibilityPreferencesLink}.
 huddles_audio_video_prefs.fb28c69: Microphone permission denied
+ia4.0021852: Loading huddles
 ia4.00da205: Only external people
 ia4.00f0313: Easy
 ia4.00f3ac6: Neither easy nor difficult
@@ -19594,18 +19680,20 @@ ia4.7ca4f21: Showing only conversations <strong>without external people</strong>
 ia4.7d50e31: People & access
 ia4.7d5ab95: Slack Pro
 ia4.7d5fadf: Today - Action Items
+ia4.7d9fde9: View past huddles
 ia4.7e20641: {current} of {total}
 ia4.819c93f: Workspace Info
 ia4.81c0d91: Activity
 ia4.84d8659: Very likely
 ia4.85957c1: Slack is more than just messaging. You can hop on a huddle over audio or video, track to-do’s and notes in canvases — there’s lot’s to explore. {currentStep} of {totalSteps}
 ia4.86c0a35: More options
+ia4.87827f0: Previous reminder
 ia4.87e605b: {notificationCount, plural, =1 {# unread notification, new since your last visit} other {# unread notifications, with new ones since your last visit}}
 ia4.886cbff: Priority
 ia4.890e4a7: {notificationCount, plural, =1 {# unread notification} other {# unread notifications}}
+ia4.891e9d6: Agenda
 ia4.8b5f464: Ask Slackbot anything
 ia4.8bb6efd: Now you’ve got Later
-ia4.8c059a7: Leave inactive channels
 ia4.8d3026c: {timeRange} · {provider}
 ia4.8d9a304: MCP servers
 ia4.8f5d26b: Including external people
@@ -19613,6 +19701,7 @@ ia4.8fec252: Send to Slackbot
 ia4.909ba3d: Dock an agent
 ia4.93069f6: Recency
 ia4.94f0349: Not available during the tour
+ia4.95e90b8: Meetings, {countdown}
 ia4.96c585c: Meet channels, where the magic happens
 ia4.9957406: Today’s calendar
 ia4.99f8bdd: Filter conversations by:
@@ -19624,6 +19713,7 @@ ia4.9b12402: Very easy
 ia4.9bc2575: Send
 ia4.9dde0cd: Swap {agentName} for another agent
 ia4.9dfd349: Preferences
+ia4.9ebf202: Open Meetings
 ia4.9ef5051: You’re on a roll — say hello to DMs and Activity
 ia4.9fbb94b: Slackbot
 ia4.a054d47: {title}, {date}
@@ -19650,6 +19740,8 @@ ia4.ae7d0fb: Slack Connect invitations
 ia4.aec8a73: Select a workspace
 ia4.af3ffa1: See Full Day
 ia4.b1603e9: {minutes}m
+ia4.b181d4e: Meetings sections
+ia4.b23a193: Meetings
 ia4.b2d803f: {todoCount, plural, =1 {# overdue to-do} other {# overdue to-dos}}
 ia4.b318b8b: Show workspace switcher
 ia4.b37554f: People
@@ -19690,6 +19782,7 @@ ia4.ce535d3: Show {agentName} at top of sidebar in place of {replacedAgentName}
 ia4.ced4671: Only internal people
 ia4.cf61ff8: Replaces {agentName}
 ia4.cf9b770: Open
+ia4.cfed893: Huddles
 ia4.d0edfb6: Sales
 ia4.d10d288: Switch workspace, other workspaces have new messages
 ia4.d696a61: Close and give feedback
@@ -19722,6 +19815,7 @@ ia4.eaa79f3: Files & directories
 ia4.eaaee3f: Find more agents
 ia4.eac7a00: Dissatisfied
 ia4.eb15e02: Message to Slackbot
+ia4.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 ia4.ec3d9e2: Prep with Slackbot
 ia4.ec5cfba: Current plan
 ia4.ee217b8: Showing only conversations that <strong>include external people</strong>
@@ -19740,6 +19834,7 @@ ia4.f512a17: Notification settings
 ia4.f6d7eaa: SqAqOF
 ia4.f72baf4: Press Shift+F10 to view your calendar.
 ia4.f759728: No more meetings today
+ia4.f7b6ca5: Start a huddle
 ia4.f94e798: Slack is more than just messaging. There are plenty of tools to explore that can help you have a more productive work day.<steps></steps>
 ia4.f97d1ab: Recently used workflows
 ia4.f9e7bb0: Dismiss reminder
@@ -20639,6 +20734,7 @@ lists.3a14803: Sunflower
 lists.3a43e56: Move right
 lists.3a45c3f: Remove Access
 lists.3a59ac9: Save as New View
+lists.3a5d3fa: Remove filter group: {conditions}
 lists.3b1cb35: Nothing left to redo
 lists.3b4e294: Indigo
 lists.3ba3054: Notifications about updated items
@@ -20726,6 +20822,7 @@ lists.521c48d: edited this item.
 lists.523a0c9: Alert a channel when a form response is collected
 lists.523baab: Upcoming
 lists.525df57: Move left
+lists.526b074: {templateName} preview
 lists.5276c29: Update in {itemName}
 lists.527c558: {users} <t1>voted</t1>
 lists.52a3e99: {replyCount, plural, =1 {# Comment} other {# Comments}}
@@ -20792,6 +20889,7 @@ lists.61acea6: This record will be updated to match the version last edited by {
 lists.61af6d7: Remove group by
 lists.61cc55a: Add
 lists.61d6765: Task lists include Assignee and Due Date fields. You can use existing people and date fields, or add new ones. You can change a list back to a standard list at any time.
+lists.61d9a40: Sample items
 lists.621521f: Untitled
 lists.622b833: List name not found
 lists.625d841: Task tracking fields and their data have been added back to the list.
@@ -20934,6 +21032,7 @@ lists.8044634: Form
 lists.805137f: Attach or drop a file
 lists.808d7dc: Default
 lists.809487a: Send to a channel
+lists.8099690: Add Filter Group
 lists.80bb8cf: Share list
 lists.816c52f: No
 lists.817f1c5: JSON download failed
@@ -21034,6 +21133,7 @@ lists.99a8462: Filtered Fields
 lists.99f2ca0: You just assigned an item to these people, but they don’t have access to this list. Do you want to share it with them?
 lists.9a799dc: {viewName}, {viewCount}, default, selected
 lists.9ac0b36: Sort descending
+lists.9ac7695: <strong>Maximum number of 50 subtasks reached.</strong> <br></br>Delete subtasks to open space.
 lists.9b3c9cb: Slackbot only investigates rows on lists that track agent work. The message will still be added to this list.
 lists.9b627d9: {count} {count, plural, one {column} other {columns}} will be renamed
 lists.9b8af82: Your admin has restricted who can edit lists.
@@ -21149,12 +21249,12 @@ lists.b50cf28: Edit tag
 lists.b52b36b: Back
 lists.b5acee9: Remove from later
 lists.b633aa5: Rename view
-lists.b661091: How filter groups are combined
 lists.b6f15b2: Delete group
 lists.b7125cb: Are you sure you want to delete this option?
 lists.b756ba0: Item in {fileTitle}
 lists.b766c00: {numOfTeams, plural, =1 {# org} other {# orgs}}
 lists.b78e1da: Can’t view this list
+lists.b7ae64f: Message from {senderName}
 lists.b7baa1d: Number
 lists.b7c3ca0: Copied!
 lists.b7faf6a: Save View
@@ -21173,6 +21273,7 @@ lists.bb12e8a: Threads
 lists.bb1315a: Nothing to restore. This version matches the list.
 lists.bb7e63d: Select field
 lists.bb91e55: channel-name
+lists.bbfa2e8: Remove filter group
 lists.bbfa773: Close
 lists.bc23fcc: {emoji} There’s nothing here
 lists.bc7b8f4: You’re all set to track tasks. Your list now has fields for Assignee, Due Date, and completion.
@@ -21202,6 +21303,7 @@ lists.c1c0e4b: Not in list
 lists.c1c88d8: your organization
 lists.c1cb7dd: Template type
 lists.c25e288: No votes yet
+lists.c2e8d7b: Filter group {count}: {match}
 lists.c326a46: Field
 lists.c3328c3: Text
 lists.c4b060b: No users
@@ -21392,6 +21494,7 @@ lists.f1702b4: Messages
 lists.f1878bf: This list is already being updated. Try again in a moment.
 lists.f18c27b: Disabled in edit mode
 lists.f1f1aec: Select date format
+lists.f23d37d: Filter group {count}
 lists.f25b700: Templates
 lists.f2f28bf: Remind The Owner
 lists.f31a277: Only people with access to the list will be notified when mentioned. You can share this list with individuals, channels, or user groups
@@ -22665,7 +22768,6 @@ message_pane_foreword.0274c45: To continue setting up this channel, turn visual 
 message_pane_foreword.02cd084: You created this channel {date}. This is the very beginning of {name}.
 message_pane_foreword.0323bf6: Invite teammates
 message_pane_foreword.0420d4a: Set Up with Slackbot
-message_pane_foreword.0897a4b: I’m your AI assistant in Slack. For questions about using Slack or tips to get started, visit the <a>Help Center</a>.
 message_pane_foreword.0d2e8dd: Isometric Slack interface featuring diverse productivity apps icons
 message_pane_foreword.0dbe529: social
 message_pane_foreword.0df7338: Add People to Channel
@@ -22701,7 +22803,6 @@ message_pane_foreword.3bfc550: Keep track of leads or opportunities
 message_pane_foreword.3c0a94d: Invite your external partners
 message_pane_foreword.3d2e4d6: A mockup of a chat interface with a header and two user messages, each with an avatar and placeholder text.
 message_pane_foreword.3fd30db: What’s on your mind?
-message_pane_foreword.454781c: Hi, I’m Slackbot
 message_pane_foreword.4861e60: A preview of a Google Calendar integration within Slack, displaying an event card with the app logo, attendee avatars, placeholder text for details, and action buttons.
 message_pane_foreword.4b33771: You have not yet allowed desktop notifications. Open the <button>Preferences Dialog</button> and follow the instructions to set them up.
 message_pane_foreword.4c852b2: Show less
@@ -22724,16 +22825,13 @@ message_pane_foreword.72353c8: Welcome your team
 message_pane_foreword.73f5ae9: Upload Profile Photo
 message_pane_foreword.7755b9d: This is the very beginning of your direct message history with {name}
 message_pane_foreword.7897399: {name} & {count, plural, one {# other} other {# others}}
-message_pane_foreword.7912b7a: To learn all about using Slack, click the {icon} help icon in the top right corner of the app. (Or, you can visit the <a>Help Center</a> on the web!)
 message_pane_foreword.7eb71ba: Run a project
 message_pane_foreword.8282bd2: What information do you have access to?
-message_pane_foreword.84648b9: Hi, Slackbot here!
 message_pane_foreword.8469938: Try It
 message_pane_foreword.8547620: Slack notifications deliver messages about channel management, membership, and more — the things that happen in the background of your work day, but are still good to know about.
 message_pane_foreword.884e3e5: ‘Description’ to read what the channel is about.
 message_pane_foreword.8ad2216: Suggested prompts for {name}
 message_pane_foreword.8c782ad: Link Claude or ChatGPT
-message_pane_foreword.8d31ce3: You’re here! Hello!
 message_pane_foreword.8d712d0: Slackbot will use your view as context again
 message_pane_foreword.8e2015f: Pick a Template
 message_pane_foreword.90e40d5: Get started
@@ -24754,7 +24852,6 @@ notifications.56a75db: Nice, notifications are enabled!
 notifications.69bd4ef: View
 notifications.70afe9e: Dismiss
 notifications.813fb12: Reminder due
-oauth.042c862: Try again
 oauth.0764099: All contacts <label>({allContactsCount})</label>
 oauth.173394e: <b>External</b> {count}
 oauth.2153ded: Contact name or email
@@ -24763,7 +24860,7 @@ oauth.3221256: You must provide Slack with access to your Google account in orde
 oauth.353673b: Select {totalSelectedContacts, plural, =1 {# Teammate} other {# Teammates}}
 oauth.38ea858: Success! {count, plural, =1 {# contact was} other {# contacts were}} imported.
 oauth.41b14cb: Select from Google Contacts
-oauth.55e2fd1: Skip import
+oauth.4413a95: Skip Import
 oauth.612eb3c: No users found
 oauth.61cc55a: Add
 oauth.63aec0e: <b>Internal</b> {count}
@@ -24782,6 +24879,7 @@ oauth.b74bdee: Finish
 oauth.bc86078: <b>All</b> {count}
 oauth.bcd2880: Import {total, plural, =1 {# Contact} other {# Contacts}}
 oauth.cd1d235: Couldn’t import Google contacts. Please try again.
+oauth.cef2fe0: Try Again
 oauth.d24e42d: For some reason, that didn’t work
 oauth.d6fbc9d: Import
 oauth.e31aa92: Select Coworkers
@@ -25172,7 +25270,6 @@ platform-admin.18001c5: Failed to save app access settings
 platform-admin.18a700b: Admins can change these when they review your request.
 platform-admin.18e03e2: Channels
 platform-admin.1ac0a74: Unpublish
-platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.1b110ee: Select specific people or workspaces
 platform-admin.1b95d2b: {name} (group)
 platform-admin.1cb449c: Members
@@ -25202,11 +25299,8 @@ platform-admin.41ceea6: Specific people and groups
 platform-admin.4642502: Please select a person or choose no one can use this step.
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
 platform-admin.4c0adf4: {count, plural, =1 {# previously-permitted group} other {# previously-permitted groups}} couldn’t be loaded and will lose access if you save.
-platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.4e7afeb: Admin
 platform-admin.4f739b5: Loading people
-platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
-platform-admin.50f51ff: {workflow} has been unpublished
 platform-admin.5129522: {shownText} and {remaining, plural, =1 {# other} other {# others}}
 platform-admin.5301648: Edit
 platform-admin.58bca99: Your organization can’t limit where apps can be used. Choose All channels and try again.
@@ -25221,7 +25315,6 @@ platform-admin.6b01bde: Everyone except {usergroupCount, plural, =1 {# group} ot
 platform-admin.6c68b7e: This app doesn’t allow any groups
 platform-admin.709a232: Name
 platform-admin.74780a8: Continue to People
-platform-admin.75c6b02: Remove Only
 platform-admin.77dfd21: Cancel
 platform-admin.789c821: Everyone with app access, except {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
 platform-admin.7b15e9e: Too many users to display. You may only add users here. To remove users, please use the API.
@@ -25291,7 +25384,6 @@ platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conv
 platform-admin.f8c049d: Updating channels…
 platform-admin.fc7f746: {personCount, plural, =0 {} =1 {# excluded person} other {# excluded people}}{both, select, true { and } other {}}{groupCount, plural, =0 {} =1 {# excluded group} other {# excluded groups}} couldn’t be loaded and will no longer be blocked if you save.
 platform-admin.ff8b1bc: This access proposal is too large. Select fewer people, groups, or channels and try again.
-platform-admin.ffb4cbc: Remove & Unpublish
 platform_ai.01d7a5d: Manage requests
 platform_ai.0266305: Hang tight! Building something new takes time… {emoji}
 platform_ai.0870ca2: Starting a workflow from a link, on a schedule, when an emoji reaction is used, and when a person joins a channel.
@@ -25580,6 +25672,7 @@ prefs.6f1133f: Meeting Assistant
 prefs.701d315: Also notify you about:
 prefs.70f8bb9: Home
 prefs.71466a0: Channel keywords
+prefs.7155c8e: Open Slackbot
 prefs.71b35d4: Most relevant
 prefs.7213cc9: Send a notification for
 prefs.73e6b75: Default translation language
@@ -25618,7 +25711,6 @@ prefs.88ac2cf: Most recent
 prefs.88d8206: Start time
 prefs.89b86ab: Language
 prefs.89efa12: We can automatically prompt you to add alt text to your images before sending messages. You can always turn these reminders on or off in the Accessibility section of Preferences.
-prefs.8a1fc72: Edit channels
 prefs.8ad8302: Translations
 prefs.8b02f3d: Not connected
 prefs.8e3df45: Copied
@@ -25752,6 +25844,7 @@ prefs.e5a176a: Active only
 prefs.e6ba0dd: Unreads
 prefs.e6ea411: After every meeting
 prefs.e963907: Remove
+prefs.e9af454: Edit Channels
 prefs.e9b450d: Done
 prefs.ea8b9ad: Create VIP unreads section
 prefs.ea948eb: Privacy Mode
@@ -26467,7 +26560,6 @@ quip-floating-formatting-toolbar.841f832: Formatting
 quip-floating-formatting-toolbar.d14345c: Formatting toolbar hidden
 quip-floating-formatting-toolbar.db52872: Comment toolbar visible
 quip.034f518: Connect your Google Drive account to export this canvas.
-quip.042c862: Try again
 quip.07b032b: Unread
 quip.095becf: When you share a canvas here, anyone in {channel} can access it.
 quip.09ca55c: Share
@@ -26540,6 +26632,7 @@ quip.beb9041: Unread comments
 quip.cc8074c: Oops! Something went wrong. Please try again in a moment.
 quip.ccb734c: Open in Google Docs
 quip.cd83106: Share this canvas with {channel}?
+quip.cef2fe0: Try Again
 quip.d039a11: Found in Alt text
 quip.d180a98: Last edited by {creatorName}
 quip.d1f71a2: This canvas was already moved.
@@ -26721,6 +26814,7 @@ quip_collab.5cd4da8: Find something in document
 quip_collab.5e69dfc: salesforce data
 quip_collab.5f19299: Blue70
 quip_collab.5f1b1a8: Add an Image
+quip_collab.5ff5d33: create a list
 quip_collab.60f7720: Orange10
 quip_collab.61b2946: Checklist
 quip_collab.621521f: Untitled
@@ -27049,6 +27143,8 @@ reactions.cbc5ef0: + {additionalDescriptionsCount} more
 reactions.e8e4cc7: You (click to remove) <t1>reacted with {emoji}</t1>
 reactions.eb09321: {count} {count, plural, =1 {reaction} other {reactions}}, to start task
 reactions.ff4c231: {count} {count, plural, =1 {reaction} other {reactions}}, starts {taskCount} tasks
+recent-dms-section.636fdf2: Recent DMs
+recent-dms-section.f37892c: See all conversations with 
 recent_page.08ede1d: sent a video clip
 recent_page.1647df1: (you)
 recent_page.1ed2e7b: New message
@@ -27367,6 +27463,7 @@ resurrected_user_welcome.c079f5c: Welcome new teammates
 resurrected_user_welcome.c2e3e25: View all people
 resurrected_user_welcome.d049bc1: Respond to unread messages
 resurrected_user_welcome.fd68073: Start a Huddle
+rich_previews.93b9e28: Types
 rimeto-profile-sections.1674318: PROTOTYPE
 rimeto-profile-sections.32112ea: {titleInfoToolTipText}
 rimeto-profile-sections.4c852b2: Show less
@@ -27912,7 +28009,6 @@ search.0144dae: Search results
 search.015cf31: No tasks assigned to you
 search.01c73e3: Recent places
 search.021710f: month
-search.021b95d: Search without filters
 search.0245d91: Last 12 months
 search.027d408: Ask a question like “What did I accomplish this week?”
 search.0312262: Recent threads
@@ -28052,6 +28148,7 @@ search.1fc386f: Search for: {plainTextQuery}
 search.20063ad: Enable
 search.202fbc0: Recent agents
 search.2032959: All workflows
+search.20555ab: Dock to side
 search.205b456: Workspaces
 search.21063d1: Build me a new surface
 search.210ea0b: Your navigation query will be included with your survey responses to help Slack improve navigation.
@@ -28570,6 +28667,7 @@ search.952f375: Start
 search.955c5a1: Add Files
 search.958ca27: It may be that the information isn’t available, or Slackbot misunderstood. We don’t always get it right, but your feedback makes us better.
 search.95c6a85: Recent files
+search.95cde65: Undock
 search.95f8d60: Nothing to show yet
 search.95fd553: Slack AI results have been updated
 search.961334d: Your tasks and task lists
@@ -30028,7 +30126,9 @@ shortcuts_flexpane.0548758: Take action or "click" on selected element
 shortcuts_flexpane.09ca55c: Share
 shortcuts_flexpane.0a68051: Interact with card view
 shortcuts_flexpane.0ab344c: Focus back on item in list
+shortcuts_flexpane.0b27f8a: Next item in navigation
 shortcuts_flexpane.0ba628a: Try a different search term.
+shortcuts_flexpane.0c5a85e: Search current conversation
 shortcuts_flexpane.0c77aee: Media
 shortcuts_flexpane.0cfa5c7: Turn caret browsing on or off
 shortcuts_flexpane.0dd19e0: Toggle huddles start / stop
@@ -30056,6 +30156,7 @@ shortcuts_flexpane.2709145: Select text to end of current line
 shortcuts_flexpane.2910245: View comment thread
 shortcuts_flexpane.2c3cef6: All Unreads
 shortcuts_flexpane.33a5c7e: When focused on a message
+shortcuts_flexpane.35857fb: Back in history
 shortcuts_flexpane.37480e0: Save item
 shortcuts_flexpane.378a0ad:   and 1-9
 shortcuts_flexpane.38c0105: Move focus to the previous section
@@ -30069,6 +30170,7 @@ shortcuts_flexpane.3f7c503: View all downloads
 shortcuts_flexpane.417c053: Open a thread
 shortcuts_flexpane.42b7523: Previous unread channel or DM
 shortcuts_flexpane.42c7ba2: Move list item up
+shortcuts_flexpane.4367969: Edit last message (in empty text input)
 shortcuts_flexpane.45cf934: Channel Info
 shortcuts_flexpane.46535d4: Select previous unread item
 shortcuts_flexpane.471b94d: Redo
@@ -30084,6 +30186,7 @@ shortcuts_flexpane.4d07e75: Scroll up
 shortcuts_flexpane.4d4ac9a: Insert link
 shortcuts_flexpane.4dafb38: Add an emoji reaction
 shortcuts_flexpane.4dd8c51: Select up to first item
+shortcuts_flexpane.4ef2f07: Jump to another conversation by just typing its name
 shortcuts_flexpane.50f1964: Drafts & sent
 shortcuts_flexpane.517bbfa: Turn on Simplified layout mode
 shortcuts_flexpane.53fb56e: Select item for bulk updates
@@ -30143,6 +30246,7 @@ shortcuts_flexpane.91d7d2c: Start a new line
 shortcuts_flexpane.92295f9: That shortcut might not exist…yet.
 shortcuts_flexpane.9440879: Decrease text size
 shortcuts_flexpane.969e225: Big heading style
+shortcuts_flexpane.97302de: Forward in history
 shortcuts_flexpane.983b060: Search keyboard shortcuts
 shortcuts_flexpane.9a36a70: Collapse channel
 shortcuts_flexpane.9a43a51: Channel Sections
@@ -30186,11 +30290,13 @@ shortcuts_flexpane.c4e5a6a: Format selection as bullet list
 shortcuts_flexpane.c7b6879: Find / Find next
 shortcuts_flexpane.c7baa85: Remind me about this message
 shortcuts_flexpane.caef62a: Messaging
+shortcuts_flexpane.cba69bd: Previous item in navigation
 shortcuts_flexpane.cd0af6c: No matches
 shortcuts_flexpane.cea3a12: Start or end a Slackbot voice call
 shortcuts_flexpane.cf03cf2: Navigation
 shortcuts_flexpane.cfecf67: Open More menu
 shortcuts_flexpane.cfed893: Huddles
+shortcuts_flexpane.d08fe58: Show / hide keyboard shortcuts
 shortcuts_flexpane.d3af611:   and click message
 shortcuts_flexpane.d4ae988: Mark a message as unread
 shortcuts_flexpane.d609911: Mark Messages Read and Unread
@@ -30217,6 +30323,7 @@ shortcuts_flexpane.ed09a58: Numbered list style
 shortcuts_flexpane.f08173d: Move list item down
 shortcuts_flexpane.f16d8fc: Format selection as quote
 shortcuts_flexpane.f2525f3: Slow down playback
+shortcuts_flexpane.f3592b6: Unsend last message (in empty text input)
 shortcuts_flexpane.f5171c9: Sidebar
 shortcuts_flexpane.f75b86e: Important unreads
 shortcuts_flexpane.f88a86f: Next channel or DM
@@ -30224,6 +30331,7 @@ shortcuts_flexpane.f8dbb2a: Mark all messages as read
 shortcuts_flexpane.f9c5942: toggle
 shortcuts_flexpane.fa35dc8: Select next item
 shortcuts_flexpane.fc8871f: Open item details
+shortcuts_flexpane.fce2175: Show full history
 shortcuts_flexpane.fe13ca0: Play or pause
 shortcuts_flexpane.fe1db26: {emoji} {title}
 shortcuts_flexpane.fe694e2: Delete (your own message)
@@ -30329,17 +30437,11 @@ shortcuts_speedbump.77dfd21: Cancel
 shortcuts_speedbump.817d879: Select workspace to run slash command
 shortcuts_speedbump.a77bce4: Run Slash Command
 sidebar-sweeper-archive-channels.8297bb1: Got it!
-sidebar-sweeper-archive-channels.c4dade8: We’ll let you know when the cleanup’s complete.
-sidebar-sweeper-leave-channels.0f0ba79: If you’re not ready to leave, you can mute them instead. You’ll still get notified only when someone @mentions you.
-sidebar-sweeper-leave-channels.11c5c08: Last viewed over {monthsAgo, plural, =1{# month} other {# months}} ago
-sidebar-sweeper-leave-channels.1662a00: Leave your less active channels
 sidebar-sweeper-leave-channels.37cd170: There was a little hiccup while leaving some channels. <a>Try again</a>
-sidebar-sweeper-leave-channels.4eb8da7: Select all {channelCount} channels
 sidebar-sweeper-leave-channels.6e26ebb: 45 days
 sidebar-sweeper-leave-channels.6f1b7d6: {monthsAgo} months
 sidebar-sweeper-leave-channels.7d4278a: 30 days
 sidebar-sweeper-leave-channels.87a765c: Reverting those changes
-sidebar-sweeper-leave-channels.944f219: You’re in more than 500 channels! Let’s remove some channels from your sidebar that have been collecting dust.
 sidebar-sweeper-leave-channels.a7b5c3a: Last viewed {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar-sweeper-leave-channels.ccd5417: Feels good to get organized!
 sidebar-sweeper-leave-channels.cd4be41: This might take a minute, but an organized list is worth it.
@@ -30347,82 +30449,52 @@ sidebar-sweeper-leave-channels.da48c14: With {channelCount, plural, =1{# fewer c
 sidebar-sweeper-leave-channels.f3de044: We’re tidying up …
 sidebar-sweeper-leave-channels.f52f8f2: Choose to tidy up anytime. <a>See more suggestions</a>
 sidebar-sweeper-leave-channels.f6443e9: Oops!
-sidebar-sweeper-leave-channels.f905cbf: You’re in {userChannels, plural, =1{# channel} other {# channels}}! Let’s remove some channels from your sidebar that have been collecting dust.
 sidebar_sweeper.03cb728: Leave and Finish
 sidebar_sweeper.04a2122: Confirm
-sidebar_sweeper.052a026: Don’t mute
-sidebar_sweeper.12eaf15: Show channels based on activity
-sidebar_sweeper.16d8bc9: {channelName} was selected for both leaving and archiving, so it will only be archived.
 sidebar_sweeper.17b8c92: Leave channels
 sidebar_sweeper.2040c1d: <strong>You are leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.</strong> Just a heads up that to rejoin these channels you’ll need to be invited again
 sidebar_sweeper.2621c6f: Archive
 sidebar_sweeper.2a30808: {memberCount, plural, =1{# member} other {# members}}
 sidebar_sweeper.2e02623: Continue
 sidebar_sweeper.333252a: Archive channels
-sidebar_sweeper.3a4c585: Show channels inactive for more than:
 sidebar_sweeper.3da4745: Skip
-sidebar_sweeper.4298887: {channelCount, plural, =1{# channel to archive} other {# channels to archive}}
 sidebar_sweeper.43d657e: Leave inactive channels animation
 sidebar_sweeper.44075ab: That means…
 sidebar_sweeper.4cecd94: Last active over {monthsAgo, plural, =1{# month} other {# months}} ago
-sidebar_sweeper.4fd874f: Archiving closes the channel for <b>everyone</b>. Content stays searchable, and you can always unarchive anytime.
 sidebar_sweeper.55a1da8: Mute Channels
 sidebar_sweeper.56e2f5d: Later
-sidebar_sweeper.595dd06: Add or remove the people you want to see DMs, group messages and mentions from at the top of your channel list.
-sidebar_sweeper.59bd416: Don’t leave
-sidebar_sweeper.5b89feb: No changes to review
 sidebar_sweeper.5efcf00: Archive channels first — leaving channels is up next.
-sidebar_sweeper.5fcad3a: Here’s our recommendation for organizing a few channels into a section. It’ll give you the same satisfaction as color coordinating your closet.
-sidebar_sweeper.64b8619: Review VIP
 sidebar_sweeper.64e1c28: Archive and Finish
 sidebar_sweeper.657af25: You added {numOfVip, plural, =1 {# person} other {# people}} to VIP
 sidebar_sweeper.687be00: Organize my sidebar
-sidebar_sweeper.69ed8b7: Let’s remove channels from your sidebar that have been collecting dust.
 sidebar_sweeper.6d0cd7e: Heads up: to rejoin, you’ll need to be invited back.
 sidebar_sweeper.6f1b7d6: {monthsAgo} months
 sidebar_sweeper.77dfd21: Cancel
-sidebar_sweeper.7a175b4: This channel was selected for both leaving and archiving, so it will only be archived.
-sidebar_sweeper.7abbafc: Don’t archive
 sidebar_sweeper.7c590ea: No one will be able to send new messages.
 sidebar_sweeper.7e3520a: Leave
-sidebar_sweeper.7edbf29: Did you know that you can choose to only see channels when there’s new activity? Some people like how this helps them focus on the conversations that need attention. 
 sidebar_sweeper.8297bb1: Got it!
 sidebar_sweeper.83ee3c5: Leave Channels
-sidebar_sweeper.854b4d4: Remove {channelName} from channels to mute
 sidebar_sweeper.86040a0: Step {stepNumber} of {totalSteps}
-sidebar_sweeper.8622b87: Ask Slackbot to organize your sidebar
-sidebar_sweeper.8c059a7: Leave inactive channels
 sidebar_sweeper.8f609b7: Mute channels
 sidebar_sweeper.9055ccb: Tidy Up
 sidebar_sweeper.9ce3bd4: OK
 sidebar_sweeper.9cf25ad: Archive Channels
 sidebar_sweeper.a2a8a8e: Remind Me Later
-sidebar_sweeper.a708eed: This channel was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.a7b5c3a: Last viewed {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.a92043f: External members will be removed, but still have access to the chat history.
 sidebar_sweeper.ad6e27a: Contents stay searchable, and channels can be unarchived at any time.
-sidebar_sweeper.ae1c1ce: You haven’t selected any channels to leave or archive this time. Your sidebar will remain as is.
 sidebar_sweeper.b0559ff: ✨ You have some channels you haven’t visited in a while, ready to clean them up? ✨
 sidebar_sweeper.b52b36b: Back
 sidebar_sweeper.b74bdee: Finish
 sidebar_sweeper.bbfa773: Close
-sidebar_sweeper.bccdef2: {channelCount, plural, =1{# channel} other {# channels}} to archive for everyone
-sidebar_sweeper.c007f48: Remove {channelName} from channels to archive
 sidebar_sweeper.c3002dd: You’re archiving {archiveCount, plural, =1 {# channel} other {# channels}} and leaving {privateLeaveCount, plural, =1 {# private channel} other {# private channels}}.
-sidebar_sweeper.c7ff60a: Group channels into sections
 sidebar_sweeper.c8a4874: Got It
 sidebar_sweeper.d2e31f2: Review your changes
-sidebar_sweeper.d52bd10: Last active {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.d532d52: Archive inactive channels
-sidebar_sweeper.dd1a05b: You’re almost done — a less cluttered sidebar awaits.
 sidebar_sweeper.f1a7175: Last active {monthsAgo, plural, =1{# month} other {# months}} ago · {memberCount, plural, =1{# member} other {# members}}
-sidebar_sweeper.f4ced48: {channelCount, plural, =1{# channel to leave} other {# channels to leave}}
-sidebar_sweeper.f5e5d23: Remove {channelName} from channels to leave
-sidebar_sweeper.f73809f: {channelName} was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.f9141b5: You’re leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.
 sidebar_sweeper.fa58738: Clean up your sidebar
 sidebar_sweeper.fc191e3: This section will now show unread messages and mentions from <strong>{names}</strong>.
-sidebar_sweeper.fc86c47: {channelCount, plural, =1{# channel to mute} other {# channels to mute}}
 sidebar_sweeper_mute_channels.139f0cb: You’ve muted {channelCount, plural, =1{# channel} other {# channels}}! <a>Undo</a>
 sidebar_sweeper_mute_channels.87a765c: Reverting those changes
 sidebar_sweeper_mute_channels.a707b2e: We’ve unmuted {channelCount, plural, =1{# channel} other {# channels}}. <a>See more suggestions</a>
@@ -30636,7 +30708,9 @@ singer.044a38a: View files
 singer.0459705: Catch-up offers
 singer.0488529: Some audio didn’t transcribe. Live answers may have gaps.
 singer.04a2122: Confirm
+singer.04ab6ee: No matching skills
 singer.052269b: Open in browser
+singer.052b8ee: Couldn’t send. Try again.
 singer.05315c0: Remove screenshot
 singer.0549682: {count, plural, one {# more} other {# more}}
 singer.054ef1f: Leave Channel
@@ -30655,12 +30729,15 @@ singer.07217c7: Overdue
 singer.07ac6a0: Browser tasks aren’t set up for this workspace yet.
 singer.07b032b: Unread
 singer.07c59b4: Conversations
+singer.07c9e92: {count, plural, one {# skill found} other {# skills found}}
 singer.07d16f4: In call
+singer.07d294e: Answer ready
 singer.0822566: Offer a summary when a few updates pile up.
 singer.083d406: Sample desktop
 singer.0850196: Slackbot Mini is recording this meeting
 singer.085724b: A duck
 singer.08625d5: Summarize my pipeline by stage
+singer.089661a: Approved, go ahead.
 singer.08e906b: {task} shipped.
 singer.0906f92: Close search
 singer.090ec5f: Tasks
@@ -30671,6 +30748,7 @@ singer.09a52d3: Soft and thoughtful.
 singer.09aecde: Ask about it
 singer.09b2882: Let’s Go
 singer.09fef5d: Failed
+singer.0a35045: Refresh this with the latest data
 singer.0a35ecd: Actions for {name}
 singer.0a3bf24: Dropping Slackbot on a window isn’t available here yet. This is a sample.
 singer.0ab6291: Wait until the message editor is ready to quote a message.
@@ -30685,12 +30763,12 @@ singer.0c44559: Merged
 singer.0c77991: View on GitHub
 singer.0cd9450: Saved for later
 singer.0d4bcfd: Hold {fn} + right {command} to talk
+singer.0d5b01c: You’re offline
 singer.0d71702: Meeting selection changed. Confirm again before starting.
 singer.0d8c0b8: Your tasks will appear here.
 singer.0d9b55d: Loading your day…
 singer.0d9d0df: Needs you
 singer.0dcd858: Hearing your mic and computer audio
-singer.0e37e84: Saved sign-ins aren’t used while this is off. Use Forget to delete them.
 singer.0e56605: Slackbot options
 singer.0e610b0: Check on work in progress.
 singer.0e8e35d: DMs
@@ -30711,9 +30789,11 @@ singer.11071cf: Show as chart
 singer.1174433: Untitled meeting
 singer.11b99ed: Saving the recording
 singer.11d16ea: Close meeting controls
+singer.11df05a: No skills ready to use here
 singer.11f21ee: Click Slack’s menu bar icon and choose Show Slackbot or Hide Slackbot, or press <key>{shortcut}</key> from any app.
 singer.11fc142: Next steps
 singer.12a4498: Keep Slackbot or Speck selected after you send.
+singer.12ef7ba: Slackbot pops up for meetings, calls, and Speck tasks.
 singer.130aede: Stay behind other windows after
 singer.130cd7f: Classic
 singer.131cf57: Catch me up
@@ -30736,25 +30816,22 @@ singer.16761fc: Kindness always comes around
 singer.167883e: Linked file
 singer.167e114: Coding agent…
 singer.16bb02b: Search the transcript
-singer.1712dcb: Slackbot task started
 singer.171a29e: More conversation actions
 singer.1734e2e: Little moments, more personality
 singer.1765276: Audio clip
 singer.1785713: Permission
 singer.17b2b83: New task
 singer.17dc9a8: Meeting
-singer.17ecaa3: Use the arrow keys to move through the values.
 singer.181b32c: Your transcript is saved
-singer.1838daf: File uploads are turned off for this workspace.
 singer.1846979: Records your mic and computer audio
 singer.18abad4: Only Slackbot changes size. The island stays put.
 singer.18e03e2: Channels
 singer.18f46b2: Join Channel
-singer.19000d6: Slackbot and Slack shortcuts
 singer.192715c: Unread Slack activity
 singer.1948bf2: Tomorrow
 singer.19a532c: Modified
 singer.19b6d8b: {time} · {count, plural, =0 {nothing open} one {# open} other {# open}} · worst {severity}
+singer.19d51ef: Opens the meeting thread
 singer.1a04629: Meeting thread
 singer.1a066ec: Just the venue. Dates and budget are set.
 singer.1aa12f9: Slackbot stays still. Panels fade instead of moving.
@@ -30764,10 +30841,10 @@ singer.1afff01: Attach
 singer.1b6d8c9: Loading preview…
 singer.1b7ad74: Natural scrolling
 singer.1b83163: Mark all as read
-singer.1b8a9b0: Stop request expired. Say <b>“{phrase}”</b> to ask again.
 singer.1bafc07: Check your earlier messages in Slack before sending more. Your draft is saved here.
 singer.1bd4be0: Couldn’t continue yet. Wait a moment, then try again.
 singer.1c18173: Clear skies ahead.
+singer.1c942a7: New lines below
 singer.1cc0805: Task output
 singer.1cea5fc: Well, well, well. Look who it is.
 singer.1d2b5b2: Checks running
@@ -30801,6 +30878,7 @@ singer.233ecea: Open voice details
 singer.237dfa0: Private
 singer.23896cc: Prep
 singer.239dce6: Customize
+singer.23a058d: Open here
 singer.23a3804: Slackbot couldn’t write a draft. Your message is still here.
 singer.23d33e2: Draft
 singer.23d3c1a: Jira
@@ -30809,6 +30887,7 @@ singer.24345a1: Today
 singer.244c20e: Start a conversation
 singer.24897bc: Share…
 singer.24a3adc: Name hidden
+singer.24a7238: Sounds like the call ended. Stopping in {countdown}.
 singer.24d6da6: Couldn’t request a retry.
 singer.251d073: View Browser
 singer.253275f: Recording computer audio. Your mic is unavailable.
@@ -30817,6 +30896,7 @@ singer.25885ed: Drag Singer onto the window.
 singer.25911d4: Show more
 singer.25b2483: Open Meeting Assistant, Recording {time}
 singer.25df3f7: Remind me
+singer.2601c19: Show pop-ups
 singer.2621c6f: Archive
 singer.2678479: Loading message…
 singer.26a0961: Fold the thread
@@ -30830,7 +30910,7 @@ singer.29a0039: Sign-in page hidden
 singer.29ddc4d: Coding agent
 singer.29e7d2c: All set. Click Singer anytime.
 singer.29f9bf5: Asking
-singer.2a1eb2a: Hand this off to Slackbot: {url}
+singer.2a49050: Tuck into the task notification
 singer.2a70e2a: Here’s a pony.
 singer.2a7a995: Activity has nothing for you right now.
 singer.2b00f83: PR merged
@@ -30848,6 +30928,7 @@ singer.2cc92f6: End Quiet
 singer.2d428bf: Back to Message
 singer.2d6407d: Saving audio.
 singer.2d7f39a: Words show up here about every 30 seconds.
+singer.2dabb83: Writing
 singer.2dac81d: tomorrow
 singer.2dedc09: Click Slack’s menu bar icon, or press <key>{control}</key> twice from any app.
 singer.2e02623: Continue
@@ -30870,11 +30951,13 @@ singer.2fe784d: All caught up here.
 singer.2ffeefd: Drag Singer onto the meeting window if this isn’t correct
 singer.304f8ac: Show Reply
 singer.3091c84: Voice
+singer.309d88e: Send to {recipient}
 singer.30a959f: {count, plural, =1 {# conversation} other {# conversations}}
 singer.310efbc: Ask Slackbot
 singer.316b83c: Let everyone know you’re recording.
 singer.31bbe88: 30 minutes
 singer.31f2ce0: Tell me about this window.
+singer.3298bd1: Nothing new needs you right now.
 singer.32c30b7: Draft added. Review it before sending.
 singer.32d7428: Meeting reminder dismissed. You can still find it in Today.
 singer.3326258: Invited guest
@@ -30889,14 +30972,14 @@ singer.347aaa7: Dismiss error
 singer.348527a: That didn’t work. Try again.
 singer.348b2d3: Showtime
 singer.34b8d40: Recording meeting audio.
+singer.34d8b60: Hide
 singer.352af95: Use the arrow keys to move between items, and Enter to ask about one.
 singer.355bcc5: Finished
 singer.3562777: Ask
-singer.35bb097: Someone
+singer.35a1c83: Your VIPs in Slack will appear here.
 singer.35f483e: Away, notifications snoozed
 singer.35f49dc: Sent
 singer.35f7092: This file was deleted.
-singer.36089f6: {name} is too large. The limit is {limit}.
 singer.3630488: Back to Slackbot
 singer.36c57e9: Your mic is working.
 singer.36d923a: Your private conversation with {agent} is ready
@@ -30904,6 +30987,7 @@ singer.36de8e2: Couldn’t load coding agents. Your task is saved in the input.
 singer.373df07: Nothing new right now.
 singer.379cc2a: Listening and recording. Meeting controls
 singer.38350e8: On track
+singer.384d50c: You don’t have access
 singer.387934d: In call · ends {end}
 singer.38abf08: Drop to attach
 singer.38f859d: Next day
@@ -30919,18 +31003,18 @@ singer.39e0c56: Couldn’t send. Your draft is saved here.
 singer.39eb5cd: View thread
 singer.39fc721: Undo
 singer.3a014a3: Jump to…
-singer.3a27596: Can’t use this screenshot. Remove it to send a task without an image.
 singer.3a47bd4: Reconnect to show the browser.
+singer.3a6fc83: {count, plural, one {Marking # update as read…} other {Marking # updates as read…}}
 singer.3abdf2f: Start Listening
 singer.3ac4864: Create a channel
 singer.3b4556f: Allow Slack in System Settings, then try again.
 singer.3b4dfc9: Working
+singer.3bab488: {total, plural, one {Done and done. This update is read.} =2 {Done and done. Both updates are read.} other {Done and done. All # updates are read.}}
 singer.3bb3465: Use a Screenshot Instead
 singer.3bc880e: Bring Slackbot to your meetings
 singer.3c23a67: Guests
 singer.3c9daf0: Adds the meeting name and a countdown beside Slack’s icon.
 singer.3cdc654: Press Ctrl twice to reopen Slackbot
-singer.3d184b1: See today’s meetings
 singer.3d1eb4c: You can’t view this file here.
 singer.3d9784b: Can’t check this screenshot
 singer.3da4745: Skip
@@ -30955,6 +31039,7 @@ singer.418d250: Stopped listening. Creating notes.
 singer.41b81eb: Approved
 singer.41def7a: Appearance
 singer.41dfc0a: Window
+singer.41f901c: No code tasks yet
 singer.430b38b: Slack
 singer.4321629: Marked done
 singer.43d2f8c: Start typing from the shortcut
@@ -30963,11 +31048,10 @@ singer.4413fa4: Looking for your note in the meeting…
 singer.441bda6: Deleted
 singer.4492438: {count, plural, one {# task update} other {# task updates}}
 singer.4494fa7: View PR
-singer.4497efe: This task may already have a code channel. Check your tasks before starting another. Your request is saved here.
 singer.44c57ab: Reset
 singer.44eeee6: Keys go to the website · Shift+Esc returns to Singer
+singer.4510493: Answers still on their way will appear here.
 singer.4515b6c: Your day
-singer.454781c: Hi, I’m Slackbot
 singer.45c6f16: Welcome to Slackbot!
 singer.45d5eeb: {count, plural, =1 {# reply} other {# replies}}
 singer.46511a4: Still listening.
@@ -30977,6 +31061,7 @@ singer.476e0b4: Ask Singer instead
 singer.4776c94: Switched to {agent}
 singer.4798363: fn + right ⌘
 singer.47c1162: Singer can’t reach a full-screen window. Exit full screen in your meeting app first.
+singer.47f0c5a: Dictate a message
 singer.482959d: Forward message
 singer.4855132: Back to Messages
 singer.48702ba: Send Note to Huddle
@@ -30989,6 +31074,7 @@ singer.4973f4c: Win
 singer.497d69b: Replace Draft
 singer.49fa43e: Recording paused.
 singer.49fee48: Singer stays still. Panels fade instead of moving.
+singer.4a35db6: Ways to ask again
 singer.4a7e2a2: Reduced
 singer.4ab962a: Open notes
 singer.4ad330c: Meeting audio is being recorded.
@@ -31002,9 +31088,9 @@ singer.4b5e1a0: From a message
 singer.4bab2d8: More
 singer.4bba5a7: 15 minutes before
 singer.4bd52c0: Activity’s all caught up.
-singer.4c2afb0: To {agent}
 singer.4c358ea: Show {count, plural, =1 {# more task} other {# more tasks}}
 singer.4c45add: Sign-in needed
+singer.4c7abfe: Connect to Slack to load your skills. Your draft is still here.
 singer.4c852b2: Show less
 singer.4c959ab: Loading activity…
 singer.4d1f144: Steps to start listening
@@ -31013,6 +31099,7 @@ singer.4d927c1: Asked Slackbot
 singer.4e13562: Open System Settings
 singer.4e47f50: Back to Now
 singer.4ea8770: Racer Dood
+singer.4f3e620: Put away
 singer.4f936b7: Check Tasks
 singer.4fae892: Away
 singer.4fb3393: Search activity
@@ -31020,22 +31107,24 @@ singer.502b0d6: Search skills
 singer.502ef92: Window edits
 singer.5098dd1: Checks
 singer.50e19fd: Image
+singer.5166139: Couldn’t show this
 singer.517b3bf: Couldn’t open that item. Try again.
 singer.5185fa4: All clear here.
 singer.51e9111: Stopped
 singer.5259cdb: Slackbot settings…
 singer.525b648: Not sent yet. These stay unread.
 singer.526cb74: Less
+singer.528e510: Connect your account to see your answer.
 singer.5301648: Edit
 singer.5338bc0: Live answers may have gaps, but notes use the full recording.
 singer.538f3e5: Voice connected
 singer.5397e05: Yes
 singer.53afbea: This item isn’t available here.
-singer.53b991c: Your private conversation is ready
 singer.541f836: Your skills
 singer.547d686: To attach the window in front without dragging, press A.
 singer.548e523: shift command o
 singer.54a2cf5: Browser
+singer.54a5817: Approve Plan
 singer.54d000b: Creating meeting notes
 singer.54e403a: Bright and friendly.
 singer.5500eef: Next step
@@ -31048,9 +31137,7 @@ singer.55823ef: Done!
 singer.55965e3: Nothing left here.
 singer.559a89c: Ask Slackbot a follow-up about {title}
 singer.559c29d: Sent privately to {agent}
-singer.55b9cfe: Folders can’t be attached. Drop the files inside instead.
 singer.561fdb8: Record my mic only
-singer.5625817: Can’t turn that recording into text. Try speaking again or type your message.
 singer.56a2285: Saving…
 singer.56e2f5d: Later
 singer.56e3bad: Refresh
@@ -31070,11 +31157,13 @@ singer.58c6143: Remove meeting transcript
 singer.58de145: Message preview
 singer.58df7ed: Copy transcript
 singer.58fce01: Code tasks
+singer.590994b: Your draft is safe. Give it another try.
 singer.590e12b: Drop Slackbot right on the window.
 singer.597e22c: That transcript is no longer available. Try attaching the meeting again.
 singer.5a0d343: Quiet for {minutes} min
 singer.5a25103: Dates — Oct 14–15
 singer.5a2f5ac: Nothing to chart yet
+singer.5a78c9d: Move to task stack
 singer.5a8f23f: Risk
 singer.5a99577: Open in Slackbot
 singer.5b0f71c: Hidden while you’re in control
@@ -31118,6 +31207,7 @@ singer.61abb0c: Computer audio is unavailable. Recording your mic only.
 singer.61c8f71: Updated just now
 singer.61cc55a: Add
 singer.61d0e1b: Send to {agent}
+singer.61fd682: Reconnect to mark these as read.
 singer.623bab0: Mark unread
 singer.624fb21: Try again.
 singer.6298140: Thanks for the feedback
@@ -31128,7 +31218,6 @@ singer.63bde5f: No access
 singer.63cf1fe: Couldn’t add this to-do.
 singer.63e219d: Singer can’t confirm the recording
 singer.6403f2b: New
-singer.64292b1: group
 singer.6481492: Review your message in Slack to finish sending.
 singer.64a9fa4: Live meeting
 singer.64acf7e: Agents
@@ -31155,6 +31244,7 @@ singer.6883961: Activity’s all done.
 singer.68a76b5: Stop response
 singer.68ac607: Chart my open pipeline by stage
 singer.68f4145: Message
+singer.6902b08: Keep going
 singer.6915f76: Pausing…
 singer.6950351: DHTML Duck
 singer.69c0bf0: Recording in Slackbot Mini
@@ -31165,7 +31255,7 @@ singer.6a94b2a: Your note is in this screenshot. Confirm and Start Listening is 
 singer.6ac4a1e: Create a canvas
 singer.6ad57e2: Say it out loud. Slackbot talks back.
 singer.6ad7577: Make a kanban of my Jira issues
-singer.6b96c81: Follow up on activity from {name}
+singer.6ba63c1: Ask Slackbot to fix or change some code, and its progress shows up here.
 singer.6bccbf1: No audio
 singer.6bf0a5e: Recording paused. Meeting controls
 singer.6c19a47: Listening…
@@ -31188,6 +31278,7 @@ singer.6f0bd6a: Transcript saved
 singer.6f1133f: Meeting Assistant
 singer.6f9d9b7: Nailed it.
 singer.6fa88ea: Open in Singer
+singer.6fb730d: Never show again
 singer.6fe9621: Forwarded message
 singer.6fe9f48: No audio is being recorded. Stop recording, then try again.
 singer.7016176: Suggested reply inserted: {suggestion}
@@ -31218,6 +31309,7 @@ singer.73528f7: Can’t show the browser right now. The task isn’t affected.
 singer.7379d87: Couldn’t load activity.
 singer.738fd1d: Large
 singer.73989d9: Running
+singer.739fce1: Didn’t finish
 singer.73bcd83: Finish dictating, then start Meeting Assistant again.
 singer.73c504a: Preparing meeting notes
 singer.73ffe89: Search tasks
@@ -31225,9 +31317,9 @@ singer.7421d98: You’re doing great work
 singer.74904c1: All read here.
 singer.749d704: Character, outfit, and size changes save to your Slack account.
 singer.74da170: Workspace Admin
-singer.751feec: {title} {author}. {status}. Open conversation
 singer.7534779: Catching up
 singer.7573b84: Invited member
+singer.75a9fcd: Couldn’t load your skills
 singer.75fe0ad: Reply ready
 singer.76216f7: Nothing here
 singer.76490ca: Built by {agent} · runs in a sandbox
@@ -31246,6 +31338,7 @@ singer.7725e05: Starting
 singer.77327e6: Stop Recording
 singer.7749d23: To read a window you drop Slackbot on, Slack needs the macOS {permission} permission. Everything else works without it.
 singer.77522ab: Draft a reply to {name}
+singer.7769590: Make panel smaller
 singer.77c7b49: Allowed
 singer.77ccc1b: Keep recording
 singer.77dfd21: Cancel
@@ -31264,7 +31357,6 @@ singer.797dfd0: {time} local time
 singer.7a01937: Step {step, number} of {total, number}
 singer.7a5ce8e: All set here.
 singer.7a7bc9d: Connect calendar
-singer.7a823cf: Window detached.
 singer.7acaa14: Dismiss meeting notes
 singer.7b2c7f1: Approve
 singer.7b45734: Browser on {host}. You’re in control. Shift+Escape returns to Singer.
@@ -31275,6 +31367,7 @@ singer.7bac799: Open {name}
 singer.7bf27f8: To take meeting notes and read a window you drop Singer on, Slack needs the macOS {permission} permission. Singer works without it.
 singer.7bf745a: So Slackbot can hear the call.
 singer.7c798d5: Talk to Singer
+singer.7c858af: As of {time}
 singer.7cd4f2a: Talk to Slackbot
 singer.7cee71f: You’ve earned a snack.
 singer.7d09a73: Meeting thread with Slackbot
@@ -31282,6 +31375,7 @@ singer.7d688ab: Replied
 singer.7d7584d: That window has closed. Choose another.
 singer.7d87346: Recording your mic and computer audio.
 singer.7d9d4ab: Couldn’t load
+singer.7da7e4e: Change this later in Settings.
 singer.7e13bd1: Topic
 singer.7e20641: {current} of {total}
 singer.7e3520a: Leave
@@ -31291,7 +31385,7 @@ singer.7ed5336: Blocker
 singer.7f12569: Stop and make notes
 singer.7f16c8d: Reply in thread
 singer.7f36d18: Start recording to turn this meeting into notes.
-singer.7f56473: Waiting for <b>“{phrase}”</b>
+singer.7f3e3b7: Saved · edited by you just now
 singer.7f59a1f: Decision
 singer.7f7de99: Couldn’t mark as read.
 singer.7ff5a6d: Sections
@@ -31321,11 +31415,14 @@ singer.8469938: Try It
 singer.84a82a7: Browser sign-ins forgotten.
 singer.84add5b: Email
 singer.84d1b0a: Move Slackbot onto a window, then choose Attach to ask about it.
+singer.84e7338: Draft with Slackbot
 singer.8523147: {count, plural, one {# day ago} other {# days ago}}
 singer.852ffae: Show {count, plural, =1 {# more} other {# more}}
 singer.85da834: Your recording has stopped. Slack is transcribing the audio and preparing your canvas.
 singer.85e12bc: Mentions
 singer.8610e3e: Charts
+singer.862bdf2: {total, plural, one {Slackbot didn’t confirm it covered this update.} other {Slackbot didn’t confirm what it covered.}}
+singer.868881e: Look Further Back
 singer.8691a1d: Previous match
 singer.86a9586: Review requested
 singer.86ac0fd: Slackbot tools
@@ -31373,18 +31470,20 @@ singer.8c9f5ff: Couldn’t finish meeting notes
 singer.8cc6463: Singer is typing…
 singer.8d3026c: {timeRange} · {provider}
 singer.8d9c672: Remove from Later
-singer.8db174c: Draft a reply with Slackbot
 singer.8dc7564: I’m using Slackbot to record and transcribe this meeting with AI and make notes. Please let me know if you’d prefer I stop.
 singer.8dce170: Value
 singer.8de5d6d: Remove attached files
 singer.8e0966c: Since you last looked
+singer.8e1d874: Conversations in this catch-up
 singer.8e3df45: Copied
 singer.8e5c333: Activity’s spotless.
-singer.8f37cb2: Handle activity
+singer.8e7d0d0: You can’t send messages here. Open in Slack to check access.
+singer.8f66c88: Loading conversations…
 singer.8fce852: Hearing computer audio only
 singer.8ffff94: (ɔ◔‿◔)ɔ ♥
 singer.901fca9: Stop and Make Notes
 singer.905cb32: You
+singer.90ee700: Browse your library in Slack to find an available skill.
 singer.90f53c3: Singer tools
 singer.90fea95: Slack, new activity
 singer.9150f5e: Character, voice, outfit, and size changes save to your Slack account.
@@ -31396,7 +31495,6 @@ singer.920453c: Working on your request
 singer.9239ee2: General
 singer.92df56b: Open in Singer.
 singer.9309e68: Open thread
-singer.93192b6: Search the web in your browser
 singer.9320484: Attach Singer to your meeting window with its messages open.
 singer.93217db: Move Singer onto a window, then choose Attach to ask about it.
 singer.9359a2b: In this channel
@@ -31416,10 +31514,10 @@ singer.96f5a7c: Try Stopping Again
 singer.96f608c: Pending
 singer.9723544: Thread actions
 singer.9741429: Browser task
+singer.976ab44: Add a skill in Slack and it’ll be ready here whenever you need it.
 singer.9771a07: Your note isn’t sent yet. Press Send in your meeting app.
 singer.978c36b: This site needs you to sign in. Ask Slackbot directly to finish this, and sign in when it asks.
 singer.97f01f9: Open and close
-singer.98598b6: Hide from companion
 singer.98a8d2b: {head} → {base}
 singer.99613c7: Blocked
 singer.9967d32: Reconnecting. Recording may still be on
@@ -31427,8 +31525,10 @@ singer.9975d23: Copy link to profile
 singer.9978034: Slackbot can’t confirm the recording
 singer.99a4231: Fix
 singer.99ad59c: No animation. Changes happen instantly.
+singer.99b812b: Search More Widely
 singer.99c9c6d: Singer
 singer.99fc2c6: Agents and people
+singer.9a2b781: Back to conversations
 singer.9a3919b: {count, plural, =1 {# meeting left} other {# meetings left}} · {duration} booked
 singer.9a4c015: Chart my pipeline by stage
 singer.9a52dcd: Finish this to continue
@@ -31437,7 +31537,6 @@ singer.9afc81c: Waiting for an update
 singer.9aff87a: Deactivated account
 singer.9b2c4b5: Copy note
 singer.9b5641a: Anyone
-singer.9b65dae: Hand off to Slackbot
 singer.9b98e1a: Recording
 singer.9bb3b7c: Slackbot offers you a heart
 singer.9bc2575: Send
@@ -31458,6 +31557,8 @@ singer.9d8d380: System default
 singer.9db046b: A draft for {name}
 singer.9db6d76: Couldn’t finish notes. The recording didn’t upload.
 singer.9dce5fd: What’s this channel about?
+singer.9df26dc: Slackbot couldn’t finish this reply. Try again is available.
+singer.9e20b19: Couldn’t open this reply. Dismiss the update to get back to Slackbot.
 singer.9e21872: Getting your mic and computer audio ready. If macOS asks, allow Slack.
 singer.9e25347: Stop
 singer.9e8a752: React with eyes
@@ -31467,7 +31568,6 @@ singer.9ecde87: Load More
 singer.9ee66f5: Huddle notes on
 singer.9ef6078: Open message in Singer
 singer.9f3e795: Dismiss {title}
-singer.9f4192f: No speech detected. Try speaking again.
 singer.9f5cd8a: Retry
 singer.9f84c5b: Jump to live
 singer.9f8eb5f: More for you
@@ -31483,7 +31583,6 @@ singer.a126722: Needs attention
 singer.a13a301: Only Singer changes size. The island stays put.
 singer.a14881f: Closing browser…
 singer.a172d36: View conversation
-singer.a18412c: Keeps Slackbot’s browser signed in between tasks using cookies and site data. Sites can still sign you out.
 singer.a186b9f: Hoot hoot :owl:
 singer.a1d6252: Copy Note
 singer.a1e34f9: More actions
@@ -31495,6 +31594,7 @@ singer.a243be7: {current} of {total}, {time}
 singer.a24c12b: All done here.
 singer.a2c41f9: {count, plural, one {# change since {time}} other {# changes since {time}}}
 singer.a2d32f8: Remove attached window
+singer.a31f11c: You stopped this reply.
 singer.a3495d5: Loading tasks…
 singer.a35289f: Join {app}
 singer.a3b4254: Needs approval
@@ -31519,12 +31619,10 @@ singer.a839253: Ask, search, or code
 singer.a863c67: Loading messages…
 singer.a86dd4a: Voice with Slackbot
 singer.a880cdf: Slackbot’s in the menu bar. Bring it back with <key>{shortcut}</key> in Slack.
-singer.a896653: Hide {title} from companion
 singer.a93004d: {title}, {count, plural, one {# item} other {# items}}
 singer.a94019b: More reactions
 singer.a952872: Creating notes
 singer.a9795b7: Public channel
-singer.a9c5be2: Follow up on activity
 singer.a9f8e98: {count, plural, one {{title}. Show your card from Slackbot} other {{title}. Show your # cards from Slackbot}}
 singer.aa0b5e3: Couldn’t finish notes.
 singer.aa12329: Preview Singer’s reactions
@@ -31543,13 +31641,13 @@ singer.aba7bad: Message previews
 singer.ac39444: Open them from Singer or the meeting thread.
 singer.ac3c7fb: All code channels in Slack
 singer.ac64a95: Open in calendar
-singer.ac7281a: You said <b>“{words}”</b>
+singer.ac78691: See in Slackbot
 singer.ac84b51: Loading task output…
 singer.ac9041e: Automatic
 singer.accd9c4: {count, plural, =1 {# new message} other {# new messages}}
 singer.acdac20: Audio
+singer.acf825b: {step}…
 singer.ad21ff4: Hide suggestions
-singer.ad2cbd8: Singer and Slack shortcuts
 singer.ad3bb04: Call ended.
 singer.ad5a095: Couldn’t load your conversations. Try again.
 singer.adab509: Calendar
@@ -31562,6 +31660,7 @@ singer.ae6a9d0: Unknown member
 singer.ae79ea1: To
 singer.ae7ba37: {label}. {prompt}
 singer.ae8bb93: Suggest asks about
+singer.ae9ecc1: Ask Singer to fix or change some code, and its progress shows up here.
 singer.aebb592: More channel actions
 singer.aed2ec8: Reopen Singer from Slack’s menu bar icon or your Slackbot shortcut.
 singer.aef3650: In
@@ -31575,6 +31674,7 @@ singer.aff9355: Slackbot blinks, looks around, and animates cards.
 singer.b0194a7: Your notes are saved in a Slack canvas.
 singer.b02ca63: {count, plural, one {# suggestion shown.} other {# suggestions shown.}}
 singer.b02e0a0: End Voice Call
+singer.b03a54d: Your conversations with Slackbot will appear here.
 singer.b03d2ec: Pause Notifications
 singer.b04189a: At risk
 singer.b0d2ef9: Step {step} of {total}
@@ -31587,7 +31687,6 @@ singer.b1b3926: Run
 singer.b1e2cdb: 10 minutes before
 singer.b1e5359: Not Now
 singer.b21e139: Add People
-singer.b2337a8: Follow up with Slackbot
 singer.b23a193: Meetings
 singer.b25928c: Total
 singer.b27e958: Huddle notes
@@ -31596,6 +31695,7 @@ singer.b2df8a0: Resume notifications
 singer.b2feb2b: Good response
 singer.b314ec7: So notes include your voice.
 singer.b333445: Fresh and clear here.
+singer.b34f96d: {count, number} more in Activity
 singer.b35e277: This browser session has closed.
 singer.b36457c: Retry requested
 singer.b37554f: People
@@ -31635,10 +31735,14 @@ singer.bb12e8a: Threads
 singer.bb1a479: Forget…
 singer.bb705c9: Add a screenshot of your note in your meeting app.
 singer.bb8b721: Meeting link
+singer.bba47e1: No conversations match. Try a different name or phrase.
+singer.bbb8499: Sounds like the call ended. Stop and make notes?
+singer.bbbc008: Stopped. What was written stays.
 singer.bbbfbe6: Attach, current step
 singer.bbe10e7: Couldn’t hide Slackbot. Try again.
 singer.bbfa773: Close
 singer.bc17c1f: Video
+singer.bc62763: Try another word, or browse your library in Slack.
 singer.bc6b225: While you were quiet
 singer.bc7819b: Unknown
 singer.bc8818f: Slack checks the screenshot on this Mac and doesn’t save or send it.
@@ -31650,10 +31754,8 @@ singer.bd22455: Hold to speak. Release to listen. The voice button works with th
 singer.bd2cb05: Get Started
 singer.bd444a3: Create List
 singer.bd8efdc: Connect an account to continue
-singer.bdd02bd: Use one of your skills
 singer.bdd42e5: Ask about this window
 singer.be34b2e: Record more?
-singer.be4fd85: {agent} is working. Slackbot stays quiet until you ask.
 singer.be52fba: Slackbot is finishing your answer…
 singer.be73626: Replay intro
 singer.beba3cd: Request Changes
@@ -31677,11 +31779,11 @@ singer.c269e76: Finish this request or draft, then try again.
 singer.c2e9847: Link copied
 singer.c2f9b7b: Connected
 singer.c31cb28: Couldn’t move Singer. Check that another display is connected and try again.
+singer.c34d6e7: Slackbot couldn’t finish this reply.
 singer.c351af2: Attaching…
 singer.c36b29c: An admin turned off transcription for this workspace, so Slackbot can’t take meeting notes.
 singer.c3f1e96: Press <key>{shortcut}</key> in Slack, or choose a shortcut for any app in Preferences.
 singer.c42c3b8: Ask about this meeting
-singer.c444494: Transcribe a meeting and recap it
 singer.c447725: Taking control…
 singer.c4587b3: Describe a coding task
 singer.c4781dd: Couldn’t attach that window. Try again.
@@ -31702,7 +31804,7 @@ singer.c7a8ead: Your calendar couldn’t load.
 singer.c7dfb6f: Paused
 singer.c7f5871: Open Transcript
 singer.c7f73bb: Settings
-singer.c81ffaf: {agent} is working. Singer stays quiet until you ask.
+singer.c80fdcc: Answers you pin will appear here.
 singer.c8a103c: Replies
 singer.c8d7e2d: Singer moving onto a sample meeting window
 singer.c8de761: End call
@@ -31715,9 +31817,9 @@ singer.c9bc849: now
 singer.c9d1bde: Loading browser settings…
 singer.c9deb2b: {check} failed on {task}.
 singer.c9f2042: Panel width
-singer.ca29f29: someone
 singer.ca4638f: You’re all set. Ask away.
 singer.ca62995: Try a reaction.
+singer.ca76598: A head start for your next task
 singer.cab2a8a: Check audio
 singer.cad53df: Not added. The suggestion is back.
 singer.cb00c9e: You’ll see a capsule whenever Slackbot is listening, even when Singer is folded.
@@ -31726,12 +31828,15 @@ singer.cb8caea: You look nice today
 singer.cba9cda: Hide Slackbot
 singer.cbab5e6: All agents shown
 singer.cbbeb47: ,children:e})),f=M.rt("Workflow management now has a single home. Visit Managed by you in <a>Automations</a> to find your created and managed workflows.",{},({text:e})=>(0,r.jsx)(h.A,{"data-qa":"web_automations_link",href:
+singer.cbbeb47: Conversations you star in Slack will appear here.
 singer.cc11b3a: Context
 singer.cc1ebdd: Idle
 singer.cc39c6a: You can read the reply in your conversation after the intro.
 singer.cc4ede9: This file is hidden by your workspace’s storage limit.
+singer.cc58f4d: Check draft request
 singer.cc6fdf1: Spreadsheet
 singer.cc8baf8: Some audio didn’t transcribe.
+singer.ccd2d4f: Marks these conversations and threads through the updates in this catch-up, including older unread messages. Newer messages stay unread.
 singer.ccdc6ae: Check your microphone
 singer.ccf3a5a: Mark as Read
 singer.cd0311c: That’s that.
@@ -31740,11 +31845,9 @@ singer.cd25a75: A private code channel, just you and {agent}
 singer.cd4a349: Listening, go ahead
 singer.cd78b1d: Close quick switcher
 singer.cd8476c: Comment posted
-singer.cda41b4: Voice input isn’t available. Try again.
 singer.cdc1698: Quiet for 30 minutes
 singer.cdde4f2: Steps
 singer.ce08c9a: Dismiss notice
-singer.ce16d90: Handle activity from {name}
 singer.ce3ffd5: This message was deleted.
 singer.ce771bb: Marked as read.
 singer.cef2fe0: Try Again
@@ -31757,8 +31860,8 @@ singer.cf76551: Sending…
 singer.cf829f1: Meeting reminders
 singer.cf9b770: Open
 singer.cfa90f6: Full personality, unless Reduce Motion is on in macOS.
+singer.cfb699b: Recent threads aren’t available right now.
 singer.cfee790: There was a problem opening Slackbot. Give it another try.
-singer.d023720: Task not sent. Your files are saved here.
 singer.d06d555: Permissions
 singer.d084684: Garden Party
 singer.d08d8da: Thinking
@@ -31787,6 +31890,7 @@ singer.d4df57f: Couldn’t open that conversation. Try again.
 singer.d4ee688: Review in Conversation
 singer.d50b996: Couldn’t confirm that the browser closed. Anything already changed stays changed.
 singer.d538fdd: Your answer is ready.
+singer.d560471: Answer to: {words}
 singer.d56662b: Thread replies
 singer.d591a93: Some files couldn’t be attached. Check the message and try again.
 singer.d5b4003: What needs me today?
@@ -31807,18 +31911,21 @@ singer.d882158: Save for later
 singer.d8e88f9: Copied the transcript
 singer.d907d11: Change it…
 singer.d921a79: Uploading…
+singer.d92b74e: Couldn’t save · open the canvas to edit
 singer.d97d1ee: Show
 singer.d98add1: Invite people to your huddle
 singer.d999aeb: Resolved
 singer.d9a3685: Apps
 singer.d9e27fc: VIPs
 singer.da24830: Yesterday
+singer.da4257c: It’s been quiet for 5 minutes. Still in the meeting?
 singer.da61d4b: {count, plural, one {# other} other {# others}}
 singer.daaf089: Create Channel
 singer.dac1daf: Don’t forget to breathe
 singer.dac507a: Check your Slackbot conversation. If your question isn’t there, try again.
 singer.dad1837: Nothing is recorded or saved.
 singer.dada5c7: Drop Singer right on the window.
+singer.dae8247: Steps Slackbot took
 singer.db0ee78: You’ll ask Slackbot
 singer.db2022c: Ta-da!
 singer.db5c797: Later duration
@@ -31826,6 +31933,7 @@ singer.db73f19: Press Enter to go to {time}
 singer.db929b8: Connecting to the browser…
 singer.db96103: Let everyone know by sending this note to the huddle thread.
 singer.dbb6af3: Mute duration
+singer.dc17221: Connect to see this
 singer.dc35348: Listening
 singer.dc3decb: Details
 singer.dc5eb70: Public
@@ -31842,14 +31950,13 @@ singer.ddb36ec: Huddle invites
 singer.ddb41b2: All Activity Loaded
 singer.de02ef8: Ask Slackbot instead
 singer.de22a5e: Meeting thread, {count} new
-singer.de5a163: Couldn’t run {command}. Your draft is saved here.
+singer.de2937e: Pop-ups
+singer.de4446d: Put away all
 singer.ded0a5d: Show me
 singer.dee8f16: Let everyone know first
 singer.defdba4: Reply…
 singer.df1b5c0: Make private
-singer.df7a666: Allow Slack to use the microphone in System Settings, then try again.
 singer.e0049a6: On
-singer.e018284: Slackbot asks before opening pages, clicking, typing, or pressing keys. Sign-ins and questions always pause.
 singer.e01fa71: Offline
 singer.e040db2: Motion
 singer.e054b40: That didn’t go through. Try again.
@@ -31858,8 +31965,10 @@ singer.e0d4218: Couldn’t attach that meeting. Try again.
 singer.e0d7314: Join
 singer.e0e9a46: Copy a Note for the Meeting
 singer.e0ec4c9: Your admin turned off meeting notes for this workspace.
+singer.e122b79: Channels, DMs and threads you visit in Slack will appear here.
 singer.e14b960: Crisp and upbeat.
 singer.e162890: {time}, {count, plural, =0 {nothing open} one {# open} other {# open}}, worst {severity}
+singer.e176200: New Slackbot conversation
 singer.e185048: Check again
 singer.e1949a5: Slackbot can’t tell when your note was sent, so confirm everyone knows before you start.
 singer.e1f58c2: Couldn’t open this activity. Try again.
@@ -31903,7 +32012,6 @@ singer.e820952: fn + left ⌘
 singer.e892255: Nothing here yet
 singer.e8b8f97: Add files and tools
 singer.e8c986e: Sweet potato!
-singer.e8dd87e: Forget all browser sign-ins?
 singer.e92d02d: Start recording
 singer.e92d569: Pin to desktop
 singer.e962e44: Slackbot’s in the menu bar. Bring it back with <key>{shortcut}</key>.
@@ -31913,26 +32021,28 @@ singer.e9a5edc: If anyone can, it’s you
 singer.e9b450d: Done
 singer.e9e9c62: Device Control and Data Access
 singer.eb63d01: Open Meeting Assistant, Recording {time}, {count} new
+singer.eb6771e: No unread conversations in this view.
 singer.eb78686: Percent of total
 singer.eb88fa5: Asked Slackbot to move {item} to {column}
 singer.eb9a4bc: Date
 singer.eba4326: Preview · {size}, {pixels}px actual size
 singer.ebb0b1c: Record more
-singer.ebb3898: Starting Slackbot task…
 singer.ebd4eb4: Search for a person
 singer.ebd7d5b: No audio from your mic or computer
 singer.ec6051f: Sent to {agent}
 singer.ec885c7: Join {channel}
 singer.ec89bb5: Open pull request
 singer.ecb6b1b: Join Huddle
+singer.ecb7e36: Make panel larger
 singer.ecdda59: Item
+singer.ed143f0: Answer {index} of {count}
 singer.ed2f2c1: Added to your to-dos.
 singer.ed36041: What can speak up
 singer.ed441ab: Open channel
 singer.eddc813: Archived
 singer.edee82b: Recording your microphone. Computer audio is unavailable.
-singer.ee009b5: Couldn’t start the task. Check the agent, then try again.
 singer.ee0d9dc: Stop recording
+singer.ee53df5: This saved reply has attachments and can’t be sent from the preview.
 singer.ee9946c: Character
 singer.eec851c: Open Slack
 singer.eed023d: Use My Mic Only
@@ -31942,9 +32052,9 @@ singer.efc007a: Save
 singer.f030c3d: 1 hour
 singer.f03a88b: Manage in huddle
 singer.f03e2d0: Go Back
+singer.f05e44a: Copy reply
 singer.f06013c: the agent
 singer.f07d19f: Slackbot is drafting a reply…
-singer.f0f4b0e: Give {agent} a coding task
 singer.f105e74: Drink some water
 singer.f13bb33: Copy this note, then paste and send it in your meeting app so everyone knows.
 singer.f1702b4: Messages
@@ -31973,6 +32083,7 @@ singer.f7571e2: Added to your to-dos. Undo available for 5 seconds.
 singer.f759728: No more meetings today
 singer.f776ba3: {name}, {when}: {text}
 singer.f7ac3a2: Attach window
+singer.f7b0ca1: Back to catch up
 singer.f7b6ca5: Start a huddle
 singer.f7c3168: From minute {minute} of this meeting.
 singer.f7ff9e8: Hello
@@ -31991,12 +32102,12 @@ singer.f97d80f: Neat and tidy.
 singer.f980fb0: Astro
 singer.f992300: Give Slack Device Control and Data Access so it can confirm your note was sent. Nothing from the window is saved or sent.
 singer.f9bc20f: Your answer wasn’t sent.
+singer.fa0b7b3: Close panel
 singer.fa2984b: Save Changes
 singer.fa370e2: Check Audio
 singer.fa67a39: Settings…
 singer.fa7f141: Resume recording
 singer.fa9311c: Done for now
-singer.fad94e1: Catch me up on these unread updates. Highlight what needs my attention and link to the messages. Keep it brief.
 singer.fae2b75: Couldn’t reach the agent. Your draft is saved here.
 singer.faee1d5: Dismiss shortcut reminder
 singer.faf501e: Hide Singer and stop recording?
@@ -32008,7 +32119,6 @@ singer.fb7bbf8: More meeting actions
 singer.fb81ecc: View Answer
 singer.fb8d903: Meeting notes are ready
 singer.fb91e24: Update
-singer.fbaa8d0: Search my browser for
 singer.fbbf041: Until you press Stop, even when Singer is folded or hidden.
 singer.fbe7d7b: channel
 singer.fc018de: Keep Going
@@ -32034,7 +32144,6 @@ singer.fe06eb6: Tab
 singer.fe0710a: Wrap-ups
 singer.fe3f4c7: Hide Singer
 singer.fe4d27b: Slackbot didn’t start listening.
-singer.fe58278: Finish this request, then drop the files again.
 singer.fe73d79: Quiet
 singer.fe7b205: Multi-Channel Guest
 singer.fed6991: Stopped recording. Creating notes.
@@ -32224,6 +32333,7 @@ slack-docs.7aa1583: canvas
 slack-docs.7c30fc5: Availability will stay the same for specific people and channels given access.
 slack-docs.7c3843c: Only 30 variables are supported at this time. Need more? {feedbackLink}
 slack-docs.7c7c501: Run workflow
+slack-docs.7d3571f: Restore This Version
 slack-docs.7d4d010: Hide version history
 slack-docs.7d60c33: Unset as Slackbot skill
 slack-docs.803e1de: Everyone in {teamName} will no longer be able to see it.
@@ -32236,7 +32346,6 @@ slack-docs.838bed2: Share this canvas
 slack-docs.83a6fd7: Please try again.
 slack-docs.842d3ba: Navigate to next section to explore AI options or browse templates
 slack-docs.859e755: Here’s what will happen:
-slack-docs.86a8990: Restore this version
 slack-docs.86c0a35: More options
 slack-docs.8707e00: Template failed to unpublish, please try again
 slack-docs.873121b: Loading threads
@@ -33178,7 +33287,6 @@ slack_first_crm.6269c68: Each variable in the JSON sent by your webhook has been
 slack_first_crm.626c18f: Get in touch with us
 slack_first_crm.6305b2b: Set up by {creator}. Only the workflow’s managers can see the webhook URL or make changes.
 slack_first_crm.63f08b2: We can’t load your Salesforce fields. Reconnect Salesforce or ask an admin for access, then try again.
-slack_first_crm.664ee94: You’ll sign in to Google or Microsoft next.
 slack_first_crm.66ce198: An error occurred when trying to update the ReCAPTCHA key settings.
 slack_first_crm.66cfe9e: Capture leads from your website to Slack
 slack_first_crm.6704d62: Form title
@@ -33200,6 +33308,7 @@ slack_first_crm.6fc5f49: New {lead} records are posted here by its workflow.
 slack_first_crm.709a232: Name
 slack_first_crm.70afe9e: Dismiss
 slack_first_crm.722fe78: Invite your team
+slack_first_crm.746ff83: You’ll sign in to Google or Microsoft next, so Slack can log and send your email.
 slack_first_crm.77180e8: Add {leads} from your lead generation tool
 slack_first_crm.77dfd21: Cancel
 slack_first_crm.78cd22f: Your webhook URL will also be visible to the workflow’s managers in this channel’s settings. Don’t share your URL publicly — anyone with the link can send messages to your channel.
@@ -33274,6 +33383,7 @@ slack_first_crm.bee2ca7: This integration is no longer active. Contact an admin 
 slack_first_crm.bf2a44d: To change the sender name or address that’s connected, remove the current email and set up a new connection.
 slack_first_crm.bfbbe4c: Try later
 slack_first_crm.c295a24: Can manage records
+slack_first_crm.c70cf98: You’ll sign in to Microsoft next, so Slack can log and send your email.
 slack_first_crm.c9063ad: You’re currently connected to <b>{emailAddress}</b>, which forwards to <b>{forwardingAddress}</b>. New emails sent to this address create {cases} in Slack, and your team can send emails from this address.
 slack_first_crm.c94d317: Email address
 slack_first_crm.c972319: This channel already has a lead integration.
@@ -33315,7 +33425,6 @@ slack_first_crm.ea7e925: To send email from Slack, you must connect your Slack s
 slack_first_crm.ed56132: Get new leads from your website
 slack_first_crm.ede0e2c: Incoming variable
 slack_first_crm.f08ab39: Field name
-slack_first_crm.f124f81: You’ll sign in to Microsoft next.
 slack_first_crm.f245c7a: Map up to {max} fields. Remove a few, then create the webhook.
 slack_first_crm.f3890af: This integration isn’t set up the way it needs to be, so leads might not come through. Remove it and start fresh.
 slack_first_crm.f3bcef3: This email domain does not match your organization’s verified domain. Any emails sent by your team will be delivered by a substituted email address unless you verify the new domain.
@@ -33776,6 +33885,7 @@ slackbot-ai.56e2f5d: Later
 slackbot-ai.578f60a: No runs yet
 slackbot-ai.57c9502: Lists
 slackbot-ai.599bb6a: Once on {date} between {startTime} and {endTime} {timezone}
+slackbot-ai.59cae50: Create Tasks
 slackbot-ai.5aa1a81: Run task now: {taskTitle}
 slackbot-ai.5b43b34: You can use up to {max} apps in conversations. Turn one off to add another.
 slackbot-ai.5b72d01: Daily/Weekly Briefing
@@ -33943,6 +34053,7 @@ slackbot-ai.a1fffaa: List
 slackbot-ai.a3495d5: Loading tasks…
 slackbot-ai.a34f1eb: Your preview ended. Upgrade to pick up where you left off.
 slackbot-ai.a385703: Every {repeatsEvery} days between {startTime} and {endTime} {timezone}
+slackbot-ai.a3c6cdb: Automate for others
 slackbot-ai.a3d6efd: You can’t enter more than {maxLength} characters.
 slackbot-ai.a3f0ea3: Last day of every month between {startTime} and {endTime} {timezone}
 slackbot-ai.a3f80b8: Canvas
@@ -34011,6 +34122,7 @@ slackbot-ai.c473dea: {ordinal} {day} every {repeatsEvery} months at {time} {time
 slackbot-ai.c47b3c2: Connect Outlook (opens in a new tab)
 slackbot-ai.c510d6c: See more
 slackbot-ai.c598756: {count, plural, one {# conversation found} other {# conversations found}}
+slackbot-ai.c658aea: Everyone this skill is shared with gets a task on this schedule. You won’t get one.
 slackbot-ai.c76ec6a: Add MCP Server
 slackbot-ai.c7dfb6f: Paused
 slackbot-ai.c8eb1c7: Closing this window will cancel any unsaved changes.
@@ -34286,6 +34398,7 @@ slackbot-home.e7c7ca1: Ask about this thread in {label} — or anything
 slackbot-home.e98c9ff: Anything important?
 slackbot-home.eaeb774: Pull out action items
 slackbot-home.eb19a62: Channels, apps, and notifications tailored to you
+slackbot-home.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 slackbot-home.ec5a54d: Your Slackbot history lives here
 slackbot-home.eca9e30: Stop using this record as context
 slackbot-home.ef8d264: Untitled event
@@ -34448,30 +34561,24 @@ slackbot_nux_carousel.2fd0950: Anything else I should know? Share more about you
 slackbot_nux_carousel.490528f: there
 slackbot_nux_carousel.4faa65b: Recommendations
 slackbot_nux_carousel.578b5b6: Carousel progress
-slackbot_nux_carousel.5cc1819: Next recommendation
 slackbot_nux_carousel.6b51c3f: From Slackbot onboarding
 slackbot_nux_carousel.6f3e6eb: No Thanks
-slackbot_nux_carousel.785a060: Recommended based on {basis}
 slackbot_nux_carousel.7b0d81e: Yep
 slackbot_nux_carousel.84b4eb6: Hey {firstName}, I’m Slackbot!
 slackbot_nux_carousel.8e53512: Previous slide
 slackbot_nux_carousel.994273a: Thanks — I’ll factor that in
-slackbot_nux_carousel.9a2a581: Here are a few things to set up based on your priorities.
 slackbot_nux_carousel.9bc2575: Send
 slackbot_nux_carousel.a4cf971: Next slide
 slackbot_nux_carousel.ade5a4d: Skip Slackbot onboarding
 slackbot_nux_carousel.b0d2ef9: Step {step} of {total}
 slackbot_nux_carousel.bc98198: Next
-slackbot_nux_carousel.beb8fc4: {position} of {total}
 slackbot_nux_carousel.c8dc8de: Your Slackbot todo list
 slackbot_nux_carousel.cef2fe0: Try Again
-slackbot_nux_carousel.d137e38: Previous recommendation
 slackbot_nux_carousel.d70f21e: Share more with Slackbot
 slackbot_nux_carousel.e15779c: Slackbot onboarding
 slackbot_nux_carousel.e9b450d: Done
 slackbot_nux_carousel.eb758b2: Couldn’t load this right now.
 slackbot_nux_carousel.efdfbe9: Accepted setups will show up here.
-slackbot_nux_carousel.f74a63f: Looks Good
 slackbot_nux_carousel.f798a77: Go to step {step}
 slackbot_nux_carousel.f995b13: Added to your todo list
 slackbot_yearbook.563862b: Check your connection and try again.
@@ -34518,7 +34625,6 @@ slackforce.0808970: Expand email from {sender}
 slackforce.0849ac0: Join the conversation
 slackforce.08981cc: Import {contacts} from Google
 slackforce.08b0ecf: This status is not visible on the Sales Tracker, but is applied when converting from {lead} to {opportunity}. Great for marking qualified records.
-slackforce.08b4f73: Untitled lead
 slackforce.08b7c7c: Slack can’t read your Gmail yet, so logging didn’t turn on.
 slackforce.08c1f2f: Open Sales Hub
 slackforce.08eee32: Moving a record to this stage marks it as won for reporting.
@@ -34552,7 +34658,6 @@ slackforce.0e8250f: Open activity
 slackforce.0eb6f69: Make the most of Slack CRM
 slackforce.0fa5f36: To delete this status, mark a different status as Converted
 slackforce.10355e1: Bring in new {lead} records
-slackforce.1043bd8: Untitled contact
 slackforce.107ebe1: Write your own prompt
 slackforce.10b05b3: 👇 <strong>Post a project update or @mention someone to get the conversation started</strong>
 slackforce.114ef02: Open record
@@ -34701,7 +34806,6 @@ slackforce.33ce417: Loading…
 slackforce.3496db1: Easily update records
 slackforce.349f807: Move to
 slackforce.3540f69: I’ll give a record its own channel, so everyone working it talks in one place next to the record.
-slackforce.35bb097: Someone
 slackforce.35cdd51: Something went wrong while scanning your conversations. Let’s try another approach.
 slackforce.35ef3fd: Draft my follow-up email to the people from my last meeting, with the next step and date spelled out.
 slackforce.36377ad: Descending
@@ -34732,7 +34836,6 @@ slackforce.3f4bfac: Couldn’t reopen task. Try again.
 slackforce.405bf70: One or more files could not be uploaded. You can attach up to {maxEmailAttachments} files per email.
 slackforce.42e1357: Hi! I’m Slackbot, here to help with all things sales.<break></break>Let’s set up the Sales Tracker, where we’ll manage your pipeline and close deals faster.<break></break><bold>To start, I’ll add some sales data about your potential customers. You’ve got options:</bold>
 slackforce.4301f16: Upcoming and overdue
-slackforce.430fb19: Untitled opportunity
 slackforce.434c698: Research {recordName} in Slack
 slackforce.434e33e: Add An Opportunity Manually
 slackforce.441bda6: Deleted
@@ -34809,6 +34912,7 @@ slackforce.5741fe5: Connect email
 slackforce.574d192: Slack & Salesforce integration
 slackforce.5772eac: Put a form on your website. I’ll post every new {lead} record right here.
 slackforce.57a82a9: Your meeting just wrapped. I’ll pull out the summary and to-dos and save them on the right deal.
+slackforce.57fefb4: Create a {slackSurface} of my current pipeline
 slackforce.58348de: No matching updates from past 30 days
 slackforce.5866a30: Update the deal from my last meeting: stage, next step, and close date. Show me each change before you save it.
 slackforce.58728f1: Summarize my meeting "{meeting}", list the to-dos, and save them on the right {opportunity} record.
@@ -35281,7 +35385,6 @@ slackforce.d8e000f: Put your routine on autopilot
 slackforce.d8e6819: Create {subject}
 slackforce.d8ffffd: Recipient email address
 slackforce.d94dfbe: Show fewer
-slackforce.d9743f5: **{lead}** came in from your website
 slackforce.d98cd74: Loading more activity
 slackforce.d9e0fd8: Help me import records into my Sales Tracker using the {skillName} skill
 slackforce.daae7b9: To delete this status, mark a different status as Unqualified
@@ -35765,95 +35868,100 @@ ssb-in-product-survey.b52b36b: Back
 ssb-in-product-survey.bc98198: Next
 start_call.ffeb7f7: Please allow pop-ups in your browser to make a call. You can <{url}|contact Slack> if you need help.
 stashed_messages.dfb0376: Stashed message restored
-stock_ticker_snapshots.017ad72: Slack checks for a new quote about every 30 seconds while this panel is visible. Prices may be delayed or unchanged after market close.
 stock_ticker_snapshots.019c5b0: {exchange} · {symbol} · USD
 stock_ticker_snapshots.032947e: Current quote {price}; 52-week low {low}; 52-week high {high}.
-stock_ticker_snapshots.06acb90: Checks the quote and open details. Cached data may be returned.
+stock_ticker_snapshots.083935a: Enter a different stock ticker.
 stock_ticker_snapshots.09ca55c: Share
 stock_ticker_snapshots.0a130e8: Trading hour for {symbol}
 stock_ticker_snapshots.0b1c4c5: Today · {day}
 stock_ticker_snapshots.0dd4bc3: Couldn’t prepare the chart. Try again.
 stock_ticker_snapshots.101c6b8: Try again in a few seconds.
-stock_ticker_snapshots.11c4643: {symbol} historical chart: {start} to {end}. Daily closes from {first} to {last}; low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.
-stock_ticker_snapshots.1261772: {symbol} observed quotes from {start} to {end}: {first} to {last}. Low {low}, high {high}. USD. Prices may be delayed.
+stock_ticker_snapshots.148a50b: An upcoming earnings date isn’t available right now.
 stock_ticker_snapshots.1525e67: The quote is still unavailable. Try again in a few seconds.
+stock_ticker_snapshots.158a839: {symbol} (solid) {primary} · {peer} (dashed) {secondary}
 stock_ticker_snapshots.174aadf: Five-minute closes · 9:30 AM–4 PM ET · Adjusted for splits
 stock_ticker_snapshots.1827870: Not enough daily prices for this range.
+stock_ticker_snapshots.1c1c668: Compare Stocks
+stock_ticker_snapshots.1dbd5db: High {price}
 stock_ticker_snapshots.1f68827: This sends a dated image. It won’t update when prices change.
 stock_ticker_snapshots.2081969: Closing price: {price}
 stock_ticker_snapshots.23c9aa1: Add a message, if you’d like.
+stock_ticker_snapshots.25c2487: {primary} {primaryReturn} vs {peer} {peerReturn} · {interval}
 stock_ticker_snapshots.25e8efe: Previous close · {price}
 stock_ticker_snapshots.27ac2e5: Key Metrics
 stock_ticker_snapshots.28234cf: 1Y
 stock_ticker_snapshots.2c5bef1: 1M
 stock_ticker_snapshots.2c9c1f7: Unavailable
 stock_ticker_snapshots.306526d: Quotes collected while Stock details is open · May be delayed
+stock_ticker_snapshots.3501e6b: Next earnings
+stock_ticker_snapshots.376128c: Couldn’t compare these stocks. Check the ticker or try again.
 stock_ticker_snapshots.37921e9: Quote: {price} at {day}
+stock_ticker_snapshots.39641c1: {description} Change of {change}.
 stock_ticker_snapshots.3d3afde: {symbol} · Hourly closing prices (USD)
 stock_ticker_snapshots.3daffbf: Loading price history…
+stock_ticker_snapshots.3db0788: {ticker} {movement} · {interval}
 stock_ticker_snapshots.3e3f9ac: Sharing chart
 stock_ticker_snapshots.418958c: Loading quote…
-stock_ticker_snapshots.424d7a2: {start} – {end}
 stock_ticker_snapshots.4392f76: Historical snapshot · Adjusted for splits · Does not update
+stock_ticker_snapshots.4540264: Chart high and low for {symbol}
 stock_ticker_snapshots.45cf152: Price history isn’t available right now.
-stock_ticker_snapshots.4ae6368: <identity>{name} ({symbol})</identity> · {exchange} · USD\n<price>{price}</price> · <movement>{amount} ({percent}) from previous close</movement>\nQuote from {date}\nPrices may be delayed.
-stock_ticker_snapshots.4b059c0: Prices may be delayed or unchanged after market close. No automatic refresh.
+stock_ticker_snapshots.4642e32: Change since the first shared close. Only dates with both prices are shown.
+stock_ticker_snapshots.4cef112: Loading earnings date…
 stock_ticker_snapshots.5112632: Choose a conversation where you can share files.
-stock_ticker_snapshots.51703e3: P/E (trailing 12 months)
-stock_ticker_snapshots.58eccaf: Snapshot copied
 stock_ticker_snapshots.5a9fa2e: Drag between dates, select two dates, or use Shift + arrow keys to compare.
 stock_ticker_snapshots.5d857bf: Price history range for {symbol}
 stock_ticker_snapshots.5ddfd1b: {low} – {high}
-stock_ticker_snapshots.5f74074: Snapshot checked
 stock_ticker_snapshots.619a5a9: Key metrics for {symbol} aren’t available right now.
 stock_ticker_snapshots.61db4b7: Closing price: {price} on {day}
 stock_ticker_snapshots.61fa2fb: {symbol} observed quotes: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}.
 stock_ticker_snapshots.62e011c: Latest available session · {day}
 stock_ticker_snapshots.64373d2: Stock details aren’t available right now.
-stock_ticker_snapshots.67bd5ad: Search Slack for {cashtag}
 stock_ticker_snapshots.680aa7c: Price history for {symbol} loaded.
-stock_ticker_snapshots.690d2fa: Market cap
-stock_ticker_snapshots.69939d4: Copy snapshot for {symbol}
 stock_ticker_snapshots.6a4837d: {summary} Trading session: {open} to {close}.
 stock_ticker_snapshots.6d0db80: {symbol} five-minute closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
+stock_ticker_snapshots.6d8bcc8: Expected earnings for {symbol} loaded.
 stock_ticker_snapshots.6dce163: 3M
+stock_ticker_snapshots.763ca2e: {symbol} historical chart, {start} to {end}. Daily closes from {first} to {last}. Low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.
 stock_ticker_snapshots.770689c: Select another date to compare, or select the same date to clear.
-stock_ticker_snapshots.7c2a7fb: Retrieved {date}
-stock_ticker_snapshots.7ca5ccf: {symbol} historical chart: {start} to {end}. Hourly closes from {first} to {last}; low {low}, high {high}. Includes extended hours. USD, adjusted for splits. This snapshot does not update.
+stock_ticker_snapshots.7bee70c: Expected {date} · {session}
 stock_ticker_snapshots.842170c: {from}–{to} · {change}
-stock_ticker_snapshots.85f17a5: Some data couldn’t be refreshed. Previous values are still shown.
 stock_ticker_snapshots.86c1e5e: {cashtag} stock details
+stock_ticker_snapshots.86ff0f3: Shorten your message to leave room for the chart description.
 stock_ticker_snapshots.8c3374e: Hourly closes · Includes extended hours · Adjusted for splits · No live updates
 stock_ticker_snapshots.8c86cc3: Five-minute close: {price} at {time}
+stock_ticker_snapshots.8cf8acf: These stocks need at least two trading days in common. Try a longer range.
+stock_ticker_snapshots.8d105cf: Compare
 stock_ticker_snapshots.8ef5bf0: 52-week low
-stock_ticker_snapshots.9057608: {description} Change: {change}.
 stock_ticker_snapshots.9262436: Stock actions for {symbol}
 stock_ticker_snapshots.950a428: Quotes collected while Stock details was open · May be delayed
 stock_ticker_snapshots.9681cb6: Trading day for {symbol}
+stock_ticker_snapshots.96dc340: {start}–{end}
 stock_ticker_snapshots.97f908f: Price history for {symbol} isn’t available.
-stock_ticker_snapshots.9c97fac: You can refresh once a minute.
 stock_ticker_snapshots.a0b43e0: Current quote
 stock_ticker_snapshots.a260b33: Share to
 stock_ticker_snapshots.a29737f: Quote: {price} at {time}. Waiting for another quote…
-stock_ticker_snapshots.a2b0094: Refresh snapshot for {symbol}
+stock_ticker_snapshots.a74b966: Change from first shared close · Split-adjusted · Snapshot
 stock_ticker_snapshots.a79d9cc: Chart change
+stock_ticker_snapshots.a948464: Chart description included in the message
 stock_ticker_snapshots.aa21d9b: No quotes for today yet.
+stock_ticker_snapshots.ae7dfdf: {from}–{to} · {symbol} {change} · {peer} {peerChange}
+stock_ticker_snapshots.afc00f9: Share Comparison
 stock_ticker_snapshots.b093786: Includes extended hours · Adjusted for splits · Does not update
-stock_ticker_snapshots.b1d6b36: {symbol} historical chart: {start} to {end}. Five-minute closes from {first} to {last}; low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.
 stock_ticker_snapshots.b9071ee: Share stock chart
 stock_ticker_snapshots.b945e2c: Hourly prices aren’t available right now. Showing daily closes.
 stock_ticker_snapshots.bb8d3ca: Five-minute closes · At least 15 minutes delayed · Adjusted for splits
 stock_ticker_snapshots.bbba2ab: Loading stock quote
-stock_ticker_snapshots.bcea0b6: 52-week range
+stock_ticker_snapshots.bbe0499: {symbol} historical chart, {start} to {end}. Five-minute closes from {first} to {last}. Low {low}, high {high}. USD, adjusted for splits. This snapshot does not update.
 stock_ticker_snapshots.bed54c7: Share Selection
 stock_ticker_snapshots.c02eecc: Quote unavailable
 stock_ticker_snapshots.c2579a0: {symbol} daily closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
+stock_ticker_snapshots.c4ef98e: {day} · {returns}
 stock_ticker_snapshots.c65501a: Trading time for {symbol}
+stock_ticker_snapshots.c687c19: {symbol} observed quotes from {start} to {end}. Prices from {first} to {last}. Low {low}, high {high}. USD. Prices may be delayed.
 stock_ticker_snapshots.c761160: Select a date or press Esc to clear the range.
+stock_ticker_snapshots.c7b8070: Loading comparison…
 stock_ticker_snapshots.c8836c3: Loading stock details…
 stock_ticker_snapshots.c9f0b36: Couldn’t share this chart. Try again.
-stock_ticker_snapshots.cb5b802: Open Details
-stock_ticker_snapshots.cd0a309: Quote: {price} at {time}
 stock_ticker_snapshots.cd0ff00: Share Chart
 stock_ticker_snapshots.cdfafc3: Stock details
 stock_ticker_snapshots.cef2fe0: Try Again
@@ -35861,22 +35969,25 @@ stock_ticker_snapshots.d5c8429: Key metrics aren’t available right now.
 stock_ticker_snapshots.d7ca85c: 5D
 stock_ticker_snapshots.dba20f1: 1D
 stock_ticker_snapshots.dbeec2e: Price History
-stock_ticker_snapshots.de0e3f4: May be delayed
+stock_ticker_snapshots.dc24501: Close Comparison
+stock_ticker_snapshots.dd551b3: Low {price}
 stock_ticker_snapshots.e0def02: Message (optional)
 stock_ticker_snapshots.e365e26: History through {day} · Closing price: {price}
-stock_ticker_snapshots.e3e95dc: Manual refresh may return cached data.
+stock_ticker_snapshots.e49ecd5: Compare {symbol} with
 stock_ticker_snapshots.e570ac0: Key metrics for {symbol} loaded.
 stock_ticker_snapshots.e5933d7: Daily prices · Adjusted for splits · No live updates
+stock_ticker_snapshots.e69df4e: {symbol} historical chart, {start} to {end}. Hourly closes from {first} to {last}. Low {low}, high {high}. Includes extended hours. USD, adjusted for splits. This snapshot does not update.
 stock_ticker_snapshots.e74e21d: {symbol} · Daily closing prices (USD)
 stock_ticker_snapshots.e7fb2e8: {from}–{to}
-stock_ticker_snapshots.e9385a3: Couldn’t copy snapshot. Try again.
 stock_ticker_snapshots.e988b37: Loading hourly prices…
+stock_ticker_snapshots.ea85e9c: An upcoming earnings date for {symbol} isn’t available.
 stock_ticker_snapshots.eaa5183: {symbol} hourly closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
 stock_ticker_snapshots.ef68f38: {symbol} · Observed quotes (USD)
 stock_ticker_snapshots.f21c381: 52-week high
 stock_ticker_snapshots.f2def2e: Loading key metrics…
 stock_ticker_snapshots.f97e24c: {symbol} · Five-minute closing prices (USD)
 stock_ticker_snapshots.fae58c5: Clear Selection
+stock_ticker_snapshots.fd0a47c: {start} to {end}. {symbol} (solid) {primaryReturn}, {peer} (dashed) {peerReturn}. Change from the first shared daily close, adjusted for splits. Range across both stocks {low} to {high}. This snapshot does not update.
 stock_ticker_snapshots.fea8c46: Share Full Chart
 stories_av.001a53b: Not available on this device
 stories_av.028cf99: Can’t share your screen
@@ -36162,6 +36273,7 @@ surface-tab.207b24f: No comments yet.
 surface-tab.209fe7a: Couldn’t write a draft. You can write your own.
 surface-tab.23a6732: View message
 surface-tab.24f7909: Loading dashboard…
+surface-tab.26bb502: Run this skill?
 surface-tab.27a52a8: {failed} of {total} data sources didn’t refresh.
 surface-tab.28d886f: Only you can see this. Others see the current version.
 surface-tab.2bc49ff: Delete this version?
@@ -36190,6 +36302,7 @@ surface-tab.4fc0e2b: Current
 surface-tab.522c3ee: {count, plural, =0 {No replies yet} =1 {# reply} other {# replies}}
 surface-tab.56b3710: Couldn’t write a to-do. You can write your own.
 surface-tab.56e3bad: Refresh
+surface-tab.571bdd7: This will run “{name}” by {owner} in your Slackbot conversation.
 surface-tab.5eae06d: Out of date
 surface-tab.5ff5cd7: Your admins haven’t turned on Slackbot’s AI for you, so write this message yourself.
 surface-tab.6135054: Version deleted.
@@ -37024,7 +37137,9 @@ team.505be18: Suggested prompts
 team.5166d74: More actions for {agentName}
 team.5301648: Edit
 team.53468bf: What does my calendar say about me?
+team.540f1eb: Manage Agent Permissions
 team.54d227d: External huddle guests can only see information inside the huddle.
+team.57f5f5e: Menu
 team.595b2ae: Edit other SCIM fields section
 team.5efd319: Last message in {createdDate}
 team.5f6b3f0: What do we have in common?
@@ -37032,6 +37147,7 @@ team.6087f7a: Frontline Members see a partial directory and can only access mess
 team.64367ec: This person doesn’t have a Slack account, but you can find some of their info below.
 team.68f4145: Message
 team.6b21fb7: About
+team.6c0e954: Managers can edit the agent’s name, image, and About info.
 team.6e79d70: You don’t have access to this message (it may be private, in a workspace you’re not a part of, or deleted)
 team.6f65762: Migrated from Quip
 team.6f77506: No messages
@@ -37039,6 +37155,7 @@ team.74da170: Workspace Admin
 team.7573b84: Invited member
 team.7abc0a1: Frontline Member
 team.7bc9f6a: {teamName} is in this channel
+team.80e4080: Edit in Salesforce Agent Builder
 team.823b6c2: Doesn’t have list access
 team.835bf88: Agent managers of {agentName}
 team.8b5695d: {realName}, Profile
@@ -37073,6 +37190,7 @@ team.e078307: See all permissions
 team.e0f7b05: This agent is temporarily unavailable, but should be back online soon.
 team.e29a79f: Review
 team.e3834e9: Single-Channel Guest
+team.e97a532: Add yourself as an agent manager
 team.e9a1d2b: Share canvas with user
 team.f024d1d: Single-Channel Guests see a partial directory and can only access messages and files from selected channels.
 team.f35a919: Last message today
@@ -37186,6 +37304,7 @@ threads.1827bf8: Ask me anything about {name}
 threads.18d5dd3: Show {showPrevCount, plural, =1 {# more reply} other {# more replies}}
 threads.1a6a5ba: Searching…
 threads.1b8994e: Also send to <span></span>
+threads.1d01622: replied to the thread:
 threads.1ebf849: Rename thread
 threads.1f273e8: Has new replies
 threads.1f961c6: {replyCountText}.
@@ -37318,6 +37437,7 @@ threads.cd28a17: Reactivate
 threads.cd36c4d: {replies,plural,=1{{replies} new reply}other{{replies} new replies}}
 threads.cef2fe0: Try Again
 threads.d0c8ec9: Something’s fishy! Slack can’t seem to load your threads.
+threads.d114108: started in the thread:
 threads.d1c4501: Last reply {time_ago}
 threads.d27a8cd: Uploads disabled
 threads.d3711d1: Workflow continued.
@@ -37835,7 +37955,6 @@ tractor_channel_simplification.4a41fe7: We couldn’t send your invites. Please 
 tractor_channel_simplification.4be366b: Get this channel ready
 tractor_channel_simplification.4e7e9f8: Welcome! Let’s use this channel to work together.
 tractor_channel_simplification.5035d7a: Try a clear, team-based name so others can find it. Names must be lowercase, without spaces or periods.
-tractor_channel_simplification.50597b5: ,(e,t,{listId:n,recordId:a,columnId:i,mark:r,reason:s})=>{if(!n||!a||!i)return Promise.reject(Error(`LATER toggleSavedListRecordFieldArchived() requires listId, recordId and columnId arguments. Received ${n}, ${a}, ${i}`));let o=(0,F.gc)({listId:n,recordId:a,columnId:i}),l=(0,P.dc)(t(),o);if(!l)return Promise.reject(Error(
 tractor_channel_simplification.50597b5: Add Channel Description
 tractor_channel_simplification.50e2fdc: Email addresses
 tractor_channel_simplification.70afe9e: Dismiss
@@ -38517,7 +38636,6 @@ view.07e4f9c: Topics
 view.07f94e7: {channelName} summary on {startDate}
 view.090ec5f: Tasks
 view.0ad7bcd: Work your agent takes on shows up here.
-view.0c1a054: replaced {date}
 view.0c77aee: Media
 view.0d7d3eb: Custom agents
 view.0d87af4: ⚠️ Needs you in {chat}
@@ -38687,6 +38805,7 @@ view.9869e50: Expand
 view.9af6499: {teamName} templates
 view.9bc2575: Send
 view.9c5bd5b: Conversation with {imMemberName} summary of unreads
+view.9caf661: Joined from: {name}, because of the same email
 view.9dcf2f0: More ways to expand
 view.9e054ea: Thread summary in conversation with {imMemberName}
 view.9e48641: Huddle files
@@ -39244,7 +39363,6 @@ workflow_builder.0f6f94b: Choose a category…
 workflow_builder.0f7ae9a: {maxSelectedItemQty} items
 workflow_builder.0fba6cd: Hide advanced options
 workflow_builder.0ff9ab4: Reason for the request
-workflow_builder.10158f5: This child object relationship is no longer available.
 workflow_builder.103b8ba: We had a problem loading your spreadsheet. Learn more about <{gsheetsLink}|Google Sheets for Workflow Builder>.
 workflow_builder.1066613: Connect your external account to fix this step
 workflow_builder.10a09b8: Whoops! Workflow names cannot have emojis.
@@ -39384,6 +39502,7 @@ workflow_builder.23408b1: Wed
 workflow_builder.234b971: Thread Reply
 workflow_builder.234c28e: <span>Step {index}:</span>{summary}
 workflow_builder.23724c0: When you save this step, we will create a new slack list for you.
+workflow_builder.238c01f: #General
 workflow_builder.23bf49d: User ID
 workflow_builder.23c9aa1: Add a message, if you’d like.
 workflow_builder.23d33e2: Draft
@@ -40149,7 +40268,6 @@ workflow_builder.805e86a: Errors
 workflow_builder.808d7dc: Default
 workflow_builder.80b2f55: equals
 workflow_builder.80f6708: Set Up Variables
-workflow_builder.811bc46: Child Object {index}
 workflow_builder.8137500: Private channels are disabled for this trigger. Contact an admin for access or remove private channels to continue.
 workflow_builder.813e04e: Person who last interacted with the workflow
 workflow_builder.8148233: Add Output
@@ -40235,6 +40353,7 @@ workflow_builder.8bddb4c: View trigger
 workflow_builder.8bdf057: Upload
 workflow_builder.8bf821f: Publish Template
 workflow_builder.8c19c76: Events in {name}
+workflow_builder.8c2ad0a: See more for step {step_number}
 workflow_builder.8c30141: Output format mode
 workflow_builder.8c6dbd5: This is how your notification will appear in Sales Home
 workflow_builder.8c72a70: Sign in to Salesforce in the Salesforce App to publish a workflow using this step.
@@ -40354,13 +40473,13 @@ workflow_builder.9a3757e: Exporting function is not yet supported for this trigg
 workflow_builder.9a409d1: Invite to channel
 workflow_builder.9a4980e: There was an error installing the apps.
 workflow_builder.9ab7957: Create new workflow
-workflow_builder.9ae0c06: Delete child object
 workflow_builder.9ae1558: Select up to 20 public and private channels in {teamName}.
 workflow_builder.9b0afe2: Add a {emoji} reaction to a message
 workflow_builder.9b0c939: This step can’t be used when starting a workflow with When a person joins a Salesforce channel.
 workflow_builder.9b207f1: Step missing
 workflow_builder.9b2e983: Add step here
 workflow_builder.9b446e4: Prompt Examples
+workflow_builder.9b68cdc: Insert a variable in link text
 workflow_builder.9b77892: From a link in Slack
 workflow_builder.9b81b80: When a person joins a Salesforce channel
 workflow_builder.9b9ca6a: Download form responses
@@ -40696,11 +40815,11 @@ workflow_builder.c509135: Hmm — we couldn’t find that page
 workflow_builder.c510d6c: See more
 workflow_builder.c52c0c7: Set Up
 workflow_builder.c54504c: What can AI help you automate today?
+workflow_builder.c5659e5: See less for step {step_number}
 workflow_builder.c56ee00: Question {questionNumber}
 workflow_builder.c576593: Select operator…
 workflow_builder.c59f9c4: A Salesforce channel for this record is already being created in an earlier step. Remove this step to continue.
 workflow_builder.c5acb49: There was an error publishing your workflow.
-workflow_builder.c5c9341: child object filter field
 workflow_builder.c5e21de: On the last day of the month
 workflow_builder.c5e6323: You’ll need to pick a person or a user group.
 workflow_builder.c6115bb: Invalid question
@@ -40846,7 +40965,6 @@ workflow_builder.d91df6f: Search steps
 workflow_builder.d9541da: To use this step, your workflow needs to start from a link in Slack.
 workflow_builder.d960771: A field has been added, and it has been selected.
 workflow_builder.d96a43c: Multiple Slack users
-workflow_builder.d9ad7ce: {maxItems}-value limit exceeded.
 workflow_builder.d9bc196: Select a code channel or type part of a name
 workflow_builder.d9c7687: Once
 workflow_builder.d9cff0d: Your template has been saved!
@@ -41028,7 +41146,6 @@ workflow_builder.f393f62: Share your canvas with others.
 workflow_builder.f3a18dc: Workflow ID:
 workflow_builder.f3b218b: PRO
 workflow_builder.f3d4d2f: Failure alerts
-workflow_builder.f3f9267: Canvas Title
 workflow_builder.f4315d5: Only run when these people start a huddle
 workflow_builder.f433bb9: Use this link in any message, canvas or channel
 workflow_builder.f435c85: Code & symbol

@@ -6,6 +6,7 @@ activity-later-reminder-details-view
 activity-system-notification-view
 admin-code-channels-github-installations-section
 admin-passkeys-reauth-relogin-modal
+admin-skill-task-modal
 admin-wif-integrations-modal
 agenda-drafts-tab-page
 agenda-sent-tab-page
@@ -132,6 +133,7 @@ client-creator-guided-setup-list-banner
 client-crm-pulse-view
 client-crm-sales-home-view
 client-custom-agents-view
+client-day-glance-huddles
 client-deleted-unified-files-view
 client-dev-tools-panel
 client-dms-list-view
@@ -244,6 +246,8 @@ client-list-record-history
 client-list-record-thread
 client-list-view
 client-meeting-details-view
+client-meetings-huddles
+client-meetings-view
 client-more-platform-sidebar-view
 client-new-year-promo-27-admin-menu-banner
 client-new-year-promo-27-sidebar-banner
@@ -457,6 +461,7 @@ js_modern_redux_stores_huddle-store_thunks_clear-stale-huddle-window-state_ts-js
 js_modern_redux_stores_slack-connect-prefs-store_selectors_ts
 js_modern_redux_stores_workflows-store_thunks_slackbot-tasks_prompt-blocks_ts-js_modern_compo-4021f3
 js_modern_rules_channel-sections_is-channel-able-to-be-organized_ts-js_modern_components_chan-dbd6c4
+js_modern_utility_agent-tasks_triggers_scheduled_ts-js_modern_components_slackbot-ai_agent-ta-a4b74e
 js_modern_utility_snippet-file-types_ts
 js_projects_salesforce-records_components_record-activities_hooks_use-is-file-download-blocke-a76177
 js_projects_salesforce-records_components_record-activities_timeline-feed_timeline-feed-section_tsx
@@ -1254,7 +1259,6 @@ ms-office-font-zen-kaku-gothic-antique-regular
 ms-office-word-art-renderer
 ms-office-word-charts
 ms-xlsx-preview
-nengajo-composer-modal
 new-channel-task-modal
 new-year-promo-27-admin-billing-banner
 no-payment-method-notify-owner-modal
@@ -1571,6 +1575,7 @@ shared-js_modern_components_WIP_todos-split-view_use-todos-list_ts-js_modern_com
 shared-js_modern_components_WIP_unified-global-triage_date-divider-pill_tsx-js_modern_compone-7048eb
 shared-js_modern_components_WIP_unified-global-triage_todos-page_tsx
 shared-js_modern_components_WIP_unified-global-triage_unified-global-triage-tab-content_tsx
+shared-js_modern_components_WIP_unified-global-triage_use-tab-row-actions-status_ts-js_modern-200ad2
 shared-js_modern_components_WIP_work-objects_components_full-size-preview_work-object-full-si-79c25f
 shared-js_modern_components_WIP_work-objects_hooks_use-embed-preview-url_ts-js_modern_compone-c2a4d1
 shared-js_modern_components_agent-browser_my-agents_my-agents_tsx
@@ -1672,7 +1677,8 @@ shared-js_modern_components_slack-connect-hub_components_slack-connect-manage-me
 shared-js_modern_components_slack-connect-hub_invites_slack-connect-page_tsx-js_projects_clie-9d4bf0
 shared-js_modern_components_slack-connect-hub_invites_slack-connect-received-channel-invite_t-7a0e7f
 shared-js_modern_components_slackbot-ai_agent-tasks_task-template-prompts_tsx-js_modern_compo-36e0ed
-shared-js_modern_components_slackbot-ai_completers_use-draft-safe-skill-completer_ts-js_proje-dc4c00
+shared-js_modern_components_slackbot-ai_agent-tasks_use-skill-has-task-audience_ts-js_modern_-dff81a
+shared-js_modern_components_slackbot-ai_completers_use-draft-safe-skill-completer_ts-js_proje-4b1ad8
 shared-js_modern_components_slackbot-ai_components_paywall_slackbot-ai-upgrade-paywall_tsx
 shared-js_modern_components_slackbot-ai_components_skills_skill-example-prompt_ts-js_modern_c-4941f1
 shared-js_modern_components_slackbot-ai_hooks_skills_use-custom-skill-categories_ts-js_modern-93e69b
@@ -1697,7 +1703,6 @@ shared-js_modern_components_upgrades_trials_navigate-to-active-trial-page_ts-js_
 shared-js_modern_components_upgrades_upgrades-kit_components_trials_trials-peek-menu_trials-p-7a5eb4
 shared-js_modern_desktop_singer-meeting-host_tsx
 shared-js_modern_fetchers_app-ui-api_ts-js_modern_generated_types_api_methods_blocks_page_get-7ae90c
-shared-js_modern_generated_types_api_methods_ai_alpha_slackbot_skillCategories_list_ts-js_mod-497d76
 shared-js_modern_generated_types_api_methods_apps_datasources_external_fieldreferences_list_t-20a059
 shared-js_modern_generated_types_api_methods_conversations_set-topic_ts-js_modern_components_-92f9e2
 shared-js_modern_generated_types_api_methods_conversations_set-topic_ts-js_modern_generated_t-fddb4f
@@ -1752,6 +1757,7 @@ shared-js_projects_salesforce-records_components_record-tab-view_record-tab-view
 shared-js_projects_salesforce-records_components_record-view_record-footer_record-footer_tsx
 shared-js_projects_salesforce-records_components_shared-auto-clog-props_ts-js_projects_salesf-260e00
 shared-js_projects_shared-sales-home-workflow-builder_components_feed_feed-item_feed-item-sch-429da8
+shared-js_projects_workflow-builder_contexts_workflow-view-only-context_ts-js_projects_workfl-ec7a1c
 shared-js_projects_workflow-builder_segments_steps_slack-function-form_model_model_ts-js_proj-2d22e6
 shared-js_projects_workflow-builder_segments_triggers_external_form_components_datasource_tsx-1897d3
 shared-node_modules_mediapipe_tasks-vision_lazy_recursive-js_lib_longpipe_dist_model_js-js_mo-2201a2
@@ -1820,7 +1826,7 @@ unified-global-triage-tabs
 unified-global-triage-todos-tab-actions
 user-feedback-modal
 vendors-js_modern_generated_block-kit-types_ts_clog-enum-tables-js_modern_generated_clog-type-23d977
-vendors-js_modern_generated_types_api_methods_admin_canvases_publish-template_ts-js_modern_ge-2bbe6f
+vendors-js_modern_generated_types_api_methods_admin_canvases_publish-template_ts-js_modern_ge-981e4a
 vendors-js_modern_generated_types_api_methods_admin_enterpriseSearch_connectors_delete-config-bd4d60
 vendors-js_modern_generated_types_api_methods_agentSandboxes_list_ts-js_modern_generated_type-21ab2f
 vendors-js_modern_generated_types_api_methods_agents_a2a_add_ts-js_modern_generated_types_api-8537ed
@@ -2015,7 +2021,7 @@ vendors-node_modules_dagre-d3-es_src_dagre_index_js
 vendors-node_modules_echarts_core_js-node_modules_echarts_lib_chart_bar_install_js-node_modul-26c1b4
 vendors-node_modules_es-toolkit_dist_compat_array_uniqBy_mjs
 vendors-node_modules_es-toolkit_dist_predicate_isNil_mjs-js_modern_generated_types_api_method-1c3c03
-vendors-node_modules_es-toolkit_dist_predicate_isNil_mjs-js_modern_generated_types_api_method-9159e0
+vendors-node_modules_es-toolkit_dist_predicate_isNil_mjs-js_modern_generated_types_api_method-2abf24
 vendors-node_modules_fflate_esm_browser_js-_dafb1
 vendors-node_modules_formik_dist_formik_esm_js
 vendors-node_modules_framer-motion_dist_es_animation_animate_index_mjs-node_modules_framer-mo-d96d0e

@@ -100,6 +100,7 @@ agentic_ia_activity_conversations: on
 agentic_ia_agent_dm_peek: on
 agentic_ia_agent_dm_sessions_tab: on
 agentic_ia_browse_toolbar_search: on
+agentic_ia_combined_agenda_huddles: on
 agentic_ia_day_glance: on
 agentic_ia_experimental: on
 agentic_ia_feedback_button: on
@@ -279,6 +280,7 @@ canvas_crdt_last_insert_reset: off
 canvas_crdt_refused_save_keeps_fields: off
 canvas_crdt_save_answer_keeps_unsent_edits: off
 canvas_crdt_skip_known_updates: off
+canvas_crdt_undo_keeps_refused_save_answer: on
 canvas_crdt_unsaved_text_merge: off
 canvas_crdts_client_team: off
 canvas_cursor_awareness: on
@@ -365,6 +367,7 @@ channel_tabs_remove_on_bookmark: on
 channel_tabs_threads: on
 channel_tabs_v5_i18n: on
 channels_unknown_fetch_strategy
+child_window_in_recents: on
 clear_notifications: on
 click_anywhere_closes_thread: on
 click_anywhere_opens_thread: on
@@ -395,10 +398,12 @@ code_channels_open_in_huddle: on
 code_channels_owner_hover: on
 code_channels_pr_comment_mentions: on
 code_channels_pr_link_tabs: on
+code_channels_pr_minimized_comments: on
 code_channels_pr_state_picker: on
 code_channels_pr_sticky_header: on
 code_channels_pr_tab_peek_github: on
 code_channels_pr_timeline: on
+code_channels_pr_write: on
 code_channels_scoped_channel_updated_fe: on
 code_channels_sessions_paging: on
 code_channels_sessions_paging_sessions_list: on
@@ -589,6 +594,7 @@ gdrive_legacy_picker_to_unipicker: on
 generic_system_user_alert: on
 get_entity_send_channel_id: on
 giphy_fixed_width: on
+github_pr_link_hover_card: on
 global_create_menu: on
 global_desktop_everything_downgrade: on
 golden_gate_biz_plus_trial: control, treatment
@@ -1101,17 +1107,14 @@ slack_ai_file_summaries: on
 slack_ai_search_fus_migration: on
 slack_apps_optional_scopes_fe: on
 slack_crm_csv_import_slackbot_cta: on
-slack_crm_custom_list_view_persistence: on
 slack_crm_delete_custom_field: on
 slack_crm_disconnect_notice: on
 slack_crm_discovery_tips: on
 slack_crm_email_activity_capture: on
 slack_crm_email_activity_capture_outlook: on
 slack_crm_email_composer_manual_to: on
-slack_crm_filter_by_reference: on
 slack_crm_for_enterprise: on
 slack_crm_leads_webhook_integration: on
-slack_crm_list_ui_parity: on
 slack_crm_meeting_pane: on
 slack_crm_onboarding_friction_reduction: on
 slack_crm_onboarding_template_xp: on
@@ -1126,7 +1129,6 @@ slack_crm_salestracker_picklist_updates: on
 slack_crm_sidebar_variants: control, treatment_a, treatment_b, treatment_c
 slack_crm_survey_copy_update_june: on
 slack_crm_survey_followup_scheduler: on
-slack_crm_text_wrap_columns: on
 slack_dev_identity_workspace_banner: on
 slack_first_crm_e2c_w2l_banners: on
 slack_first_crm_ga: on
@@ -1222,6 +1224,7 @@ slackbot_context_prioritization: on
 slackbot_conversation_timeline: on
 slackbot_deep_thoughts: on
 slackbot_desktop_context: on
+slackbot_dictation_send_countdown: on
 slackbot_enhanced_explain: on
 slackbot_free_teams_segmented_offer: control, treatment
 slackbot_google_docs_editing: on
@@ -1230,6 +1233,7 @@ slackbot_in_channels: on
 slackbot_in_channels_i18n: on
 slackbot_in_channels_nudges: on
 slackbot_in_channels_nudges_findtime_shadow: on
+slackbot_in_channels_nudges_paste_huddle_shadow: on
 slackbot_in_channels_settings_modal: on
 slackbot_in_channels_team_awareness: on
 slackbot_inline_file_context: on
@@ -1263,6 +1267,7 @@ slackbot_singer: on
 slackbot_singer_background_handoff: on
 slackbot_singer_bar: on
 slackbot_singer_cloud_browser: on
+slackbot_singer_dismiss_menu: on
 slackbot_singer_meeting_detection: on
 slackbot_singer_window_attach_slack: on
 slackbot_singer_window_attachment: on
