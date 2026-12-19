@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "coverage": {"web":{"apiMethods":1745,"featureFlags":2002},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":617},"ios":{"apiMethods":null,"featureFlags":null}},
+ "coverage": {"web":{"apiMethods":1745,"featureFlags":2003},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":641,"featureFlags":617},"ios":{"apiMethods":null,"featureFlags":null}},
  "notes": {
    "web": "api-methods.txt; flags: feature-flags.txt (prefix dropped) and experiments.txt",
    "desktop": "only the Electron shell's own API calls; the app runs the web client for everything else, which is not repeated here. No flag list is mined.",
    "android": "api-methods.txt; flags: android_* feature flags and the web flag names the app also reads (shared-flags.txt)",
    "ios": "not mined: App Store binaries are FairPlay-encrypted, only store metadata is available. Absent from a row means unknown, not missing."
  },
- "summary": {"apiMethods":{"web":1212,"web+android":533,"android":108,"desktop":2},"featureFlags":{"web":1974,"android":589,"web+android":28}},
+ "summary": {"apiMethods":{"web":1212,"web+android":533,"android":108,"desktop":2},"featureFlags":{"web":1975,"android":589,"web+android":28}},
  "apiMethods": {
   "activity.archive": ["web","android"],
   "activity.badgeCounts": ["android"],
@@ -2048,6 +2048,7 @@
   "ai_slackbot_sampling_prompt_cards_translations": ["web"],
   "ai_thread_summary_via_slackbot": ["web"],
   "airbnb_new_doc_create_menu": ["web"],
+  "albert_ai_disclosure": ["web"],
   "albert_i18n": ["web"],
   "allow_admin_bots": ["web"],
   "allow_edit_without_joining": ["web"],

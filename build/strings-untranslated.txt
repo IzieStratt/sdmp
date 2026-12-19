@@ -566,7 +566,6 @@ Disallowed objects
 Discard entered ranges?
 Disclaimer: Generative AI can produce inaccurate or harmful responses. Make sure people review the output for accuracy and safety. They assume responsibility for how the outcomes of this agent are applied.
 Disconnecting
-Distributed
 Django Template
 Docker
 Domain Validation
@@ -684,7 +683,6 @@ External People
 External access blocked 
 External approval status
 External domains apply when rendering HTML in emails. By default, external content can be loaded from all domains.
-External people can use workflows created by your organization
 External people using workflows created by {orgName}
 External person
 External user cannot join this channel
@@ -992,7 +990,6 @@ Members can only view lists. They can not create new lists.
 Members can see rich previews for URLs from apps that support rich previews
 Members couldn’t be added.
 Members filter
-Members from your organization can use workflows created by external organizations
 Members of selected workspaces will no longer have access to this server.
 Members of these workspaces will no longer have access to this {appType}. Org admins and owners will be notified that this {appType} will be removed.
 Members that could not be removed
@@ -1096,7 +1093,6 @@ No Slack Connect invitations yet
 No WIF integrations yet
 No app data
 No available data
-No change over the last 28 days.
 No connections would be exported. Adjust the selected filtering parameters and try again.
 No custom settings
 No data available yet
@@ -1525,6 +1521,7 @@ Shell
 Show all record details for these objects
 Show all servers
 Show archived channels
+Show canvas version history and allow restoration
 Show details for {count, plural, =1 {# object} other {# objects}}
 Show fewer workspaces
 Show icon, name and description only
@@ -2100,6 +2097,7 @@ a different email.
 agent creator
 an internal app
 any
+apps
 between {startDateStr} and {endDateStr}
 denied
 domains
@@ -2114,12 +2112,14 @@ includes any of those in
 includes only those in
 is a connector step
 locked to the org setting
+members
 name@{example_com}
 not locked to the org setting
 of the following conditions are met:
 org
 received by
 restricted
+rows
 scope_ratings
 sent by
 slack marketplace approved
@@ -2127,6 +2127,7 @@ submenu
 submitted for approval
 team
 unresolved
+workflows
 you@{example_com}
 {actionableApprovalsCount, plural, =1 {# request to review} other {# requests to review}}
 {actionablePendingInvitesCount, plural, =1 {# sent invitation to review} other {# sent invitations to review}}
@@ -2151,7 +2152,6 @@ you@{example_com}
 {appName} is not set as a default {appType} for new workspaces.
 {appName} is set as a default {appType} for new workspaces.
 {appName} steps will be removed from all workflows and will not be available in Workflow Builder. 
-{appTypeCount} categories
 {appsCount, plural, =1 {# app} other {# apps}}
 {basePolicy}, {lockedText}
 {browserName} icon
@@ -2261,20 +2261,6 @@ you@{example_com}
 {targetDomain}.slack.com doesn’t appear to be in use.
 {targetMemberName} has been changed too many times in the last 5 minutes. Please try again later.
 {teamCount} workspaces
-{teamName} Analytics Prior 28 Days - {formattedDate}.csv
-{teamName} Analytics {formattedStartDate} to {formattedEndDate} - {formattedDate}.csv
-{teamName} Channel Analytics All Time - {formattedDate}.csv
-{teamName} Channel Analytics Prior 30 Days - {formattedDate}.csv
-{teamName} Enterprise Analytics All Time - {formattedDate}.csv
-{teamName} Enterprise Analytics Prior 28 Days - {formattedDate}.csv
-{teamName} Enterprise Analytics Prior 30 Days - {formattedDate}.csv
-{teamName} Enterprise Analytics {formattedStartDate} to {formattedEndDate} - {formattedDate}.csv
-{teamName} Enterprise Channel Analytics All Time - {formattedDate}.csv
-{teamName} Enterprise Channel Analytics Prior 30 Days - {formattedDate}.csv
-{teamName} Enterprise Member Analytics Prior 30 Days - {formattedDate}.csv
-{teamName} Enterprise Workspace Analytics All Time - {formattedDate}.csv
-{teamName} Enterprise Workspace Analytics Prior 30 Days - {formattedDate}.csv
-{teamName} Member Analytics Prior 30 Days - {formattedDate}.csv
 {teamName} — passkey authentication failed.
 {teamName} — passkey challenge expired, please try again.
 {teamName} — we couldn’t verify that passkey. It may have been removed from your account. Try another passkey or sign in another way.
