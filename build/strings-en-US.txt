@@ -6723,7 +6723,6 @@ channel_sidebar.98d183e: Move to section
 channel_sidebar.996dba8: Sidebar modes
 channel_sidebar.9a6dcfb: Star channel {channelName}
 channel_sidebar.9a9d664: Needs input
-channel_sidebar.9b502f1: {count, plural, =1 {# needs input} other {# need input}}
 channel_sidebar.9b5641a: Anyone
 channel_sidebar.9b62b01: You talk with this person often.
 channel_sidebar.9ba0201: Open {agentName} on the side
@@ -6872,7 +6871,6 @@ channel_sidebar.e3d3a57: Added {item} to {section}.
 channel_sidebar.e4b074a: muted
 channel_sidebar.e525974: Hide Muted Channels
 channel_sidebar.e61561a: Starred
-channel_sidebar.e656cee: {count, plural, other {# working}}
 channel_sidebar.e6ab798: Baseline
 channel_sidebar.e7596a0: Direct messages
 channel_sidebar.e7eaff7: Remove section
@@ -29223,12 +29221,14 @@ setup_page.21e21c6: Duplicate email
 setup_page.22f3dfb: Your teammate
 setup_page.23965b2: Message #project
 setup_page.23972c6: New channel
+setup_page.23c01cc: Project name, example: Q4 budget, autumn campaign
 setup_page.23caa8f: Your data is protected in every region. Choose where you want messages, files, searches, and certain other types of data to be stored at rest.
 setup_page.23f4b62: You’ve accepted this invitation to <strong>{channelName}</strong> and your team’s now on a free trial of Slack Pro. Your trial includes Slack Connect and other features that help your team work better, together. It goes through {trialEndDate}, absolutely free. {learnMoreLink}
 setup_page.2746cc2: No matches found - Try searching for a different teammate
 setup_page.28abc03: Search by name
 setup_page.2990072: Search for a teammate or enter an email.
 setup_page.29d62f3: accepted your invitation to join Slack — take a second to say hello.
+setup_page.2b34226: This could be anything: a campaign, event, or the deal you’re trying to close.
 setup_page.2b4fe9e: Next ({count, plural, one {# invite} other {# invites}})
 setup_page.2d0ab40: This will be the name of your Slack workspace.
 setup_page.2e02623: Continue
@@ -29249,6 +29249,8 @@ setup_page.43480ed: Keep in mind that invitations expire in 30 days. You can alw
 setup_page.44807ca: You’re here! Now you can send messages, share all sorts of files, and collaborate on specific projects — with anyone, no matter where they work.
 setup_page.46bfc6e: Write a message
 setup_page.47f64cb: To get started you can only select 10 external people. Don’t worry, you can always start conversations with more people later on!
+setup_page.485a093: What’s your team working on right now?
+setup_page.48bfcb3: This could be anything: a project, campaign, event, or the deal you’re trying to close.
 setup_page.490df2e: Skip for Now
 setup_page.49b8bd5: Keep typing a full email
 setup_page.4bab2d8: More
@@ -29286,6 +29288,7 @@ setup_page.693db9e: Accepting Slack Connect invitation
 setup_page.6aa2ae7: We’ll put their names in your sidebar, so you can easily start a conversation. (This won’t message or notify them, though.)
 setup_page.6aaaca8: Install {name}
 setup_page.6ba637a: {name} <span>you</span>
+setup_page.6c1d226: Data residency for Slack allows global teams to choose the region where certain types of data at rest are stored. Customers must store all Slack data in a single region.
 setup_page.6c41c48: Choose something that your team will recognize, like the name of your company or team.
 setup_page.6c9ebb6: Your Slack workspace is ready to go {sparklesEmoji}
 setup_page.6ce6c51: Files
@@ -29294,6 +29297,7 @@ setup_page.6dcd151: Send Message
 setup_page.6e6a6f2: Other
 setup_page.6f1764e: Public Sector
 setup_page.6f3c48d: Couldn’t send invitations to {emails}, and {remainingEmailsNum, plural, =1{# other} other{# others}}.
+setup_page.6f57834: Data residency for Slack
 setup_page.6fa4f19: New Workspace
 setup_page.70f8bb9: Home
 setup_page.71d5024: Start a DM conversation while you wait to join the channel.
@@ -29304,10 +29308,12 @@ setup_page.735d92d: Just one more step to start on <strong>the Business+ plan</s
 setup_page.74f1d29: <b>Get a shareable invite link</b> <strong>instead</strong>
 setup_page.7631b14: Only me
 setup_page.77dfd21: Cancel
+setup_page.789d61b: This name will be the first thing your team sees in reference to your template.
 setup_page.7bcb831: What do you want to call your Slack workspace?
 setup_page.7c49bc0: Financial Services
 setup_page.7cc38d3: Let’s use this channel for…
 setup_page.7ce8ab5: lightbulb icon
+setup_page.7e41dcc: Slack can only handle letters, numbers, spaces, and dashes here, with up to 80 characters. Try again?
 setup_page.7eb4b23: Your workspace is ready!
 setup_page.7fc1be7: 16 - 100
 setup_page.7fcdcee: Loading invitation…
@@ -29358,8 +29364,10 @@ setup_page.ac48b28: Company or team name
 setup_page.ac7c8e3: was invited to join Slack — take a second to say hello.
 setup_page.acf1543: Where should we store your workspace data?
 setup_page.ad8448a: Slack works better with more people. Add your core collaborators.
+setup_page.ae92b05: Ex: Q4 budget, autumn campaign
 setup_page.ae9a92b: Adding your name and profile photo can encourage your teammates to join in the conversation.
 setup_page.b136609: Invite
+setup_page.b1a2017: What are you working on?
 setup_page.b1edce4: test-channel
 setup_page.b21c97f: This channel will be added to your {otherWorkspaceName} workspace.
 setup_page.b34321c: Don’t Invite Anyone
@@ -29398,6 +29406,7 @@ setup_page.d0edfb6: Sales
 setup_page.d100551: In <strong>{channelName}</strong>, you can post and reply to messages, but you’ll need to get approval before you can add any other people to the channel.
 setup_page.d3c7a81: Accepting invitation to {channelName}
 setup_page.d42293f: Couldn’t send an invitation to {email}.
+setup_page.d47d1f3: The template you selected will be used to create a channel. Give it a name your teammates will recognize.
 setup_page.d56f703: Creating your workspace…
 setup_page.d79a120: Let’s Do It
 setup_page.d7f426d: {icon} Video calls
@@ -29423,6 +29432,7 @@ setup_page.e7596a0: Direct messages
 setup_page.e82cd59: Project brief
 setup_page.e9b450d: Done
 setup_page.e9ec172: Let {inviterName} know you’re here
+setup_page.eaabce3: Give your {name} template a name
 setup_page.ebe5599: Add coworker by email
 setup_page.ec37bef: joined Slack
 setup_page.ec8a40b: To get started you can only select 15 people. Don’t worry, you can always start conversations with more people later on!
@@ -35713,6 +35723,7 @@ solutions.4c31d4e: TEMPLATE
 solutions.4c55e6a: Swap out the chosen canvases, lists, or workflows for this channel set up.
 solutions.4d974eb: Duplicate {templateItemType}
 solutions.4e0dff8: What’s included:
+solutions.52aca42: {name} template features:
 solutions.53bfc3f: Feature workflow
 solutions.55f8ebc: Description
 solutions.56b94cb: Add the template to
