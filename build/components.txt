@@ -150,6 +150,7 @@ ActivityEmptyState
 ActivityEntryTypeIcon
 ActivityExternalInvite
 ActivityFaceStack
+ActivityFeedbackButton
 ActivityFilterActionButtons
 ActivityFilterBar
 ActivityFilterBulkAction
@@ -618,7 +619,6 @@ AgentIcon
 AgenticProfileArea
 AgenticProfileButton
 AgenticRequestsSection
-AgenticSalesPage
 AgenticShowSidebarButton
 AgenticSidebarHeader
 AgenticSidebarPinProvider
@@ -1567,8 +1567,10 @@ BaseEmbeddedAttachmentMedia
 BaseEmbedIframeContainer
 BaseEmojiGroup
 BaseEmojiHandyReactions
+BaseEmojiList
 BaseEmojiListEmptyState
 BaseEmojiMenuTrigger
+BaseEmojiPickerFooter
 BaseEmojiPickerStickyHeader
 BaseEndDmDialog
 BaseEntity
@@ -1627,11 +1629,14 @@ BaseGridRowDraggingClone
 BaseGridView
 BaseGroupByHeaderName
 BaseGroupedFileListSkeleton
+BaseHeader
 BaseHelpChannelEmailAddressModal
 BaseHuddleAVVideoPane
 BaseHuddleBackgroundMenu
+BaseHuddleButtonMenu
 BaseHuddleCameraPreviewMenu
 BaseHuddleEmojiMenuTrigger
+BaseHuddleEventLog
 BaseHuddleInThreadSpeedBumpModalBase
 BaseHuddleInviteButton
 BaseHuddleMiniplayerHeader
@@ -1700,6 +1705,7 @@ BaseListTitleHeader
 BaseLoadingModal
 BaseLogActivityView
 BaseManagePostingPermissionsModal
+BaseMaskedEmoji
 BaseMatchingDomainWorkspaceSuggestion
 BaseMediaReactionsOneClickBar
 BaseMediaReactionsSummary
@@ -2259,6 +2265,7 @@ CanvasBlockKitRenderer
 CanvasBlocksEditor
 CanvasBlocksInput
 CanvasBlocksLazy
+CanvasCatchUpButton
 CanvasChart
 CanvasCommentContextCard
 CanvasCommentRequestAccessButton
@@ -2704,6 +2711,7 @@ ChannelTeam
 ChannelThreadAgentSessionsList
 ChannelThreadsHeaderButton
 ChannelTitle
+ChannelTitleInteractions
 ChannelTopicField
 ChannelTopResult
 ChannelUnarchiveMessage
@@ -3536,6 +3544,8 @@ CustomStatusItem
 CustomStatusOooAutoReplyPreview
 CustomStatusOooMockedMessageContainer
 CustomStatusOooMockedMessagePreview
+CustomStatusOooRecap
+CustomStatusOooRecapErrorToast
 CustomStatusOooUserPreview
 CustomStatusOooUserPreviewContainer
 CustomStatusOutOffice
@@ -3804,6 +3814,10 @@ DismissableSalesHomeNuxBanner
 DismissDraftButton
 DismissOnClick
 dispatchChannelInviteModal
+DispatcherForm
+DispatcherModal
+DispatcherToggle
+DispatcherViewer
 dispatchSkillToast
 DisplayRulesFooter
 DisplayRulesPill
@@ -4261,7 +4275,6 @@ EmojiDebugScores
 EmojiHandyReaction
 EmojiIcon
 EmojiImpl
-EmojiList
 EmojiListEmojiButton
 EmojiListEmojiItem
 EmojiListGroupItem
@@ -4275,7 +4288,6 @@ EmojiPackDetails
 EmojiPicker
 EmojiPickerContext
 EmojiPickerContextProvider
-EmojiPickerFooter
 EmojiPickerInput
 EmojiPickerPopover
 EmojiPickerPreview
@@ -5692,7 +5704,6 @@ HuddleBaseEvent
 HuddleBottomBar
 HuddleBottomBarContent
 HuddleBroadcastMsgText
-HuddleButtonMenu
 HuddleButtonMenuItem
 HuddleCameraButton
 HuddleCameraPreviewMenuItem
@@ -5722,7 +5733,6 @@ HuddleDragOverlay
 HuddleEditTopicMenuItem
 HuddleErrorBoundary
 HuddleErrorModal
-HuddleEventLog
 HuddleEventLogHeader
 HuddleExternalPeopleJoinedBanner
 HuddleFace
@@ -6784,7 +6794,6 @@ MarkdownPreview
 MarkdownViewer
 MarketplaceListingAppDetails
 MarkIncomplete
-MaskedEmoji
 Match
 MatchCount
 MatchingDomainWorkspaceSuggestion
@@ -9711,6 +9720,7 @@ RequestWorkspaceDialog
 ResendInvitationModal
 ResendInviteModal
 ResendInviteModalContent
+ResetButton
 ResetFiltersButton
 ResetSlackbotRulesDialog
 ReskinnedSetupViewContent
@@ -9777,7 +9787,6 @@ RichTextDate
 RichTextDatetime
 RichTextHeader
 RichTextHeaderSUI
-RichTextInputCanvas
 RichTextList
 RichTextListSUI
 RichTextPreformatted
@@ -12088,12 +12097,10 @@ StockDetailsAction
 StockDetailsBody
 StockDetailsContent
 StockDetailsForSymbol
-StockEarningsContent
 StockHistoryChart
 StockHistoryContent
 StockHistoryPlot
 StockKeyMetrics
-StockMetricsContent
 StockMetricsDetails
 StockNextEarnings
 StockPriceHistory
@@ -12704,6 +12711,7 @@ TimestampTooltip
 TimezoneInput
 TimezonePref
 TimezoneSelectPref
+Tint
 TipContent
 TipsList
 Title
@@ -13024,7 +13032,10 @@ UnifiedSearchSummaryAnswer
 UnifiedView
 UnifiedViewContents
 UnifiedViewHeader
+UnifiedViewHeaderEditSearchButton
 UnifiedViewHeaderTitle
+UnifiedViewHeaderTitleContent
+UnifiedViewHeaderV2
 UnitFrame
 UnknownElement
 UnknownError
@@ -13477,6 +13488,7 @@ useUnifiedGlobalTriageTabItems
 useUninstallAgent
 useUnpublishTemplate
 useVerifyEmailToAccept
+useVersionChangeTitle
 useVideoEffectsUnavailableToast
 useViewBreadcrumbIcon
 useWarningBannerAlertText
@@ -13515,6 +13527,7 @@ VerifyEmailToAcceptButton
 VerifyMcpToolRow
 VerifyMcpToolsList
 VerifyMcpToolsPane
+VersionChangeTint
 VersionHistoryInfoBar
 VersionHistoryViewContext
 VersionHistoryViewProvider

@@ -165,6 +165,7 @@ ai.alpha.slackbot.skills.setDisabled: is_disabled, skill_file_id
 ai.alpha.slackbot.skills.unpublishFromCatalog: skill_file_id
 ai.alpha.slackbot.skills.unsetCanvasAsSkill: canvas_file_id
 ai.alpha.slackbot.skills.updateMetadata: category, file_id, mcp_servers, skip_simple_array_serialization_in_get_form_data
+ai.alpha.slackbot.tasks.setOutOfOfficeRecap: is_enabled
 ai.alpha.slackbotNuxCarousel.addMemory: content
 ai.alpha.summarize.channelUnreads: channel, channel_summary_type, end_ts, last_unread_ts, prompt_variants, start_ts
 ai.alpha.summarize.feedback: additional_feedback, canvas_id, channel_digest_id, file_id, include_message_content, rating, summary_channel, summary_id, summary_type
@@ -342,7 +343,7 @@ contacts.add: contact_card_id
 conversations.acceptSharedInvite: channel_name, free_trial_accepted, invite_id, is_private, sig
 conversations.addTab: after, channel_id, data, label, target_team_id, type
 conversations.archive.recommendations: num_inactive_days
-conversations.archive: channel
+conversations.archive: channel, team
 conversations.bulkArchive: channel_ids
 conversations.bulkFetchMetadata: channel_ids
 conversations.bulkLeave: channels
@@ -353,7 +354,7 @@ conversations.canCreateSharedInvite: channel_id
 conversations.canSetProperties: channel_id, props
 conversations.channelPrefixes.list: team_id
 conversations.close: channel
-conversations.convertToPrivate: channel, include_primary_owner, include_profile_fields, name, user_ids, workspace
+conversations.convertToPrivate: channel, name, user_ids, workspace
 conversations.convertToPublic: channel
 conversations.createChild: channel, migrate_history_end_ts, migrate_history_start_ts, user_ids
 conversations.createFromDmMpdm: is_private, migrate_history_start_ts, name, source_channel_id, team_id, user_ids
@@ -441,14 +442,13 @@ enterprise.channels.admin.removeMandatory: channel, prefs
 enterprise.channels.admin.setDefault: channel, prefs
 enterprise.channels.admin.setMandatory: channel, prefs
 enterprise.info: include_primary_owner, include_profile_fields
-enterprise.migrations.approve: blocks, broadcast, channels, initial_comment, link, thread_ts, title
+enterprise.migrations.decline: blocks, broadcast, channels, initial_comment, link, thread_ts, title
 enterprise.migrations.getHistory: status
 enterprise.migrations.getStatus: include_enterprise_info, include_team_info, migration_id
 enterprise.prefs.setAndLock: prefs
-enterprise.retention.get: cursor, filter, include_tombstones, limit
-enterprise.teams.creationrequests.create: enterprise_token, filter, name, reason
+enterprise.teams.creationrequests.create: cursor, enterprise_token, filter, include_tombstones, limit, name, reason
 enterprise.teams.join: team
-enterprise.teams.joinrequests.create: team
+enterprise.teams.joinrequests.create: filter, team
 enterprise.teams.leave: team
 enterprise.teams.prefs.get: team
 enterprise.usergroups.teams.get: search_term, sort_dir, usergroup
@@ -456,7 +456,6 @@ enterprise.usergroups.teams.remove: teams, usergroup
 enterprise.usergroups.teams.setProvisioning: auto_provision, team, usergroup
 enterprise.users.admin.setRestricted: user
 enterprise.users.admin.setStatus: status, user
-enterprise.users.admin.setUltraRestricted: user
 enterpriseSearch.getConnectorFilters: app_id
 enterpriseSearch.getEntity: lookup_function, record_id
 enterpriseSearch.listConnectorActions: app_id

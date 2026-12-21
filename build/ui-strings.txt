@@ -448,6 +448,7 @@ $ {amount} USD
 . Search for them by name.
 . Skipping it!
 . To send only the new message, remove it from the request under Advanced.
+. Try a new search.
 . Use the Call summary skill.
 . You can still connect it, but it may not work as expected.
 . You may have forgotten to pass an argument to the type checker creator (arrayOf, instanceOf, objectOf, oneOf, oneOfType, and shape all require an argument).
@@ -601,8 +602,6 @@ $ {amount} USD
 500
 500+
 501 - 1,000
-52-week high
-52-week low
 52-week range
 5:00
 5:30
@@ -613,6 +612,7 @@ $ {amount} USD
 60 days
 6:00
 6:30
+6M
 7 days
 75
 7:00
@@ -633,9 +633,9 @@ $ {amount} USD
 9:00
 9:30
 : Rebooting...
-:(B?(0,S.SR)(i,U):void 0)??
+:(B?(0,x.SR)(n,U):void 0)??
+:(F?(0,S.SR)(t,!1):void 0)??
 :(F?(0,x.SR)(t,O):void 0)??
-:(L?(0,x.SR)(t,!1):void 0)??
 :(P?(0,S.SR)(t,!1):void 0)??
 :(U?(0,w.SR)(i,B):void 0)??
 :(ad?(0,eD.SR)(ek,ao):void 0)??
@@ -2517,6 +2517,7 @@ Agents search results
 Agents with access
 Agents with temporary access
 Agents with temporary access to this conversation
+Agents you make with partners like Vercel show up here.
 Agree to continue
 Agreements - Salesforce.com
 Agreements used
@@ -3100,8 +3101,6 @@ An unknown error occurred
 An unknown error occurred.
 An unknown error occurred. Please try again.
 An unlimited archive lets you see and search all of your team's public messages and files.
-An upcoming earnings date for {symbol} isn\u2019t available.
-An upcoming earnings date isn\u2019t available right now.
 An upcoming event
 An update is pending approval from an admin for new permissions.
 Analytics
@@ -3293,7 +3292,6 @@ App Version
 App access
 App access is
 App actions
-App activity
 App activity metrics (aggregated only)
 App activity metrics (aggregated)
 App activity metrics (real-time or aggregated)
@@ -3363,6 +3361,7 @@ Applies to emoji animation, GIFs, and reactions & effects in huddles and across 
 Apply
 Apply Custom Step Save
 Apply Edit
+Apply Now
 Apply Slack theme
 Apply a completed channel action to the current table
 Apply a skill set library change to the installed sets and enabled skill sources
@@ -5378,6 +5377,7 @@ Catch me up on this conversation
 Catch me up on this group conversation
 Catch me up on what I missed
 Catch me up on what changed in this canvas since I last viewed it
+Catch me up on what changed since I last viewed this canvas: 
 Catch me up on {channelName}
 Catch me up on {channelName} before my meeting {meetingTitle}
 Catch questions that slipped through the cracks.
@@ -5396,6 +5396,8 @@ Catch up on {channelName}
 Catch up on {channelName} before you join.
 Catch up on {record}
 Catch up quickly and reduce noise with automated summaries and daily recaps
+Catch up with Slackbot
+Catch up with Slackbot on {canvasTitle}
 Catch-up failed: no transcript history available
 Catch-up offers
 Catch-up stopped. These stay unread.
@@ -5443,6 +5445,7 @@ Certification & compliance
 Chad
 Chairman of the Board
 Change
+Change %
 Change Emoji
 Change Field
 Change It
@@ -5801,6 +5804,7 @@ Chart my open PRs by days in review
 Chart my open pipeline by stage
 Chart my pipeline by stage
 Chart price \xb7 {day}
+Chart scale
 Chart styles unavailable
 Chart type
 Charts
@@ -8096,6 +8100,7 @@ Couldn\u2019t update the task. Try again.
 Couldn\u2019t update the workspace icon. Try again?
 Couldn\u2019t update this task. Try again.
 Couldn\u2019t update this workflow. Try again later.
+Couldn\u2019t update your Slackbot summary. Try again.
 Couldn\u2019t update your reaction on GitHub. Give it another try.
 Couldn\u2019t update {name}. Try again.
 Couldn\u2019t upload
@@ -8399,6 +8404,7 @@ Creates a new platform call
 Creates a new variable \u2014 the original stays as is.
 Creates a personalized action plan with your top priorities for the day.
 Creates a placeholder tab for a new canvas
+Creates a scheduled custom status
 Creates and updates if required the provided calendar event
 Creates or updates a Record Channel config and fetches an updated list of configs
 Creating a Salesforce channel
@@ -8432,6 +8438,7 @@ Creation date
 Creative feedback requested in #ext-agency-tyconet
 Creative program
 Creator
+Creator signup form submission failed
 Creator: You
 Creator: {name}
 Credential header name
@@ -8473,7 +8480,6 @@ Current Trial
 Current Value
 Current document text
 Current plan
-Current quote
 Current quote {price}; 52-week low {low}; 52-week high {high}.
 Current trial
 Current user is null
@@ -8503,6 +8509,7 @@ Custom \xb7 {type}
 Custom agent results
 Custom agent tabs
 Custom agents
+Custom agents aren\u2019t available
 Custom agents you create or co-own will appear here.
 Custom by section
 Custom channel summary date range picker
@@ -8778,6 +8785,7 @@ Date resolve error
 Date the app was created
 Date the app was installed
 Date to snooze notifications until
+Date unavailable
 Date/time
 Dates \u2014 Oct 14\u201315
 Dave Delainey
@@ -9994,6 +10002,7 @@ Early access
 Early connection closed; discarding signaling task.
 Early exit due to previous failures
 Early start, {firstName}. Let\u2019s get things going.
+Earnings dates follow the US market calendar and may change.
 Easily @mention departments or teams all at once by bundling them into user groups.
 Easily add multiple Salesforce orgs to keep track of your deals in one place.
 Easily catch up on channels and threads in one click.
@@ -11197,6 +11206,7 @@ Exit list history
 Exited the journey.
 Exiting due to invalid message contents
 Expand
+Expand Chart
 Expand Sales Tracker
 Expand Search
 Expand all
@@ -11236,7 +11246,6 @@ Expected an existing target.
 Expected block to have an id
 Expected channelId to be a String
 Expected count to be a Number.
-Expected earnings for {symbol} loaded.
 Expected group after 
 Expected migrationIds to be an Array
 Expected node of symbol group type, but got 
@@ -13142,6 +13151,7 @@ Get My Daily Priorities
 Get Pro for {discountPercent}% off
 Get Pro to unlock history
 Get Slack AI, advanced security, global compliance tools, and more
+Get Slackbot to DM you a recap of decisions, action items, and what needs you when your OOO status is removed.
 Get Slackbot, your personal AI agent
 Get Started
 Get Started Faster with Slackbot
@@ -15984,14 +15994,12 @@ Kenya
 Kept the session
 Kevin Meredith
 Key
-Key Metrics
 Key Nickname
 Key Type
 Key Updates
 Key features
+Key metrics
 Key metrics aren\u2019t available right now.
-Key metrics for {symbol} aren\u2019t available right now.
-Key metrics for {symbol} loaded.
 Key must only contain a combination of letters, numbers, hyphens, and underscores
 Key or token
 Key owner: {name}
@@ -17416,7 +17424,6 @@ MESSAGE-Q: deferred message is overdue, the channel
 MIPS Assembly
 MISSED
 ML model score used for reranking
-MMM Do YY
 MMM Do YYYY
 MMM Do, YYYY
 MMMM D, YYYY h:mm A
@@ -18445,6 +18452,7 @@ Method not available, defaulting to true
 Metric
 Metrics collection sampling has been reset.
 Metrics may be delayed and use different reporting periods.
+Metrics retrieved {date}
 Mexico
 Mic in use by voice call
 Michael Farmer
@@ -18555,6 +18563,7 @@ Missing next steps
 Missing node for section %s
 Missing object ID.
 Missing or invalid linkTriggerUrl
+Missing or replaced CRM Pulse topic
 Missing provider key
 Missing required 
 Missing required arguments for sending email
@@ -18832,6 +18841,8 @@ Move step here
 Move tab down
 Move tab up
 Move the JP Pocket Guide V2 flow to a step
+Move the primary view of a main window tab or a child window to its secondary column
+Move the secondary view of a main window tab or a child window to its primary column
 Move them to
 Move this conversation into Slack
 Move this message
@@ -21758,7 +21769,7 @@ Owns this dashboard
 Owns this list
 Owns this surface
 Owns this template
-P/E (trailing 12 months)
+P/E (TTM)
 P1
 PAID
 PAUSED
@@ -22702,6 +22713,7 @@ Previous change
 Previous channel
 Previous channel or DM
 Previous chart
+Previous close
 Previous close \xb7 {price}
 Previous comment
 Previous day
@@ -22734,12 +22746,14 @@ Previous {label}
 Previously approved
 Previously connected to {domain}
 Previously denied
+Price
 Price History
 Price history for {symbol} isn\u2019t available.
 Price history for {symbol} loaded.
 Price history isn\u2019t available right now.
 Price history range for {symbol}
 Price the 2002 collar before anything else with TEP; the ISDA follows credit.
+Prices available from {day}
 Prices may be delayed or unchanged after market close. No automatic refresh.
 Pricing
 Primary (green)
@@ -23310,7 +23324,6 @@ Reading along in {label}
 Reading device selection history from local storage
 Reading list items
 Reading the conversation\u2026
-Reading time
 Reading your {label} messages
 Reads
 Reads the card and may connect the agent.
@@ -23379,7 +23392,6 @@ Recap this week in this channel: what shipped, what stalled and what\u2019s plan
 Recap your noisiest channels daily
 Recap {numDigestChannels} Channels
 Recaps viewed
-Recaptcha fetch error
 Receive a Slackbot notification with setup instructions
 Receive a confirmed discoverable channel preview
 Receive a video input change event
@@ -24780,7 +24792,6 @@ Retrieve files by search query
 Retrieve search autocomplete intent model.
 Retrieve search autocomplete model.
 Retrieve search autocomplete offline features.
-Retrieved {date}
 Retry
 Retry Approval
 Retry Deny
@@ -25022,6 +25033,7 @@ Run Shortcut
 Run Slash Command
 Run Task
 Run Test
+Run Workflow
 Run a local or server slash command
 Run a project
 Run a task
@@ -25984,6 +25996,7 @@ See how shortcuts work
 See how slash commands work
 See how they work
 See how video clips work
+See if you qualify for an 85% discount on a paid plan
 See in Slackbot
 See in Upcoming
 See less
@@ -26835,6 +26848,7 @@ Set the updated list history. Adds to the existing list and updates the cursor f
 Set the user-specified Activity secondary width and mode
 Set the user-specified To-dos secondary width and mode
 Set the view for the specified container in a child window
+Set the view set of a window, keeping the views stack columns that still apply
 Set the workspaces search term
 Set the workspaces sort direction
 Set time zone automatically
@@ -28483,6 +28497,7 @@ Slackbot suggested changes to this canvas, which is read only until they\u2019re
 Slackbot suggested changes to this canvas, which is read only until they\u2019re accepted or rejected. To review them, press Shift+Return in the canvas.
 Slackbot suggested these changes. Save to keep them.
 Slackbot summarizes these conversations. Nothing is marked read.
+Slackbot summary
 Slackbot task started
 Slackbot teaser
 Slackbot tip
@@ -29195,6 +29210,8 @@ Start a huddle with {names}?
 Start a new chat
 Start a new conversation
 Start a new conversation in this project
+Start a new conversation to turn it off
+Start a new conversation to turn it on
 Start a new line
 Start a new message
 Start a new workspace
@@ -30543,6 +30560,7 @@ The Salesforce organization associated with this {tableauType} is currently susp
 The Slack Team
 The Slack analytics dashboard grants you insight into how your organization uses Slack. Easily find and sort information to understand more about the messages, channels, and members in your workspace or Enterprise Grid organization.
 The Slack analytics dashboard grants you insight into how your organization uses Slack. Easily find and sort information to understand more about the messages, channels, and members in your workspace.
+The Slack for Education program offers qualifying teams a discount on paid plans. Once you upgrade, your team will get an unlimited message archive, guest accounts for your workspace, and more.
 The Slack integration has been blocked in your Salesforce org.
 The Slack integration has been blocked in your Salesforce org. Contact your Salesforce admin.
 The Slack user account field you choose will be used for mapping Slack and Salesforce accounts.
@@ -32411,6 +32429,7 @@ To find a channel, start entering its name
 To find a person, start entering their name
 To finish importing contacts, you just need to match the columns from your CSV file to fields in the contact list.
 To finish importing {contacts}, you just need to match the columns from your CSV file to fields in the {contacts} list.
+To get a recap, choose when to remove your status.
 To get access to external channels, you\u2019ll need to upgrade to Slack Pro and be invited to join the channel again, even if you had access before.
 To get access, you can send a request to the owners of the canvas.
 To get access, you can send a request to the owners of the list.
@@ -33279,7 +33298,6 @@ URL to start the OAuth handshake and show the consent screen.
 URL view
 URL-64-ume kodita karaktraro
 URL: {url}
-US market date. Schedule may change.
 UTC compact
 UTC date
 UTC date and time
@@ -36296,6 +36314,7 @@ XML
 Xperia Tablet
 Y-m-d H:i:s
 YAML
+YTD
 YYYY-MM-DD HH:mm
 YYYY-MM-DD HH:mm:ss
 YYYY-MM-DD HH:mm:ss.SSS
@@ -36872,6 +36891,7 @@ You now have all the steps from a previously made workflow. Some steps need your
 You only have access to public channels
 You only have permission to comment.
 You only have permission to view.
+You opened this workflow from a link. Only run it if you trust where the link came from.
 You or {name} is busy at this time on {dates}.
 You reached your file upload limit.
 You reacted with
@@ -41098,16 +41118,18 @@ in 1 hour
 in 3 hours
 in H.insert?
 in e&&e.disallowedFiles?
-in e&&lL.has(e.type??
+in e&&lV.has(e.type??
 in e.insert?
-in e?!!(a&&((0,t3.A)(e.url)||(0,tO.VH)(e?.url??
 in e?!!(i&&((0,G.A)(e.url)||(0,b.VH)(e?.url??
+in e?!!(i&&((0,t8.A)(e.url)||(0,tD.VH)(e?.url??
 in ev&&ev.is_shared?
+in h&&h.is_shared?
 in n&&n.templateKey?
 in n?n.layouts?.compact?.title?.text:void 0)??
 in office
 in p&&p.is_shared?
 in q?q.layouts?.compact?.title?.text:void 0)??
+in r&&r.templateKey?
 in t?t.msg??
 in t?t.skill_ref:t.skillRef,fallbackLabel:t.fallback?.text??
 in the last 28 days
@@ -44938,8 +44960,11 @@ zzz
 {cashtag} stock details
 {categoryLabel} prompts
 {categoryName}
+{change} \xb7 {period} chart
 {change} from chart start
 {change} from previous close
+{change} from previous close \xb7 {price} on {day}
+{change} since {start} \xb7 {price} on {day}
 {channelCount, plural, =1 {# channel} other {# channels}}
 {channelCount, plural, =1 {# channel} other {# channels}} \xb7 Not available in DMs
 {channelCount, plural, =1 {# channel} other {# channels}} selected
@@ -45062,6 +45087,7 @@ zzz
 {count, plural, =1 {# account} other {# accounts}}
 {count, plural, =1 {# agent session found} other {# agent sessions found}}
 {count, plural, =1 {# agent thread found} other {# agent threads found}}
+{count, plural, =1 {# app activity} other {# app activities}}
 {count, plural, =1 {# app found} other {# apps found}}
 {count, plural, =1 {# app} other {# apps}}
 {count, plural, =1 {# artifact found} other {# artifacts found}}
@@ -46741,6 +46767,7 @@ zzz
 {symbol} hourly closing prices: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}. Adjusted for splits.
 {symbol} observed quotes from {start} to {end}. Prices from {first} to {last}. Low {low}, high {high}. USD. Prices may be delayed.
 {symbol} observed quotes: {firstPrice} on {firstDay} to {lastPrice} on {lastDay}. Low {low}; high {high}.
+{symbol} price history
 {tabLabel}, tab panel.
 {tabLabel}, {count}
 {tableAriaLabel} is loading more rows

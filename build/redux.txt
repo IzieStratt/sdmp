@@ -37,8 +37,6 @@ action:addEphemeralSystemMessage
 action:addEphemeralUnfurlMessage
 action:addEventForDay
 action:addExternalTeamId
-action:addFeedbackFileId
-action:addFeedbackPendingFileId
 action:addFile
 action:addFileIdsToProcessing
 action:addFileMessages
@@ -248,7 +246,6 @@ action:clearAiAppsFilterKeyInFlight
 action:clearAiMemoriesImportResult
 action:clearAllAlerts
 action:clearAllEvents
-action:clearAllFeedbackFiles
 action:clearAllFilters
 action:clearAllMegaphoneSpaces
 action:clearAllMembershipInfo
@@ -914,8 +911,6 @@ action:removeEventForDay
 action:removeEvents
 action:removeExternalTeamChannels
 action:removeFeaturedTemplate
-action:removeFeedbackFileId
-action:removeFeedbackPendingFileId
 action:removeFile
 action:removeFileIdsFromProcessing
 action:removeFilesFromCollection
@@ -1640,7 +1635,6 @@ action:setFailureInducingRequest
 action:setFeaturedWorkflowTemplateIds
 action:setFeatureRequestResult
 action:setFeatureUsageData
-action:setFeedbackInitialText
 action:setFetchError
 action:setFetching
 action:setFetchMembersError
@@ -8221,6 +8215,7 @@ unknown:engageSlackbotChannelNudge
 unknown:enqueueAgentInviteFailedToast
 unknown:enqueueAgentSkillLimitReachedToast
 unknown:enqueueAgentTestChannelFailedToast
+unknown:enqueueOooRecapErrorToast
 unknown:enqueueSkillEnabledForOtherAgentToast
 unknown:enqueueSkillRunAgentUnavailableToast
 unknown:enqueueSkillRunErrorToast
@@ -8231,6 +8226,7 @@ unknown:ensureTaskV2Info
 unknown:ensureTaskV2Labels
 unknown:ensureTaskV2ListContents
 unknown:ensureTaskV2Lists
+unknown:ensureUserCanCreateWorkflows
 unknown:enterSidebarArrangeMode
 unknown:eoyBizPlusGiftTrialMaybeLogExposure
 unknown:exitSidebarArrangeMode
@@ -8406,6 +8402,7 @@ unknown:markDaysSettled
 unknown:markExperienceRatingPrompt
 unknown:markExternalFileProvidersStale
 unknown:markFindInChannelJump
+unknown:markHuddleAgentsInvited
 unknown:markListedSubscriptionThreadRead
 unknown:markMeetingAssistantThreadRead
 unknown:markPeekThreadRead
@@ -8423,6 +8420,7 @@ unknown:markTaskV2ListTasksStale
 unknown:markTbdTaskRead
 unknown:markThreadCardRead
 unknown:markThreadReplyUnread
+unknown:maybeDemotePrimary
 unknown:maybeFetchCodeChannelsSupportedApps
 unknown:maybeFetchOnboardingDataForRemoveSuggestMessageTip
 unknown:maybeInviteImAgentToHuddle
@@ -8437,6 +8435,7 @@ unknown:maybeOpenCodeChannelViewInHuddle
 unknown:maybeOpenCrmFromTractorSalesCard
 unknown:maybeOpenJpPocketGuideV2FlowAfterStp
 unknown:maybeOpenNengajoCardFlowFromUrl
+unknown:maybePromoteSecondary
 unknown:maybeShowAgentJoinedHuddleToast
 unknown:maybeShowFindTimeNudge
 unknown:maybeShowSlackbotCopyPasteNudge
@@ -8535,6 +8534,7 @@ unknown:openSpeckTaskInSlack
 unknown:openStockDetails
 unknown:openStudentStarterChannel
 unknown:openTabOrAgentDmDetails
+unknown:openTaskInTasksTab
 unknown:openTaskModalForReport
 unknown:openTasksModal
 unknown:openTaskV2LabelsDialog
@@ -8615,6 +8615,7 @@ unknown:refreshLoadedCalendarDays
 unknown:refreshStaleActivityReactions
 unknown:refreshStaticList
 unknown:refreshThreads
+unknown:refreshWorkObjectInBackground
 unknown:registerPlusMenuEducationComposer
 unknown:registerSfdcRecordActivitiesView
 unknown:rejectStaleCanvasContentDraft
@@ -8652,6 +8653,7 @@ unknown:reopenGreetingCardDraft
 unknown:replaceChildWindowEntryInRecents
 unknown:replaceOmniswitcher
 unknown:replaceViewsInPlace
+unknown:replaceViewState
 unknown:replayAndReportFailure
 unknown:replayOfflineApiCallsOnConnected
 unknown:replayPersistedApiCalls
@@ -8721,6 +8723,7 @@ unknown:searchOnlyMyChannelsChanged
 unknown:searchStockTicker
 unknown:segmentedTeamCreationStpFinished
 unknown:selectSavedView
+unknown:sendCanvasCatchUpToSlackbot
 unknown:sendDraftFromTriage
 unknown:sendGatedMentionToSlackbot
 unknown:sendGatedMentionToSlackbotCircular
@@ -8743,6 +8746,7 @@ unknown:setAgentFilteredSessionsFetchFailed
 unknown:setAgentFilteredSessionsIsLoading
 unknown:setAgentFilteredSessionsPaneOpen
 unknown:setAgentFilteredSessionsRequestedAt
+unknown:setAgentSessionsHasFetchFailed
 unknown:setAgentSessionsUnreadsOnly
 unknown:setAgentTaskTriggerTypes
 unknown:setAiSearchAccessType
@@ -8856,7 +8860,9 @@ unknown:setThreadName
 unknown:settleCanvasContentDraftDecision
 unknown:setUserPrefAloneTimeoutPrompt
 unknown:setUserPrefsVersion
+unknown:setViewColumns
 unknown:setViewerUnfurlPreview
+unknown:setViewState
 unknown:setWindowFetchedStart
 unknown:setWindowsTitlebarTextColor
 unknown:setWindowViewStateInternal
