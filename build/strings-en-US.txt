@@ -8376,6 +8376,8 @@ contextual_help.c8a4874: Got It
 contextual_help.d2b7376: F6
 contextual_help.f39b8ff: {ctrlKey}+{f6Key}
 conversations_archive.2aac3a4: Channel archive suggestion
+conversations_leave_recommendations_api.6eb8af0: Your list looks fresh! <clap></clap>
+conversations_leave_recommendations_api.8f0c948: No new recommendations right now, but check back later for updates.
 countries.00f33fc: Antarctica
 countries.027a12c: Belarus
 countries.027ed37: Bermuda
@@ -25996,16 +25998,20 @@ private_message_forwarding.dff6215: This link opens a template that you don’t 
 pro_upgrade_ny_promo.0a3e48a: And more
 pro_upgrade_ny_promo.36ef7d2: Limited offer
 pro_upgrade_ny_promo.4721064: AI search
+pro_upgrade_ny_promo.4c745c2: Enjoy {discountDuration, plural, =1 {one month} =2 {two months} =3 {three months} other {# months}} of savings.
 pro_upgrade_ny_promo.5b7f7f2: Slackbot (personal AI agent)
+pro_upgrade_ny_promo.65690ef: Offer valid for {promoDaysRemaining, plural, =1 {# day} other {# days}}
 pro_upgrade_ny_promo.754843b: SAML-based single sign-on
 pro_upgrade_ny_promo.75720f1: Offer ends soon
 pro_upgrade_ny_promo.935af2c: Upgrade Now
+pro_upgrade_ny_promo.97c6a04: {cost} per person/month<br></br>for the first {discountDuration, plural, =1 {month} other {# months}}
 pro_upgrade_ny_promo.a8a97bb: Get {discountPercent}% off Business+
 pro_upgrade_ny_promo.bbfa773: Close
 pro_upgrade_ny_promo.cd31f18: After the first {discountDuration, plural, =1 {month} other {# months}}, you’ll be charged the standard price.
 pro_upgrade_ny_promo.d738853: AI conversation summaries
 pro_upgrade_ny_promo.e1b9001: See plan details
 pro_upgrade_ny_promo.f0bd219: {promoDaysRemaining, plural, =1 {# day} other {# days}} left
+pro_upgrade_ny_promo.f8cddf5: Get the premium features of our most popular plan at {discountedPrice} per person/month at {promoDiscountPercent}% off for {promoDuration, plural, =1 {# month} other {# months}}.
 productivity_emojis.06dca1d: Say good job to someone with "{emoji}"
 productivity_emojis.0723758: Celebrate success or strong performance with "{emoji}"
 productivity_emojis.13cf34e: Cool
@@ -29453,25 +29459,20 @@ setup_page.fffa0bf: Skip without inviting?
 setup_straight_to_paid.053cbb9: Icons for Google Drive, Outlook, Zoom, DocuSign, Adobe and Jira connected to Slack icon
 setup_straight_to_paid.05a4e85: Upgrade Plan
 setup_straight_to_paid.0852122: Start with Business+
-setup_straight_to_paid.0ae5920: Compare all features
 setup_straight_to_paid.14cfb64: Slack CRM
 setup_straight_to_paid.15eb5ee: <gradient>AI conversation summaries</gradient>
-setup_straight_to_paid.1d14f79: per person/month
 setup_straight_to_paid.20ffc4d: Start with Pro
-setup_straight_to_paid.287404e: Find the Right Plan for You
 setup_straight_to_paid.28f6464: Purchase Business+
 setup_straight_to_paid.29061b9: Purchase Pro
 setup_straight_to_paid.2a72e25: Get {discountPercent}% off {plan}
 setup_straight_to_paid.2d0b764: gift box
 setup_straight_to_paid.3a4c24b: Work with people at other organizations
-setup_straight_to_paid.3bcef9a: Not ready for a paid plan?
 setup_straight_to_paid.42cdab2: Save up to {upToDiscountPercentage}% for the first {discountDuration, plural, =1 {# month} other {# months}}. Offers end in {dayscount} days
 setup_straight_to_paid.490990f: {daysRemaining, plural, =1 {# day} other {# days}} left on your {plan} Offer
 setup_straight_to_paid.4db39fa: Get {discountPercent}% off paid plans
 setup_straight_to_paid.4eeb9d7: Work with {invitingTeamName} and other orgs
 setup_straight_to_paid.4f058af: Save up to {upToDiscountPercentage}% for the first {discountDuration, plural, =1 {# month} other {# months}}
 setup_straight_to_paid.5171657: Group meetings with AI notes
-setup_straight_to_paid.56cd7c1: Start with Business+ and get <span>{discountPercentage}% off!</span>
 setup_straight_to_paid.5c3a03f: Slack interface with names of two different companies in one channel
 setup_straight_to_paid.5c9278b: Start with a Free 30-Day Trial of Slack Pro
 setup_straight_to_paid.5e4d19f: Menu in Slack channel with option to view history from the very beginning
@@ -29481,7 +29482,6 @@ setup_straight_to_paid.66d0c5e: Pro
 setup_straight_to_paid.69df843: Start with Free 30-Day Trial
 setup_straight_to_paid.6b80dcd: Search and view all of your team’s public messages and files, which are stored indefinitely on a paid plan.
 setup_straight_to_paid.6d636b7: Claim Offer and Check Out
-setup_straight_to_paid.74df834: Choose a premium plan and get <span>up to {upToDiscountPercentage}% off</span> for the first {discountDuration, plural, =1 {# month} other {# months}}
 setup_straight_to_paid.779b279: Save {discountPercentage}% for the first {discountDuration, plural, =1 {# month} other {# months}}. Offers end in {dayscount} days
 setup_straight_to_paid.8032b5d: Work in channels with external people
 setup_straight_to_paid.8173c2a: Best value
@@ -29502,7 +29502,6 @@ setup_straight_to_paid.bf87494: Huddle window with six people talking over audio
 setup_straight_to_paid.c2769bf: Get {discountPercent}% off 3 months
 setup_straight_to_paid.c31cc73: Start with the Limited Free Version
 setup_straight_to_paid.c3c642d: <t>{discountedPrice}</t> per person/month
-setup_straight_to_paid.ca89f1f: Best Value
 setup_straight_to_paid.ceb042f: Use huddles in channels to get the whole team aligned. Share your screen, annotate and enable live captions.
 setup_straight_to_paid.cfb6d3b: Get up to speed in any channel or thread with one click.
 setup_straight_to_paid.d56f703: Creating your workspace…
@@ -29519,10 +29518,7 @@ setup_straight_to_paid.ed7828c: Get Business+ for {discountPercent}% off
 setup_straight_to_paid.f0b81df: Unlimited message history
 setup_straight_to_paid.f3740e2: Explore Paid Plans
 setup_straight_to_paid.f6cd2f0: Pro plan price includes a <span>{discountPercentage}% off discount</span> on your first {discountDurationMonths, plural, =1 {# month} other {# months}}.
-setup_straight_to_paid.f7a1dbf: Choose a premium plan and get <span>{discountPercentage}% off</span> for the first {discountDuration, plural, =1 {# month} other {# months}}
-setup_straight_to_paid.f9bd58b: Start with Limited Slack
 setup_straight_to_paid.fed7e94: Avoid any interruptions to work. Make collaborating with outside partners and clients as fast and simple as working in-house.
-setup_straight_to_paid.fee8648: Try the limited version of Slack for free.
 share-contact.09ca55c: Share
 share-contact.14c3a74: Sorry, something went wrong. Try again in a moment.
 share-contact.23c9aa1: Add a message, if you’d like.
@@ -30452,6 +30448,7 @@ shortcuts_speedbump.77dfd21: Cancel
 shortcuts_speedbump.817d879: Select workspace to run slash command
 shortcuts_speedbump.a77bce4: Run Slash Command
 sidebar-sweeper-archive-channels.8297bb1: Got it!
+sidebar-sweeper-archive-channels.c4dade8: We’ll let you know when the cleanup’s complete.
 sidebar-sweeper-leave-channels.37cd170: There was a little hiccup while leaving some channels. <a>Try again</a>
 sidebar-sweeper-leave-channels.6e26ebb: 45 days
 sidebar-sweeper-leave-channels.6f1b7d6: {monthsAgo} months
@@ -30466,6 +30463,8 @@ sidebar-sweeper-leave-channels.f52f8f2: Choose to tidy up anytime. <a>See more s
 sidebar-sweeper-leave-channels.f6443e9: Oops!
 sidebar_sweeper.03cb728: Leave and Finish
 sidebar_sweeper.04a2122: Confirm
+sidebar_sweeper.052a026: Don’t mute
+sidebar_sweeper.16d8bc9: {channelName} was selected for both leaving and archiving, so it will only be archived.
 sidebar_sweeper.17b8c92: Leave channels
 sidebar_sweeper.2040c1d: <strong>You are leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.</strong> Just a heads up that to rejoin these channels you’ll need to be invited again
 sidebar_sweeper.2621c6f: Archive
@@ -30473,11 +30472,14 @@ sidebar_sweeper.2a30808: {memberCount, plural, =1{# member} other {# members}}
 sidebar_sweeper.2e02623: Continue
 sidebar_sweeper.333252a: Archive channels
 sidebar_sweeper.3da4745: Skip
+sidebar_sweeper.4298887: {channelCount, plural, =1{# channel to archive} other {# channels to archive}}
 sidebar_sweeper.43d657e: Leave inactive channels animation
 sidebar_sweeper.44075ab: That means…
 sidebar_sweeper.4cecd94: Last active over {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.55a1da8: Mute Channels
 sidebar_sweeper.56e2f5d: Later
+sidebar_sweeper.59bd416: Don’t leave
+sidebar_sweeper.5b89feb: No changes to review
 sidebar_sweeper.5efcf00: Archive channels first — leaving channels is up next.
 sidebar_sweeper.64e1c28: Archive and Finish
 sidebar_sweeper.657af25: You added {numOfVip, plural, =1 {# person} other {# people}} to VIP
@@ -30485,31 +30487,44 @@ sidebar_sweeper.687be00: Organize my sidebar
 sidebar_sweeper.6d0cd7e: Heads up: to rejoin, you’ll need to be invited back.
 sidebar_sweeper.6f1b7d6: {monthsAgo} months
 sidebar_sweeper.77dfd21: Cancel
+sidebar_sweeper.7a175b4: This channel was selected for both leaving and archiving, so it will only be archived.
+sidebar_sweeper.7abbafc: Don’t archive
 sidebar_sweeper.7c590ea: No one will be able to send new messages.
 sidebar_sweeper.7e3520a: Leave
 sidebar_sweeper.8297bb1: Got it!
 sidebar_sweeper.83ee3c5: Leave Channels
+sidebar_sweeper.854b4d4: Remove {channelName} from channels to mute
 sidebar_sweeper.86040a0: Step {stepNumber} of {totalSteps}
+sidebar_sweeper.8622b87: Ask Slackbot to organize your sidebar
 sidebar_sweeper.8f609b7: Mute channels
 sidebar_sweeper.9055ccb: Tidy Up
 sidebar_sweeper.9ce3bd4: OK
 sidebar_sweeper.9cf25ad: Archive Channels
 sidebar_sweeper.a2a8a8e: Remind Me Later
+sidebar_sweeper.a708eed: This channel was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.a7b5c3a: Last viewed {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.a92043f: External members will be removed, but still have access to the chat history.
 sidebar_sweeper.ad6e27a: Contents stay searchable, and channels can be unarchived at any time.
+sidebar_sweeper.ae1c1ce: You haven’t selected any channels to leave or archive this time. Your sidebar will remain as is.
 sidebar_sweeper.b0559ff: ✨ You have some channels you haven’t visited in a while, ready to clean them up? ✨
 sidebar_sweeper.b52b36b: Back
 sidebar_sweeper.b74bdee: Finish
 sidebar_sweeper.bbfa773: Close
+sidebar_sweeper.bccdef2: {channelCount, plural, =1{# channel} other {# channels}} to archive for everyone
+sidebar_sweeper.c007f48: Remove {channelName} from channels to archive
 sidebar_sweeper.c3002dd: You’re archiving {archiveCount, plural, =1 {# channel} other {# channels}} and leaving {privateLeaveCount, plural, =1 {# private channel} other {# private channels}}.
 sidebar_sweeper.c8a4874: Got It
 sidebar_sweeper.d2e31f2: Review your changes
 sidebar_sweeper.d532d52: Archive inactive channels
+sidebar_sweeper.dd1a05b: You’re almost done — a less cluttered sidebar awaits.
 sidebar_sweeper.f1a7175: Last active {monthsAgo, plural, =1{# month} other {# months}} ago · {memberCount, plural, =1{# member} other {# members}}
+sidebar_sweeper.f4ced48: {channelCount, plural, =1{# channel to leave} other {# channels to leave}}
+sidebar_sweeper.f5e5d23: Remove {channelName} from channels to leave
+sidebar_sweeper.f73809f: {channelName} was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.f9141b5: You’re leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.
 sidebar_sweeper.fa58738: Clean up your sidebar
 sidebar_sweeper.fc191e3: This section will now show unread messages and mentions from <strong>{names}</strong>.
+sidebar_sweeper.fc86c47: {channelCount, plural, =1{# channel to mute} other {# channels to mute}}
 sidebar_sweeper_mute_channels.139f0cb: You’ve muted {channelCount, plural, =1{# channel} other {# channels}}! <a>Undo</a>
 sidebar_sweeper_mute_channels.87a765c: Reverting those changes
 sidebar_sweeper_mute_channels.a707b2e: We’ve unmuted {channelCount, plural, =1{# channel} other {# channels}}. <a>See more suggestions</a>
@@ -33857,6 +33872,7 @@ slackbot-ai.3e80f71: More copy options
 slackbot-ai.3ec414f: Email draft updated
 slackbot-ai.3f14896: Conversation preview
 slackbot-ai.3f66052: From
+slackbot-ai.3f6c9b2: {section}, {count, plural, one {# unread chat} other {# unread chats}}
 slackbot-ai.3fbe5f5: MCP app
 slackbot-ai.400996f: Edit trigger
 slackbot-ai.4173a96: Edit details
@@ -33926,6 +33942,7 @@ slackbot-ai.61cc55a: Add
 slackbot-ai.61d3fc5: One or more attachments could not be loaded. The file may have been deleted.
 slackbot-ai.621521f: Untitled
 slackbot-ai.63dea14: Slackbot preview
+slackbot-ai.63f34dd: Older
 slackbot-ai.644bd01: There was a problem loading tasks.
 slackbot-ai.647cfa0: Dismiss projects intro
 slackbot-ai.65249c1: Set repetitive tasks on autopilot
@@ -33936,6 +33953,7 @@ slackbot-ai.6767b46: Once it’s connected, I’ll show your day right here.
 slackbot-ai.6771ade: Attachments
 slackbot-ai.687ff06: Your team is previewing Slackbot’s AI abilities. Upgrade today for full access.
 slackbot-ai.68c2cc7: Model
+slackbot-ai.68f7230: Click the ⭐ star on any conversation to add it here for later.
 slackbot-ai.6917aff: Tasks run a prompt on a schedule or trigger, so the work is done before you ask.
 slackbot-ai.6988b16: Reconnect
 slackbot-ai.6a3c2f0: Ask Slackbot: {prompt}
@@ -34599,6 +34617,8 @@ slackbot_nux_carousel.f995b13: Added to your todo list
 slackbot_yearbook.09ca55c: Share
 slackbot_yearbook.170725a: Replay 2026 didn’t load
 slackbot_yearbook.19eaf1a: Shared your Replay 2026 card
+slackbot_yearbook.1ce77bf: You’ve reached your task limit. Pause or delete a task, then try again.
+slackbot_yearbook.21c773a: Your Friday recap is still being set up. Try again when it’s done.
 slackbot_yearbook.23c9aa1: Add a message, if you’d like.
 slackbot_yearbook.2ccd34b: There was a problem sharing your card. Try again.
 slackbot_yearbook.3a498d6: Sharing card
@@ -34611,11 +34631,17 @@ slackbot_yearbook.6403f2b: New
 slackbot_yearbook.66e992a: Close Replay 2026
 slackbot_yearbook.677aa14: Replay 2026
 slackbot_yearbook.73be182: There was a problem making your card. Try again.
+slackbot_yearbook.8508a50: Your Morning briefing is set up. You’ll get one every weekday morning.
+slackbot_yearbook.a0a7a24: Your Morning briefing is still being set up. Try again when it’s done.
+slackbot_yearbook.a851bfc: That can’t be set up from Replay 2026.
 slackbot_yearbook.b424b98: Made with AI from your public messages. Only you can see this unless you share it.
-slackbot_yearbook.bdaf1ec: P1
+slackbot_yearbook.c14f612: That’s still being set up.
+slackbot_yearbook.c54af05: That task is paused. Resume the task to run it again.
+slackbot_yearbook.c877ed0: There was a problem setting that up. Try again.
 slackbot_yearbook.cef2fe0: Try Again
 slackbot_yearbook.e0def02: Message (optional)
 slackbot_yearbook.e2574e9: Remove Replay 2026 from sidebar
+slackbot_yearbook.eeac046: Your Friday recap is set up. You’ll get one every Friday.
 slackforce.0007f12: At least one stage is required.
 slackforce.0021d9f: Reload activity
 slackforce.00bc0f9: Show All Open Tasks
@@ -38267,7 +38293,6 @@ trials.eb0d3d8: On a free, 30 day trial. Cancel anytime - we’ll email you 3 da
 trials.f0b81df: Unlimited message history
 trials.f20a422: Paid feature
 trials.f3b218b: PRO
-trials.f402d1a: 1:1 external messages
 trials.f4f8c9e: You tried it all!
 trials.f729d44: No credit card required.
 trials.fd92135: Business+ includes AI-powered Slackbot
@@ -38678,7 +38703,6 @@ view.0da0106: Conversation with {imMemberName} summary on {startDate}
 view.0e85749: Customer
 view.0e8e35d: DMs
 view.100a84d: There’s a policy that doesn’t allow you to message this group.
-view.107eb3f: Couldn’t split these pages. Try again.
 view.10a47da: What’s New
 view.1101582: Help Center
 view.12b71c3: Summary
@@ -38716,6 +38740,7 @@ view.2eb56be: Sources
 view.2f9a86c: {count, plural, =1 {# person} other {# people}}
 view.30baa24: Folder
 view.33d3063: Waiting
+view.33e15d0: Contains
 view.362e018: ⌘ Opt Click
 view.36b680b: Your guide to using Slack
 view.3857d09: Related Threads List
@@ -38785,7 +38810,6 @@ view.6da13ad: Source
 view.6e6a6f2: Other
 view.6ea6301: Org units
 view.6ef62ba: Split View
-view.6fac1b7: Not the same
 view.7094101: Channel Files
 view.70f8bb9: Home
 view.732f940: Your two organizations are no longer connected.
@@ -41425,7 +41449,6 @@ workspace_apps_manage.1552372: Text before the key
 workspace_apps_manage.159aaa9: How to add the agent
 workspace_apps_manage.159f532: Fix the JSON under Advanced before going on.
 workspace_apps_manage.15a5204: This agent’s card asks each user to sign in, so the agent may refuse requests made another way.
-workspace_apps_manage.15bf856: Paste the card
 workspace_apps_manage.161ba97: Starts each conversation with
 workspace_apps_manage.1631340: Key saved
 workspace_apps_manage.1645ea9: Slack hasn’t seen this agent reply yet. Add it anyway?
@@ -41554,7 +41577,6 @@ workspace_apps_manage.44ff383: Send information to these domains:
 workspace_apps_manage.452ce9e: Post messages
 workspace_apps_manage.4579a59: Sends client credentials in the request header
 workspace_apps_manage.45deb1f: The agent didn’t answer in time. Try again, or check that it’s running.
-workspace_apps_manage.4616ce6: Choose a method
 workspace_apps_manage.46a9a71: Enter the name of the header the key goes in.
 workspace_apps_manage.46e4e49: The agent won’t see earlier messages. Slack sends each one on its own. To change that, edit the setup under Advanced.
 workspace_apps_manage.472aa81: No agent card at this URL.
@@ -41768,14 +41790,12 @@ workspace_apps_manage.958c084: Read mentions
 workspace_apps_manage.966eaca: Request Anyway
 workspace_apps_manage.9707fc9: The agent answered, but not in a form Slack could read. Check Details to see what came back.
 workspace_apps_manage.97523a0: Couldn’t save the OAuth client, so the agent wasn’t added. Try again.
-workspace_apps_manage.97946ec: Reads the card and may connect the agent.
 workspace_apps_manage.979bb1a: Token URL
 workspace_apps_manage.97b0a0d: Ready to connect. Each person signs in with their own account the first time they use this agent.
 workspace_apps_manage.983095c: Marketplace
 workspace_apps_manage.9884cf5: Guests can’t add agents to this workspace.
 workspace_apps_manage.98a7151: API description
 workspace_apps_manage.993442e: For an API that expects a word like Token before the key.
-workspace_apps_manage.99ced43: JSON from your agent platform
 workspace_apps_manage.9a4030d: Enter the client ID.
 workspace_apps_manage.9a46607: This is how people see the agent in Slack. You can change it later.
 workspace_apps_manage.9b0e724: Slack AI drafted this from what you described. Check it and change what isn’t right.
@@ -41999,7 +42019,6 @@ workspace_apps_manage.f29b44f: Slack has sent too many requests to agents. Try a
 workspace_apps_manage.f2a0aa3: The agent’s address must be a public https URL.
 workspace_apps_manage.f3ff189: Trusted agent hosts
 workspace_apps_manage.f4ce68d: Can’t reach agent
-workspace_apps_manage.f52d98b: Access information
 workspace_apps_manage.f6b5a81: Go to Sign In
 workspace_apps_manage.f6bb52e: Where do I find the agent card JSON? <a>Learn more</a>
 workspace_apps_manage.f6fab23: Password saved
