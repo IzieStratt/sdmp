@@ -140,8 +140,19 @@ function componentProps(js, name) {
 }
 // Components that render blocks but are usually in another chunk than their registration (lazy blocks, prototype candidates).
 const COMPONENT_NAME = /^[A-Z]\w*(?:Block|Card|Button|Diff|Prototype|Picker|Impl|Embed|Results|Decorator)$/;
+// The type is usually a string, but some renderers name it through the client's block-type enum ({type:a.WP.question,...}, whose
+// keys are the type names) or a variable set just before (et="rich_text_file",en=M({type:et,...})). Resolve both, or skip.
+function registryType(js, at, raw) {
+  if (raw.startsWith('"')) return raw.slice(1, -1);
+  if (raw.includes('.')) { const parts = raw.split('.'); return parts.length >= 3 && /^[a-z][a-z0-9_]*$/.test(parts.at(-1)) ? parts.at(-1) : null; } // module.Enum.key, not e.type
+  const def = [...js.slice(Math.max(0, at - 2000), at).matchAll(new RegExp(`[ ,;{(]${raw.replace(/\$/g, '\\$')}="([a-z][a-z0-9_]*)"`, 'g'))].pop();
+  return def ? def[1] : null;
+}
 export function scanBlockRegistry(js, add) {
-  for (const m of js.matchAll(/\{type:"([a-z_]+)",component:\(\)=>([\w$.]+)/g)) {
+  for (const r of js.matchAll(/\{type:("[a-z_]+"|[\w$]+(?:\.[\w$]+)*),component:\(\)=>([\w$.]+)/g)) {
+    const type = registryType(js, r.index, r[1]);
+    if (!type) continue;
+    const m = [r[0], type, r[2]];
     add(`registered: ${m[1]}`);
     const props = componentProps(js, m[2]);
     if (props?.length) add(`fields: ${m[1]}: ${props.join(', ')}`);
