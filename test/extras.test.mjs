@@ -79,3 +79,13 @@ test('extras: message schema fields from the validator pointers', async () => {
   const few = new Set(); scanMessageFields('"#/a/properties/attachments/type","#/a/properties/ts/type"', (v) => few.add(v));
   assert.equal(few.size, 0);
 });
+
+test('block registry: types named through the block-type enum or a variable', () => {
+  const js = 'let o=s.lazy(async()=>({default:(await n.e("ask-user-question-block").then(n.bind(n,"wtTX"))).AskUserQuestionBlock})),'
+    + 'QuestionBlockLazy=e=>(0,r.jsx)(s.Suspense,{fallback:null,children:(0,r.jsx)(o,{...e})}),l=(0,n("hMmx").R)()({type:a.WP.question,component:()=>QuestionBlockLazy,processProps:e=>({})});'
+    + 'et="rich_text_file",en=M({type:et,component:()=>g.Z,processProps:wrapElement});'
+    + 'x=M({type:q,component:()=>h.Z});y=M({type:a.WP.FOO,component:()=>h.Z});z=M({type:e.type,component:()=>h.Z});';
+  const x = extractExtras(js); extractExtras('function AskUserQuestionBlock({blockId:e,questions:t,submitted:l,answers:d,answeredBy:h}){return null}', x);
+  assert.deepEqual(finishBlockRegistry([...x['block-registry']]).sort(), [
+    'fields: question: questions, submitted, answers, answered_by', 'registered: question', 'registered: rich_text_file']);
+});

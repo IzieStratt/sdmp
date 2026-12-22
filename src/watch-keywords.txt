@@ -17,3 +17,5 @@ taskRuns|taskToolApprovals|channelTasks|slackbot\.tasks|agent_?tasks?|AgentTask
 # Forwarding and message-link unfurls (experiments, components, redux, flags, chat.shareMessage, message-fields). Nesting and the two-level render limit are written up at
 # vs.izie.top/redocumented/docs/methods/chat.md (under chat.shareMessage)
 forward(ed|ing)?_?(message|msg|dialog)|(message|msg)_?forwarding|_forwards\b|forwards?_keybinding|share_?message|(?<!work_object_)msg_?unfurl|is_forwarded
+# Question block (type "question", prototype candidate ask_user_question). Client behaviour beyond Slack's docs is at vs.izie.top/redocumented/docs/block-kit.md
+ask_?user_?question|^registered: question$|^fields: question:
