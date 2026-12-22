@@ -2201,6 +2201,7 @@ proto.salesforce.IntegrationAuthCache: 11 sandbox bool
 proto.salesforce.IntegrationAuthCache: 12 steam_type string
 proto.salesforce.IntegrationAuthCache: 13 next string
 proto.salesforce.IntegrationAuthCache: 14 url_root string
+proto.salesforce.IntegrationAuthCache: 15 pkce_code_verifier string
 proto.salesforce.IntegrationAuthCache: 2 link_site bool
 proto.salesforce.IntegrationAuthCache: 3 return_org_info bool
 proto.salesforce.IntegrationAuthCache: 4 auto_connect bool
@@ -3116,10 +3117,15 @@ proto.section.Section.ContentLinkUnfurlCard: 7 incomplete bool
 proto.section.Section.ContentLinkUnfurlCard: 8 is_placeholder bool
 proto.section.Section.ContentLinkUnfurlCard: 9 placeholder_metadata message
 proto.section.Section.ContentList:
+proto.section.Section.ContentMermaid.PreviewImages.Size:
+proto.section.Section.ContentMermaid.PreviewImages.Size: 1 width uint32
+proto.section.Section.ContentMermaid.PreviewImages.Size: 2 height uint32
 proto.section.Section.ContentMermaid.PreviewImages:
 proto.section.Section.ContentMermaid.PreviewImages: 1 source_hash string
 proto.section.Section.ContentMermaid.PreviewImages: 2 slack_file_id_light_mode string
 proto.section.Section.ContentMermaid.PreviewImages: 3 slack_file_id_dark_mode string
+proto.section.Section.ContentMermaid.PreviewImages: 4 size_light_mode message
+proto.section.Section.ContentMermaid.PreviewImages: 5 size_dark_mode message
 proto.section.Section.ContentMermaid:
 proto.section.Section.ContentMermaid: 1 source string
 proto.section.Section.ContentMermaid: 2 preview_images message
@@ -3442,6 +3448,8 @@ proto.teams.CompanyStub: 20 read_only bool
 proto.teams.CompanyStub: 21 salesforce_data_configure_config enum
 proto.teams.CompanyStub: 22 salesforce_data_refresh_config enum
 proto.teams.CompanyStub: 23 block_content_changes bool
+proto.teams.CompanyStub: 24 offboarding_policy_company_id string
+proto.teams.CompanyStub: 25 admin_initiated_freeze bool
 proto.teams.CompanyStub: 3 domain string
 proto.teams.CompanyStub: 4 home_url string
 proto.teams.CompanyStub: 5 member_count int32
