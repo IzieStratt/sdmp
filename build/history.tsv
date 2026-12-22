@@ -2267,6 +2267,7 @@ ai-features	skill_mcp_recommendation_auth	2026-11-10
 ai-features	skill_menu_canvas	2026-11-10		
 ai-features	skill_menu_detail	2026-11-10		
 ai-features	skill_name	2026-11-10		
+ai-features	skill_not_deployed	2026-12-22		
 ai-features	skill_not_found	2026-12-02		
 ai-features	skill_overflow_menu	2026-11-10		
 ai-features	skill_permalink	2026-11-10		
@@ -13110,7 +13111,9 @@ api-methods	salesHome.admin.setDatasourceId	2026-10-19
 api-methods	salesHome.admin.setObjectMappings	2026-10-19		
 api-methods	salesHome.admin.setSuggestedListViews	2026-10-19		
 api-methods	salesHome.admin.validateEmails	2026-10-19		
+api-methods	salesHome.attentionPreferences.addPrioritizedRecord	2026-12-22		
 api-methods	salesHome.attentionPreferences.get	2026-12-19		
+api-methods	salesHome.attentionPreferences.removePrioritizedRecord	2026-12-22		
 api-methods	salesHome.attentionPreferences.set	2026-12-19		
 api-methods	salesHome.auth.list	2026-10-19		
 api-methods	salesHome.dealWinCelebrations.get	2026-10-19		
@@ -14889,7 +14892,9 @@ api-methods-upstream	salesHome.admin.setDatasourceId	2026-11-10
 api-methods-upstream	salesHome.admin.setObjectMappings	2026-11-10		
 api-methods-upstream	salesHome.admin.setSuggestedListViews	2026-11-10		
 api-methods-upstream	salesHome.admin.validateEmails	2026-11-10		
+api-methods-upstream	salesHome.attentionPreferences.addPrioritizedRecord	2026-12-22		
 api-methods-upstream	salesHome.attentionPreferences.get	2026-12-19		
+api-methods-upstream	salesHome.attentionPreferences.removePrioritizedRecord	2026-12-22		
 api-methods-upstream	salesHome.attentionPreferences.set	2026-12-19		
 api-methods-upstream	salesHome.auth.list	2026-11-10		
 api-methods-upstream	salesHome.dealWinCelebrations.get	2026-11-10		
@@ -31167,6 +31172,8 @@ components	PrimitiveWorkflowSegmentList	2026-10-23
 components	PrimitiveWorkflowSettings	2026-10-23		
 components	PrimitiveWorkflowTitleDialog	2026-10-23		
 components	PrioritiesSlide	2026-10-23		
+components	PrioritizedRecordRow	2026-12-22		
+components	PrioritizedRecordsModal	2026-12-22		
 components	PriorityCard	2026-10-23		
 components	PriorityChannelsEmptyState	2026-10-23		
 components	PriorityErrorToast	2026-10-23		
@@ -31868,6 +31875,7 @@ components	ResendInviteModalContent	2026-10-23
 components	ResetButton	2026-10-23		
 components	ResetFiltersButton	2026-12-14		
 components	ResetSlackbotRulesDialog	2026-12-14		
+components	ReskinOnboardingProgressProvider	2026-12-22		
 components	ReskinnedSetupViewContent	2026-12-14		
 components	ResolutionsCard	2026-12-14		
 components	ResolveDraftButtons	2026-10-23		
@@ -34422,6 +34430,7 @@ components	StepPlansCompareContent	2026-10-23
 components	StepPlansComparison	2026-10-27		
 components	StepPlansContent	2026-10-23		
 components	StepPlansPaidForwardCard	2026-10-23		
+components	StepPlansReskinned	2026-12-22		
 components	StepPlansRightSection	2026-10-23		
 components	StepPreview	2026-10-23		
 components	StepPreviewLoading	2026-10-23		
@@ -37321,6 +37330,7 @@ components	renderListItems	2026-10-23
 components	renderListViewRow	2026-12-14		
 components	renderLists	2026-11-03		
 components	renderLoadFailureNote	2026-12-16		
+components	renderLoaded	2026-12-22		
 components	renderLoader	2026-10-23		
 components	renderLoading	2026-10-23		
 components	renderLoadingToken	2026-12-14		
@@ -37445,6 +37455,7 @@ components	renderReadMore	2026-10-23	2026-12-13	2026-12-14
 components	renderRecapIcon	2026-10-23		
 components	renderRecaptchaLink	2026-10-23		
 components	renderRecipientSection	2026-10-23		
+components	renderRecord	2026-12-22		
 components	renderRecordDeltaValue	2026-10-23		
 components	renderRedesignedMetadataChangeText	2026-10-23		
 components	renderRedesignedRenameText	2026-12-14		
@@ -41499,7 +41510,7 @@ enums	HIGH=0.5	2026-10-23
 enums	HIGH=0.7	2026-10-23		
 enums	HIGH=high	2026-10-21		
 enums	HIGHLIGHT=highlight	2026-10-23	2026-11-05	2026-11-05
-enums	HIGHLIGHTED=highlighted	2026-10-21	2026-11-05	2026-11-05
+enums	HIGHLIGHTED=highlighted	2026-10-21		
 enums	HINT=hint	2026-10-23		
 enums	HISTORY=history	2026-10-21		
 enums	HISTORY=menucategory-history	2026-10-23		
@@ -42164,7 +42175,7 @@ enums	LIST_SHARE_DIALOG_SPEEDBUMP=list_share_dialog_speedbump	2026-10-21
 enums	LIST_SHARE_ITEM_SPEEDBUMP=ListShareItemSpeedBump	2026-10-21		
 enums	LIVE=live	2026-10-23		
 enums	LIVE_BACK_BUFFER_REACHED=hlsLiveBackBufferReached	2026-10-21		
-enums	LOADING=link-inspector-loading	2026-10-21	2026-11-05	2026-11-05
+enums	LOADING=link-inspector-loading	2026-10-21		
 enums	LOAD_DOCUMENT=load_document	2026-10-21		
 enums	LOAD_ELEMENT=load_element	2026-10-21	2026-11-03	2026-11-04
 enums	LOB_LOG_ACTIVITY_DISCARD_MODAL=log_activity_discard_modal	2026-10-21		
@@ -42425,7 +42436,7 @@ enums	NAV_SEARCH=nav_search	2026-10-21
 enums	NETWORK=network	2026-10-23	2026-11-05	2026-11-05
 enums	NET_LOG=menuitem-net-log	2026-10-23		
 enums	NEVER=NEVER	2026-10-23		
-enums	NEW=new-link	2026-10-21	2026-11-05	2026-11-05
+enums	NEW=new-link	2026-10-21		
 enums	NEW_AGENT_SESSION=NewAgentSession	2026-10-21		
 enums	NEW_BADGE=new_badge	2026-10-21		
 enums	NEW_CANVAS=menuitem-new-canvas	2026-10-23		
@@ -45761,6 +45772,7 @@ error-codes	invalid_response	2026-12-02
 error-codes	invalid_role_id	2026-11-10		
 error-codes	invalid_salesforce_agent_user_id	2026-11-10		
 error-codes	invalid_salesforce_org	2026-11-10		
+error-codes	invalid_schedule	2026-12-22		
 error-codes	invalid_schema	2026-11-10		
 error-codes	invalid_scope	2026-11-10		
 error-codes	invalid_scopes	2026-11-10		
@@ -45974,7 +45986,7 @@ error-codes	no_permission	2026-11-10
 error-codes	no_permissions_discovery	2026-12-12		
 error-codes	no_perms	2026-11-10		
 error-codes	no_pin	2026-11-30		
-error-codes	no_recent_login	2026-11-10		
+error-codes	no_recent_login	2026-11-10	2026-12-21	2026-12-22
 error-codes	no_self_vip	2026-11-10		
 error-codes	no_serializable_content	2026-11-10		
 error-codes	no_slackbot_dm	2026-12-16		
@@ -46108,7 +46120,7 @@ error-codes	parent_with_link	2026-11-10
 error-codes	parse_error	2026-11-10		
 error-codes	parse_failed	2026-12-16		
 error-codes	partial_failure	2026-11-10		
-error-codes	passkey_admin_not_enabled	2026-11-10		
+error-codes	passkey_admin_not_enabled	2026-11-10	2026-12-21	2026-12-22
 error-codes	pending	2026-11-10		
 error-codes	permission_denied	2026-11-10		
 error-codes	permissions_failed_to_update	2026-11-10		
@@ -46188,7 +46200,7 @@ error-codes	regional_routing_preflight_failed	2026-11-10
 error-codes	related_object_field	2026-11-10		
 error-codes	reminder_limit_reached	2026-11-10	2026-11-12	2026-11-12
 error-codes	remote_service_call_failed	2026-11-10		
-error-codes	removal_in_progress	2026-11-11		
+error-codes	removal_in_progress	2026-11-11	2026-12-21	2026-12-22
 error-codes	reply_check_failed	2026-12-10		
 error-codes	reply_streaming	2026-12-10		
 error-codes	report_missing_contents	2026-12-17		
@@ -46269,6 +46281,7 @@ error-codes	skill_built_for_other_agent	2026-12-18
 error-codes	skill_enabled_for_other_agent	2026-12-03		
 error-codes	skill_is_auto_enabled	2026-11-10		
 error-codes	skill_lookup_failed	2026-12-13		
+error-codes	skill_not_deployed	2026-12-22		
 error-codes	skill_not_found	2026-12-02		
 error-codes	skill_support_disabled	2026-11-10		
 error-codes	slack_connect_blocked_file_type	2026-11-10		
@@ -46389,6 +46402,7 @@ error-codes	too_many_people	2026-12-01
 error-codes	too_many_pins	2026-11-10		
 error-codes	too_many_quotes	2026-11-10		
 error-codes	too_many_reactions	2026-11-10		
+error-codes	too_many_recipients	2026-12-22		
 error-codes	too_many_requests	2026-11-10		
 error-codes	too_many_role_scopes	2026-11-10		
 error-codes	too_many_shares	2026-12-01		
@@ -46455,6 +46469,8 @@ error-codes	unsupported_object	2026-11-10
 error-codes	unsupported_object_type	2026-11-10		
 error-codes	unsupported_parameter_type	2026-11-10		
 error-codes	unsupported_source	2026-11-10		
+error-codes	unsupported_surface	2026-12-22		
+error-codes	unsupported_target	2026-12-22		
 error-codes	unsupported_task	2026-11-10		
 error-codes	unsupported_text	2026-12-16		
 error-codes	unsupported_trigger_type	2026-11-10		
@@ -51653,7 +51669,7 @@ feature-access	content_flagging__access	2026-11-20
 feature-access	discoverable_channels__access	2026-11-10		
 feature-access	discovery_api__access	2026-11-10		
 feature-access	discovery_api_addon__access	2026-11-10		
-feature-access	email_domain_restrictions__access	2026-12-10	2026-12-11	2026-12-12
+feature-access	email_domain_restrictions__access	2026-12-10		
 feature-access	enterprise_admin_roles__access	2026-12-10		
 feature-access	enterprise_channel_properties__access	2026-11-10		
 feature-access	enterprise_managed_auth__access	2026-11-10		
@@ -68581,6 +68597,7 @@ redux	unknown:updateSlackCrmTipsStateMachine	2026-12-17
 redux	unknown:updateStalledStatus	2026-12-18		
 redux	unknown:updateTaskV2	2026-12-14		
 redux	unknown:updateTaskV2Label	2026-12-15	2026-12-15	2026-12-16
+redux	unknown:updateTcOnboardingReskinStateMachine	2026-12-22		
 redux	unknown:updateViews	2026-12-17		
 redux	unknown:uploadFilesToCollection	2026-12-16		
 redux	unknown:uploadMeetingRecording	2026-12-14		
@@ -69946,6 +69963,7 @@ trace-spans	span: canvas:client-creator-promise	2026-11-10
 trace-spans	span: canvas:crdt-engine-first-document-wait	2026-11-10		
 trace-spans	span: canvas:crdt-plain-content	2026-11-10		
 trace-spans	span: canvas:create-canvas	2026-11-10		
+trace-spans	span: canvas:deferred-init-fetch	2026-12-22		
 trace-spans	span: canvas:doc-embed	2026-11-10		
 trace-spans	span: canvas:embed-render	2026-11-10		
 trace-spans	span: canvas:fetch-latest-in-flight-timeout	2026-11-20		
