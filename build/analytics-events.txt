@@ -19,6 +19,7 @@ action: delete
 action: error_alert
 action: impression
 action: open
+action: remove
 action: show_all_workspaces_button
 action: update
 component: CHANNEL_HEADER
@@ -450,7 +451,6 @@ component: remove_workspaces_modal
 component: remove_workspaces_picker_modal
 component: request_to_purchase_biz_plus_feature_trial_slackbot_message
 component: request_to_purchase_biz_plus_slackbot_message
-component: request_to_purchase_upvote_slackbot_message
 component: resurrected_user_welcome_new_teammates
 component: resurrected_user_welcome_personal_activity
 component: resurrected_user_welcome_sidebar_entry_cta
@@ -1135,7 +1135,6 @@ element: ai_feedback_button_negative
 element: ai_feedback_button_positive
 element: ai_search_push_sampling_search_query_cta
 element: ai_search_push_sampling_upgrade_cta
-element: ai_search_push_sampling_upvote_coachmark
 element: ai_search_sample_manage_access_toast
 element: ai_step_knowledge_source_add_menu
 element: ai_step_knowledge_source_removed
@@ -2669,10 +2668,8 @@ element: report_user_profile
 element: report_video
 element: request_access
 element: request_biz_plus_compare_plans_cta
-element: request_biz_plus_compare_plans_upvote_cta
 element: request_biz_plus_feature_trial_cta
 element: request_biz_plus_upgrade_cta
-element: request_biz_plus_upgrade_upvote_cta
 element: request_license
 element: request_license_approval_access_level
 element: request_license_approval_confirm
@@ -3477,7 +3474,6 @@ entry_point: agent_mcp_deep_link
 entry_point: agent_private_mention
 entry_point: agentic_sidebar_slackbot_peek
 entry_point: agents_peek
-entry_point: ai_search_push_sampling_summary_banner
 entry_point: ai_summary_trial_awareness_banner
 entry_point: all_unreads_command
 entry_point: analytics_messages_and_files_timeseries
@@ -3850,6 +3846,7 @@ entry_point: slack_connect_straight_to_paid_modal_cta
 entry_point: slack_connect_trial_offer_modal
 entry_point: slack_connect_upgrade_to_invite
 entry_point: slackbot-ai-button
+entry_point: slackbot-ai-button-voice
 entry_point: slackbot-omni-coachmark
 entry_point: slackbot_ai
 entry_point: slackbot_ai_dm_upgrade_banner
@@ -3857,7 +3854,6 @@ entry_point: slackbot_ai_out_of_samples_roadblock
 entry_point: slackbot_ai_paywall_landing
 entry_point: slackbot_ai_sampling_paywall_zero_state
 entry_point: slackbot_ai_sampling_upgrade_nudge_preview_tag
-entry_point: slackbot_ai_sampling_upsell_coachmark
 entry_point: slackbot_ai_upgrade_paywall
 entry_point: slackbot_convert_thread_toast
 entry_point: slackbot_explore_my_trial
@@ -4213,6 +4209,7 @@ step: data_table_header_export_csv_modal_close
 step: data_table_header_export_csv_modal_export_clicked
 step: decorate_general_random_entry_point
 step: decorated_default_channel
+step: delete
 step: dm_message_nudge
 step: dms_tab_filter_by_all
 step: dms_tab_filter_by_external

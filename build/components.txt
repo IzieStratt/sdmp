@@ -611,6 +611,8 @@ AgenticBrowseAndFindViewComponent
 AgenticChannelListColumn
 AgenticClient
 AgenticCreateMenu
+AgenticEditDiscardPopover
+AgenticEditSaveButton
 AgenticIaFeedbackModal
 AgenticIANav
 AgenticIANavContent
@@ -1456,6 +1458,7 @@ BaseChannelEmailAddressesDomainAllowlist
 BaseChannelInfo
 BaseChannelInviteModalComponent
 BaseChannelLink
+BaseChannelList
 BaseChannelMgmtCreatedBy
 BaseChannelMgmtUserCell
 BaseChannelName
@@ -1619,6 +1622,7 @@ BaseFontIcon
 BaseFooter
 BaseForeword
 BaseFormatTextWithHighlightMarkers
+BaseFormatTextWithHighlightWords
 BaseForYouEmptyState
 BaseFullLengthList
 BaseGenerateInsightsCoachmark
@@ -1828,6 +1832,7 @@ BaseRenameChannelModal
 BaseResizer
 BaseRevokePublicUrlDialog
 BaseRichText
+BaseRimetoProfileCelebrationAnimation
 BaseRowContainer
 BaseSalesforceAppListViewBrowser
 BaseSalesforceConnectedUserOrgRow
@@ -4949,7 +4954,7 @@ FolderItem
 FolderItemAddedMessage
 FolderListDraggableBookmark
 FolderMention
-FolderRow
+FolderRowContent
 FoldersOrganizedMessage
 FolderTabDragOverlay
 FolderTabView
@@ -4988,7 +4993,6 @@ formatSender
 FormattedHuddleTopic
 FormattedTimestamp
 FormatTextWithEmoji
-FormatTextWithHighlightWords
 FormatTextWithVariableTokens
 formatTruncatedObjectList
 formatValue
@@ -5521,6 +5525,7 @@ GptLiveViewContextPill
 GptLiveVoiceExperience
 GptLiveVoiceMenu
 GptLiveVoiceNuxModal
+GptLiveVoicePill
 GradientsCheckbox
 GradientText
 GrantAccessError
@@ -7193,6 +7198,7 @@ MergedByText
 MermaidCardActions
 MermaidPicturePending
 MermaidPicturePendingAnnouncement
+MermaidPictureSkeleton
 MermaidPreviewPicture
 MermaidScreenReaderSource
 Message
@@ -9150,8 +9156,6 @@ renderCountStatus
 renderCreatedDate
 renderCreatorFilter
 renderCsvTsvViewer
-renderCTA
-renderCtaButton
 renderCustomComingSoonTag
 renderCustomFilter
 renderCustomIconBadgeElement
@@ -9450,7 +9454,6 @@ renderProvider
 renderProviderIcon
 renderPublishErrorAlert
 renderPullRequestsFilter
-renderQuipTitle
 renderRadioGroup
 renderRadioRows
 renderRadios
@@ -9818,7 +9821,6 @@ RimetoOrgChartHeader
 RimetoProfileActionRow
 RimetoProfileBio
 RimetoProfileCelebration
-RimetoProfileCelebrationAnimation
 RimetoProfileContactInfoField
 RimetoProfileCurrentLocation
 RimetoProfileFace
@@ -10257,7 +10259,6 @@ SearchSummaryLoadingState
 SearchSummaryRedesignHeader
 SearchSummarySamples
 SearchSummarySamplesOmniswitcherBanner
-SearchSummarySamplesUpvoteCoachmark
 SearchSummaryScrollPill
 SearchSummarySourceSelectButton
 SearchSummarySourceSelectOverlay
@@ -11306,7 +11307,7 @@ SkillExamplePromptInput
 SkillFieldCaption
 SkillFilesAddMenu
 SkillFilesFolderList
-SkillFilesPanel
+SkillFilesPanelContent
 SkillFilesTabs
 SkillFilesTree
 SkillFilesUnsupportedAlert
@@ -11463,9 +11464,11 @@ SlackbotAiSkillSetShareCard
 SlackbotAiSkillsExploreModal
 SlackbotAiSkillsExploreView
 SlackbotAiSkillsTabView
+SlackbotAiSkillsView
 SlackbotAiSkillTryPromptCard
 SlackbotAiStaticUpgradePaywall
 SlackbotAiStreamConnectionInterruptedError
+SlackbotAiTasksView
 SlackbotAiThreadZeroState
 SlackbotAiThreadZeroStatePromptCards
 SlackbotAiUpgradePaywall
@@ -11527,6 +11530,7 @@ SlackbotInChannelsCoachmarkHero
 SlackbotInChannelsSettingsRow
 SlackbotLandingHistoryPanel
 SlackbotLandingTabs
+SlackbotLandingViewPanel
 SlackbotMark
 SlackbotMeetSlackbotLanding
 SlackbotMemberProfilePrompts
@@ -11562,6 +11566,7 @@ SlackbotPeekEmptyState
 SlackbotPeekFullAgenda
 SlackbotPeekOpenInSplitView
 SlackbotPeekPrepButton
+SlackbotPeekStartVoice
 SlackbotPeekThreadRow
 SlackbotPeekThreadTitle
 SlackbotPeekTodayLink
@@ -11620,6 +11625,7 @@ SlackbotSuggestedPromptsMenu
 SlackbotSuggestedPromptsPopover
 SlackbotSynthViewHeader
 SlackbotTabEducationCoachmark
+SlackbotTabPeekView
 SlackbotTabRailIcon
 SlackbotTaskCard
 SlackbotTasksEmptyState
@@ -11627,6 +11633,7 @@ SlackbotTeaser
 SlackbotThinkingAvatar
 SlackbotThreadFooter
 SlackbotThreadTitle
+SlackbotVoiceSplitButton
 SlackbotWelcomeMatContent
 SlackbotWelcomeMatRecentSessions
 SlackbotWelcomeMatRecentSessionsContent
@@ -12243,6 +12250,7 @@ SurfaceCommentsPanel
 SurfaceCommentThreadList
 SurfaceCommentThreadRow
 SurfaceEditHint
+SurfaceEditRefusedToast
 SurfaceIcon
 SurfaceListItem
 SurfaceOverflowActions
@@ -12397,6 +12405,7 @@ TaskV2CantSeeNote
 TaskV2CommentsTab
 TaskV2EventRow
 TaskV2Fields
+TaskV2FileCard
 TaskV2HandoffMessage
 TaskV2IssueRowBase
 TaskV2Labels
@@ -12431,7 +12440,6 @@ TbdConversation
 TbdProfileButton
 TbdProjectsView
 TbdRail
-TbdReportView
 TbdTaskModal
 TbdWikiView
 TeamBlurb
@@ -13537,6 +13545,7 @@ VerifyMcpToolsList
 VerifyMcpToolsPane
 VersionChangeTint
 VersionHistoryInfoBar
+VersionHistoryPanel
 VersionHistoryViewContext
 VersionHistoryViewProvider
 VersionRow

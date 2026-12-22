@@ -379,7 +379,7 @@ conversations.leave.recommendations: max_ts
 conversations.leave: channel
 conversations.list: exclude_archived, limit, types
 conversations.listPrefs: channel
-conversations.mark: channel, name, reason, ts
+conversations.mark: channel, reason, ts
 conversations.meetingnotes.getLock: channel
 conversations.meetingnotes.unlock: channel
 conversations.members: channel, limit
@@ -401,7 +401,7 @@ conversations.sharedInviteInfo: context, sig
 conversations.sharedInviteLinkCopied: invite_id
 conversations.teamConnections: channel
 conversations.threads.list: channel_id, cursor, limit
-conversations.unarchive: channel
+conversations.unarchive: channel, name
 conversations.updateDefaultState: channel_id, set_as_default
 conversations.updateTab: channel_id, data, id, label
 conversations.validateName: name, team_id
@@ -430,10 +430,13 @@ emailConnectorSelfServe.disconnect: provider
 emailConnectorSelfServe.emails.list: cursor, limit, provider, query
 emailConnectorSelfServe.importedEmails.list: channel_id, cursor, limit
 emails.info: emails
+emoji.add: alias_for, image, mode, name
 emoji.addCollection: collection_id
 emoji.collections.list: installed_only
 emoji.getInfo: name
+emoji.remove: name
 emoji.removeCollection: collection_id
+emoji.rename: name, new_name
 enterprise.apps.search: limit, query
 enterprise.auth.sso.rebind: user
 enterprise.channels.admin.listDefault: limit
@@ -542,7 +545,7 @@ folders.update: description, folder_id
 functions.get: function_ids
 functions.list: cursor, function_type, limit
 functions.shortcuts.copy: title, trigger_id, workflow_id
-functions.workflows.adminTasks.deploy: dry_run, skill_id
+functions.workflows.adminTasks.deploy: dry_run, max_attempts, schedule, skill_id
 functions.workflows.channelTasks.list: channel_id
 functions.workflows.channelTasks.register: trigger_id
 functions.workflows.collaborators.add: collaborator_ids, workflow_id
@@ -574,6 +577,7 @@ functions.workflows.steps.run: execution_data, function, inputs, step_function_i
 functions.workflows.steps.variables.schema.get: function_id, inputs, workflow_id
 functions.workflows.unpublish: workflow_id
 functions.workflows.update: description, icon_url, title, workflow_id
+functions.workflows.versions.list: limit, workflow_id
 gif.featured: limit
 gif.search: limit, query
 google.directory.groups.list: query

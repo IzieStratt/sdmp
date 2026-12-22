@@ -16,6 +16,7 @@ fields: mcp_app: service_type, executor_id, app_id, tool_name, tool_use_id, uri,
 fields: message_embed: team_id, channel, ts
 fields: page: file_id, fallback_text, app_id, has_ai_generated_content
 fields: plan: title, tasks, app_id
+fields: progress_bar: status, title, show_progress_summary, indicator, step_labels, error_text, retry_button, is_retry_loading, is_retry_error
 fields: prototype/agent_permissions_card: title, body, disclaimer, actions, icon, show_confirm_dialog, container_id
 fields: prototype/alert: text, level
 fields: prototype/answer_comparison: answers, child_blocks, is_generating, is_read_only
@@ -36,6 +37,7 @@ fields: prototype/suggested_prompts_button: text, prompt, privately, style, acce
 fields: prototype/tag: text, tag_style
 fields: prototype/today_item: child_blocks
 fields: prototype/widget: widget_id, title, status, created_by, cards, version, display_mode
+fields: question: questions, submitted, answers, answered_by, is_read_only, action_error, draft_key
 fields: related_automation_decorator: text
 fields: rich_text_header: elements, level
 fields: rich_text_list: elements, style, indent, border, offset, start, checked, checklist, no_border_top_cap, no_border_bottom_cap, _item_data
@@ -132,10 +134,13 @@ registered: password
 registered: plain_text
 registered: plain_text_input
 registered: plan
+registered: progress_bar
 registered: prototype
+registered: question
 registered: related_automation_decorator
 registered: rich_text
 registered: rich_text_divider
+registered: rich_text_file
 registered: rich_text_header
 registered: rich_text_input
 registered: rich_text_list

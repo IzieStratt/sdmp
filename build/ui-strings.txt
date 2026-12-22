@@ -636,7 +636,7 @@ $ {amount} USD
 :(B?(0,x.SR)(n,U):void 0)??
 :(F?(0,S.SR)(t,!1):void 0)??
 :(F?(0,x.SR)(t,O):void 0)??
-:(P?(0,S.SR)(t,!1):void 0)??
+:(R?(0,S.SR)(t,!1):void 0)??
 :(U?(0,w.SR)(i,B):void 0)??
 :(ad?(0,eD.SR)(ek,ao):void 0)??
 :(ad?(0,eO.SR)(eA,ac):void 0)??
@@ -2202,6 +2202,7 @@ Add-on available
 Add:
 Added
 Added \xb7 {type}
+Added a task for {deployedCount, plural, one {# person} other {# people}}
 Added by Slackbot
 Added by you
 Added by you ({count})
@@ -3835,6 +3836,7 @@ Assigned to
 Assigned to me
 Assigned to you
 Assigned to {names}
+Assigned to {people}
 Assignee
 Assignee format
 Assignee: Me
@@ -5458,6 +5460,7 @@ Change Settings
 Change Slack Plan
 Change Trigger
 Change Visibility
+Change \u201C{oldText}\u201D to \u201C{newText}\u201D
 Change a code task pull request state, as the person
 Change accepted
 Change access?
@@ -5550,6 +5553,7 @@ Changes apply to everyone on your team and update the available statuses and sta
 Changes apply to everyone on your team and update the available statuses on all lead and opportunity records.
 Changes couldn\u2019t be saved. Looks like there was a problem with your network connection.
 Changes from remote contained local hashes.
+Changes not loaded
 Changes rejected
 Changes requested
 Changes saved
@@ -5563,6 +5567,7 @@ Changes to {objectLabel} were saved
 Changes to {objectLabel} were saved. It can take up to an hour to see these updates.
 Changes to {possessiveMemberName} assignment saved
 Changes to {roleName} role saved
+Changes unavailable
 Changes were not saved. Try again in a few minutes.
 Changes will apply to upcoming events.
 Changes will only apply to new channels
@@ -5893,6 +5898,7 @@ Checkbox options
 Checkbox unchecked
 Checkboxes
 Checked
+Checking changes\u2026
 Checking cold boot navigation
 Checking file...
 Checking file\u2026
@@ -6473,6 +6479,7 @@ Close thread
 Close transcript
 Close trial tasks
 Close troubleshooting panel
+Close version history
 Close view
 Close window
 Close without adding anyone to this channel?
@@ -6680,6 +6687,9 @@ Comment {pinNumber} by {authorName}, unread
 Comment {pinNumber}, unread
 Commented text: {text}
 Comments
+Comments \xb7 {count, plural, other {# Open}}
+Comments \xb7 {count, plural, other {# Resolved}}
+Comments \xb7 {openCount, plural, other {# Open}} \xb7 {resolvedCount, plural, other {# Resolved}}
 Comments added to canvases
 Comments added to lists
 Comments are synced with GitHub
@@ -6693,6 +6703,9 @@ Comments on {recordName}
 Comments only
 Comments posted on this {itemType} will sync back to {productName}.
 Comments, {count, plural, =1 {# unread} other {# unread}}
+Comments: {count, plural, other {# open}}
+Comments: {count, plural, other {# resolved}}
+Comments: {openCount, plural, other {# open}}, {resolvedCount, plural, other {# resolved}}
 Commit a deferred saved clear whose undo toast is gone
 Commit a deferred, undoable saved-item clear
 Commit pending bulk clears before an item moves into a list they reach
@@ -7596,7 +7609,6 @@ Could not find layout table for layout table style contentPb
 Could not find list section container
 Could not find location for offset calculation. This is likely an unreachable location.
 Could not find parent window
-Could not find scroll parent for
 Could not find section
 Could not find section in document
 Could not find valid window-chrome element to inject into
@@ -7705,6 +7717,8 @@ Couldn\u2019t add new folder. The channel has the maximum number of tabs.
 Couldn\u2019t add skill. Please try again.
 Couldn\u2019t add the GitHub organization. Try again.
 Couldn\u2019t add the label. Try again.
+Couldn\u2019t add the task for {failedCount, plural, one {# person} other {# people}}
+Couldn\u2019t add the task for {failedCount} of {totalCount, plural, one {# person} other {# people}}
 Couldn\u2019t add the task. Try again.
 Couldn\u2019t add this agent. Check the URL and try again.
 Couldn\u2019t add this agent. Try again.
@@ -7920,6 +7934,7 @@ Couldn\u2019t load this server
 Couldn\u2019t load this skill. The link may have expired.
 Couldn\u2019t load this skill. Try again later.
 Couldn\u2019t load this skill\u2019s files.
+Couldn\u2019t load this task.
 Couldn\u2019t load this task. Try again later.
 Couldn\u2019t load this user group
 Couldn\u2019t load this view. Try again.
@@ -8353,6 +8368,7 @@ Create sidebar section
 Create snippet
 Create something new
 Create task
+Create tasks for everyone this skill is auto-enabled for?
 Create unlimited canvases
 Create user group
 Create variable
@@ -8442,6 +8458,7 @@ Creating project
 Creating record\u2026
 Creating skill set
 Creating subgraph rect for 
+Creating tasks\u2026
 Creating the link failed
 Creating window with features
 Creating your Google Drive file
@@ -8493,6 +8510,7 @@ Current Plan
 Current Trial
 Current Value
 Current document text
+Current draft
 Current plan
 Current quote {price}; 52-week low {low}; 52-week high {high}.
 Current trial
@@ -8676,7 +8694,6 @@ Daily active people
 Daily at 4:00 PM
 Daily at 9:00 AM
 Daily at end of day
-Daily at {time} {timezone}
 Daily between {startTime} and {endTime} {timezone}
 Daily briefing
 Daily in the afternoon
@@ -9140,6 +9157,7 @@ Deletes a file
 Deletes a scheduled custom status
 Deletes files uploaded for a forward that no message or draft took
 Deletes saved sign-ins and site data for every site. Open browsers can stay signed in, but won\u2019t save those sign-ins again. This can\u2019t be undone.
+Deletes the given custom emoji
 Deleting DB
 Deleting a list item
 Deleting file failed with error: {error}
@@ -9506,6 +9524,7 @@ Dismiss todo list
 Dismiss transcript generation prompt
 Dismiss trial countdown
 Dismiss updates
+Dismiss voice mode tip
 Dismiss window suggestion
 Dismiss {task}
 Dismiss {title}
@@ -10004,6 +10023,7 @@ Each person signs in to the agent\u2019s provider with their own account, and th
 Each person signs in with their own account
 Each person signs in with their own account.
 Each task gets a private code channel. Write your task in the input; the agent will ask if it needs you.
+Each task runs as that person, in their own DM with Slackbot.
 Each user signs in (OAuth 2.0)
 Each variable can have only one type. You can revisit and edit existing variables types anytime.
 Each variable in the JSON sent by your webhook has been assigned to a suggested matching Salesforce field, or needs your input to choose a field.
@@ -10013,6 +10033,7 @@ Earlier
 Earlier changes
 Earliest date created
 Earliest due date
+Earliest saved version
 Early access
 Early connection closed; discarding signaling task.
 Early exit due to previous failures
@@ -10997,11 +11018,8 @@ Every {interval} days
 Every {interval} months
 Every {interval} weeks
 Every {interval} years
-Every {repeatsEvery} days at {time} {timezone}
 Every {repeatsEvery} days between {startTime} and {endTime} {timezone}
-Every {repeatsEvery} months at {time} {timezone}
 Every {repeatsEvery} months between {startTime} and {endTime} {timezone}
-Every {repeatsEvery} years on {date} at {time} {timezone}
 Every {repeatsEvery} years on {date} between {startTime} and {endTime} {timezone}
 Every:
 Everyone
@@ -11036,6 +11054,7 @@ Everyone in the channel will be able to view the transcript.
 Everyone in the channel will be able to view this file once it\u2019s added as a tab.
 Everyone in the org sees the same currency, and all records use the same currency.
 Everyone in the organization
+Everyone in the user groups this skill is auto-enabled for gets a task on this schedule. You won\u2019t get one.
 Everyone in the workspace
 Everyone in the workspace who uses this agent will use your client ID and secret, so the agent has your app\u2019s access for everyone.
 Everyone in the workspace who uses this agent will use your key or password, so the agent acts as you for everyone.
@@ -11059,7 +11078,6 @@ Everyone must request to join a calendar huddle, including people in your org. A
 Everyone ready to start AI notes and transcription?
 Everyone ready to start AI notes?
 Everyone ready to start transcription?
-Everyone this skill is shared with gets a task on this schedule. You won\u2019t get one.
 Everyone who can post in the channel
 Everyone who can view this can see the queries behind its data.
 Everyone who has notifications that reference a re-mapped field will need to delete and recreate those notifications.
@@ -14109,6 +14127,7 @@ Hide Admin
 Hide Advanced Filters
 Hide CRM Pulse
 Hide Comment
+Hide Custom agents
 Hide DMs
 Hide DMs Tab
 Hide Drafts & sent
@@ -14235,6 +14254,7 @@ Historical meeting transcript. Recording has stopped.
 Historical messages help people find the information they need to get work done. Please check with your team before choosing to delete messages in this channel after {retentionDuration, plural, =1 {# day} other {# days}}.
 Historical snapshot \xb7 Adjusted for splits \xb7 Does not update
 History
+History & Artifacts
 History Navigation
 History through {day} \xb7 Closing price: {price}
 Hit Enter to add tag
@@ -14365,6 +14385,7 @@ How you want Slackbot to respond in this channel
 How you\u2019ll use Slack
 How your team uses {agent}
 Howdy!
+HtmlSurfaceIframe: an edit started on text other than the last pick
 HtmlSurfaceIframe: app-ui invoke rate limit exceeded, dropping
 HtmlSurfaceIframe: comment pin add ceiling reached, ignoring
 HtmlSurfaceIframe: ignored a surface-edit-commit that came with no user gesture
@@ -14857,6 +14878,7 @@ Import Workflow
 Import a list
 Import a markdown file
 Import a skill
+Import a workflow
 Import an email here so your team can weigh in before you reply.
 Import complete. Records added to the Sales Tracker.
 Import contacts from Google
@@ -16162,9 +16184,7 @@ Last activity
 Last activity date
 Last automation on
 Last chance to save {discountOfferPercent}%
-Last day of every month at {time} {timezone}
 Last day of every month between {startTime} and {endTime} {timezone}
-Last day of the month, every {repeatsEvery} months at {time} {timezone}
 Last day of the month, every {repeatsEvery} months between {startTime} and {endTime} {timezone}
 Last day of this offer
 Last day of your {productName} trial
@@ -16705,6 +16725,7 @@ Load all recently viewed lists
 Load app profiles into Redux
 Load apps actions and slash commands for the client
 Load apps.profile.check for the Agentforce members in a search result
+Load custom emoji data with a new search query
 Load emoji translations
 Load failed
 Load instance steps for activity tab
@@ -16870,6 +16891,7 @@ Loading suggestions
 Loading surface preview
 Loading surface\u2026
 Loading task output\u2026
+Loading task\u2026
 Loading tasks\u2026
 Loading the agent\u2026
 Loading the commits\u2019 changes
@@ -18662,7 +18684,6 @@ Month dd, yyyy
 Monthly
 Monthly active
 Monthly active people
-Monthly at {time} {timezone}
 Monthly between {startTime} and {endTime} {timezone}
 Monthly on the last day of the month
 Monthly on the {nthDay} Friday
@@ -20153,6 +20174,8 @@ No tasks assigned to you
 No tasks found
 No tasks in this list yet.
 No tasks match these filters.
+No tasks were created. This skill was turned off or isn\u2019t auto-enabled for any user groups anymore.
+No tasks were created. You don\u2019t have permission to automate this skill for others.
 No tasks yet
 No tasks yet.
 No team ID
@@ -20844,7 +20867,6 @@ Once imported, {leads} will be stored in Salesforce.
 Once included, it can\u2019t be undone.
 Once it joins, {agentName} can:
 Once it\u2019s connected, I\u2019ll show your day right here.
-Once on {date} at {time} {timezone}
 Once on {date} between {startTime} and {endTime} {timezone}
 Once removed users will no longer be able to create record channels associated with {countConfigs, plural, =1{this object} other{these objects}}.
 Once removed, you\u2019ll have to go through the whole process to add this domain again.
@@ -23046,6 +23068,7 @@ Published Automations
 Published setup
 Published to {workspaceName}
 Published workflows are created in Workflow Builder and made available to use in your workspace. Published integrations are installed from the App Directory and made available to use in your workspace. 
+Published {date}
 Publishing
 Puerto Rico
 Pull Quote
@@ -26384,6 +26407,7 @@ Selected entries contain errors.
 Selected items
 Selected journey
 Selected skills
+Selected text
 Selected version by {author}, {date} at {time}
 Selected welcome card image
 Selected workspaces
@@ -27420,6 +27444,7 @@ Show Call
 Show Channels in Activity
 Show Comment
 Show Conversation
+Show Custom agents
 Show Customize CRM object names saved toast
 Show DMs
 Show DMs, mentions, VIP activity, and other important updates from Activity as they arrive. Reactions aren\u2019t included.
@@ -27436,6 +27461,7 @@ Show More Pages
 Show More Skills
 Show More Tabs
 Show New Activity
+Show Older Versions
 Show Pinned
 Show Reply
 Show Resolved
@@ -28429,7 +28455,6 @@ Slackbot has responded. {context}
 Slackbot has sent the admin who started the migration a CSV file containing all un-migrated users you could use as a starting point.
 Slackbot has some cool new AI-powered capabilities, but they\u2019re only available on some paid plans.
 Slackbot has some cool new skills, but they\u2019re only available on some paid plans. Upgrade to use Slackbot\u2019s AI abilities.
-Slackbot has some cool new skills.
 Slackbot hasn\u2019t finished. These stay unread.
 Slackbot in channels
 Slackbot in channels is off. Turn on this connector for everyone to turn it back on.
@@ -28719,6 +28744,7 @@ Some tools in this MCP server require an agent to perform actions in Slack.
 Some types of records can\u2019t be viewed in Slack. To see this list, open it in Salesforce.
 Some updates couldn\u2019t be marked read. Try again.
 Some variables in this prompt aren\u2019t available for this trigger. They\u2019ll be removed when you save.
+Some versions couldn\u2019t be loaded.
 Some views are hidden when you start using Slack to help you focus on joining the conversation with your team.
 Some workflow apps weren\u2019t approved.
 Someone
@@ -28822,6 +28848,7 @@ Something went wrong while connecting Google Drive. Wait a few minutes, and then
 Something went wrong while converting this lead. Please try again.
 Something went wrong while converting this {lead} record. Please try again.
 Something went wrong while creating Google Sheet. Close and reopen template to try again.
+Something went wrong while creating the tasks, and some people may have gotten one anyway.
 Something went wrong while denying the mapping update: {errorMessage}
 Something went wrong while exporting this canvas. Try again.
 Something went wrong while generating your meeting notes.
@@ -29328,6 +29355,7 @@ Start typing to see results\u2026
 Start using Slack with your team
 Start voice ask
 Start voice mode
+Start voice mode in a new chat
 Start with Business+
 Start with Free
 Start with Free 30-Day Trial
@@ -30118,7 +30146,6 @@ Systemd Units
 TAG directive accepts exactly two arguments
 TBD client could not list report files
 TBD client could not open a report
-TBD client could not show a report in Home
 TEMPLATE
 TIN (Taxpayer ID Number)
 TIN ID
@@ -30279,6 +30306,7 @@ Task {taskTitle} failed. Details collapsed.
 Task, {status}.
 Tasks
 Tasks are not supported in MCP Apps
+Tasks can\u2019t be made from conversations with people from other organizations yet.
 Tasks due
 Tasks not available
 Tasks now live here too
@@ -32005,6 +32033,7 @@ This review has already been completed.
 This revokes the earlier approval of {appName}. New installs and reinstalls are blocked, and its steps can\u2019t be added to workflows. Existing installations keep working.
 This rule isn\u2019t applied
 This saved reply has attachments and can\u2019t be sent from the preview.
+This schedule can\u2019t be used. Pick a start time at least 5 minutes from now.
 This section can\u2019t be shared
 This section changed while you were editing. Your text is still here, and saving again replaces the new version.
 This section has missing fields.
@@ -32050,6 +32079,7 @@ This skill is built by Slack.
 This skill is deactivated
 This skill is enabled for your workspace. To make it private, an admin must first remove it from the workspace skill settings.
 This skill is from outside your organization and hasn\u2019t been verified by Slack.
+This skill is now auto-enabled for more than 50 people, so tasks can\u2019t be created for it. Auto-enable it for fewer or smaller user groups to automate it.
 This skill is still loading. Try again in a moment.
 This skill isn\u2019t visible to everyone in the workspace. Auto-enabling it will grant read access to everyone in the workspace.
 This skill isn\u2019t visible to everyone in the workspace. Please contact the skill owner to grant workspace access. You can still enable the skill, but users won\u2019t be able to view it until access is granted.
@@ -32690,6 +32720,7 @@ Too many results. Please add more keywords.
 Too many sandboxes are being set up right now. Try again later.
 Too many stages. Remove one to continue.
 Too many statuses. Remove one to continue.
+Too many tries. Wait a minute and try again.
 Too many unreads, {firstName}? I can sum them up.
 Too many users to display. You may only add users here. To remove users, please use the API.
 Too much detail
@@ -33044,6 +33075,7 @@ Try Slack Connect for channels
 Try Slack Pro
 Try Slackbot voice mode
 Try Stopping Again
+Try Voice Mode
 Try \u201C
 Try \u201Chave {agent} fix the flaky test\u201D.
 Try a Different Email
@@ -33943,6 +33975,7 @@ Update a saved list record in redux and call the API
 Update a saved message
 Update a saved reminder
 Update a saved reminder in redux and call the API
+Update a step in a workflow
 Update a task
 Update accessibility preferences
 Update canvas content creation session on canvas AI content cancel
@@ -34596,6 +34629,7 @@ Version by {author}, external user from {orgName}, {date} at {time}
 Version by {author}, {date} at {time}
 Version deleted.
 Version history
+Version history couldn\u2019t be loaded.
 Version history for {title}
 Version: {version}
 Versions
@@ -34964,7 +34998,6 @@ View {channelCountString} in {name}
 View {contacts}
 View {count, plural, =1 {# comment thread} other {# comment threads}}
 View {count, plural, =1 {# data source} other {# data sources}}
-View {count, plural, =1 {# resolved thread} other {# resolved threads}}
 View {count, plural, =1 {join request} other {join requests}}
 View {leads}
 View {memberCount, plural, =1 {# member} other {all # members}}. Includes {users}.
@@ -35154,8 +35187,6 @@ Want to stay on Slack Pro?
 Want to summarize the messages you missed?
 Want to try another skill?
 Want to use Slack with a different team?
-Want you and your team to get full access to Slackbot? Show that you\u2019re interested!
-Want your team to upgrade so you get full access? Show that you\u2019re interested!
 Warm
 Warm and steady.
 Warm regards,
@@ -36354,7 +36385,6 @@ YYYY-MM-DD HH:mm
 YYYY-MM-DD HH:mm:ss
 YYYY-MM-DD HH:mm:ss.SSS
 Yandex Browser
-Yearly on {date} at {time} {timezone}
 Yearly on {date} between {startTime} and {endTime} {timezone}
 Years
 Yellow
@@ -36428,8 +36458,6 @@ You are on this call
 You are on this call on another device
 You are one with the focus
 You are over an area that cannot be dropped on
-You are previewing AI search
-You are previewing Slackbot
 You are reporting the contents of this profile, including the user\u2019s name and profile photo.
 You are trying to connect to {appName} on a device we don\u2019t recognize, or with a new email address.
 You are unable to join the Huddle as you do not have permission to join Huddles.
@@ -36659,6 +36687,7 @@ You can\u2019t schedule huddles in channels shared with other organizations yet.
 You can\u2019t see the canvas because you\u2019re not in the channel
 You can\u2019t see the thread because the huddle was started from a private conversation
 You can\u2019t see the thread because you\u2019re not in the channel
+You can\u2019t see this task.
 You can\u2019t send messages here. Open in Slack to check access.
 You can\u2019t send requests to this channel. Please choose another one instead.
 You can\u2019t start a code channel from a message in this conversation.
@@ -37123,7 +37152,6 @@ You\u2019re agreeing to being transcribed, so make sure that everyone else is co
 You\u2019re agreeing to your audio being captured, so make sure everyone else is cool with that, too. No audio recording or transcription will be stored.
 You\u2019re all caught up
 You\u2019re all caught up :tada:
-You\u2019re all caught up on to-dos.
 You\u2019re all caught up.
 You\u2019re all caught up. Enjoy the rest of your day.
 You\u2019re all caught up. Nice work!
@@ -41155,7 +41183,7 @@ in 1 hour
 in 3 hours
 in H.insert?
 in e&&e.disallowedFiles?
-in e&&lV.has(e.type??
+in e&&lq.has(e.type??
 in e.insert?
 in e?!!(i&&((0,G.A)(e.url)||(0,b.VH)(e?.url??
 in e?!!(i&&((0,t8.A)(e.url)||(0,tD.VH)(e?.url??
@@ -44997,6 +45025,11 @@ zzz
 {cashtag} stock details
 {categoryLabel} prompts
 {categoryName}
+{changeCount, plural, =0 {No step changes} =1 {1 change} other {# changes}}
+{changes}, has errors, {date}
+{changes}, {date}
+{changes}, {status}, has errors, {date}
+{changes}, {status}, {date}
 {change} \xb7 {period} chart
 {change} from chart start
 {change} from previous close
@@ -45120,7 +45153,6 @@ zzz
 {count, plural, =1 {# MCP domain} other {# MCP domains}} already approved
 {count, plural, =1 {# Pinned item} other {# Pinned items}}
 {count, plural, =1 {# RECENT POST} other {# RECENT POSTS}}
-{count, plural, =1 {# Resolved Thread} other {# Resolved Threads}}
 {count, plural, =1 {# account} other {# accounts}}
 {count, plural, =1 {# agent session found} other {# agent sessions found}}
 {count, plural, =1 {# agent thread found} other {# agent threads found}}
@@ -45703,9 +45735,7 @@ zzz
 {daysRemaining} days left for this offer
 {daysRemaining} days left in trial
 {daysUntilMessageLimit, plural, =1 {# day} other {# days}} left until some messages and files are hidden
-{days} at {time} {timezone}
 {days} between {startTime} and {endTime} {timezone}
-{days} every {repeatsEvery} weeks at {time} {timezone}
 {days} every {repeatsEvery} weeks between {startTime} and {endTime} {timezone}
 {days}d {time}
 {day} \xb7 {returns}
@@ -46476,9 +46506,7 @@ zzz
 {opportunity} stage
 {opportunity} values by stage
 {option} added
-{ordinal} {day} every {repeatsEvery} months at {time} {timezone}
 {ordinal} {day} every {repeatsEvery} months between {startTime} and {endTime} {timezone}
-{ordinal} {day} of every month at {time} {timezone}
 {ordinal} {day} of every month between {startTime} and {endTime} {timezone}
 {orgName} details | Slack Admin
 {orgName} doesn\u2019t have any open workspaces that you can join. If you need to be added to a workspace, contact your manager or the {orgName} IT team.
@@ -46775,6 +46803,7 @@ zzz
 {status}, task assigned to {people}
 {status}, task assigned to {people}, in {lists}
 {status}, task in {lists}
+{status}, version history
 {status}, {agentName}
 {status}, {ownerName}
 {status}\u2026
