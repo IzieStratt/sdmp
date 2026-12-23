@@ -636,7 +636,7 @@ $ {amount} USD
 9:30
 : Rebooting...
 : {text}
-:(B?(0,x.SR)(n,U):void 0)??
+:(B?(0,C.SR)(n,U):void 0)??
 :(F?(0,S.SR)(t,!1):void 0)??
 :(F?(0,x.SR)(t,O):void 0)??
 :(P?(0,S.SR)(t,!1):void 0)??
@@ -3494,7 +3494,7 @@ Apps to connect
 Apps to install
 Apps turned on
 Apps with org-wide deployment can be installed at the org level in an Enterprise Grid org, then deployed across workspaces by an Org Owner or Admin \u2014 no need to install the app on each workspace.
-Apps you approve or restrict show up here.
+Apps you approve or restrict, and requests you cancel, show up here.
 Apps you can add
 Apps you can connect
 Apps you connect in Slackbot show up here.
@@ -14202,6 +14202,7 @@ Hide Threads
 Hide Threads section
 Hide To-dos & drafts
 Hide To-dos & saved
+Hide Unreads
 Hide advanced mobile overrides
 Hide advanced options
 Hide advanced settings
@@ -27597,6 +27598,7 @@ Show Threads section
 Show To-dos & drafts
 Show To-dos & saved
 Show Today when you first open Slack
+Show Unreads
 Show Workspace Switcher
 Show a celebratory message on someone\u2019s profile when they close one of their {opportunity} records as won.
 Show a celebratory message to user profiles when they close an opportunity and it is a win.
@@ -29210,10 +29212,6 @@ Speaker notes
 Speaker: {deviceName}
 Speakers
 Speaking
-Speaking speed
-Speaking speed: Fast
-Speaking speed: Normal
-Speaking speed: Slow
 Speaking\u2026
 Special channels for Salesforce collaboration
 Special delivery! Your New Year card is here.
@@ -41349,7 +41347,7 @@ in 1 hour
 in 3 hours
 in H.insert?
 in e&&e.disallowedFiles?
-in e&&lq.has(e.type??
+in e&&lW.has(e.type??
 in e.insert?
 in e?!!(i&&((0,G.A)(e.url)||(0,b.VH)(e?.url??
 in e?!!(i&&((0,t8.A)(e.url)||(0,tD.VH)(e?.url??
@@ -45917,6 +45915,7 @@ zzz
 {days}d {time}
 {day} \xb7 {returns}
 {day} at {time}
+{decider, select, you {Canceled by you, {ago}} rule {Canceled by an automation rule, {ago}} admin {Canceled by an admin, {ago}} other {Canceled by {name}, {ago}}}
 {decisionDate} by {resolverName}
 {description} Change of {change}.
 {destinationName} was created, but the message couldn\u2019t be moved into it.

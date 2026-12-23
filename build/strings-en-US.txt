@@ -663,6 +663,10 @@ about_page_security.ebfe638: Third party services used by this app
 about_page_security.f25ce1b: Security
 about_page_security.f42de12: App/service has sub-processors
 about_page_security.fdfa165: Data hosting company
+access_limited.34ac7fd: Your current network has blocked this workspace.
+access_limited.5774fbf: Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work).
+access_limited.6934343: <strong>Your current network has blocked this workspace.</strong> Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work). To get connected, change networks and <a>try again</a>.
+access_limited.a0fded3: To get connected, change networks and try again.
 access_limited.cef2fe0: Try Again
 activate_solution_gallery.0323bf6: Invite teammates
 activate_solution_gallery.1e67887: Examine {content}
@@ -2520,9 +2524,11 @@ app_details.f3ef89c: Ask each time
 app_details.f7d19e6: Your requests were denied in {firstWorkspaceName} and {secondWorkspaceName}.
 app_details.fb91e24: Update
 app_details.fc4a695: App
+app_dialog.0997bad: Header Icon
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_dialog.2dacf65: Submit
 app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
+app_dialog.3a4245a: Learn more about {appName}
 app_dialog.ab90d9d: This field is required.
 app_dialog.b16c7ac: (optional)
 app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
@@ -2900,7 +2906,6 @@ assistant.1b8962f: Summarize channel
 assistant.1ba10aa: Recap and mute noisy channels
 assistant.1bbe6e8: The day loads, one unread message at a time.
 assistant.1c5b768: Minimize
-assistant.1c7590a: Speaking speed: Slow
 assistant.1c8fd45: {header} of {channelDisplayName}
 assistant.1da0e7e: Submit feedback
 assistant.1de4325: Your speed read awaits
@@ -2982,7 +2987,6 @@ assistant.3a4f3b7: Left {channelName}
 assistant.3acc82d: We’re not sure exactly what went wrong, but please try again in a bit.
 assistant.3bc3855: <b>Your microphone is muted by your system settings</b>. Go to your <a>system settings</a> to unmute your microphone.
 assistant.3bea691: {title}, working
-assistant.3c3fc79: Sort search results: {currentSort}
 assistant.3cbbee0: Research {recordName} using the Salesforce Research Skill
 assistant.3cbea5f: Can you create documents for me?
 assistant.3ce078e: Doing AI magic…
@@ -3146,6 +3150,7 @@ assistant.6e315d5: Rename conversation: {title}
 assistant.6e4dd2b: Citations were helpful and relevant
 assistant.6e9774c: Slackbot can’t save that text.
 assistant.6f71bea: This section changed while you were editing. Your text is still here, and saving again replaces the new version.
+assistant.6ff42b7: Playback speed
 assistant.702d013: Use Slack AI recaps to focus in — without missing out
 assistant.7087888: Search conversations
 assistant.709a232: Name
@@ -3165,7 +3170,6 @@ assistant.74a796c: Leave channel
 assistant.756a514: No microphones found
 assistant.760f2d5: Something went wrong moving this conversation. Please try again.
 assistant.7673c56: {count, plural, one {# unread conversation} other {# unread conversations}}
-assistant.7691a33: Speaking speed: Normal
 assistant.76ae82e: Please give feedback — it matters, a lot.
 assistant.771b3cf: Changes to recap saved
 assistant.7740b05: Style and Format Preferences
@@ -3444,7 +3448,6 @@ assistant.cedb562: Summary ready
 assistant.cef2fe0: Try Again
 assistant.cf338d0: None of your <strong>{channelCount}</strong> recap channels had messages to summarize — you’re in the clear! Your next recap will be ready {date} at <strong>{time}</strong>
 assistant.cf544a8: Link copied to clipboard
-assistant.cfa1db7: Speaking speed
 assistant.cfb53c9: Summarize DM
 assistant.cfd3eb7: Prep for meeting with {recordName} using the Meeting Prep Skill
 assistant.d03fa79: {startDate} from {startTime} to {stopTime}
@@ -3486,7 +3489,6 @@ assistant.d97d1ee: Show
 assistant.d9b6d60: Enable mic in browser address bar
 assistant.d9c0cf5: Rate this description
 assistant.d9c883a: Back to top
-assistant.d9ffd98: Speaking speed: Fast
 assistant.da15692: Unmute microphone
 assistant.da4e18e: Too much detail
 assistant.da6a0bc: Explain this file to me: 
@@ -4966,7 +4968,6 @@ channel_details.376300c: Heads up — app AI access is managed by app developers
 channel_details.377cc7c: You don’t have permission to add this channel to other {org_name} workspaces.
 channel_details.377fc99: Copying member names and email addresses isn’t possible for channels with more than {max, number} members.
 channel_details.378cbbf: Learn More
-channel_details.37a508a: Channel emoji
 channel_details.37b6ad1: Shared in {shareCount} other places
 channel_details.37f0297: Unhide
 channel_details.37f1d30: Oops, something went wrong with renaming the channel. Please try again.
@@ -5297,7 +5298,6 @@ channel_details.8c0d78a: Don’t post updates from this folder?
 channel_details.8c8208b: You can’t create private channels
 channel_details.8c94711: {name} is already taken by a channel, username, or user group.
 channel_details.8ca810f: {agentName} will lose access to this conversation for everyone in it. Someone will need to allow it here again before it can reply.
-channel_details.8cf787b: Disable {name}
 channel_details.8d886c0: Something went wrong
 channel_details.8d93e7c: Slack and Salesforce are disconnected.
 channel_details.8e1958c: Edit sharing and file downloads.
@@ -5534,7 +5534,6 @@ channel_details.c2f9b7b: Connected
 channel_details.c30b9ce: Add people or agents to {channelName}
 channel_details.c321a50: Turn off proactive replies?
 channel_details.c32cdc5: Copy channel ID
-channel_details.c347c0b: {name} account
 channel_details.c3f50d5: Connected to <b>{email}</b>
 channel_details.c4501a4: Google Drive link
 channel_details.c462b3b: See Upgrade Options
@@ -5644,7 +5643,6 @@ channel_details.dcf3fe4: What should members of {teamName} be able to do?
 channel_details.dcfb089: Team not found. Check the team settings and try again.
 channel_details.dcfd6af: Channel Settings
 channel_details.dd2451c: This channel will be public and in the {workspaceName} workspace. You can invite specific teammates now, or anyone can join later.
-channel_details.dd46c90: Shown beside the channel’s name
 channel_details.dd6e66b: {count, plural, one {# request couldn’t be approved because this channel is full.} other {# requests couldn’t be approved because this channel is full.}}
 channel_details.ddcbc6f: Couldn’t approve. Try again.
 channel_details.de2eed2: We’ll share these sources to this channel, so Channel Agent can use them in its responses. 
@@ -5784,10 +5782,8 @@ channel_details_apps_tab.1ad6073: No connected apps
 channel_details_apps_tab.21593b8: MCP
 channel_details_apps_tab.25d1b4b: Pending approval
 channel_details_apps_tab.3bf1218: Pending admin approval
-channel_details_apps_tab.436cd1e: Connect an MCP server you built to Slackbot.
 channel_details_apps_tab.4487732: Ready to use
 channel_details_apps_tab.4fd4631: Enterprise Search
-channel_details_apps_tab.5069b0e: Add new apps to Slackbot
 channel_details_apps_tab.50a279d: Show all
 channel_details_apps_tab.563862b: Check your connection and try again.
 channel_details_apps_tab.585c533: Connect {appName}
@@ -5817,7 +5813,6 @@ channel_details_apps_tab.d9a3685: Apps
 channel_details_apps_tab.e7dbe6b: No apps found
 channel_details_apps_tab.f2f1c71: Give Slackbot access to your tools so it can help you across Jira, Figma, and more.
 channel_details_apps_tab.f4f77d2: Add custom integration
-channel_details_apps_tab.fa7d1d5: Browse apps ready to use with Slackbot
 channel_details_browse_apps.042c862: Try again
 channel_details_browse_apps.0d9b27b: Reinstall to grant access
 channel_details_browse_apps.23b7911: Request install {appName}
@@ -7254,6 +7249,7 @@ classic_nav.5cce8e6: Get up to {discountPercent}% off {discountDuration, plural,
 classic_nav.5ccecb7: Automate everyday tasks
 classic_nav.5ce2e6f: Agent
 classic_nav.5f7537c: Trial
+classic_nav.615e0f7: History Navigation
 classic_nav.6228be0: {messageAndFileCount} messages and files are hidden.
 classic_nav.68872b6: VIPs only
 classic_nav.68d9b38: {first, select, huddle {Huddle} canvas {Canvas} workflow {Workflow} code_channel {Code channel} list {List} skill {Skill} other {Surface}}, {second, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}, and {third, select, huddle {huddle} canvas {canvas} workflow {workflow} code_channel {code channel} list {list} skill {skill} other {surface}}
@@ -7376,6 +7372,7 @@ classic_nav.ff420bf: Your workspace is currently on Slack’s <strong>{productNa
 classic_nav.ff4fc02: Profile
 client-v2.04e7217: See what you can do
 client-v2.90e40d5: Get started
+client.003c810: You have been removed from <strong>{team_name}</strong>.
 client.026938c: Setup Contact Import
 client.0415ed2: Public code channel
 client.04da529: *{command}* is not supported in threads. Sorry!
@@ -7499,6 +7496,7 @@ client.fd49d0d: {groupName} User Group
 client.fdebf66: Todo
 client.ff4fc02: Profile
 client.ffe8c7c: Thread in conversation with {memberName}
+client_error_screens.34ac7fd: Your current network has blocked this workspace.
 client_error_screens.34b1507: Reload Slack
 client_error_screens.cce7155: Reload
 cmd_handlers.00b20f7: Your admins have limited who can rename multi-workspace channels.
@@ -9487,12 +9485,6 @@ deeplink_creator_onboarding.c48a1ab: Track and triage bugs
 deeplink_creator_onboarding.cc16164: Add tech specs
 deeplink_creator_onboarding.e6fb16a: 'Project Plan' canvas template with sections for Team, Documents, and Milestones
 deeplink_creator_onboarding.ffb0ff2: Build a partner kit
-depreactions_banners.1413d89: Your app and operating system versions won’t be supported starting {date}. Update them to continue using Slack without interruption. <HelpLink>Learn more</HelpLink>
-depreactions_banners.1c129e0: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}.
-depreactions_banners.d08fb57: To keep your data safe and secure, we recommend updating your OS to meet <HelpLink>Slack’s system requirements</HelpLink> by {date}. Contact your admins for more details.
-depreactions_banners.d4cfda8: This version of the app won’t be supported starting {date}. To continue using Slack, update to the latest version. <HelpLink>Update now</HelpLink>
-depreactions_banners.f70ec00: Your app and operating system versions won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
-depreactions_banners.fe40da6: This version of the app won’t be supported starting {date}. Ask your admins for help getting up to date. <HelpLink>Learn more</HelpLink>
 depreactions_browser_banners.5ef18ab: This browser won’t be supported starting {date}. Ask your admins for help getting up to date. <Link>Learn more</Link>
 depreactions_browser_banners.97082d2: This browser won’t be supported starting {date}. Update your browser to keep using Slack. <Link>Learn more</Link>
 depreactions_modals.1e27c65: Get the Slack App
@@ -19904,7 +19896,6 @@ ia4.eaa79f3: Files & directories
 ia4.eaaee3f: Find more agents
 ia4.eac7a00: Dissatisfied
 ia4.eb15e02: Message to Slackbot
-ia4.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 ia4.ec3d9e2: Prep with Slackbot
 ia4.ec5cfba: Current plan
 ia4.ee217b8: Showing only conversations that <strong>include external people</strong>
@@ -25374,9 +25365,11 @@ platform-admin.41bd67a: Manage app access
 platform-admin.41c06c1: No one
 platform-admin.41ceea6: Specific people and groups
 platform-admin.4642502: Please select a person or choose no one can use this step.
+platform-admin.47c4a8b: No decisions yet
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
 platform-admin.4c0adf4: {count, plural, =1 {# previously-permitted group} other {# previously-permitted groups}} couldn’t be loaded and will lose access if you save.
 platform-admin.4e7afeb: Admin
+platform-admin.4f3023c: Some decisions couldn’t load.
 platform-admin.4f739b5: Loading people
 platform-admin.5129522: {shownText} and {remaining, plural, =1 {# other} other {# others}}
 platform-admin.5301648: Edit
@@ -25402,6 +25395,7 @@ platform-admin.866d0c6: Who should be able to use this app?
 platform-admin.875c8c3: <strong>A configuration is required.</strong> {connectorName} steps will not work until it’s been configured on the <a>Manage Integrations page</a>.
 platform-admin.8b9ec0d: <b>There was a problem loading this page</b><br></br>Please give it another try in a few minutes.
 platform-admin.8d08257: Couldn’t load app requests
+platform-admin.8d87817: Couldn’t load decisions
 platform-admin.8e5ad00: Admin isn’t available
 platform-admin.8f286d1: Manage channel access
 platform-admin.8f65395: Channel access settings updated
@@ -25438,6 +25432,7 @@ platform-admin.c756f6a: Everyone
 platform-admin.c875f61: Who can use this app?
 platform-admin.cc7567b: Everyone except {userCount, plural, =1 {# person} other {# people}}
 platform-admin.cd65fda: {count, plural, =1 {# channel} other {# channels}}
+platform-admin.ce9bdb9: Apps you approve or restrict, and requests you cancel, show up here.
 platform-admin.cec647d: You don’t have access to this page.
 platform-admin.cef2fe0: Try Again
 platform-admin.cf310ac: Loading more channels…
@@ -25447,6 +25442,7 @@ platform-admin.d3d93f1: No one can use the app.
 platform-admin.d9f0ba8: All channels except…
 platform-admin.dc48661: {status, select, approved {{decider, select, you {Approved by you, {ago}} rule {Approved by an automation rule, {ago}} admin {Approved by an admin, {ago}} other {Approved by {name}, {ago}}}} other {{decider, select, you {Restricted by you, {ago}} rule {Restricted by an automation rule, {ago}} admin {Restricted by an admin, {ago}} other {Restricted by {name}, {ago}}}}}
 platform-admin.dcf4d67: {channelCount, plural, =1 {# channel} other {# channels}}
+platform-admin.ddcc717: Resolutions
 platform-admin.dee259d: Check your connection, then try again.
 platform-admin.dfdb7ac: Couldn’t load groups. Try again in a few minutes.
 platform-admin.e2722c7: Get unlimited apps, including AI assistants
@@ -25458,6 +25454,7 @@ platform-admin.eb25dac: Unpublish this workflow?
 platform-admin.efc007a: Save
 platform-admin.f372b05: To reconnect workflows, upgrade to a paid plan. <cta></cta>
 platform-admin.f837044: With Slack’s Pro plan, you can effortlessly embed conversations with AI assistants.
+platform-admin.f840ac6: Canceled
 platform-admin.f8c049d: Updating channels…
 platform-admin.fc7f746: {personCount, plural, =0 {} =1 {# excluded person} other {# excluded people}}{both, select, true { and } other {}}{groupCount, plural, =0 {} =1 {# excluded group} other {# excluded groups}} couldn’t be loaded and will no longer be blocked if you save.
 platform-admin.ff8b1bc: This access proposal is too large. Select fewer people, groups, or channels and try again.
@@ -26961,6 +26958,7 @@ quip_collab.716f63b: Icon
 quip_collab.719ea39: Clear
 quip_collab.734c65a: This canvas was deleted
 quip_collab.75629af: Aug
+quip_collab.757ce10: {language} code block
 quip_collab.76031dd: Thursday
 quip_collab.768e0c1: Title
 quip_collab.76c07ce: Link edited
@@ -34142,6 +34140,7 @@ slackbot-ai.709a232: Name
 slackbot-ai.72c4d0d: Can’t disconnect {name}. Try again.
 slackbot-ai.7375cd0: Your preview of Slackbot’s AI abilities on your plan ends {previewEndDate}.
 slackbot-ai.73e4ae3: Project memory saved. Your newer edits aren’t saved yet.
+slackbot-ai.73ffe89: Search tasks
 slackbot-ai.741bb4e: How Tasks Work
 slackbot-ai.7549c56: Copy to my Slackbot
 slackbot-ai.76eec76: Recent
@@ -34170,7 +34169,6 @@ slackbot-ai.801882a: You are logged into {email_address}
 slackbot-ai.808d7dc: Default
 slackbot-ai.81283a6: Just tell Slackbot what you need it to do. Then set a schedule and Slackbot takes it from there.
 slackbot-ai.816c52f: No
-slackbot-ai.8196e42: See All
 slackbot-ai.82630a4: Whoops! Task names cannot have emojis.
 slackbot-ai.82a85ed: Pause task
 slackbot-ai.82a8f06: Email sent
@@ -34228,7 +34226,6 @@ slackbot-ai.9bc2575: Send
 slackbot-ai.9c348f9: View details for {taskTitle}
 slackbot-ai.9c96af1: Star conversation
 slackbot-ai.9cbe021: Something went wrong while creating the tasks, and some people may have gotten one anyway.
-slackbot-ai.9d23ac9: Next artifacts
 slackbot-ai.9d69627: Sales Pipeline Assistant
 slackbot-ai.9e68762: Collapse sidebar
 slackbot-ai.9e89524: Reminders & To-Do
@@ -34302,7 +34299,6 @@ slackbot-ai.bc98198: Next
 slackbot-ai.bce0641: Search
 slackbot-ai.bd2cb05: Get Started
 slackbot-ai.bd2fb78: Everyone in the user groups this skill is auto-enabled for gets a task on this schedule. You won’t get one.
-slackbot-ai.bd3cdf2: Previous artifacts
 slackbot-ai.bd5db47: Help me set up a new task.
 slackbot-ai.be9e91d: Show selected text
 slackbot-ai.bf38c85: You can reconnect anytime.
@@ -34355,7 +34351,6 @@ slackbot-ai.d4c72fe: {title}, in a project
 slackbot-ai.d51e0e0: Couldn’t revoke auto-approval. Try again.
 slackbot-ai.d62027d: Close & Discard
 slackbot-ai.d696749: Email not sent. Sending from Slack isn’t available, but you can still open or copy this draft.
-slackbot-ai.d6cf0c1: Created with Slackbot
 slackbot-ai.d6e0941: Build profile
 slackbot-ai.d7659e2: Name is required.
 slackbot-ai.d7c07a0: No tasks found
@@ -34398,7 +34393,6 @@ slackbot-ai.e76c619: Group related conversations around a topic and give Slackbo
 slackbot-ai.e856edc: Ask Slackbot to create a task
 slackbot-ai.e893b9c: I want to edit my task called {title}
 slackbot-ai.e927dea: Conversation timeline
-slackbot-ai.e94dc61: Created in {conversation}
 slackbot-ai.e95db8c: This skill is now auto-enabled for more than 50 people, so tasks can’t be created for it. Auto-enable it for fewer or smaller user groups to automate it.
 slackbot-ai.e969193: Choose up to {count} reactions.
 slackbot-ai.e9c8373: Other tools
@@ -34591,7 +34585,6 @@ slackbot-home.e7c7ca1: Ask about this thread in {label} — or anything
 slackbot-home.e98c9ff: Anything important?
 slackbot-home.eaeb774: Pull out action items
 slackbot-home.eb19a62: Channels, apps, and notifications tailored to you
-slackbot-home.eb80469: {count, plural, =1 {# unread conversation} other {# unread conversations}}
 slackbot-home.ec5a54d: Your Slackbot history lives here
 slackbot-home.eca9e30: Stop using this record as context
 slackbot-home.ef8d264: Untitled event
@@ -38851,6 +38844,7 @@ view-header.cde3c02: About {userGroupName}
 view-header.e3d903c: Leave User Group
 view-header.f587639: Star agent
 view.00040ba: Work
+view.002a052: {status}, {agentName}
 view.0124bb7: Agents & tools
 view.018514a: Timeline
 view.02612bf: {listTitle}, List template
@@ -38869,7 +38863,6 @@ view.07e4f9c: Topics
 view.07f94e7: {channelName} summary on {startDate}
 view.090ec5f: Tasks
 view.0ad7bcd: Work your agent takes on shows up here.
-view.0c1a054: replaced {date}
 view.0c77aee: Media
 view.0d7d3eb: Custom agents
 view.0d87af4: ⚠️ Needs you in {chat}
@@ -38973,6 +38966,7 @@ view.5f2e880: Agent home coversation
 view.5f3c026: Facts used ({count})
 view.5f6c4fd: {totalUnreadHighlights, plural, =1 {# new item} other {# new items}}
 view.6311650: Managed by you
+view.6353616: {count} waiting on you
 view.64acf7e: Agents
 view.66c7734: Chart
 view.68bad2e: Moved {tabName} from position {sourcePosition} to {destinationPosition}
@@ -39075,7 +39069,6 @@ view.b37554f: People
 view.b3e3b7a: Workflow Builder
 view.b465751: Keyboard Shortcuts
 view.b4f57cd: Move up
-view.b52b36b: Back
 view.b54a538: Nothing saved yet
 view.b65463c: Connect
 view.b6bd42e: In progress
