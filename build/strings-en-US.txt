@@ -663,10 +663,6 @@ about_page_security.ebfe638: Third party services used by this app
 about_page_security.f25ce1b: Security
 about_page_security.f42de12: App/service has sub-processors
 about_page_security.fdfa165: Data hosting company
-access_limited.34ac7fd: Your current network has blocked this workspace.
-access_limited.5774fbf: Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work).
-access_limited.6934343: <strong>Your current network has blocked this workspace.</strong> Your current network will only allow you to access certain Slack workspaces (usually, just the ones you use for work). To get connected, change networks and <a>try again</a>.
-access_limited.a0fded3: To get connected, change networks and try again.
 access_limited.cef2fe0: Try Again
 activate_solution_gallery.0323bf6: Invite teammates
 activate_solution_gallery.1e67887: Examine {content}
@@ -1301,8 +1297,13 @@ advanced-search.f18f3d8: With {teamName}
 advanced-search.f8d4a70: Only my channels
 advanced-search.f931216: Pinned
 advanced_security.3e15a02: Upgrade to Business+
+advanced_security.40d288f: Automate member onboarding and offboarding. Without SCIM, every new hire and departure requires manual account changes.
+advanced_security.42e5d18: Keep Slack safe and secure
+advanced_security.5e6c24a: Sign in with your IDP of choice, like Okta, Google, or Azure. Without SSO, your team relies on passwords — harder to manage and secure.
 advanced_security.d193465: Set up SCIM user management
+advanced_security.e0f92e0: Strengthen security for your workspace
 advanced_security.ea96354: Compare Plans
+advanced_security.f356b65: Set up SAML SSO
 agent-composer-toolbar.02f4a3c: Steer
 agent-composer-toolbar.1a9fe9d: Send next
 agent-view-tab.04091c0: Loading view
@@ -1364,6 +1365,7 @@ agentforce.df75331: Review Status
 agentforce.e29a79f: Review
 agents.006895b: Huddle in #{channelName}
 agents.0085ea3: You are using an experimental version of the custom agents experience
+agents.0105bb4: With {names}.
 agents.0126cac: This skill was built for another agent, not for Slackbot.
 agents.01b7462: Import a skill
 agents.032aefe: You’re already one impressive human. Together with AI agents, you’ll be a force to be reckoned with. Browse agents that take the grunt work out of your day, and the guesswork out of decisions.
@@ -1496,6 +1498,7 @@ agents.4827ea2: Discover
 agents.4910616: Let Slackbot take on your regular tasks, like meeting prep or project updates. Create skills for yourself, or the whole team.
 agents.49bcd35: Code channel
 agents.4a46181: View Instructions
+agents.4abafec: Managed by {names}
 agents.4b33c10: You are using an experimental version of the Sidekicks experience
 agents.4b5e201: Send to {agentName}
 agents.4bd6323: Skill files
@@ -1588,7 +1591,6 @@ agents.717a962: Can’t turn on more than 100 skills for this agent. Turn one of
 agents.719ea39: Clear
 agents.71b35d4: Most relevant
 agents.722130b: External Skill
-agents.72b68db: See {agentName}’s info, sessions, and settings
 agents.72fadc6: Too many files
 agents.7324a9b: Drag and drop .md files here
 agents.7474aae: Create your own
@@ -1628,6 +1630,7 @@ agents.861edba: Suggestions
 agents.86250ff: Create a copy
 agents.866095a: Apps this skill needs
 agents.8709855: New Skill
+agents.8785da9: See {agentName}’s info
 agents.8807c2b: Turn off
 agents.88ac2cf: Most recent
 agents.88d7798: Failed to copy link. Please try again.
@@ -1653,7 +1656,6 @@ agents.8e65b76: Delete skill
 agents.8e8f7f0: Your admin has restricted who can create canvases, so you can’t make a copy of this skill.
 agents.8f19313: Drop to add more files
 agents.8f44cab: Folder names already used
-agents.8f6bd06: Nothing to show here yet.
 agents.8fac060: Preview not available for this file type
 agents.8fc6913: via {skillSet}
 agents.90303d8: Ended
@@ -1792,6 +1794,7 @@ agents.cef2fe0: Try Again
 agents.cf1b916: Last update
 agents.cf4b287: Names can’t start or end with a space, or use slashes or other special characters.
 agents.cfec1ed: Use this skill
+agents.d01abd0: Managed by {names} and <l>{othersCount} {othersCount, plural, =1 {other} other {others}}</l>
 agents.d0edfb6: Sales
 agents.d1af2c1: Choose markdown files to upload
 agents.d1e6a41: an external organization
@@ -1814,6 +1817,7 @@ agents.d6d95f1: Delete thread
 agents.d6fbc9d: Import
 agents.d77bc10: Sharing info
 agents.d79d864: Just a preview here, friend!
+agents.d8589e7: Press Tab to stop {appName}.
 agents.d8f49dc: The skill author will be notified with this info.
 agents.d921a79: Uploading…
 agents.d946478: Couldn’t create a share link. Please try again.
@@ -1872,6 +1876,7 @@ agents.f269841: Couldn’t load your skills.
 agents.f2b5df5: Remove {fileName}
 agents.f346315: Unset as Slackbot skill?
 agents.f354c94: No description
+agents.f3cbde5: People who manage {agentName}
 agents.f4043a2: Share {skill} externally
 agents.f69b286: This skill is already on for another agent. Turn it off there first.
 agents.f6fdbe4: Delete
@@ -2309,6 +2314,7 @@ app_action_picker.5b7111c: Manage apps
 app_action_picker.67786fd: Opening {connector_name} settings
 app_action_picker.685677b: invite_people
 app_action_picker.6ac4a1e: Create a canvas
+app_action_picker.6b7a11c: Add app…
 app_action_picker.6ffdfad: Update your status
 app_action_picker.70afe9e: Dismiss
 app_action_picker.743e1bd: Create a spreadsheet
@@ -2523,11 +2529,9 @@ app_details.f3ef89c: Ask each time
 app_details.f7d19e6: Your requests were denied in {firstWorkspaceName} and {secondWorkspaceName}.
 app_details.fb91e24: Update
 app_details.fc4a695: App
-app_dialog.0997bad: Header Icon
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_dialog.2dacf65: Submit
 app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
-app_dialog.3a4245a: Learn more about {appName}
 app_dialog.ab90d9d: This field is required.
 app_dialog.b16c7ac: (optional)
 app_dialog.d800655: You must enter at least {minLength, plural, =1 {# character} other {# characters}}.
@@ -3412,6 +3416,7 @@ assistant.c282876: Add topic
 assistant.c2c7061: Brainstorm ways to optimize my calendar.
 assistant.c30b219: Hello from the part of the day where "quick question" can mean… anything.
 assistant.c3252b4: Remove file summary preview?
+assistant.c34d841: Talking…
 assistant.c3f4a80: Your team now has access to these features:
 assistant.c3fc8a7: Refines draft messages and docs using your unique writing style and voice.
 assistant.c4303d4: Back for a recap?
@@ -4279,6 +4284,7 @@ calendar.2e8d2b4: Pick a suggested time
 calendar.2f84eea: Copy link
 calendar.310efbc: Ask Slackbot
 calendar.317411b: Meeting reminder {current} of {total}: {title}
+calendar.3184e99: DM with {name}
 calendar.31bbe88: 30 minutes
 calendar.342b21d: 45 minutes
 calendar.35f0937: Channel associated
@@ -7363,8 +7369,8 @@ classic_nav.fedd196: Search {teamName} (GovSlack)
 classic_nav.ff420bf: Your workspace is currently on Slack’s <strong>{productName} Trial</strong>.
 classic_nav.ff4fc02: Profile
 client-v2.04e7217: See what you can do
+client-v2.1798b3b: Completed
 client-v2.90e40d5: Get started
-client.003c810: You have been removed from <strong>{team_name}</strong>.
 client.026938c: Setup Contact Import
 client.0415ed2: Public code channel
 client.04da529: *{command}* is not supported in threads. Sorry!
@@ -7488,7 +7494,6 @@ client.fd49d0d: {groupName} User Group
 client.fdebf66: Todo
 client.ff4fc02: Profile
 client.ffe8c7c: Thread in conversation with {memberName}
-client_error_screens.34ac7fd: Your current network has blocked this workspace.
 client_error_screens.34b1507: Reload Slack
 client_error_screens.cce7155: Reload
 cmd_handlers.00b20f7: Your admins have limited who can rename multi-workspace channels.
@@ -7605,8 +7610,6 @@ code-channel-pr-comments.7487270: {count, plural, one {# approval} other {# appr
 code-channel-pr-comments.9f5cd8a: Retry
 code-channel-pr-comments.da61d4b: {count, plural, one {# other} other {# others}}
 code-channel-pr-comments.dc13f7c: Couldn’t load comments.
-code-channel-response-mode.288cd5c: set {first}, {second}, and <tooltip>{count, plural, =1 {# more} other {# more}}</tooltip> to only respond when @mentioned
-code-channel-response-mode.d7e6f5c: Earlier changes
 code-channel-review-request.0d603c3: {reviewers}, you’ve been asked by {requester} to review PR {pr}.
 code-channel-review-request.0f56f9d: Summary of the work is ready
 code-channel-review-request.1db130a: {provider} connected
@@ -8328,35 +8331,25 @@ connected-workflow-manage-modal.9a7d4e0: Disable
 connected-workflow-manage-modal.c2f9b7b: Connected
 connected-workflow-manage-modal.e9b450d: Done
 connected-workflow-manage-modal.ed28e06: Disconnect
-context-bar-agent-channel.08b437c: They won’t respond unless mentioned.
-context-bar-agent-channel.1d91202: Agent responds automatically
+context-bar-agent-channel.1a4565c: Not Messaging @{agentName}
 context-bar-agent-channel.2621c6f: Archive
-context-bar-agent-channel.2b835aa: {mode} — the agents reply to every message
-context-bar-agent-channel.2e82755: {agentName} will only reply when @-mentioned
-context-bar-agent-channel.2e9f88c: {mode} — the agents reply only when @-mentioned
-context-bar-agent-channel.35ad084: Couldn’t change how the agents reply. Try again.
 context-bar-agent-channel.3c720af: {agentName} — {repo}, {branch}
-context-bar-agent-channel.4849b71: Anytime it thinks a message needs a reply.
+context-bar-agent-channel.4417cec: Archive inactive channel
+context-bar-agent-channel.50bdd12: Agent will not respond
+context-bar-agent-channel.59bad9d: Stop {agentName}
+context-bar-agent-channel.5ad59f6: Archiving channel
 context-bar-agent-channel.5ce2e6f: Agent
+context-bar-agent-channel.5d509de: Stop agent — {agentName}
 context-bar-agent-channel.6e62315: Couldn’t reach {agentName}. Try again.
-context-bar-agent-channel.757e18d: {appName} is working.
-context-bar-agent-channel.7b99b60: Agents respond automatically
+context-bar-agent-channel.7024215: Stop agent
 context-bar-agent-channel.827c972: Stopping…
-context-bar-agent-channel.83064fa: Agents respond to @mentions
-context-bar-agent-channel.8772370: @-mention
-context-bar-agent-channel.893ee8d: auto-reply
-context-bar-agent-channel.8cf6db5: {agentName} is working. Stop response button available.
-context-bar-agent-channel.8e3b0be: Agent responds to @mentions
+context-bar-agent-channel.8807c2b: Turn off
 context-bar-agent-channel.ad1ab4e: Join this channel to interact
-context-bar-agent-channel.ae37842: The agents will reply automatically
+context-bar-agent-channel.b5a3d79: Archiving…
+context-bar-agent-channel.b663172: Messaging @{agentName}
+context-bar-agent-channel.bc1722f: Stopping {agentName}’s response
 context-bar-agent-channel.c64f2f0: {agentName}
-context-bar-agent-channel.ca785a6: {agentName} will reply automatically
-context-bar-agent-channel.cf18271: The agents will only reply when @-mentioned
-context-bar-agent-channel.d0e0f36: Anytime they think a message needs a reply.
-context-bar-agent-channel.df51609: {mode} — {agentName} replies only when @-mentioned
-context-bar-agent-channel.e3bb169: {mode} — {agentName} replies to every message
-context-bar-agent-channel.e6bfdbd: It won’t respond unless mentioned.
-context-bar-agent-channel.f642a05: Couldn’t change how {agentName} replies. Try again.
+context-bar-agent-channel.d667d68: Agent will respond
 contextmenu.949184b: Message actions
 contextual_help.3413750: {cmdKey}+{ctrlKey}+{leftArrowKey} or {rightArrowKey}
 contextual_help.5bf9249: <ul><li>To move focus between different sections of Slack’s interface press <strong>{sectionNavigationKeys}</strong></li><li>To navigate between items in toolbars, lists, and tabs use <strong>arrow keys</strong></li></ul><link>Learn more about keyboard navigation</link>
@@ -9794,6 +9787,7 @@ drafts.9baaff8: You’re about to share {filesCount, plural, =1 {a file} other {
 drafts.9bc2575: Send
 drafts.9c26b17: You’ll be sharing private messages with people from {remainingTeamsCount, plural, =0 {<b>{firstConnectedTeamName}</b>} =1 {<b>{firstConnectedTeamName}</b> and <b>{secondConnectedTeamName}</b>} other {<b>{firstConnectedTeamName} and # other organizations</b>}}. As a reminder, make sure you’re not sharing sensitive info before sending.
 drafts.9cf188d: Collapse
+drafts.9d364bd: Schedule form
 drafts.9d39b01: This message was flagged for review by DLP scanning
 drafts.9f88a0d: You’ll be sharing a private thread{authorCount, plural, =0 {} other { started by <b>{authorName}</b>}}, including everyone’s replies, with someone from <b>{firstConnectedTeamName}</b>. As a reminder, make sure you’re not sharing sensitive info before sending.
 drafts.a092263: The channel you’re sending {filesCount, plural, =1 {a list} other {lists}} to ({channelName}) includes external people from {remainingTeamsCount, plural, =0 {<b>{connectedTeam1}</b>} =1 {<b>{connectedTeam1}</b> and <b>{connectedTeam2}</b>} other {<b>{connectedTeam1}</b> and # other organizations}}.
@@ -16447,73 +16441,292 @@ external_provider_sign_in.56a1d22: Sign in to {provider} (opens in new window)
 external_provider_sign_in.767f38c: Sign in to view this file
 external_provider_sign_in.ada2e9e: Sign in
 external_provider_sign_in.f92f902: Sign in to view preview
+factory.00ba100: Lists on the Dashboard show this many rows, then Show More.
+factory.00c7cab: No “nothing changed” reports. A quiet manager is normal and isn’t flagged.
+factory.0165f70: Renew
+factory.0190374: {repos} · announce in {channel}
+factory.020d84c: Requests to me
+factory.0526523: 5 steps. Creates 4 private channels that only you are in.
+factory.06a5958: Improvement
+factory.06a7b6e: Full narration
+factory.06c26af: Slack user
+factory.082bc37: Month
 factory.090ec5f: Tasks
 factory.09fef5d: Failed
+factory.0a8dd6a: 7 days
+factory.0c363c4: Starts a task worker for each piece of work. Up to 10 run at once, each opening and fixing its own PR.
 factory.0c44559: Merged
 factory.0d9d0df: Needs you
+factory.0d9fbaf: Weekdays, 8 AM – 8 PM
 factory.12a447b: Director
-factory.16b5fab: PR Review
+factory.12b71c3: Summary
+factory.13496a8: Succinct: what, why, how, plus repro steps
+factory.1384422: CI
+factory.13ea28e: Reply style
+factory.160b6f9: Task workers write descriptions this way.
+factory.170621a: 90 days
+factory.176e595: 14 days
+factory.1893086: Test users, one per role the feature needs
+factory.189b3e1: Records a Playwright video of each PR on your dev env and reports pass or fail.
+factory.18d62dd: Rows per list
+factory.1a7aba1: America/Chicago (Central)
+factory.1d5131a: Add at least one repo to continue.
+factory.1e0f3af: Archive and data
+factory.1e2c2a8: Show {count} More
 factory.1e80ba3: {name}, done
 factory.20c7c55: Ready
+factory.21f1865: Update available
 factory.23d33e2: Draft
 factory.23d3c1a: Jira
+factory.23dd10d: Refresh cadence
 factory.24345a1: Today
+factory.2529436: Only when something happens
+factory.2605719: Installed: {installed} since {installedAt} · released {date}
 factory.2621c6f: Archive
 factory.28aa268: Reported in the last 24 hours
+factory.2a39fd6: Requests to my rotations
+factory.2b1e56d: Describe how you want your factory to work better. The Director turns it into a change for the right manager and reports back here.
 factory.2dd2bed: today
+factory.2e0420f: Ask me before approving
+factory.2ee3700: Your own dev env. QA workers deploy each PR’s branch to it.
 factory.300b100: None in this range
+factory.319bb81: Sent to
+factory.31fca4f: Frontend rotation
+factory.3281188: CSV
+factory.32ff5d4: Report feed keeps items for
 factory.3326d7f: {name}, reported in the last 24 hours
+factory.337f71a: Post {command} in its channel to get a report now.
+factory.35f49dc: Sent
+factory.3662738: Resume New Workers
+factory.36a9b94: None yet.
+factory.36c1a04: “{text}” still applies and is reapplied.
+factory.379258b: How often the Director reads reports, checks GitHub and rebuilds the dashboard. Reports that arrive between runs are applied right away.
 factory.39fc721: Undo
+factory.3a476c4: Dev env
+factory.3aa8cbe: Show Fewer
 factory.3bf0f4b: Task Manager
+factory.3c74843: Exporting. The Director posts the CSV in its channel.
+factory.3dd3302: GitHub login
+factory.3eaf838: The same choices as in Settings
+factory.3ed4174: Repos and review
+factory.3f75a11: Approvals always stay with you; the manager asks on the dashboard.
 factory.40b5e4b: {name}, quiet for more than 24 hours
+factory.4160de4: Once CI is green, slack-buddy is clear and the video passes.
 factory.41b81eb: Approved
+factory.41e05de: The repo’s PR template
+factory.43347c9: Run your own Software Factory
+factory.4464f00: {devEnv} · {workspace} · {users, plural, =0 {no test users} one {# test user} other {# test users}}
+factory.4481467: Wake expiry
+factory.4489ad8: Your own dev env. QA workers record their Playwright videos here.
+factory.4627023: Hide requests older than 90 days
+factory.468b049: New workers are paused. Running workers finish their tasks; the Task Manager queues new tasks until you resume.
 factory.46f68c6: Software Factory
+factory.4a4816f: No task workers yet.
+factory.4cd3455: Platform reviewers
+factory.4dcfd52: No report yet
+factory.4efb4f3: Europe/London (UK)
 factory.4f7b3cf: Managers
 factory.5098dd1: Checks
-factory.5120935: This page is not built yet.
 factory.519154f: in the last 7 days
+factory.52bdc43: Every 2 hours
+factory.52ec081: “{text}” is still in progress and carries over.
 factory.53e890d: Projects
 factory.55af204: PR
+factory.55e194f: since {date}
+factory.5715dbd: Sent to the Task Manager.
+factory.5752ef9: The PR Review Manager reviews these and posts comment reviews as you.
+factory.57e9da1: Rotations
+factory.581e501: How the Director answers after each refresh.
 factory.5846955: Legend
+factory.58f5a0d: QA Manager
+factory.5967e86: QA environment
+factory.596a4ba: Your improvements · newest first
+factory.599b325: Your improvement “{text}” and the update change the same behavior.
+factory.5cadf04: Start a Task
+factory.5d1953a: Step {number} of {count}: {title}
+factory.5e009ad: Review Update
+factory.5fa9962: Reviews PRs requested from you and your rotations. Approving stays with you.
 factory.5fc7e38: open
 factory.612e12d: Results
+factory.613fb61: Where QA signs in.
+factory.61cc55a: Add
+factory.62789ce: Managers report only when something happens
+factory.6308768: Ask for a Report
+factory.6403f2b: New
+factory.643655c: Workflow creator (test)
+factory.650eb38: {text}. You sent it on {date}.
+factory.65590e1: How your factory works for you. Changes go to the Director, which passes them to the managers.
+factory.6583212: The three managers that run your factory, and the task workers they start. Up to 10 task workers run at once.
+factory.68f4949: Monthly export
+factory.696d8d4: Review queue
 factory.6b32985: Last 30 days
+factory.6cd7d14: Whose work the factory follows
+factory.6ce6c51: Files
+factory.6d1e694: {rotations, plural, =0 {No rotations} one {# rotation} other {# rotations}}
+factory.6d5efc8: Auto (Director picks)
+factory.6e9a90f: Remove {repo}
+factory.6f754e7: Every 30 minutes
+factory.7089c1c: Export everything
+factory.727edd6: Kept
+factory.734d419: Org admin (test)
+factory.73989d9: Running
+factory.7437283: Requests to me directly
+factory.753a22b: Notifications
+factory.763d92d: Pick up review requests from
+factory.77dfd21: Cancel
+factory.78bd888: You’re on the latest version.
+factory.7936460: Active hours
+factory.7a55089: Expires {time}. A wake lasts at most 30 days.
+factory.7ad1ed9: Short summary
 factory.7bb0ddf: Task
+factory.7bb4405: Installed
+factory.7d275db: The factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item.
+factory.7d4278a: 30 days
+factory.7e4b919: What changed
+factory.80e9901: None yet
+factory.80ef5bb: Muted updates
+factory.833218d: Add a repo
+factory.84d78fd: Mute automatic PR updates in manager channels
 factory.8514dd3: Task in progress
 factory.85c9f45: Factory pages
+factory.85de0d8: PR Review Manager
+factory.8604ff8: Check for Updates
+factory.865334e: Improvements are kept as a personal layer and reapplied after each version update. When an update changes the same behavior, the improvement is flagged as a conflict for you to review.
+factory.867a7b9: One summary DM each morning.
+factory.8720e6e: Member, can’t create (test)
+factory.8856070: Conflicts with an update
+factory.88a5221: Detailed, with a file-by-file walkthrough
+factory.88bc3fe: Reports
 factory.88d86b7: Closed
+factory.8915618: When a PR is ready for review.
+factory.8992d09: The factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item, never twice. Everything else goes on the dashboard without a mention.
 factory.8c2d9db: Ready for review
 factory.8e425fd: Task workers
+factory.905cb32: You
+factory.906e7b8: Sent to the Task Manager: “{text}” in {repo}. It opens a worker channel and a draft PR, and the worker shows up here.
+factory.91c94e2: No improvements sent yet.
+factory.91cf4f5: Around the clock
+factory.92dbd5c: Auto-renew
+factory.930db9b: All records since your factory started, as one CSV.
+factory.94657aa: Set Up My Factory
+factory.952f375: Start
+factory.961b31c: 8 AM – 8 PM
+factory.9654354: Merge follow-ups
+factory.9688825: Code-owner requests to my teams
+factory.96e5782: Filters
+factory.96eae14: Choose how to settle each conflict to continue.
+factory.97c89a4: Action
+factory.98966ae: Where your PRs live
 factory.99613c7: Blocked
+factory.997dd46: QA Manager · records videos on {devEnv}
+factory.99cbcf6: Last report
+factory.99edd8c: Worker
+factory.9b33134: Add your dev env to continue.
 factory.9b98e1a: Recording
+factory.9bc2575: Send
 factory.9be1668: Changes requested
 factory.9c11653: {name}, in progress
 factory.9ce3bd4: OK
+factory.9d3965b: Pause New Workers
 factory.9d8838d: Task done
+factory.9f9643d: See a Sample Factory
+factory.a0944a5: A factory is a set of Speck sessions that work for you around the clock. They pick up your tasks, review the PRs you’re asked to review, record QA videos of your changes and keep this tab up to date. You make the decisions; it does the rest.
+factory.a1265ae: Channel to announce PRs in
+factory.a1bf92e: Cancelled
+factory.a3e4a56: Applied
+factory.a56afb6: Updated to {version}.
+factory.a6a78ea: Hide dependabot requests
 factory.a725020: State
+factory.a812ac4: Mark drafts ready when QA passes
+factory.a815a9a: This is a sample factory with made-up data.
+factory.a876a16: Reads every report, checks GitHub and refreshes this tab every hour. Tells you only what needs you.
+factory.a8c8caf: Backend rotation
+factory.ab39b03: Add your GitHub login to continue.
 factory.ac7f958: Resolve
+factory.ac9d891: Update to {version}
 factory.ad565d9: Feature
+factory.ad6b4ba: Every 4 hours
+factory.ae57895: Changes the Incoming review queue on the Dashboard.
+factory.ae97887: Remove {user}
+factory.af71700: Review rotation
+factory.b0a92ef: Daily digest
 factory.b1b3926: Run
+factory.b1e5359: Not Now
+factory.b20a66e: PR description style
+factory.b528b0f: Undone
+factory.b52b36b: Back
+factory.b56888d: America/Los_Angeles (Pacific)
+factory.b673bb7: All managers
+factory.b6ace89: Manager channel
 factory.b6bd42e: In progress
 factory.b6ef3ac: Workers
 factory.b83c4cd: Reviews
+factory.b8b9b5c: {running} running · {waiting} waiting on you · {done} done
+factory.b98cc23: Send to
 factory.bae7d5b: Status
-factory.bb4c9cb: {branch} · opened {time}
+factory.bbac99c: Factory version
+factory.bc98198: Next
+factory.bccc1f7: Outside these hours the Director skips its runs. In your time zone.
+factory.bd31cc4: Mention me only for urgent items
+factory.be8f2e9: Not set up
 factory.c2e0ecf: Director channel
+factory.c317510: My review rotations
+factory.c3e3cd3: Your factory is being set up. These pages fill in as the Director reports.
+factory.c5681ac: Your improvements
+factory.c607d13: Director picks
+factory.c701f5b: On slack-github.com. Used for every PR and review search.
+factory.c7136b8: America/New_York (Eastern)
 factory.c7f73bb: Settings
 factory.c9560d9: approved
+factory.c9a5883: Test org or workspace
+factory.c9e579d: Reporting
+factory.cb5424f: Changed
+factory.cd2d666: Keep Mine
 factory.cd6b8f2: Quiet for more than 24 hours
+factory.ceaf999: Task workers · in progress first
+factory.cf1b916: Last update
+factory.d075806: Renew the wake 2 days before it expires, and always before a monthly export.
 factory.d443a11: Environment
+factory.d47089a: Creating your factory makes these private channels, with only you in them:
+factory.d48e383: CI stays on for a manager that fixes CI failures itself.
+factory.d613d88: PDF
 factory.d65986f: QA videos
 factory.d6e91b2: in progress
+factory.d765c5f: Where QA videos are recorded
+factory.d7dee5c: Open Channel
+factory.d84c1eb: Repos
 factory.d851aef: QA
 factory.d87f47b: Dashboard
+factory.d936254: Hourly
+factory.d94d937: {name} · {login} · {timeZone}
+factory.db0fcbc: e.g. Don’t record a QA video for a PR that only changes copy; ask me first
+factory.dbebd8f: not set up
+factory.decd7ca: Latest
+factory.df7193a: Remove {name}
+factory.df7c697: Take the Update
 factory.df833fe: Last 7 days
+factory.df9f8ae: {date} · {changes, plural, one {# change} other {# changes}} · {conflicts, plural, =0 {no conflicts} one {# conflict} other {# conflicts}} with your improvements
+factory.e00cd5e: Accounts QA signs in as in your test org.
 factory.e47b9b1: Factory
+factory.e68b20a: Test users
 factory.e9b450d: Done
+factory.eab3085: Apply Update
 factory.edab5b7: Waiting on you
+factory.ee0be68: On the 1st of each month: a CSV and a one-page PDF in the Archive, then the month is pruned from the dashboard.
+factory.eea79af: Time zone
+factory.f10b01c: Personal improvements
+factory.f236d05: Pick up
+factory.f3a3dae: your layer on top of the factory
+factory.f3e4fad: Export
+factory.f4096d9: {text} Your improvement is removed.
+factory.f5f4de7: Which review requests the PR Review Manager picks up
 factory.f6e1857: videos
+factory.f6f4da8: Project
+factory.f90453e: dashboard
+factory.faa9e7e: Started
 factory.fe73d79: Quiet
+factory.fec97fe: Add a test user
+factory.fff529c: One line, or “No changes.”
 feedback.1cd2cce: Upload from your computer
 feedback.26b31e2: Send more feedback
 feedback.2e88136: Tell us what you need help with.
@@ -18726,7 +18939,6 @@ huddles.68305d2: More Huddles options
 huddles.683cd65: You are not a member of this channel and therefore cannot see any thread messages.
 huddles.684fb4d: {name1} is not a member of {channel}.
 huddles.68b16a6: Video background
-huddles.68c1c5a: Start typing a name…
 huddles.690d19f: You’re the only one here
 huddles.692582e: Mummy
 huddles.6975e2b: Command + Shift + Option + H
@@ -18974,6 +19186,7 @@ huddles.975adcb: {participants, plural, =0 {{firstParticipant} was} =1 {{firstPa
 huddles.97b63e7: Allow huddles in this channel?
 huddles.9838569: (Optional) Open your device’s system preferences and grant camera access to Slack. If you’ve already done so, quit and reopen Slack.
 huddles.98768a8: Join Zoom
+huddles.98cf89d: {time} · {freeCount} of {checkedCount}
 huddles.98f55db: Ignore
 huddles.99990dd: Clouds
 huddles.99cba5c: Join Google Meet
@@ -19358,6 +19571,7 @@ huddles.db990aa: Calendar account
 huddles.db9b82b: {title}, {subtitle}
 huddles.dbb2313: Screen share
 huddles.dbe399e: An external huddle link was shared with you
+huddles.dbf774a: You and {name} are both free
 huddles.dc00cb5: Slack doesn’t have camera access
 huddles.dc5e7b0: Meet with anyone, even if they aren’t on Slack yet
 huddles.dc78c41: No active huddle yet
@@ -21947,6 +22161,7 @@ mentions.fe1db26: {emoji} {title}
 menu.02fc0cf: View agents & apps
 menu.03a322d: Open in split view
 menu.06b8375: Private channels won’t be visible to people who aren’t already in them
+menu.073f9d7: {option}, agent responses
 menu.079c316: Create a code channel
 menu.081ae3f: Custom
 menu.090ec5f: Tasks
@@ -21995,6 +22210,7 @@ menu.3a4727a: Mute channel
 menu.3ac4864: Create a channel
 menu.3be626d: Remove to-do
 menu.3ec1ae0: Template
+menu.4085c32: Agent responses
 menu.42283d9: Move conversation
 menu.43c3d1c: Add a workflow
 menu.489fd24: Open channel details
@@ -22162,6 +22378,7 @@ menu.fd71e79: Start direct message
 menu.fdbc22a: Read conversations
 menu.ff178c9: Section settings
 menu.ff4fc02: Profile
+menu.ffeafb8: Auto-reply
 menu_file.0433ed3: Start a new conversation to turn it off
 menu_file.05bc1ed: Admin mode
 menu_file.08a914c: O
@@ -22824,7 +23041,6 @@ message_kit.5ce2e6f: Agent
 message_kit.6702b32: {appName} is working…
 message_kit.68eedc7: Open in channel
 message_kit.6e10059: (stopped)
-message_kit.757e18d: {appName} is working.
 message_kit.870984d: {date} at {time}
 message_kit.8744dcd: (stopped by {name})
 message_kit.905cb32: You
@@ -25096,6 +25312,7 @@ page_client.e3a0942: Keep track of your downloads
 page_client.f1ec2b1: Show in Finder
 page_client.f463ac5: You can’t download a canvas, but you can always <a>find them saved</a> in Slack
 page_client.f840ac6: Canceled
+page_pricing.0165f70: Renew
 page_pricing.0852122: Start with Business+
 page_pricing.0ae406f: 1:1 meetings
 page_pricing.0f2ce57: Multiple SAML configurations
@@ -26721,7 +26938,6 @@ quip_autocomplete.75ac922: {count, plural, =1 {# search result} other {# search 
 quip_autocomplete.d0b4a14: Top result: {resultName}. Press Enter to activate.
 quip_collab.000e31f: Purple20
 quip_collab.0020c03: Untitled list
-quip_collab.002f47e: app citation
 quip_collab.007f5d8: Indent a list item
 quip_collab.00bc16f: view only
 quip_collab.01ba688: {value} selected ({index} of {total})
@@ -26802,6 +27018,7 @@ quip_collab.27dbd84: URL Input
 quip_collab.27e1667: Previous Page
 quip_collab.28140a8: Excel file icon
 quip_collab.284e208: Green5
+quip_collab.28f526c: Canvas not found
 quip_collab.2ac6faf: Edit URL
 quip_collab.2b9eceb: Enter
 quip_collab.2c2564b: Checklist items updated
@@ -26863,7 +27080,6 @@ quip_collab.4b77fb6: Inline View
 quip_collab.4c3e465: {replaced} of {total} instances replaced
 quip_collab.4d4ac9a: Insert link
 quip_collab.4d4ce73: Card
-quip_collab.4d53b72: Warning icon
 quip_collab.4d7de17: Heading 2 style
 quip_collab.4e01f33: {count} instances within mentions skipped.
 quip_collab.4e5fa24: Private list
@@ -26912,7 +27128,6 @@ quip_collab.6384162: Magenta70
 quip_collab.63a3115: Keep the pasted content as plain-text Markdown
 quip_collab.63e0d46: Upload an image
 quip_collab.6403f2b: New
-quip_collab.6482108: inaccurate {type} link
 quip_collab.64e1005: Keep as text
 quip_collab.6542d38: Heading 2
 quip_collab.65640c6: December
@@ -26963,7 +27178,6 @@ quip_collab.7d3764e: Add comment
 quip_collab.7d6b23c: Click to expand
 quip_collab.7e3faa8: Add a Profile
 quip_collab.7e9c0cf: Yellow5
-quip_collab.7f4b5f1: deleted {type} link
 quip_collab.80195e6: Add Text Below
 quip_collab.82dd2cd: Block
 quip_collab.830b887: Page break
@@ -26978,7 +27192,6 @@ quip_collab.883f2df: Copy image
 quip_collab.88d130a: Backspace
 quip_collab.8954a5c: Untitled item
 quip_collab.896f378: Red20
-quip_collab.8a5d078: AI generated content inaccurately. Take extra care verifying other content in this message.
 quip_collab.8a80d45: Callouts cannot contain columns or other callouts.
 quip_collab.8bdf057: Upload
 quip_collab.8cad8be: List link
@@ -27036,7 +27249,6 @@ quip_collab.a2bb9d3: End
 quip_collab.a2c169f: Slash
 quip_collab.a3089b7: Heading
 quip_collab.a3a78d3: Delete Live Paste Content?
-quip_collab.a50a762: Salesforce data
 quip_collab.a5d5b46: Slide
 quip_collab.a75732d: Open in new window
 quip_collab.a75baea: Audio file icon
@@ -27044,7 +27256,6 @@ quip_collab.a7cf7b2: Replace
 quip_collab.a7d5399: Gray80
 quip_collab.a819dc8: Image position saved.
 quip_collab.a85e90f: ALT
-quip_collab.a8be039: Document icon
 quip_collab.a8cf720: Section expanded
 quip_collab.a8f6c41: Choose a date
 quip_collab.a8f9add: Card View
@@ -27053,6 +27264,7 @@ quip_collab.a97ee6a: Green40
 quip_collab.a9db906: June
 quip_collab.aa1f83f: date button with reminder set
 quip_collab.ab35645: This list was deleted
+quip_collab.abde7a7: App icon
 quip_collab.abff5d0: Group link
 quip_collab.ac04308: Copy link to video
 quip_collab.acdac20: Audio
@@ -27085,7 +27297,6 @@ quip_collab.bbfa773: Close
 quip_collab.bc0a102: Replace image
 quip_collab.bc17c1f: Video
 quip_collab.bc5dd04: Sunday
-quip_collab.bc73e1b: message citation
 quip_collab.bcb602b: <b>Click</b> for options
 quip_collab.bce0641: Search
 quip_collab.be1216f: Search result {current_result} out of {total_results}
@@ -27100,7 +27311,6 @@ quip_collab.c37ce9e: Find Bar
 quip_collab.c3f76f1: Section has unsaved changes.
 quip_collab.c4ba082: Mar
 quip_collab.c54fc88: Callout Placeholder
-quip_collab.c5c16c9: list citation
 quip_collab.c6aab44: Save document now
 quip_collab.c727a8f: Gray70
 quip_collab.c7bd2af: Code block
@@ -27111,7 +27321,6 @@ quip_collab.c8a4874: Got It
 quip_collab.c909e4f: Green50
 quip_collab.c94f479: May
 quip_collab.c985d0a: Mermaid Diagram
-quip_collab.cb4cb08: private {type} link
 quip_collab.cbc4c14: A new reaction selection cannot contain other reactions or comments.
 quip_collab.cc45247: Drag to reposition
 quip_collab.cc6fdf1: Spreadsheet
@@ -27133,13 +27342,13 @@ quip_collab.d35c8fa: Add a Divider
 quip_collab.d3ff682: Out of callout
 quip_collab.d41f5cb: Orange70
 quip_collab.d4b77fe: File sharing has been disabled in canvases using Slack Connect.
+quip_collab.d4c2398: Magic Wand Icon
 quip_collab.d4c4dfc: {background_color_name} color callout
 quip_collab.d6356f4: Replace in document
 quip_collab.d833674: 1 instance in locked content skipped.
 quip_collab.d87e3fb: Heading 4 style
 quip_collab.d882158: Save for later
 quip_collab.d89450c: Add Comment
-quip_collab.d8fc8a5: file citation
 quip_collab.d92706a: Deleted {removed}
 quip_collab.d94d3e1: {section_style} Section Menu
 quip_collab.da24830: Yesterday
@@ -27158,15 +27367,14 @@ quip_collab.def585c: Powerpoint file icon
 quip_collab.df15305: Widget
 quip_collab.df251b0: Find
 quip_collab.df97a42: July
+quip_collab.e18715f: List not found
 quip_collab.e214b8a: Document
 quip_collab.e30eff9: Alt
 quip_collab.e36f592: More Options
 quip_collab.e3bf62b: Trash
 quip_collab.e40d8bc: Delete Content
 quip_collab.e49c038: {count} instances skipped.
-quip_collab.e67acf4: This content was deleted
 quip_collab.e67f9a6: Yellow40
-quip_collab.e6d38f9: canvas citation
 quip_collab.e7546c1: Toggle heading and list styles
 quip_collab.e963907: Remove
 quip_collab.e9b450d: Done
@@ -27195,7 +27403,6 @@ quip_collab.f85ac9c: Blue10
 quip_collab.f91f868: Paste options menu showing
 quip_collab.fa473a7: Collapse or expand section
 quip_collab.fac121f: No primary action available for this content
-quip_collab.fb0349b: {type} link
 quip_collab.fb488d8: Hyperlink options
 quip_collab.fbe7d7b: channel
 quip_collab.fc276bd: Nonmember user link
@@ -28627,6 +28834,7 @@ search.6ce6c51: Files
 search.6d1e856: But if you’ve been loving it, get unlimited AI answers on our Business+ plan.
 search.6d2bcae: Recent Slackbot conversations
 search.6d41770: More replies
+search.6d616d0: Last Refreshed
 search.6d7e07e: Share Your Anniversary
 search.6d8cf9b: view full search
 search.6d90804: in {channelName}
@@ -29352,6 +29560,7 @@ setup_page.0ff7c5a: You can’t invite yourself
 setup_page.10edcb1: No matches found - Try using their email instead
 setup_page.13d2cd4: You’ve accepted this invite from {invitingMember}! To keep things secure, admins from {invitingTeam} need to approve it before you’re added to <strong>{channelName}</strong>.
 setup_page.1449bff: Your file doesn’t seem to be an image. Try again?
+setup_page.1469dd7: I can help with:
 setup_page.18e03e2: Channels
 setup_page.1913a38: Ex: Acme Marketing or Acme Co
 setup_page.193a6d5: Go to next step
@@ -29359,6 +29568,7 @@ setup_page.1970e0d: Continue to Checkout
 setup_page.19fce65: Email template
 setup_page.1bb5074: <b>Preview of Slack CRM</b>
 setup_page.1c8ffa2: Skip Step
+setup_page.1dccd97: Completing tasks and work.
 setup_page.1e07611: Invite {email}
 setup_page.1ea9ac3: <b>Preview of your {name} template</b>
 setup_page.1ef70d2: From here, you can message any coworker or channel.
@@ -29437,6 +29647,7 @@ setup_page.68f4145: Message
 setup_page.693db9e: Accepting Slack Connect invitation
 setup_page.6aa2ae7: We’ll put their names in your sidebar, so you can easily start a conversation. (This won’t message or notify them, though.)
 setup_page.6aaaca8: Install {name}
+setup_page.6ac8ec9: Getting you set up.
 setup_page.6ba637a: {name} <span>you</span>
 setup_page.6c1d226: Data residency for Slack allows global teams to choose the region where certain types of data at rest are stored. Customers must store all Slack data in a single region.
 setup_page.6c41c48: Choose something that your team will recognize, like the name of your company or team.
@@ -29542,12 +29753,14 @@ setup_page.bcf1d38: {icon} Document sharing
 setup_page.beedd6d: Finish Trial Setup
 setup_page.bf889d5: Sorry, but URLs are not allowed in the workspace name.
 setup_page.c033a1c: Edit Photo
+setup_page.c072ac5: To start, let’s get to know you better.
 setup_page.c0d883b: First and last name
 setup_page.c1f689c: Add {email}
 setup_page.c33ecbd: <a>Don’t notify me about this</a>
 setup_page.c445e21: People added here will have access to your Slack workspace, where they can collaborate with you and each other.
 setup_page.c5281ca: Couldn’t accept invitation
 setup_page.c6f09f1: <a>Don’t notify me when new members join.</a>
+setup_page.c7303d9: Hi, I’m Slackbot, your AI teammate, built right into Slack.
 setup_page.c8190ed: Direct messages section
 setup_page.c8a4874: Got It
 setup_page.c8d72e6: Ex. {email1}, {email2}
@@ -29583,6 +29796,7 @@ setup_page.e4da3d8: Your data will be stored in: <flag>US</flag>
 setup_page.e6ba0dd: Unreads
 setup_page.e7596a0: Direct messages
 setup_page.e82cd59: Project brief
+setup_page.e91d322: And working with your apps.
 setup_page.e9b450d: Done
 setup_page.e9ec172: Let {inviterName} know you’re here
 setup_page.eaabce3: Give your {name} template a name
@@ -30716,7 +30930,10 @@ sidekicks.6e157c5: Create
 sidekicks.6e3cf2f: Task enqueued! You will receive a response soon.
 sidekicks.709a232: Name
 sidekicks.77dfd21: Cancel
+sidekicks.79426a7: The current setting didn’t load. It won’t change unless you choose an option.
 sidekicks.7d32276: Couldn’t draft your agent. Try again, or fill in the form yourself.
+sidekicks.7d3ff96: Default is Opus for a sidekick on the runtime and Sonnet for all other sidekicks.
+sidekicks.808d7dc: Default
 sidekicks.809e345: What actions can the sidekick take?
 sidekicks.8421d4e: Who can use this sidekick?
 sidekicks.879f0b1: Channel
@@ -30757,6 +30974,7 @@ sidekicks.dec1fcc: Knowledge
 sidekicks.defdba4: Reply…
 sidekicks.e0f2705: Create an agent for this channel
 sidekicks.e26c4f0: Agent type
+sidekicks.e7b7dae: This setting has no effect for a sidekick on the runtime.
 sidekicks.e818193: Everyone internal in {teamName}
 sidekicks.e963907: Remove
 sidekicks.ed58f29: Instructions
@@ -31885,6 +32103,7 @@ singer.b4ae53e: Couldn’t finish
 singer.b4b5d50: Prep my day
 singer.b4d7c1e: Slackbot can’t see meeting messages here
 singer.b4eb8e8: Sound check
+singer.b528b0f: Undone
 singer.b52b36b: Back
 singer.b53394d: Notes land in a canvas after you stop
 singer.b5433c0: Browser tasks
@@ -32130,10 +32349,12 @@ singer.de02ef8: Ask Slackbot instead
 singer.de22a5e: Meeting thread, {count} new
 singer.de2937e: Pop-ups
 singer.de4446d: Put away all
+singer.decd7ca: Latest
 singer.ded0a5d: Show me
 singer.dee8f16: Let everyone know first
 singer.defdba4: Reply…
 singer.df1b5c0: Make private
+singer.df7193a: Remove {name}
 singer.e0049a6: On
 singer.e01fa71: Offline
 singer.e040db2: Motion
@@ -33741,7 +33962,7 @@ slack_seasonal_delight.f42f9c7: New Year greeting card
 slack_seasonal_delight.f548983: That time has already passed. Choose a later time.
 slack_seasonal_delight.fa1245e: :grinning: So glad you’re back.\n\nCelebrate how far you and your team have come — from the big wins to the small triumphs (like remembering to unmute yourself in meetings).
 slack_seasonal_delight.fa71a63: New Year card designs
-slackbot-admin-mode.506a59c: Admin mode enabled.
+slackbot-ai-conversation-tab-view.03a322d: Open in split view
 slackbot-ai-conversation-tab-view.1c59135: Primary view actions
 slackbot-ai-conversation-tab-view.2413918: Slackbot view
 slackbot-ai-conversation-tab-view.24345a1: Today
@@ -33752,8 +33973,6 @@ slackbot-ai-conversation-tab-view.90ccd64: History
 slackbot-ai-conversation-tab-view.9fbb94b: Slackbot
 slackbot-ai-conversation-tab-view.a75732d: Open in new window
 slackbot-ai-nux-splash.3a98093: Let me reintroduce myself…
-slackbot-ai-nux-splash.7e11425: You now have access to the new Slackbot
-slackbot-ai-nux-splash.c6f4982: Let me show you what I can do.
 slackbot-ai-nux-splash.deefbca: Hey there! I’m Slackbot.
 slackbot-ai-nux.3833437: *Ready to give this a try?*
 slackbot-ai-nux.3a98093: Let me reintroduce myself…
@@ -33881,7 +34100,6 @@ slackbot-ai-paywall.ffd5a0b: Show Slackbot in the navigation bar
 slackbot-ai-sampling-nux-zero-state.325b56e: What happened in Slack this week?
 slackbot-ai-sampling-nux-zero-state.3cd17dc: I’m all set up with context from your team, so I can be your trusty guide for just about anything.
 slackbot-ai-sampling-nux-zero-state.505be18: Suggested prompts
-slackbot-ai-sampling-nux-zero-state.50cf376: Think of me as your personal AI assistant. I’m all set up with context from your docs and channels and ready to jump in with you.
 slackbot-ai-sampling-nux-zero-state.7b10966: What needs my attention today?
 slackbot-ai-sampling-nux-zero-state.a3889b9: Hi, I’m Slackbot!
 slackbot-ai-thread-zero-state.0162b7f: Get up to speed on your team’s activity.
@@ -33943,7 +34161,6 @@ slackbot-ai.13b7bfc: Working…
 slackbot-ai.152e4ee: Run a task
 slackbot-ai.1562a21: No tasks yet
 slackbot-ai.156c201: Create a Task
-slackbot-ai.1807366: Project: {projectName}
 slackbot-ai.18e03e2: Channels
 slackbot-ai.18fc177: (No content)
 slackbot-ai.1948bf2: Tomorrow
@@ -35610,6 +35827,7 @@ slackforce.de77e3f: There’s no activity to show yet.
 slackforce.de97cfe: You’ll need to upgrade your plan to access Sales Hub.
 slackforce.dec4d4d: Connect a support address to respond to {cases}
 slackforce.df6a78e: Your AI sales agent
+slackforce.df7193a: Remove {name}
 slackforce.df833fe: Last 7 days
 slackforce.dfe60ca: Load more
 slackforce.e014703: You need the Customize Application permission in Salesforce to rename objects.
@@ -37021,6 +37239,7 @@ tableau.35fce25: Yes, Let’s Go
 tableau.385edc2: That took longer than expected
 tableau.3c55e46: That looks like a Tableau Next link to {salesforceOrgName}. To view this {tableauType} in Slack, you need to configure your Tableau user. Would you like to open Tableau Next?
 tableau.3c69a95: Because Salesforce isn’t connected to this Slack workspace, the {tableauType} card is not visible to others. Your Slack admin can help with that.
+tableau.41df002: Getting the latest from {appName}
 tableau.42e366c: Tableau dashboard preview
 tableau.45bd7ef: Set up multifactor authentication
 tableau.47335e7: We couldn’t preview this {tableauType}. Try opening it in Tableau Next.
@@ -37726,7 +37945,6 @@ today.0c128d3: Unread items
 today.0d2f6ca: Connect Google Mail
 today.0dc60af: Meeting Notes
 today.0f9ef81: Today, {count} meeting{count, plural, one {} other {s}}
-today.1043f28: Follow up with Slackbot on these focus areas to help you prep for tomorrow.
 today.1078350: Help me with this item from my daily briefing:
 today.1130ba4: Mention from {sender}
 today.1145743: All day
@@ -37744,7 +37962,6 @@ today.1616798: Past event - {details}
 today.1658096: Connect email and chat apps
 today.165cef1: Conversation highlights keep you in the loop
 today.16cdf67: Showing items added to Later in your last 4 days or with a reminder.
-today.1817f17: Generated yesterday · {time}
 today.182348c: Messages and tasks that need your attention.
 today.18a5bbb: Your day at a glance
 today.18e03e2: Channels
@@ -37773,12 +37990,10 @@ today.292c929: , &
 today.292d76d: {calendarEmoji} Get a head start on tomorrow. {generateLink}
 today.29eb766: RSVP: No response
 today.2b17acf: All done with suggested to-dos from the last 4 days
-today.2bb0a96: A new thread will be started
 today.2c3cafa: File
 today.2cf1751: You’ve hit the max refreshes for the hour
 today.2d08fb6: From VIPs and people you collaborate with frequently
 today.2dacf65: Submit
-today.2fa09af: hide section
 today.2ffaaa7: You’ve hit the max refreshes for the hour. Try again later.
 today.305c154: Getting ready to turn meeting stress into meeting success!
 today.30695df: All done with action items.
@@ -37808,7 +38023,6 @@ today.3c4f764: Share your feedback for Today
 today.3c96bca: Explore Today
 today.3cc1d5a: settings
 today.3da6cad: {count} more
-today.3f787ed: Focus areas cleared for the day
 today.4286b31: Request Today Access
 today.430b38b: Slack
 today.43d8caf: Unpause
@@ -37820,10 +38034,8 @@ today.45d83d4: Stretch those shoulders and refocus.
 today.463ecd6: Later items
 today.46a252f: RSVP: Maybe
 today.46adecd: Get research, context and talking points for upcoming meetings with help from your AI agent, Slackbot.
-today.46b9e28: Clear focus area
 today.473710d: More details
 today.47ca045: Show up prepared for every meeting
-today.49dd672: Unpause focus items
 today.4a158c7: {readCount} of {totalCount} marked read
 today.4a3d415: First tab in navigation bar
 today.4a776a1: Your email highlights will appear here.
@@ -37833,11 +38045,9 @@ today.4d0a47d: Connect Microsoft Teams
 today.4d9ddef: Suggested to-dos are pulled from your mentions, DMs, and threads. Slackbot can help you track down others.
 today.4d9e2f4: Sources selected
 today.4eee023: {count} reply
-today.4f888f2: Follow up with Slackbot on these focus areas to help you get your day started.
 today.4f89411: Prep for Meeting
 today.509425e: Something wonderful is brewing… :coffee:
 today.50bf6e2: In your DMs
-today.5188d23: From {source}
 today.526cb74: Less
 today.52f27c3: {emoji} Recent highlights
 today.53ee1be: Later.
@@ -37884,7 +38094,6 @@ today.6d0f9ec: Keep track of your to-dos
 today.6d806e6: {icon} Join {meetingName}
 today.6f3b15f: Join Meeting
 today.6f3e6eb: No Thanks
-today.6fae76c: Generated today · {time}
 today.6ff2ef3: Move section down
 today.701a1f0: Your agenda is getting its prep game on… :muscle:
 today.709a232: Name
@@ -38001,7 +38210,6 @@ today.b61777d: One quick and easy reference point for your daily to-dos, calenda
 today.b635ba3: You haven’t interacted with them in 14+ days, so we stopped auto-generating them. {unpauseLink}
 today.b6cd5b0: Show Today when you first open Slack
 today.b751e68: Focus time
-today.b85ded0: You haven’t used this in 14+ days, so we paused auto-generated AI summaries. {unpauseLink} or {hideLink}
 today.b87a192: Reminder
 today.b915ec2: There {count, plural, one {is} other {are}} {count} older suggested {count, plural, one {to-do} other {to-dos}} that {count, plural, one {is} other {are}} incomplete. {link}
 today.ba32e7e: Change your preferences
@@ -38059,7 +38267,6 @@ today.dc3decb: Details
 today.dc902e0: Focus areas
 today.dd0213b: Add section to list
 today.dd26e50: Reminders are now due dates for your to-dos.
-today.dd4f8f2: Generating tomorrow’s focus areas
 today.dd81119: Use saved to squirrel away non-urgent items for reference, so your to-do list stays tidy.
 today.debd172: Organizer
 today.dfe4087: Select from your channel list
@@ -38107,7 +38314,6 @@ today.f9ebbdc: Take a nice, deep breath.
 today.fb0e2e9: {otherMemberName} is in the huddle
 today.fb18328: Show past events
 today.fb661a5: Refreshing unread messages…
-today.fd91a58: What to focus on today
 today.fdd28a2: Section location
 today.fe106c3: {totalCount} {totalCount, plural, =1 {message} other {messages}} unread
 today.fe69034: Highlights tabs
@@ -38475,6 +38681,7 @@ trials_highlight_paid_features.23d62f7: Your team has reached the limit of {maxA
 trials_highlight_paid_features.23e160f: To use huddles with more people, <a>start a free trial.</a>
 trials_highlight_paid_features.23ff343: Messages older than {days} days are visible during your trial
 trials_highlight_paid_features.259f611: Your team’s {planName} trial allows you to read and search messages from before you joined.
+trials_highlight_paid_features.2879396: <b>Working with people outside your company?</b> Type their email above to add them with Slack Connect. <link>Learn more</link>
 trials_highlight_paid_features.2f49c47: You’ll soon lose access to group huddles and AI notes
 trials_highlight_paid_features.33843be: Get context on past discussions
 trials_highlight_paid_features.3622a87: <strong>{numDays, plural, =1 {# day} other {# days}} left</strong> of your trial. Once your trial ends, {appCount, plural, =0 {unlimited apps} =1 {<strong># app</strong>} other {<strong># apps</strong>}} and access to AI apps will be removed.
@@ -38504,7 +38711,10 @@ trials_highlight_paid_features.6e6e0c3: <strong>On your trial, you can view mess
 trials_highlight_paid_features.6eb1f1b: Try Business+ at No Extra Cost
 trials_highlight_paid_features.70afe9e: Dismiss
 trials_highlight_paid_features.70c2530: To install more than {maxAppsCount} apps, upgrade to a paid plan. <cta></cta>
+trials_highlight_paid_features.7199410: <b>Working with people outside your company?</b> Choose “Add specific people”, enter their email, and bring them in with Slack Connect. <link>Learn more</link>
+trials_highlight_paid_features.72d8fe9: <b>{email} is outside your company.</b> They’ll join #{channelName} through Slack Connect, included in your trial. <link>Learn more</link>
 trials_highlight_paid_features.745316d: <strong>{daysRemaining, plural, =0 {It’s the last day} =1 {It’s the last day} other {# days left}}</strong> of your Business+ trial. Once your trial ends, huddles will be limited to two participants, and AI notes will no longer be available.
+trials_highlight_paid_features.767d650: Learn more about Slack Connect
 trials_highlight_paid_features.79aebf3: Start a free, {trialLength}-day trial to unlock all the premium features of Slack Pro.
 trials_highlight_paid_features.7cd47f5: <strong>{numDays, plural, =1 {# day} other {# days}} left</strong> of your Pro trial. Once your trial ends, {appCount, plural, =0 {unlimited apps} =1 {<strong># app</strong>} other {<strong># apps</strong>}} and access to AI apps will be removed.
 trials_highlight_paid_features.824d76b: Learn more
@@ -40872,6 +41082,7 @@ workflow_builder.ab90d9d: This field is required.
 workflow_builder.aba0f2c: The URL will be created after you save this information.
 workflow_builder.abb9cc4: A Slack admin has restricted who can use this step when starting the workflow <strong>On a schedule</strong>. Choose another way to start the workflow.
 workflow_builder.abd59d3: Oops, there was an error importing that workflow.
+workflow_builder.abde7a7: App icon
 workflow_builder.abe096e: Uploading your photo…
 workflow_builder.abfac77: Sending a task list alert
 workflow_builder.ac69997: Generate Prompt

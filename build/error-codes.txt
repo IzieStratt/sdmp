@@ -80,6 +80,7 @@ already_locked
 already_open
 already_pinned
 already_published
+already_requested
 already_resolved
 already_reviewed
 already_saved
@@ -238,6 +239,7 @@ cka_reinstall_failure
 cka_switch_org_fetch_agent_app_error
 cka_token_mint_failed
 client_update_required
+code_not_sent
 code_request_limit_reached
 collision_detected
 comment_required
@@ -369,8 +371,10 @@ ema_required_unavailable
 email_does_not_match
 email_domain_mismatch
 email_in_message
+email_in_use
 email_is_taken
 email_limit_exceeded
+email_not_deliverable
 email_not_found
 email_not_verified
 email_taken
@@ -849,6 +853,7 @@ mcp_status_check_failed
 mcp_tools_fetch_failed
 mcp_use_app_not_eligible
 meeting_not_found
+member_email
 member_limit_exceeded
 memory_disabled
 memory_not_found
@@ -932,6 +937,7 @@ no_permission
 no_permissions_discovery
 no_perms
 no_pin
+no_recent_login
 no_self_vip
 no_serializable_content
 no_slackbot_dm
@@ -974,6 +980,7 @@ not_bot_user
 not_channel_manager
 not_connected
 not_draft_owner
+not_eligible
 not_enabled
 not_found
 not_implemented
@@ -993,6 +1000,7 @@ not_pin_creator
 not_pinnable
 not_pinned
 not_redacted
+not_requested_yet
 not_slackbot_task
 not_starred
 not_supported
@@ -1062,6 +1070,7 @@ parent_with_link
 parse_error
 parse_failed
 partial_failure
+passkey_admin_not_enabled
 pending
 permission_denied
 permissions_failed_to_update
@@ -1114,6 +1123,7 @@ provisioned_agent_is_not_cka
 provisioning_cka_failed
 publish_failed
 publisher_not_in_channel
+purchaser_restricted
 quote_channel_mismatch
 quote_not_found
 quote_thread_mismatch
@@ -1144,6 +1154,7 @@ regional_routing_not_enabled
 regional_routing_preflight_failed
 related_object_field
 remote_service_call_failed
+removal_in_progress
 reply_check_failed
 reply_streaming
 report_missing_contents
@@ -1181,6 +1192,7 @@ salesforce_org_offline
 salesforce_organization_name_not_found
 salesforce_rate_limited
 salesforce_timeout
+same_as_primary_email
 save_email_to_record_failed
 saved_not_found
 schedule_hudding_in_past
@@ -1369,6 +1381,7 @@ trigger_block_variable_not_allowed
 trigger_not_found
 trigger_type_access_denied
 trip_failed
+two_factor_recovery_frozen
 two_factor_setup_required
 two_factor_sms_rate_limited
 two_factor_too_many_attempts

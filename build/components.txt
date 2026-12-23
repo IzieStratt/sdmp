@@ -494,6 +494,7 @@ AgendaSections
 AgendaSidebarPeekWrapper
 AgendaSlack6PreviewButton
 AgentAccess
+AgentAutoReplyTurnOffLink
 AgentAvatar
 AgentAvatarIcon
 AgentBindingA2aRequestModal
@@ -550,6 +551,7 @@ AgentDmDetailsContent
 AgentDmDetailsHeader
 AgentDmDetailsHuddleInfo
 AgentDmDetailsHuddleRemoveButton
+AgentDmDetailsManagedBy
 AgentDmDetailsProfile
 AgentDmDetailsProfileActions
 AgentDmDetailsSections
@@ -713,6 +715,7 @@ AgentStatus
 AgentStatusIcon
 AgentsTeamPicker
 AgentsToolsCoachmark
+AgentStopChip
 AgentSunroof
 AgentSunroofCustomizationMenu
 AgentSunroofCustomizationMenuItem
@@ -1345,7 +1348,6 @@ BackgroundPickerModal
 BackgroundSafeIntervalStoreProvider
 BackToFiltersButton
 BackToTop
-BackupButton
 BackupEmailExplainerModal
 BackupEmailSidebarMenuHeaderSlot
 BackupEmailSidebarNudge
@@ -1650,8 +1652,10 @@ BaseHuddleCameraPreviewMenu
 BaseHuddleDragOverlay
 BaseHuddleEmojiMenuTrigger
 BaseHuddleEventLog
+BaseHuddleFileDetail
 BaseHuddleInThreadSpeedBumpModalBase
 BaseHuddleInviteButton
+BaseHuddleLoading
 BaseHuddleMiniplayerHeader
 BaseHuddleOverflowButton
 BaseHuddleOverflowTooltip
@@ -1961,6 +1965,7 @@ BigModeCompanionMatForChannel
 BigModeFooterSamplingRecommendation
 BigModeGetStartedTasks
 BigModeHistoryButton
+BigModeOpenInSplitViewButton
 BigModePopoutButton
 BigModeWelcomeMat
 BigModeWelcomeMatContent
@@ -2760,6 +2765,7 @@ ChartTimeseriesIncremental
 ChartTimeseriesStandard
 ChartTimeseriesView
 Checkbox
+CheckboxChoice
 CheckboxComponent
 Checkboxes
 CheckboxesElement
@@ -2822,10 +2828,15 @@ ChildWindowProvider
 ChildWindowRoot
 ChildWindowTitleBar
 Chip
+ChipContent
+ChipEditor
 ChipIcon
 ChipStopButton
 ChoiceButton
+ChoiceCheckbox
+ChoiceGroup
 ChoicesVariant
+ChoiceSwitch
 ChooseEnvironmentStep
 ChooseMemberAccessPane
 ChooserPane
@@ -3126,6 +3137,7 @@ ConfirmSkipOptimizedModal
 ConfirmTrustStep
 ConfirmWorkflowDelete
 ConfirmWorkflowsStepContent
+Conflict
 ConnectableContactCard
 ConnectableContactInviteCta
 ConnectableContactsDMInviteErrorBanner
@@ -4285,7 +4297,6 @@ EmbedField
 EmbedPreviewHeaderAttribution
 EmbedPreviewIframe
 EmbedRetryError
-EmergencyButton
 Emoji
 emojiAndChannelTransform
 EmojiAndGIFPickerPopover
@@ -4488,6 +4499,7 @@ ExportCsvToast
 ExportedCanvasBannerText
 ExportedCanvasSystemMessage
 ExportPromptBanner
+ExportRow
 ExpressTemplateModal
 ExpressTemplateNativeEventTriggerRenderer
 ExpressTemplateOAuthStepRenderer
@@ -4592,8 +4604,16 @@ Faces
 FacesLabel
 FaceStack
 FactLine
+FactoryArchive
 FactoryDashboard
+FactorySettings
+FactorySetupIntro
+FactorySetupWizard
 FactorySidebar
+FactoryStartTaskModal
+FactoryUpdateModal
+FactoryVersionCard
+FactoryWorkers
 FactRow
 Facts
 FactsUsed
@@ -5449,6 +5469,7 @@ getViewTypeComponent
 getVipSection
 getVipTemplate
 getWarningDescriptions
+getWelcomeMatLeadingAction
 getWhoAndWhereRows
 getWorkflowTemplate
 getWorkspaceFilter
@@ -5536,7 +5557,9 @@ GptLivePendingPromptBody
 GptLivePromptCard
 GptLivePromptHeading
 GptLiveSessionHost
+GptLiveSlackbotHeadsetArt
 GptLiveSlackbotTileArt
+GptLiveTalkingRow
 GptLiveThreadPanel
 GptLiveViewContextPill
 GptLiveVoiceExperience
@@ -5757,7 +5780,6 @@ HuddleErrorModal
 HuddleEventLogHeader
 HuddleExternalPeopleJoinedBanner
 HuddleFace
-HuddleFileDetail
 HuddleFlexpane
 HuddleFooter
 HuddleGoToMenuItem
@@ -5813,7 +5835,6 @@ HuddleLeaveOptionsMenu
 HuddleLinkModal
 HuddleLinkPane
 HuddleLive
-HuddleLoading
 HuddleLockPref
 HuddleLottieAnimation
 HuddleLoungeMusicBanner
@@ -6114,6 +6135,8 @@ ImportPane
 ImportWorkflowAppApprovalModal
 ImportWorkflowInvalidChannelModal
 ImportWorkflowWarningModal
+ImprovementAction
+Improvements
 ImRow
 InactiveSummaryPref
 InAMeetingStatusPref
@@ -6374,6 +6397,7 @@ LastAlertOutcome
 LastAlertStatus
 LastEditedMenuItemIcon
 LastPostAndFileCount
+LastUpdate
 LastViewed
 LaterEmptyState
 LaterItemRow
@@ -6496,6 +6520,7 @@ LineStyle
 link
 Link
 LinkButtonConfiguration
+LinkButtonV2
 LinkCardButton
 LinkColumnMenu
 LinkContextMenu
@@ -6685,6 +6710,8 @@ LiveEdgeStrip
 LiveHistoryRow
 LiveHuddleButton
 LiveLabel
+LiveVoiceTurnReveal
+LiveVoiceTurnRevealInner
 LlmLinkWarning
 load
 LoadedSegmentPreview
@@ -6713,6 +6740,7 @@ LoadingUserProfileUnfurl
 LoadingWorkflowCard
 LoadMoreSentinel
 LoadOlderMessage
+LocaleLink
 LocalePref
 LocalTime
 LocalTimeRow
@@ -6771,6 +6799,7 @@ ManageChannelTabsListItem
 ManageChannelTabsPermissions
 ManageConnectorsLink
 ManagedAppSidebarNav
+ManagedByOwners
 ManagedByRow
 ManagedFocusContainer
 ManageDomainRestrictionsModal
@@ -6798,6 +6827,7 @@ ManagePlanButton
 ManagePostingPermissionsRadiogroup
 ManagePrivateChannelMembershipLimitModal
 ManagePromptModal
+ManagerCard
 ManageRetentionSettingsModal
 ManageSkillCategoriesModal
 ManageSkillsModal
@@ -7538,6 +7568,7 @@ ModeratedIcon
 ModeratedMessageTombstoneBody
 ModeSwitchSpeedBumpContent
 Month
+MonthRow
 MoreActionsMenu
 MoreChip
 MoreFiltersDropdown
@@ -7833,6 +7864,8 @@ NotificationWarning
 NotificationWarningsAlert
 NotifyUsersIcon
 NotQualifiedDropTarget
+NotSetUpItem
+NotSetUpSidebar
 NoValueCell
 NowLabel
 NoWorkspaces
@@ -7952,6 +7985,7 @@ openActivateSalesforceOrgDialog
 OpenAdminPageButton
 openAgentInstallModal
 openAgentUninstallModal
+openAllOwners
 openAndRender
 openClosePullRequestModal
 openCodeRequestReviewersModal
@@ -8608,6 +8642,7 @@ PullRequestStatuses
 PullRow
 PurposeButton
 PushedDownInviterSubText
+QaEnvironmentRow
 QrCodeAction
 QrCodePreview
 QRCodeSigninModal
@@ -9535,6 +9570,7 @@ renderSharedInviteLandingView
 renderShortcutChip
 renderShortcutMaybe
 renderShownStep
+renderSidebar
 renderSidebarArrangePanel
 renderSidebarMenu
 renderSilentShareCheckbox
@@ -9781,6 +9817,7 @@ RetryButtonContext
 RevealedControls
 RevealStoreContext
 RevealTabsPref
+RevealWrapper
 ReviewButton
 ReviewChanges
 ReviewChangesChannelRow
@@ -10139,6 +10176,8 @@ ScheduleTab
 SchemaObjectSelect
 SchemaRenderer
 SCIMAlert
+ScInviteModalTrialFooter
+ScInviteModalTrialFooterContent
 ScMpdmConversionConnectionBulkModalWrapper
 ScMpdmConversionCore
 ScMpdmConversionPrefOverrideSettingsRow
@@ -10525,6 +10564,7 @@ SettingsRowV2
 SettingsSection
 SettingsTabContentWrapper
 SettingSwitch
+SettingText
 SetupAccountSwitcher
 SetupAppsDetail
 SetupAppsModal
@@ -10777,6 +10817,7 @@ SidekickPreview
 SidekickPreviewEmptyState
 SidekicksAutoEnhanceInstructionsErrorBanner
 SidePanel
+SignedInWorkspaceLink
 SignedInWorkspaces
 SignInAgainAlert
 SignInMethod
@@ -12562,6 +12603,8 @@ TermsOfService
 TestableAutomatedSubtype
 TestFileUpload
 TestPromptPanel
+TestUser
+TestUsers
 Text
 TextareaInput
 TextBase
@@ -13174,6 +13217,7 @@ useAgentCopyThreadLink
 useAgenticHelpButton
 useAgenticSidebarToggleTip
 useAgentInputRoadblock
+useAgentResponseModeControl
 useAgentSessionMenuTemplate
 useAgentTasksExplorer
 useAgentThreadMenuTemplate
@@ -13723,6 +13767,7 @@ VoiceWaveform
 VoteComponent
 VoteValue
 waitForContentToResolve
+WakeExpiry
 WarnRemapFieldsStep
 WarnSwitchSourceStep
 WaveformBars
@@ -13852,6 +13897,7 @@ WizardSpeedBump
 WOFilePreviewEventChronometerContext
 WOFilePreviewEventChronometerProvider
 WoodpeckerRedirectBanner
+WorkerStatus
 WorkflowActionBar
 WorkflowActionIcon
 WorkflowActions
