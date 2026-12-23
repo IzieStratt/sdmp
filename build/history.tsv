@@ -456,6 +456,7 @@ ai-features	agent_dm_details_header_actions	2026-11-10
 ai-features	agent_dm_details_header_active	2026-11-10		
 ai-features	agent_dm_details_header_description	2026-11-10		
 ai-features	agent_dm_details_header_description_toggle	2026-11-10		
+ai-features	agent_dm_details_header_edit_sidekick	2026-12-23		
 ai-features	agent_dm_details_header_mention	2026-11-10		
 ai-features	agent_dm_details_header_mention_tag	2026-11-10		
 ai-features	agent_dm_details_header_message	2026-11-10		
@@ -6900,6 +6901,7 @@ analytics-events	element: contextual_help_modal_pref	2026-11-10
 analytics-events	element: continue	2026-11-10		
 analytics-events	element: continue_and_send	2026-11-10		
 analytics-events	element: continue_button	2026-11-10		
+analytics-events	element: continue_to_checkout	2026-12-23		
 analytics-events	element: continue_with_email	2026-11-10		
 analytics-events	element: continue_with_hidden_email	2026-11-10		
 analytics-events	element: conversation_count_column_channel_mgmt_link	2026-11-10		
@@ -8562,6 +8564,7 @@ analytics-events	element: start_free_trial_cta	2026-11-10
 analytics-events	element: start_from_scratch_link_btn	2026-11-10		
 analytics-events	element: start_huddle	2026-11-10		
 analytics-events	element: start_trial	2026-11-10		
+analytics-events	element: start_using_slack	2026-12-23		
 analytics-events	element: start_with_limited_slack_button	2026-11-10	2026-12-21	2026-12-21
 analytics-events	element: start_with_the_limited_free_version	2026-11-10		
 analytics-events	element: status_filter_dropdown	2026-11-10		
@@ -23008,6 +23011,7 @@ components	AgentDmDetailsProfile	2026-11-07
 components	AgentDmDetailsProfileActions	2026-11-07		
 components	AgentDmDetailsSections	2026-10-28		
 components	AgentDmDetailsSettings	2026-10-28		
+components	AgentDmDetailsSidekickEditButton	2026-12-23		
 components	AgentDmDetailsSkills	2026-12-14		
 components	AgentDmDetailsSocialProof	2026-12-14		
 components	AgentDmDetailsTooltip	2026-11-10		
@@ -27325,6 +27329,7 @@ components	EntryPointModalSkeleton	2026-10-23
 components	EntryPointVerticalLayoutModal	2026-10-23		
 components	EnvConfigModal	2026-10-23		
 components	EnvVariableField	2026-10-23		
+components	EoyBizPlusGiftTrialBadge	2026-12-23		
 components	EphemeralMessageHeader	2026-10-23		
 components	EphemeralMessageModalTrigger	2026-10-23		
 components	EphemeralMessageUnfurl	2026-10-23		
@@ -34914,6 +34919,7 @@ components	TeamIcon	2026-10-23
 components	TeamIconUpload	2026-10-23		
 components	TeamImageBanner	2026-10-23		
 components	TeamInviteList	2026-10-23		
+components	TeamInviteRow	2026-12-23		
 components	TeamJoinerInviteContent	2026-10-23		
 components	TeamList	2026-10-23		
 components	TeamLogoCropModal	2026-10-23	2026-10-29	2026-10-29
@@ -48122,6 +48128,7 @@ experiments	browser_tab_favicon_badging	2026-10-24
 experiments	builder_template_creator	2026-10-23		
 experiments	bulk_leave_channels_from_sidebar	2026-10-24		
 experiments	bus_plus_team_upgrade_slackbotdm	2026-10-23	2026-12-09	2026-12-10
+experiments	bus_stp_paid_plan_activation	2026-12-23		
 experiments	calapp_rewrite_connect	2026-11-24		
 experiments	calendar2webapp_agenda	2026-10-23		
 experiments	calendar2webapp_calendar	2026-10-23		
@@ -50145,6 +50152,7 @@ experiments-upstream	builder_template_creator: on	2026-11-10
 experiments-upstream	bulk_install_regular_apps_ws: on	2026-12-01		
 experiments-upstream	bulk_leave_channels_from_sidebar: on	2026-11-10		
 experiments-upstream	bus_plus_team_upgrade_slackbotdm: control, treatment	2026-11-10	2026-12-09	2026-12-10
+experiments-upstream	bus_stp_paid_plan_activation: control, treatment	2026-12-23		
 experiments-upstream	bus_stp_paid_plan_activation_translations: on	2026-12-16		
 experiments-upstream	calapp_rewrite_connect: on	2026-11-24		
 experiments-upstream	calendar2webapp_agenda: on	2026-11-10		
@@ -67774,6 +67782,7 @@ redux	thunk:writeTextLists	2026-10-23
 redux	unknown:acknowledgeExternalDemo	2026-12-14		
 redux	unknown:addA2aAgent	2026-12-14		
 redux	unknown:addAgentBinding	2026-12-14		
+redux	unknown:addAiEditHighlights	2026-12-23		
 redux	unknown:addCanvasLastReadBeforeOpenMount	2026-12-14		
 redux	unknown:addCustomEmoji	2026-12-22		
 redux	unknown:addDiscoverableChannelPreviews	2026-12-14		
@@ -67828,6 +67837,7 @@ redux	unknown:beginSidebarEdit	2026-12-14
 redux	unknown:beginSidebarEditOutsideFocused	2026-12-14		
 redux	unknown:buildSelectionQuoteRequest	2026-12-14		
 redux	unknown:bumpFileSharesVersion	2026-12-14		
+redux	unknown:busStpPaidPlanActivationMaybeLogExposure	2026-12-23		
 redux	unknown:callThreadsShareThreadToCanvas	2026-12-18		
 redux	unknown:cancelAppRequest	2026-12-14		
 redux	unknown:cancelFailedMessage	2026-12-14		
@@ -67957,6 +67967,7 @@ redux	unknown:dismissToastsOfType	2026-12-18
 redux	unknown:dockSidebarAgent	2026-12-14		
 redux	unknown:dockSlackbotForCanvasContentDraft	2026-12-14		
 redux	unknown:draftAgentBinding	2026-12-14		
+redux	unknown:dropAiEditHighlightsNaming	2026-12-23		
 redux	unknown:dropCanvasLastReadBeforeOpen	2026-12-14		
 redux	unknown:dropClosedCanvasContentDraftOnRetry	2026-12-14		
 redux	unknown:dropPartlyDecidedCanvasContentDraft	2026-12-14		
@@ -68384,6 +68395,7 @@ redux	unknown:refetchRequestedAppsAfterInstallChange	2026-12-14
 redux	unknown:refetchRequestedAppsOnReturnFromInstall	2026-12-14	2026-12-17	2026-12-17
 redux	unknown:refetchSalesforceUserOrgsIfOrgNotListed	2026-12-14		
 redux	unknown:refetchTaskV2Labels	2026-12-15		
+redux	unknown:refreshBizPlusStpTasklist	2026-12-23		
 redux	unknown:refreshChannelCounts	2026-12-16		
 redux	unknown:refreshChannelCountsAfterThreadRead	2026-12-14		
 redux	unknown:refreshChannelMgmtMemberCount	2026-12-15		
@@ -68552,6 +68564,7 @@ redux	unknown:setChannelPrivacyUnblurred	2026-12-14
 redux	unknown:setChannelPropertiesLeadIntegration	2026-12-14		
 redux	unknown:setChannelSearchOrgFilter	2026-12-14		
 redux	unknown:setChannelSetupCardHistory	2026-12-14		
+redux	unknown:setChannelSetupMemberAnswer	2026-12-23		
 redux	unknown:setChildWindowViewState	2026-12-14		
 redux	unknown:setCodeChannelPullRequestList	2026-12-14		
 redux	unknown:setCodeChannelPullRequestListError	2026-12-14		
@@ -68615,6 +68628,7 @@ redux	unknown:setReadOnlyFetchBlockedUntil	2026-12-14
 redux	unknown:setRecordingShareApps	2026-12-14		
 redux	unknown:setRequestedAppsRowTarget	2026-12-14		
 redux	unknown:setSalesTrackerUnsupportedForOrg	2026-12-14		
+redux	unknown:setSavedChannelSetupMemberAnswer	2026-12-23		
 redux	unknown:setScopePersistError	2026-12-14		
 redux	unknown:setScreenShareSystemAudioMuted	2026-12-15		
 redux	unknown:setSearchAnswerRequestId	2026-12-14		
