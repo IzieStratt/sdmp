@@ -6529,7 +6529,6 @@ channel_sidebar.329af64: Split view
 channel_sidebar.330c574: Create a section
 channel_sidebar.333ef10: Threads section hidden. Save to keep it.
 channel_sidebar.3374e46: Tier thresholds
-channel_sidebar.337d3f1: Create a section.
 channel_sidebar.33ce417: Loading…
 channel_sidebar.33ff8c2: Jump to draft…
 channel_sidebar.34122bf: Save your changes to the sidebar?
@@ -6547,7 +6546,6 @@ channel_sidebar.390cfdb: Unread thread over its channel
 channel_sidebar.39fc721: Undo
 channel_sidebar.3a7d731: You marked this as important.
 channel_sidebar.3ab61e3: Select an agent, conversation, or file most relevant to your current work. Recommendations are based on your activity.
-channel_sidebar.3ac3e22: {count, plural, =1 {# mention} other {# mentions}} in a channel you haven’t joined
 channel_sidebar.3ac4864: Create a channel
 channel_sidebar.3b2e865: {numMutedChannels} channels are now hidden
 channel_sidebar.3b4dfc9: Working
@@ -6560,12 +6558,10 @@ channel_sidebar.3d1167e: Agents & apps
 channel_sidebar.3d7afa6: Active Huddles
 channel_sidebar.3dc2425: Google Slides
 channel_sidebar.3deea5b: When on, each conversation’s base is its rank among your conversations, so the top one scores 1. When off, the recommendation score is used as-is.
-channel_sidebar.3df1ef7: {channelName}, {count, plural, =1 {# mention} other {# mentions}}
 channel_sidebar.3f2535a: See new messages from this conversation in Important unreads.
 channel_sidebar.3f2fea4: {numUnreads, plural, =1 {# conversation} other {# conversations}} with unread messages.
 channel_sidebar.3f5eef9: Press alt + shift + up/down arrow to navigate between unread items.
 channel_sidebar.40249da: Nothing new. Recent sessions will show up here.
-channel_sidebar.40d40e0: Suggested: pin {agentName}
 channel_sidebar.41034b4: View drafts
 channel_sidebar.4145f2b: Press delete to remove messages from an app from the sidebar
 channel_sidebar.417add4: Last reply today at {time}
@@ -6603,7 +6599,6 @@ channel_sidebar.5787553: Remove from {section}
 channel_sidebar.57c546d: {count, plural, =1 {# file} other {# files}}
 channel_sidebar.584038e: Conversations to pin
 channel_sidebar.586ab8d: No conversations match your search.
-channel_sidebar.5934935: {name}, Slack Connect invitation
 channel_sidebar.5a29fc7: Manage pins
 channel_sidebar.5b676f6: Star channel
 channel_sidebar.5ca4b4d: Remove this section?
@@ -6693,7 +6688,6 @@ channel_sidebar.876d2e4: Importance scoring updated.
 channel_sidebar.876d683: Choose what to pin…
 channel_sidebar.879b0c2: {agentName} needs input
 channel_sidebar.879f0b1: Channel
-channel_sidebar.87b8077: Slack Connect invitation
 channel_sidebar.886cbff: Priority
 channel_sidebar.88e9fb2: Search by name.
 channel_sidebar.89a286c: Workflow options
@@ -6761,6 +6755,7 @@ channel_sidebar.adc4e96: Sort
 channel_sidebar.ae31ad5: Featured
 channel_sidebar.aeac7ce: Compare models
 channel_sidebar.af00489: Browse all channels
+channel_sidebar.af6f23d: Close workflow
 channel_sidebar.b05237d: Manage automatic statuses
 channel_sidebar.b0d2f82: More unreads
 channel_sidebar.b1a5954: High
@@ -41632,7 +41627,6 @@ workspace_apps_manage.00283cd: Enter the agent’s key or token.
 workspace_apps_manage.0078c20: <b>{appConfigurations,plural,=1{# existing configuration}other{# existing configurations}}</b> will remain until removed.
 workspace_apps_manage.020cd98: This setup doesn’t send a key. Go back to Sign in and choose how Slack signs in.
 workspace_apps_manage.023df58: App access
-workspace_apps_manage.02bd264: Why, or another way to get this workflow done
 workspace_apps_manage.02e9a21: Slack found a description of this API but couldn’t work it out on its own. It’s filled in below for Slack AI to read.
 workspace_apps_manage.031a4e7: JSON
 workspace_apps_manage.0427d7c: Channels to exclude
@@ -41651,7 +41645,6 @@ workspace_apps_manage.081f97d: Security & compliance
 workspace_apps_manage.0830f6b: Outbound domains
 workspace_apps_manage.088450b: Groups to exclude
 workspace_apps_manage.08848fd: Go back to Find and enter a public https URL for the agent.
-workspace_apps_manage.0970eaa: {requesterName} will be notified.
 workspace_apps_manage.09ca55c: Share
 workspace_apps_manage.0a3ff8d: Only you can message or mention it. It signs in as an app, with the client ID and secret you entered.
 workspace_apps_manage.0a640ad: Couldn’t connect this agent. Try again.
@@ -41693,6 +41686,7 @@ workspace_apps_manage.161ba97: Starts each conversation with
 workspace_apps_manage.1631340: Key saved
 workspace_apps_manage.1645ea9: Slack hasn’t seen this agent reply yet. Add it anyway?
 workspace_apps_manage.16830b7: New key or token
+workspace_apps_manage.16f251e: {appName} wasn’t added to Slack. People can request it again.
 workspace_apps_manage.171447c: e.g. X-API-Key
 workspace_apps_manage.175b411: Review your AI agent
 workspace_apps_manage.17c3430: Slack reads the reply once the agent answers
@@ -41703,7 +41697,6 @@ workspace_apps_manage.18e03e2: Channels
 workspace_apps_manage.190da9b: Salesforce Org
 workspace_apps_manage.1a410d8: This agent is already connected. Remove the existing one before connecting it again.
 workspace_apps_manage.1a42740: Slack is reading the docs at the link.
-workspace_apps_manage.1a56cd9: The request was canceled. App approval and existing installations haven’t changed. People can request it again.
 workspace_apps_manage.1b6cc42: The agent card can’t be larger than 1 MB.
 workspace_apps_manage.1b75c17: New client secret
 workspace_apps_manage.1bc3656: Replace Client Secret
@@ -41728,6 +41721,7 @@ workspace_apps_manage.2162fc3: Can’t reach an agent at this URL. Check the URL
 workspace_apps_manage.224a33e: Slack couldn’t create the auto-install rule. You can set it up in automated app approval rules.
 workspace_apps_manage.226f5b1: Only you can message or mention it. It signs in with the key you entered.
 workspace_apps_manage.23063b5: Replace key for {name}
+workspace_apps_manage.2313814: This workspace has reached its app limit, so this agent can’t be added until an app is removed.
 workspace_apps_manage.23442c2: Only admins can review app requests.
 workspace_apps_manage.239d1c1: Your unsaved changes will be lost.
 workspace_apps_manage.23e2b49: Most model servers and AI gateways offer this kind of API.
@@ -41736,7 +41730,6 @@ workspace_apps_manage.24ca33d: Slack couldn’t create the rule for trusted agen
 workspace_apps_manage.251c7e8: Verified by Slack
 workspace_apps_manage.25447e4: The request sends the earlier messages with {messages}. To send only the new message, replace it with {message} under Advanced.
 workspace_apps_manage.256ad78: Can’t cancel this request.
-workspace_apps_manage.2631863: People can no longer add or request this connector for workflows. Existing workflows keep working.
 workspace_apps_manage.264e082: This URL doesn’t point to a valid Agent Card. Check the URL and try again.
 workspace_apps_manage.2675884: Couldn’t preview this agent card. Try again.
 workspace_apps_manage.26e7286: Couldn’t load this app’s channels. Close this and try again.
@@ -41909,7 +41902,6 @@ workspace_apps_manage.6150b6c: Slack couldn’t read anything at that link. Chec
 workspace_apps_manage.61cc55a: Add
 workspace_apps_manage.61cd52f: An OpenAPI document that opens without signing in.
 workspace_apps_manage.620581f: Slack Marketplace
-workspace_apps_manage.623a695: Everyone who requests to use this app will see this.
 workspace_apps_manage.627fcb9: What it can respond to in Slack
 workspace_apps_manage.62d92a8: Couldn’t cancel the request for {appName}
 workspace_apps_manage.640ab2b: Test
@@ -41949,7 +41941,6 @@ workspace_apps_manage.7328726: Add Agent
 workspace_apps_manage.736a797: Slack hasn’t seen this agent reply yet. Request it anyway?
 workspace_apps_manage.7419d48: Auth type
 workspace_apps_manage.74bc7ab: Couldn’t deny {appName}
-workspace_apps_manage.75498a0: Why, or what you’d approve instead
 workspace_apps_manage.7600b30: Enter a link to the docs, not a webhook link.
 workspace_apps_manage.7605fa0: Connect to Slack AI features through MCP servers
 workspace_apps_manage.7631b14: Only me
@@ -42003,7 +41994,6 @@ workspace_apps_manage.8823757: Couldn’t approve {appName}
 workspace_apps_manage.8827f40: The agent card needs to be a single JSON object, not a list or a value.
 workspace_apps_manage.888adb2: Enter a domain or URL prefix.
 workspace_apps_manage.8b639cc: Optional. Uncheck to leave it out
-workspace_apps_manage.8b99735: Why, or which changes you’d accept
 workspace_apps_manage.8be3c94: Password
 workspace_apps_manage.8c47fd1: Keep Request
 workspace_apps_manage.8d49d36: Configured for you

@@ -27670,6 +27670,7 @@ Show fewer
 Show fewer Business+ tasks
 Show fewer attachments
 Show fewer details
+Show fewer invitations
 Show fewer live huddles
 Show fewer reactions
 Show fewer trial tasks
@@ -27811,12 +27812,14 @@ Showing
 Showing agent sessions.
 Showing all channels.
 Showing all code channels.
+Showing all invitations.
 Showing all other code channels.
 Showing all your code channels.
 Showing changes from some commits. Comments are hidden.
 Showing fewer canvases and lists.
 Showing fewer code channels.
 Showing fewer conversations in this section.
+Showing fewer invitations.
 Showing filtered huddles
 Showing items added to Later in your last 4 days or with a reminder.
 Showing more canvases and lists.
@@ -32408,6 +32411,7 @@ This workspace doesn\u2019t allow file uploads. Remove the files before creating
 This workspace doesn\u2019t allow this agent.
 This workspace has denied this agent.
 This workspace has denied this agent. Approving adds it to this workspace anyway.
+This workspace has reached its app limit, so this agent can\u2019t be added until an app is removed.
 This workspace is hidden. Once you leave, you won\u2019t have access unless you\u2019re invited back.
 This workspace is not meant to support building apps or regular conversation. Work may not be saved.
 This workspace isn\u2019t set up for Frontline members. Choose another workspace or contact an organization admin.
@@ -38244,8 +38248,8 @@ ZoomAudioDevice (Virtual)
 \xd7
 \xd7{multiplier, number}
 \xf7
-]:void 0)??(t?P[e??
-]:void 0)??(z?eB[H??
+]:void 0)??(t?O[e??
+]:void 0)??(z?eV[H??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
 _blank_
 _finalizeFirstBoot called, but we have already done this before. This is a progamming error.
@@ -45126,6 +45130,8 @@ zzz
 {appName} was approved, but the access you chose wasn\u2019t set because the app already has access settings. To change who can use it, go to Member Permissions.
 {appName} was successfully approved
 {appName} was successfully denied
+{appName} wasn\u2019t added to Slack. People can request it again.
+{appName} won\u2019t be added to Slack. People can request it again.
 {appName}, opens in app marketplace
 {appTypeCount} categories
 {app_name} has turned off direct messaging, so you won\u2019t be able to respond to these messages.
@@ -45560,6 +45566,7 @@ zzz
 {count, plural, =1 {Review changes (1 pending comment)} other {Review changes (# pending comments)}}
 {count, plural, =1 {Show # earlier message} other {Show # earlier messages}}
 {count, plural, =1 {Show # field} other {Show all # fields}}
+{count, plural, =1 {Show # more invitation} other {Show # more invitations}}
 {count, plural, =1 {Show # more result} other {Show # more results}}
 {count, plural, =1 {Someone is already in the huddle.} other {There are # people already in the huddle.}}
 {count, plural, =1 {Starts in {minutes} min} other {Starts in {minutes} mins}}
@@ -46860,6 +46867,7 @@ zzz
 {requesterName} requested the following policy updates on {displayDate}
 {requesterName} requested to join this channel.
 {requesterName} will be notified.
+{requesterName} will see this.
 {requester}: {message}
 {resultCount, plural, =1 {# conversation} other {# conversations}} found
 {resultDescription}, 1 of {total} suggestions
