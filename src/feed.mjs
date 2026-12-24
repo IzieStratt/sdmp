@@ -9,6 +9,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { SEARCH_CSS, pills, searchHtml } from './ui.mjs';
 import { esc, fullItemHtml, itemSlug, renderRss, siteItemHtml, splitItem } from './feed-lib.mjs';
+import { LOTTIE_CSS, LOTTIE_SCRIPTS, loadLottie, lottieGrid, publishLottie } from './lottie-page.mjs';
 import { detectRenames, parseArgsLines, renameLine, signatureChanges } from './diff.mjs';
 
 const [site, url] = process.argv.slice(2, 4);
@@ -56,7 +57,7 @@ const NO_RENAMES = new Set(['api-args', 'api-errors', 'chunk-names', 'ui-strings
 function buildItem(base, head) {
   if (!base || base === head) return null;
   // build/*.txt (web client) and build/platforms/<target>/*.txt (desktop, android, ios, release-notes; named "<target>/<category>")
-  const files = git('ls-tree', '-r', '--name-only', 'HEAD', 'build/').split('\n').filter((f) => (!f.slice(6).includes('/') || f.startsWith('build/platforms/')) && /\.(txt|json)$/.test(f) && !/(meta|icons|icons-usage|health|components|redux|taut-presence|cross-platform)\.json$/.test(f));
+  const files = git('ls-tree', '-r', '--name-only', 'HEAD', 'build/').split('\n').filter((f) => (!f.slice(6).includes('/') || f.startsWith('build/platforms/')) && /\.(txt|json)$/.test(f) && !/(meta|icons|icons-usage|health|components|redux|taut-presence|cross-platform|lottie)\.json$/.test(f));
   let html = '', total = 0, renames = 0;
   const log = []; // per-category counts, printed so a run can be checked from the workflow log
   const hits = []; // values matching src/watch-keywords.txt in any category, so a themed rollout is not buried in a long list
@@ -102,19 +103,26 @@ function buildItem(base, head) {
   return { id: `${url}/#${date}`, date, base, title: `Slack client changes ${date} (build ${build})`, html: `<p>${total} changes since ${base.slice(0, 7)}.</p>${renameNote}${section('watch: keyword matches', hits, '')}${html}` };
 }
 
-// "New" row at the top: the latest item's additions flattened to chips, read back from its stored html so older items work too
+// "New" panel at the top: the latest item's additions flattened to chips, read back from its stored html so older items work too. The
+// categories that say something about what Slack is building come first (in this order, animations playing); the rest are folded away.
 const NEW_CHIPS = 10; // values shown per category
-function freshPanel(i) {
+const HIGHLIGHTS = ['watch', 'experiments', 'ai-features', 'api-methods', 'feature-flags', 'slash-commands', 'lottie-animations', 'api-methods: signature changed', 'message-subtypes', 'scopes', 'oauth-scopes', 'plan-features', 'dev-commands'];
+function freshPanel(i, lottie) {
   if (!i) return '';
   const unesc = (x) => x.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  const rank = (name) => HIGHLIGHTS.indexOf(name.startsWith('watch') ? 'watch' : name);
   const cats = i.html.split('<details open>').slice(1).map((c) => ({
     name: unesc(c.match(/<strong>([^<]*?)(?::\s*(?:new category|new))?\s*\(\d+\)<\/strong>/)?.[1] ?? ''),
-    isNew: /<strong>[^<]*: new(?: category)? \(\d+\)/.test(c) || /<strong>watch: /.test(c),
-    vals: [...c.matchAll(/<li>\+ <code>(.*?)<\/code>/g)].map((m) => unesc(m[1])),
-  })).filter((c) => c.isNew && c.vals.length).sort((a, b) => (b.name.startsWith('watch') - a.name.startsWith('watch')) || b.vals.length - a.vals.length);
+    isNew: /<strong>[^<]*: new(?: category)? \(\d+\)/.test(c) || /<strong>watch: /.test(c) || /<strong>api-methods: signature changed /.test(c),
+    vals: [...c.matchAll(/<li>(?:\+ )?<code>(.*?)<\/code>/g)].map((m) => unesc(m[1])),
+  })).filter((c) => c.isNew && c.vals.length);
   if (!cats.length) return '';
   const chip = (v) => `<button type="button" class="chip" data-q="${esc(v)}">${esc(v.length > 60 ? v.slice(0, 59) + '…' : v)}</button>`;
-  return `<section id="fresh"><h2>New in ${esc(i.title.replace(/^Slack client changes /, ''))}</h2>${cats.map((c) => `<div class="fresh-row"><button type="button" class="cat" data-q="${esc(c.name.replace(/^watch$/, ''))}">${esc(c.name)} <small>${c.vals.length}</small></button>${c.vals.slice(0, NEW_CHIPS).map(chip).join('')}${c.vals.length > NEW_CHIPS ? `<span class="more">+${c.vals.length - NEW_CHIPS} more</span>` : ''}</div>`).join('')}</section>`;
+  const row = (c) => `<div class="fresh-row"><button type="button" class="cat" data-q="${esc(c.name.replace(/^watch$/, ''))}">${esc(c.name)} <small>${c.vals.length}</small></button>${c.vals.slice(0, NEW_CHIPS).map(chip).join('')}${c.vals.length > NEW_CHIPS ? `<span class="more">+${c.vals.length - NEW_CHIPS} more</span>` : ''}</div>${c.name === 'lottie-animations' ? lottieGrid(c.vals, lottie) : ''}`;
+  const top = cats.filter((c) => rank(c.name) > -1).sort((a, b) => rank(a.name) - rank(b.name));
+  const rest = cats.filter((c) => rank(c.name) === -1).sort((a, b) => b.vals.length - a.vals.length);
+  const folded = rest.length ? `<details${top.length ? '' : ' open'}><summary>Everything else new (${rest.reduce((n, c) => n + c.vals.length, 0)})</summary>${rest.map(row).join('')}</details>` : '';
+  return `<section id="fresh"><h2>New in ${esc(i.title.replace(/^Slack client changes /, ''))}</h2>${top.map(row).join('')}${folded}</section>`;
 }
 
 const itemsFile = path.join(site, 'items.json');
@@ -180,7 +188,9 @@ const dayPage = (i, p) => `<!doctype html>
 kept.forEach((i, n) => fs.writeFileSync(path.join(daysDir, `${itemSlug(i)}.html`), dayPage(i, parts[n])));
 const client = fs.readFileSync(new URL('./feed-client.js', import.meta.url), 'utf8');
 const has = (f) => fs.existsSync(path.join(site, f));
-const links = [['feed.xml', 'RSS feed'], ...(has('icons.html') ? [['icons', 'Slack icons']] : []), ...(has('platforms/index.html') ? [['platforms', 'Native clients']] : []), ['https://vs.izie.top/redocumented', 'ReDocumented'], ['https://github.com/IzieStratt/sdmp', 'Source']];
+const lottie = loadLottie();
+const hasGallery = publishLottie(site, lottie);
+const links = [['feed.xml', 'RSS feed'], ...(has('icons.html') ? [['icons', 'Slack icons']] : []), ...(hasGallery ? [['animations', 'Animations']] : []), ...(has('platforms/index.html') ? [['platforms', 'Native clients']] : []), ['https://vs.izie.top/redocumented', 'ReDocumented'], ['https://github.com/IzieStratt/sdmp', 'Source']];
 fs.writeFileSync(path.join(site, 'index.html'), `<!doctype html>
 <html lang="en">
   <head>
@@ -197,7 +207,8 @@ fs.writeFileSync(path.join(site, 'index.html'), `<!doctype html>
     <link rel="alternate" type="application/rss+xml" href="feed.xml">
     <link rel="stylesheet" href="/style.css">
     <script src="/cdn/theme.js"></script>
-    <style>${SEARCH_CSS}
+    <style>${SEARCH_CSS}${LOTTIE_CSS}
+      #fresh summary { cursor: pointer; margin-top: .5rem; }
       .item { content-visibility: auto; contain-intrinsic-size: auto 800px; }
       #fresh { margin: 0 0 1.5rem; padding: .75rem 1rem; border: 2px solid var(--fg); border-radius: 1rem; }
       #fresh h2 { margin: 0 0 .5rem; }
@@ -219,12 +230,13 @@ fs.writeFileSync(path.join(site, 'index.html'), `<!doctype html>
       ${pills(links)}
       ${searchHtml('Search every change: a name, a category, a day (press /)', 'Search changes')}
       <noscript><p>Search needs JavaScript. Each list's "…and N more" links to that day's page with every row.</p></noscript>
-      ${freshPanel(kept[0])}
+      ${freshPanel(kept[0], lottie)}
 ${kept.map((i, n) => `      <section class="item" id="${esc(itemSlug(i))}"><h2>${esc(i.title)}</h2>\n${siteItemHtml(parts[n], CAP, `days/${itemSlug(i)}`)}</section>`).join('\n')}
       <div id="results"></div>
     </main>
     <script>const CAP = ${CAP};
 ${client}    </script>
+    ${hasGallery ? LOTTIE_SCRIPTS : ''}
   </body>
 </html>
 `);

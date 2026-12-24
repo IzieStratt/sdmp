@@ -44,6 +44,10 @@ Not everything here comes from public files. The webpack manifest (and with it t
 
 The changes feed also lists likely renames per category (a removed value and a very similar added one, still counted in new/gone) and API signature changes (`api-methods: signature changed`, from `build/api-args.txt`).
 
+## Animations
+
+`src/lottie.mjs` records where each Lottie animation sits on Slack's CDN (`build/lottie.json`, name -> file under `meta.json`'s `cdn`). The feed site plays the new ones at the top of the page and all of them at `animations.html`, with [lottie-web](https://github.com/airbnb/lottie-web)'s light build (MIT, `src/vendor/`).
+
 ## Health and new sources
 
 A run can succeed while a whole source is missing. So every run writes `build/health.json`:

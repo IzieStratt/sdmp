@@ -18,6 +18,7 @@ import { diffSources, pageAssets, sourceIds } from './sources.mjs';
 import { buildInfo, chunkFiles, chunkMapFiles, decode, extractMethods, isGrammarChunk, isPhantom, manifestChunks, manifestUrl, mergeState } from './lib.mjs';
 import { createUpstream, loadTranslations, readLines } from './upstream.mjs';
 import { writePluginApi } from './plugin-api.mjs';
+import { mergeLottie, scanLottie } from './lottie.mjs';
 import { emptyCanvas, finishCanvas, scanCanvas } from './canvas.mjs';
 
 const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > -1 ? process.argv[i + 1] : null; };
@@ -161,9 +162,10 @@ async function main() {
   const watch = watchFile && fs.existsSync(watchFile) ? [...new Map(JSON.parse(fs.readFileSync(watchFile, 'utf8')).uses.map((u) => [`${u.kind}:${u.name}`, { kind: u.kind, name: u.name }])).values()] : [];
   const presence = emptyPresence();
   const upstream = createUpstream();
+  const lottie = new Map();
   const canvas = emptyCanvas();
   const moduleParams = emptyModuleParams(); // fetchers called from other modules, joined after the crawl (src/params.mjs)
-  const collect = (js) => { extractExtras(js, extras); upstream.collect(js); expParts.push(scanExperiments(js)); iconSet ||= extractIconSet(js); scanIconUsage(js, iconUsage); scanFrontend(js, frontend); scanCanvas(js, canvas); scanModuleParams(js, moduleParams); if (watch.length) scanWatched(js, watch, presence); };
+  const collect = (js) => { extractExtras(js, extras); scanLottie(js, lottie); upstream.collect(js); expParts.push(scanExperiments(js)); iconSet ||= extractIconSet(js); scanIconUsage(js, iconUsage); scanFrontend(js, frontend); scanCanvas(js, canvas); scanModuleParams(js, moduleParams); if (watch.length) scanWatched(js, watch, presence); };
 
   if (arg('from-dir')) {
     buildNumber = arg('build') || 'local';
@@ -319,6 +321,12 @@ async function main() {
   counts.experimentsWithGroups = Object.values(exp.experiments).filter((g) => g.length).length;
   const metaOut = { buildNumber, capturedDate: date, ...stats, gantryBoot, gantryPage, iconGlyphs: iconSet ? Object.keys(iconSet.icons).length : 0, experimentsSelector: exp.selectorModules, apiMethods: names.size, tracked: Object.keys(state).length, absent, methodsWithObservedParams: [...params].filter(([, k]) => k.size).length, chunks: chunkNames.length, mined: counts };
   fs.writeFileSync(`${OUT}/meta.json`, JSON.stringify(metaOut, null, 1) + '\n');
+  // where each animation is on the CDN, for the feed site to play (src/lottie.mjs)
+  if (lottie.size) {
+    const file = `${OUT}/lottie.json`;
+    const before = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+    fs.writeFileSync(file, JSON.stringify(mergeLottie(before, lottie), null, 1) + '\n');
+  }
   // typed, versioned copies of components.json / redux.json for plugin authors (build/plugin-api/, schemas in packages/slack-client-surface/)
   writePluginApi(OUT);
   // gaps (a source missing, a category collapsing) are written down so the workflow can raise them instead of letting them pass silently
