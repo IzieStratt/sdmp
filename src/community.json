@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "credit": "ItsFelix5 (slock)",
+      "url": "https://github.com/ItsFelix5/slock",
+      "document": "GATEWAY_EVENTS.md, a write-up of the web client's realtime events",
+      "added": "2026-12-28",
+      "note": "The document carries no capture date. in_bundle says whether the name is in the web client chunks SDMP listed on 2026-12-28: false means only the document attests it.",
+      "entries": {
+        "rtm-events": [
+          {
+            "name": "activity_mark_all_read_completed",
+            "in_bundle": false
+          },
+          {
+            "name": "ai_assistant_progress",
+            "in_bundle": false
+          },
+          {
+            "name": "calendar_jit_notification",
+            "in_bundle": true,
+            "note": "The string is in the bundle, but not as a registered realtime event that SDMP can read."
+          },
+          {
+            "name": "signin_refresh_qr_code",
+            "in_bundle": false
+          },
+          {
+            "name": "slackbot_ai_voice_text_added",
+            "in_bundle": false
+          },
+          {
+            "name": "trial_engagement_pocket_guide_updated",
+            "in_bundle": false
+          },
+          {
+            "name": "welcome_party_web_push_notification",
+            "in_bundle": false,
+            "note": "Only as part of the analytics step prejoin_dm_welcome_party_web_push_notification_clicked (SDMP also lists the name under notification-types)."
+          }
+        ],
+        "message-subtypes": [
+          {
+            "name": "message_changed",
+            "in_bundle": true
+          },
+          {
+            "name": "message_deleted",
+            "in_bundle": true
+          },
+          {
+            "name": "message_locked",
+            "in_bundle": true
+          },
+          {
+            "name": "message_replied",
+            "in_bundle": true
+          },
+          {
+            "name": "ms_oauth_completed",
+            "in_bundle": true
+          }
+        ],
+        "message-fields": [
+          {
+            "name": "ai_context.follow_up_suggestion",
+            "in_bundle": true
+          },
+          {
+            "name": "ai_context.result_status",
+            "in_bundle": true
+          },
+          {
+            "name": "ai_context.uses_remaining",
+            "in_bundle": true
+          },
+          {
+            "name": "event_ts",
+            "in_bundle": true
+          }
+        ]
+      }
+    }
+  ]
+}
