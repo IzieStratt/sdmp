@@ -608,6 +608,7 @@ about_page.efce77d: Slash commands
 about_page.f79472d: This is an internal app owned by {workspace}. It has no description.
 about_page.f7f9e16: About this app
 about_page.fa04553: This is an internal app. It has no description.
+about_page.fc338f8: Features
 about_page_security.02c0148: Security support SSO
 about_page_security.081f97d: Security & compliance
 about_page_security.1d083ea: Company headquarters location
@@ -1784,14 +1785,15 @@ agents.c9ef66b: Run {skill} and send me the results.
 agents.ca42112: View skill
 agents.cabd889: You’re about to delete this sidekick. Do you want to proceed?
 agents.cb6bd77: Back to Skills
-agents.ccb410a: This is open in the conversation.
 agents.cd0f13c: {skillName} skill details
+agents.cdd7bb2: Setup
 agents.cde237c: Up to {maxCount} files at a time
 agents.cece5b9: Files with nothing in them can’t be added: {names}.
 agents.ced7d4a: Keep Editing
 agents.cef2fe0: Try Again
 agents.cf1b916: Last update
 agents.cf4b287: Names can’t start or end with a space, or use slashes or other special characters.
+agents.cfd3f3e: New Sidekick
 agents.cfec1ed: Use this skill
 agents.d01abd0: Managed by {names} and <l>{othersCount} {othersCount, plural, =1 {other} other {others}}</l>
 agents.d0edfb6: Sales
@@ -2089,6 +2091,7 @@ ai_apps.cc1489e: {used} of {max} used
 ai_apps.cd33971: There aren’t any agents available for you to use just yet.
 ai_apps.ce6ca94: Put AI to work in Slack
 ai_apps.ce89f65: Agent sandboxes are not available
+ai_apps.cfd3f3e: New Sidekick
 ai_apps.d3c956d: Another sandbox is being created. Try again in a moment.
 ai_apps.d404458: No custom agents
 ai_apps.d79ad53: Open in Slack Marketplace for {agentName}
@@ -4087,7 +4090,6 @@ bookmarks-bar.ca3cddd: Bookmarks
 bookmarks-bar.d051707: Link
 bookmarks-bar.d371a4a: Edit bookmark
 bookmarks-bar.d6943c1: To add this file, you’ll need to connect to {provider_name}.
-bookmarks-bar.df680dd: Message from {authorName}
 bookmarks-bar.e963907: Remove
 bookmarks-bar.e97f15f: Add a bookmark
 bookmarks-bar.eb20283: Channel and DM tabs can have up to 100 total folders, folder items, pins, or workflows. To add another, remove one of those items from the conversation’s tabs or folders.
@@ -4961,6 +4963,7 @@ channel_details.346d599: Since this is a Slack Connect Channel, these only apply
 channel_details.34d8b60: Hide
 channel_details.352345e: Guests are not allowed in this channel.
 channel_details.3534999: Loading tools
+channel_details.356f2a5: Workflow ID: {workflowId}
 channel_details.360ba56: For 48 hours
 channel_details.360fffb: {count, plural, one {# pending request to join} other {# pending requests to join}}
 channel_details.365dba1: Conversation details for {displayName} {customStatusEmoji} {customStatusText}
@@ -5016,6 +5019,7 @@ channel_details.3fcf227: Manage permissions
 channel_details.3ff1610: The canvas will open in the secondary view for everyone the next time they view the channel. They’ll also see it every time updates are made to the canvas.
 channel_details.400a305: When you archive a channel, it’s archived for everyone. That means…
 channel_details.4031ca8: Something went wrong while connecting Google Drive. Wait a few minutes, and then try again.
+channel_details.410405d: Copy Workflow ID
 channel_details.41325da: Always allow
 channel_details.413fec0: Manage Permissions Confirm
 channel_details.4185c73: Get an email address that posts incoming emails in this conversation.
@@ -7863,6 +7867,7 @@ code-review-merge-button.afe14d1: Pull request merged
 code-review-merge-button.b3390c0: Merge started
 code-review-merge-button.cdd296a: There was a problem merging this pull request. Give it another try.
 code-review-merge-button.dfb8fac: This pull request has new changes since this message was posted.
+code-review-merge-button.ea8f0d0: Merge
 code-review-submit-button.0596aae: {count, plural, =1 {Review Changes, 1 pending comment} other {Review Changes, # pending comments}}
 code-review-submit-button.0f98413: Connect your GitHub account to submit a review.
 code-review-submit-button.153d7a5: Comment
@@ -16454,45 +16459,54 @@ factory.00ba100: Lists on the Dashboard show this many rows, then Show More.
 factory.00c7cab: No “nothing changed” reports. A quiet manager is normal and isn’t flagged.
 factory.0165f70: Renew
 factory.0190374: {repos} · announce in {channel}
+factory.01d28a5: Merges
 factory.020d84c: Requests to me
+factory.05033aa: Replaced
 factory.0526523: 5 steps. Creates 4 private channels that only you are in.
 factory.06a5958: Improvement
 factory.06a7b6e: Full narration
 factory.06c26af: Slack user
 factory.082bc37: Month
 factory.090ec5f: Tasks
+factory.09ca55c: Share
 factory.09fef5d: Failed
 factory.0a8dd6a: 7 days
 factory.0c363c4: Starts a task worker for each piece of work. Up to 10 run at once, each opening and fixing its own PR.
 factory.0c44559: Merged
+factory.0c9d314: Applies to
 factory.0d9d0df: Needs you
 factory.0d9fbaf: Weekdays, 8 AM – 8 PM
+factory.1069a01: {text} Your feature is replaced.
 factory.12a447b: Director
 factory.12b71c3: Summary
 factory.13496a8: Succinct: what, why, how, plus repro steps
 factory.1384422: CI
 factory.13ea28e: Reply style
+factory.15bc6af: Merged “{name}”. It’s listed under My features.
 factory.160b6f9: Task workers write descriptions this way.
 factory.170621a: 90 days
 factory.176e595: 14 days
 factory.1893086: Test users, one per role the feature needs
 factory.189b3e1: Records a Playwright video of each PR on your dev env and reports pass or fail.
 factory.18d62dd: Rows per list
+factory.193ce37: Every change to your factory is a feature. Share yours, and merge the ones other engineers built.
 factory.1a7aba1: America/Chicago (Central)
+factory.1b305db: Features in your factory · newest first
 factory.1d5131a: Add at least one repo to continue.
 factory.1e0f3af: Archive and data
 factory.1e2c2a8: Show {count} More
 factory.1e80ba3: {name}, done
 factory.20c7c55: Ready
-factory.21f1865: Update available
 factory.23d33e2: Draft
 factory.23d3c1a: Jira
 factory.23dd10d: Refresh cadence
 factory.24345a1: Today
+factory.24c2830: Merge “{name}”
 factory.2529436: Only when something happens
-factory.2605719: Installed: {installed} since {installedAt} · released {date}
 factory.2621c6f: Archive
 factory.28aa268: Reported in the last 24 hours
+factory.28e9b05: “{name}” still applies.
+factory.29c0e87: No one has shared a feature for this manager yet.
 factory.2a39fd6: Requests to my rotations
 factory.2b1e56d: Describe how you want your factory to work better. The Director turns it into a change for the right manager and reports back here.
 factory.2dd2bed: today
@@ -16508,7 +16522,6 @@ factory.337f71a: Post {command} in its channel to get a report now.
 factory.35f49dc: Sent
 factory.3662738: Resume New Workers
 factory.36a9b94: None yet.
-factory.36c1a04: “{text}” still applies and is reapplied.
 factory.379258b: How often the Director reads reports, checks GitHub and rebuilds the dashboard. Reports that arrive between runs are applied right away.
 factory.39fc721: Undo
 factory.3a476c4: Dev env
@@ -16523,6 +16536,7 @@ factory.40b5e4b: {name}, quiet for more than 24 hours
 factory.4160de4: Once CI is green, slack-buddy is clear and the video passes.
 factory.41b81eb: Approved
 factory.41e05de: The repo’s PR template
+factory.4285a96: {author} · {manager} · shared {date}
 factory.43347c9: Run your own Software Factory
 factory.4464f00: {devEnv} · {workspace} · {users, plural, =0 {no test users} one {# test user} other {# test users}}
 factory.4481467: Wake expiry
@@ -16536,12 +16550,11 @@ factory.4dcfd52: No report yet
 factory.4efb4f3: Europe/London (UK)
 factory.4f7b3cf: Managers
 factory.5098dd1: Checks
+factory.50d0d8d: Shared
 factory.519154f: in the last 7 days
 factory.52bdc43: Every 2 hours
-factory.52ec081: “{text}” is still in progress and carries over.
 factory.53e890d: Projects
 factory.55af204: PR
-factory.55e194f: since {date}
 factory.5715dbd: Sent to the Task Manager.
 factory.5752ef9: The PR Review Manager reviews these and posts comment reviews as you.
 factory.57e9da1: Rotations
@@ -16550,10 +16563,8 @@ factory.5846955: Legend
 factory.58f5a0d: QA Manager
 factory.5967e86: QA environment
 factory.596a4ba: Your improvements · newest first
-factory.599b325: Your improvement “{text}” and the update change the same behavior.
 factory.5cadf04: Start a Task
 factory.5d1953a: Step {number} of {count}: {title}
-factory.5e009ad: Review Update
 factory.5fa9962: Reviews PRs requested from you and your rotations. Approving stays with you.
 factory.5fc7e38: open
 factory.612e12d: Results
@@ -16563,7 +16574,7 @@ factory.62789ce: Managers report only when something happens
 factory.6308768: Ask for a Report
 factory.6403f2b: New
 factory.643655c: Workflow creator (test)
-factory.650eb38: {text}. You sent it on {date}.
+factory.64fe846: Only you
 factory.65590e1: How your factory works for you. Changes go to the Director, which passes them to the managers.
 factory.6583212: The three managers that run your factory, and the task workers they start. Up to 10 task workers run at once.
 factory.68f4949: Monthly export
@@ -16578,20 +16589,21 @@ factory.6f754e7: Every 30 minutes
 factory.7089c1c: Export everything
 factory.727edd6: Kept
 factory.734d419: Org admin (test)
+factory.7398688: Your feature “{name}” and this one change the same behavior.
 factory.73989d9: Running
+factory.73e3982: No features yet. Improvements you send from Settings show up here once they land.
 factory.7437283: Requests to me directly
 factory.753a22b: Notifications
+factory.7593c8e: What you have on the {manager}
+factory.75bd507: No one has shared a feature yet.
 factory.763d92d: Pick up review requests from
 factory.77dfd21: Cancel
-factory.78bd888: You’re on the latest version.
 factory.7936460: Active hours
 factory.7a55089: Expires {time}. A wake lasts at most 30 days.
 factory.7ad1ed9: Short summary
 factory.7bb0ddf: Task
-factory.7bb4405: Installed
 factory.7d275db: The factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item.
 factory.7d4278a: 30 days
-factory.7e4b919: What changed
 factory.80e9901: None yet
 factory.80ef5bb: Muted updates
 factory.833218d: Add a repo
@@ -16599,11 +16611,8 @@ factory.84d78fd: Mute automatic PR updates in manager channels
 factory.8514dd3: Task in progress
 factory.85c9f45: Factory pages
 factory.85de0d8: PR Review Manager
-factory.8604ff8: Check for Updates
-factory.865334e: Improvements are kept as a personal layer and reapplied after each version update. When an update changes the same behavior, the improvement is flagged as a conflict for you to review.
 factory.867a7b9: One summary DM each morning.
 factory.8720e6e: Member, can’t create (test)
-factory.8856070: Conflicts with an update
 factory.88a5221: Detailed, with a file-by-file walkthrough
 factory.88bc3fe: Reports
 factory.88d86b7: Closed
@@ -16611,12 +16620,15 @@ factory.8915618: When a PR is ready for review.
 factory.8992d09: The factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item, never twice. Everything else goes on the dashboard without a mention.
 factory.8c2d9db: Ready for review
 factory.8e425fd: Task workers
+factory.8fbcd9a: {description} Their change isn’t merged.
 factory.905cb32: You
 factory.906e7b8: Sent to the Task Manager: “{text}” in {repo}. It opens a worker channel and a draft PR, and the worker shows up here.
+factory.90f41a1: Shared on
 factory.91c94e2: No improvements sent yet.
 factory.91cf4f5: Around the clock
 factory.92dbd5c: Auto-renew
 factory.930db9b: All records since your factory started, as one CSV.
+factory.9384d50: Take Theirs
 factory.94657aa: Set Up My Factory
 factory.952f375: Start
 factory.961b31c: 8 AM – 8 PM
@@ -16643,7 +16655,7 @@ factory.a0944a5: A factory is a set of Speck sessions that work for you around t
 factory.a1265ae: Channel to announce PRs in
 factory.a1bf92e: Cancelled
 factory.a3e4a56: Applied
-factory.a56afb6: Updated to {version}.
+factory.a5fe3b3: Shared by
 factory.a6a78ea: Hide dependabot requests
 factory.a725020: State
 factory.a812ac4: Mark drafts ready when QA passes
@@ -16652,7 +16664,6 @@ factory.a876a16: Reads every report, checks GitHub and refreshes this tab every 
 factory.a8c8caf: Backend rotation
 factory.ab39b03: Add your GitHub login to continue.
 factory.ac7f958: Resolve
-factory.ac9d891: Update to {version}
 factory.ad565d9: Feature
 factory.ad6b4ba: Every 4 hours
 factory.ae57895: Changes the Incoming review queue on the Dashboard.
@@ -16662,10 +16673,12 @@ factory.b0a92ef: Daily digest
 factory.b1b3926: Run
 factory.b1e5359: Not Now
 factory.b20a66e: PR description style
+factory.b3dc4c0: Once an improvement lands, it’s listed under My features on the Features tab, where you can share it.
 factory.b528b0f: Undone
 factory.b52b36b: Back
 factory.b56888d: America/Los_Angeles (Pacific)
 factory.b673bb7: All managers
+factory.b68734c: Added
 factory.b6ace89: Manager channel
 factory.b6bd42e: In progress
 factory.b6ef3ac: Workers
@@ -16673,7 +16686,6 @@ factory.b83c4cd: Reviews
 factory.b8b9b5c: {running} running · {waiting} waiting on you · {done} done
 factory.b98cc23: Send to
 factory.bae7d5b: Status
-factory.bbac99c: Factory version
 factory.bc98198: Next
 factory.bccc1f7: Outside these hours the Director skips its runs. In your time zone.
 factory.bd31cc4: Mention me only for urgent items
@@ -16681,7 +16693,6 @@ factory.be8f2e9: Not set up
 factory.c2e0ecf: Director channel
 factory.c317510: My review rotations
 factory.c3e3cd3: Your factory is being set up. These pages fill in as the Director reports.
-factory.c5681ac: Your improvements
 factory.c607d13: Director picks
 factory.c701f5b: On slack-github.com. Used for every PR and review search.
 factory.c7136b8: America/New_York (Eastern)
@@ -16690,11 +16701,13 @@ factory.c9560d9: approved
 factory.c9a5883: Test org or workspace
 factory.c9e579d: Reporting
 factory.cb5424f: Changed
+factory.cc1e326: My features
 factory.cd2d666: Keep Mine
 factory.cd6b8f2: Quiet for more than 24 hours
 factory.ceaf999: Task workers · in progress first
 factory.cf1b916: Last update
 factory.d075806: Renew the wake 2 days before it expires, and always before a monthly export.
+factory.d0a86be: What it changes
 factory.d443a11: Environment
 factory.d47089a: Creating your factory makes these private channels, with only you in them:
 factory.d48e383: CI stays on for a manager that fixes CI failures itself.
@@ -16708,31 +16721,34 @@ factory.d851aef: QA
 factory.d87f47b: Dashboard
 factory.d936254: Hourly
 factory.d94d937: {name} · {login} · {timeZone}
+factory.d97d1ee: Show
 factory.db0fcbc: e.g. Don’t record a QA video for a PR that only changes copy; ask me first
 factory.dbebd8f: not set up
 factory.decd7ca: Latest
 factory.df7193a: Remove {name}
-factory.df7c697: Take the Update
 factory.df833fe: Last 7 days
-factory.df9f8ae: {date} · {changes, plural, one {# change} other {# changes}} · {conflicts, plural, =0 {no conflicts} one {# conflict} other {# conflicts}} with your improvements
 factory.e00cd5e: Accounts QA signs in as in your test org.
+factory.e36d29d: None of your features change this manager.
 factory.e47b9b1: Factory
 factory.e68b20a: Test users
 factory.e9b450d: Done
-factory.eab3085: Apply Update
+factory.ea8f0d0: Merge
 factory.edab5b7: Waiting on you
 factory.ee0be68: On the 1st of each month: a CSV and a one-page PDF in the Archive, then the month is pruned from the dashboard.
 factory.eea79af: Time zone
 factory.f10b01c: Personal improvements
+factory.f1478c7: Everyone’s features
+factory.f167649: Merged from {author}
 factory.f236d05: Pick up
 factory.f3a3dae: your layer on top of the factory
 factory.f3e4fad: Export
-factory.f4096d9: {text} Your improvement is removed.
 factory.f5f4de7: Which review requests the PR Review Manager picks up
 factory.f6e1857: videos
 factory.f6f4da8: Project
 factory.f90453e: dashboard
+factory.f907964: Shared by other engineers · newest first
 factory.faa9e7e: Started
+factory.fc338f8: Features
 factory.fe73d79: Quiet
 factory.fec97fe: Add a test user
 factory.fff529c: One line, or “No changes.”
@@ -17888,6 +17904,7 @@ guided_trials.1145dbd: Communicate in countless ways from one place.
 guided_trials.1163307: It’s the last day of your Pro trial
 guided_trials.11b32ad: Choose from over 2,600 apps in the Slack App Directory to support whatever work you do – from Salesforce, Jira, Google Drive, ChatGPT, and more.
 guided_trials.11c56bd: Make it easier to send notifications and communicate with entire teams, departments, or groups.
+guided_trials.11c56bd: t have an action defined. Format = ${t} Source = ${n} `)}},[e,m,ey,ea,p,ev,eC,eb,ek,ew,eu,em,eT,ej,eE,eN,eI]);(0,i.useEffect)(()=>{let t=!1,n=e.current?.docEditor;return n?.canInsertInSection(v).then(e=>{t||void 0===e||B(e)}),()=>{t=!0}},[e,v]);let eL=(0,i.useCallback)(t=>{t&&"key"in t&&"Escape"===t.key||(e.current?.docEditor?.focusEditor(),O(),"emoji"===$&&(X(!0),setTimeout(()=>X(!1),600))),Q(null)},[e,O,$]),{sectionId:eP,sectionIndex:eD,enableSectionNavigation:eO}=u,eF=(0,er.A)("p-quip_insertion_toolbar",{"p-quip_insertion_toolbar--hidden":!ee});return(0,a.jsx)(tk.A,{id:eP,index:eD,focusFn:et,enableSectionNavigation:ee&&eO,onFocus:D,onBlur:O,children:(0,a.jsx)("div",{className:eF,"data-qa":"p-quip_insertion_toolbar",children:(0,a.jsx)(tF.A,{"aria-label":nZ.t("Content insertion"),className:"p-quip_insertion_toolbar_inner",onMouseDown:L,children:(0,a.jsx)(nC,{onItemClick:eR,onEmojiSelected:eM,firstButtonRef:q,selectedFormat:A?(0,nE.Zq)(A):void 0,formattingDisabled:!F||!b,disabledInsertionTypes:C,hiddenInsertionTypes:k,fileId:x,openMenuType:$,setOpenMenuType:Q,onMenuClose:eL,docEmbed:e.current})})})})};QuipInsertionToolbar.displayName="QuipInsertionToolbar";var n1=n("bH+n"),n2=n("/ReM"),n4=n("6miE");let isAltGraph=e=>(0,tH.uF)()&&"function"==typeof e.getModifierState&&e.getModifierState("AltGraph");function bindQuipKeyCommands(e,t,n){let a="canvas-keyboard-shortcut",callHandlerAndStopPropagation=t=>n=>{t(e.docEditor),n.stopImmediatePropagation(),n.preventDefault()},callEditorHandlerAndStopPropagation=(t,{allowNativeTextHistory:n=!1}={})=>a=>{if((0,n4.XK)(a.target)){n&&(0,n4.kJ)(a.target)||a.preventDefault();return}t(e.docEditor),a.stopImmediatePropagation(),a.preventDefault()},i=callHandlerAndStopPropagation(e=>e.showContextMenu()),toggleBlockStyle=e=>callEditorHandlerAndStopPropagation(t=>t.toggleBlockStyle(e,a)),toggleInlineStyle=e=>callEditorHandlerAndStopPropagation(t=>t.toggleInlineStyle(e,a)),{container:r,editorContainer:s,annotationsEnabled:o,a11yReadOnlyModeAvailable:l,aiCreationEnabled:c}=t,d=new n1.A(r),u=new n1.A(s),{openFilePickerAndInsertFile:m,printCanvas:p}=n;d.bindAll([{keys:["mod+f"],handler:callHandlerAndStopPropagation(e=>e.find({findNext:!0}))},{keys:["mod+shift+f"],handler:callHandlerAndStopPropagation(e=>e.find({findPrevious:!0}))},{keys:(0,tH.X5)()===tH.h5.SAFARI?["ctrl+r"]:["mod+alt+r"],handler:callHandlerAndStopPropagation(e=>e.toggleA11yReadOnlyMode()),filter:e=>isAltGraph(e)||!l},{keys:["mod+p"],handler:callHandlerAndStopPropagation(()=>p?.()),filter:()=>!p}]),u.bindAll([{keys:["mod+shift+u"],handler:callEditorHandlerAndStopPropagation(e=>e.insertLink())},{keys:["mod+b"],handler:toggleInlineStyle("bold")},{keys:["mod+i"],handler:toggleInlineStyle("italic")},{keys:["mod+shift+x"],handler:toggleInlineStyle("strikethrough")},{keys:["mod+shift+c"],handler:toggleInlineStyle("code")},{keys:["mod+alt+0"],handler:toggleBlockStyle("plain"),filter:isAltGraph},{keys:["mod+alt+1"],handler:toggleBlockStyle("h1"),filter:isAltGraph},{keys:["mod+alt+2"],handler:toggleBlockStyle("h2"),filter:isAltGraph},{keys:["mod+alt+3"],handler:toggleBlockStyle("h3"),filter:isAltGraph},{keys:["mod+shift+7"],handler:toggleBlockStyle("list_numbered")},{keys:["mod+shift+8"],handler:toggleBlockStyle("list_bullet")},{keys:["mod+shift+."],handler:callEditorHandlerAndStopPropagation(e=>e.toggleBlockquoteLayout(a))},{keys:(0,tH.uF)()?["mod+shift+9"]:["mod+shift+9","mod+shift+0"],handler:toggleBlockStyle("list_checklist")},{keys:["mod+alt+shift+c"],handler:toggleBlockStyle("code"),filter:isAltGraph},{keys:(0,tH.cX)()?["ctrl+shift+up"]:["alt+shift+up"],handler:callEditorHandlerAndStopPropagation(e=>e.moveListItem(!0))},{keys:(0,tH.cX)()?["ctrl+shift+down"]:["alt+shift+down"],handler:callEditorHandlerAndStopPropagation(e=>e.moveListItem(!1))},{keys:["mod+z"],handler:callEditorHandlerAndStopPropagation(e=>e.undo(),{allowNativeTextHistory:!0})},{keys:(0,tH.uF)()?["mod+y","mod+shift+z"]:["mod+shift+z"],handler:callEditorHandlerAndStopPropagation(e=>e.redo(),{allowNativeTextHistory:!0})},{keys:["ctrl+`"],handler:callEditorHandlerAndStopPropagation(e=>e.cycleSectionStyle(!0))},{keys:["ctrl+shift+`"],handler:callEditorHandlerAndStopPropagation(e=>e.cycleSectionStyle(!1))},{keys:["mod+alt+t"],handler:callEditorHandlerAndStopPropagation(e=>e.openOrStartCommentsThread(a,1)),filter:e=>isAltGraph(e)||!o},{keys:["mod+alt+e"],handler:callEditorHandlerAndStopPropagation(e=>e.openOrStartCommentsThread(a,2)),filter:e=>isAltGraph(e)||!o},{keys:["ctrl+alt+q"],handler:callEditorHandlerAndStopPropagation(e=>e.copyAnchorLink()),filter:isAltGraph},{keys:contextMenuKeys(),handler:e=>{"F10"===e.key&&(0,n4.dI)(e.target)||i(e)}},{keys:["mod+u"],handler:callEditorHandlerAndStopPropagation(e=>{e.toggleInlineStyle("underline",a)})},{keys:["mod+o"],handler:callEditorHandlerAndStopPropagation(()=>{m?.(tZ.r.FILE,a)})},{keys:["mod+alt+a"],handler:callEditorHandlerAndStopPropagation(e=>e.initiateAiAssistant()),filter:e=>isAltGraph(e)||!c}]);let h=(0,n2.g)(s);return()=>{d.reset(),u.reset(),h()}}function contextMenuKeys(){return(0,tH.cX)()?["ctrl+enter"]:["shift+f10"]}var n3=n("lh3z"),n6=n("mEdN");function useIsAuthed(){let e=(0,r.wA)(),[t,n]=(0,i.useState)(null);return(0,i.useEffect)(function(){e((0,n6.T)()).then(n)},[e]),t}var n5=n("XMKP");let n8=new eg.Ay("slack_docs");function QuipDelayedLoadingState({logger:e}){let t=!!useIsAuthed(),n=n8.t("This is taking a while…"),i=n8.t("You might want to refresh Slack to try again.");return(0,a.jsx)(ed.A,{eventId:1254,clogImpression:t,children:(0,a.jsx)(n5.A,{title:n,description:i,showReloadButton:!0,logger:e})})}QuipDelayedLoadingState.displayName="QuipDelayedLoadingState";let n7=QuipDelayedLoadingState;var n9=n("vNX+");let ae=new eg.Ay("slack_docs");function QuipLoadErrorState({logger:e,errorMessage:t,previouslyDelayed:n,canvasName:r,canvasId:s,onRetry:o,isAfterManualRetry:l,isPreview:d=!1,inFlexpane:u}){let m=(0,c.d4)(isCanvasLoadRecoveryEnabledWithoutExposure);(0,i.useEffect)(function(){(0,n9.oC)(s,t,e)},[s,t,e]);let p=n?"quip_loading_error_after_delay":"quip_loading_error_no_delay";(t?.startsWith("OFFLINE")||t?.startsWith("DEGRADED"))&&(p="quip_network_loading_error");let h=!!useIsAuthed(),g=t?.includes("413")||t?.toLowerCase().includes("document is too large"),f=m&&!g,_=f&&!!o,y=m?ae.t("Try again, or reload Slack if that doesn’t help."):"Try again, or reload Slack if that doesn’t help.",v=m?ae.t("Try Again"):"Try Again",b=g?ae.t("Canvas is too large"):ae.t("Something went wrong"),A=g?r?ae.t(
 guided_trials.1506aee: Choose from over 2,600 apps in the Slack App Directory to support whatever work you do — from Salesforce, Jira, Google Drive, ChatGPT, and more.
 guided_trials.15a4043: Access your Salesforce list views in Slack for easy editing.
 guided_trials.174d82b: Voice and video calls
@@ -18650,6 +18667,7 @@ huddles.2a4dc3f: Copy Huddle Link
 huddles.2a58b96: You’re already in a huddle with {listOfPersons}.
 huddles.2a636cb: Microphone: {deviceName}
 huddles.2ae0dd0: Decline {name}
+huddles.2b08798: Number of huddles
 huddles.2bb4007: <strong>Please enable your camera in your browser’s address bar.</strong>
 huddles.2c01a4f: Use microphone only
 huddles.2c63958: Going?
@@ -18948,6 +18966,7 @@ huddles.68305d2: More Huddles options
 huddles.683cd65: You are not a member of this channel and therefore cannot see any thread messages.
 huddles.684fb4d: {name1} is not a member of {channel}.
 huddles.68b16a6: Video background
+huddles.68c1c5a: Start typing a name…
 huddles.690d19f: You’re the only one here
 huddles.692582e: Mummy
 huddles.6975e2b: Command + Shift + Option + H
@@ -19195,7 +19214,6 @@ huddles.975adcb: {participants, plural, =0 {{firstParticipant} was} =1 {{firstPa
 huddles.97b63e7: Allow huddles in this channel?
 huddles.9838569: (Optional) Open your device’s system preferences and grant camera access to Slack. If you’ve already done so, quit and reopen Slack.
 huddles.98768a8: Join Zoom
-huddles.98cf89d: {time} · {freeCount} of {checkedCount}
 huddles.98f55db: Ignore
 huddles.99990dd: Clouds
 huddles.99cba5c: Join Google Meet
@@ -19580,7 +19598,6 @@ huddles.db990aa: Calendar account
 huddles.db9b82b: {title}, {subtitle}
 huddles.dbb2313: Screen share
 huddles.dbe399e: An external huddle link was shared with you
-huddles.dbf774a: You and {name} are both free
 huddles.dc00cb5: Slack doesn’t have camera access
 huddles.dc5e7b0: Meet with anyone, even if they aren’t on Slack yet
 huddles.dc78c41: No active huddle yet
@@ -24193,7 +24210,6 @@ modernselling.a86d5b0: {lead} field mapping
 modernselling.a918819: Learn how to create a Salesforce list
 modernselling.a929a1f: {count, plural, one {<strong>{name}</strong>} other {They}} will no longer have access to view the <strong>Sales</strong> tab using <strong>{orgName}</strong> in Slack. However, they won’t be removed from any channels.
 modernselling.a93951d: the close date changed to {direction} {period}
-modernselling.a94b235: Only people who are members of this Slack workspace can can view this list in Slack.<br></br><br></br>If you have a Salesforce account with access to the records in this list, you can view the list in Salesforce.
 modernselling.a95e85a: Max
 modernselling.a9f0732: Log activity
 modernselling.a9f823f: Manage sales with Slack CRM
@@ -24615,6 +24631,7 @@ modernselling.fa2984b: Save Changes
 modernselling.fa6ccfa: Notifications created by you
 modernselling.fa71060: Send to {destinationStr} under these opportunity conditions: {conditionsStr}
 modernselling.faa8c07: Related to {parentRecordName}
+modernselling.fb52f2a: Only people who are members of this Slack workspace can view this list in Slack.<br></br><br></br>If you have a Salesforce account with access to the records in this list, you can view the list in Salesforce.
 modernselling.fb91e24: Update
 modernselling.fc514a6: Org Filter
 modernselling.fc55005: Delete Notification {name}
@@ -25771,7 +25788,6 @@ pnp_salesforce_embed_growth.7ee463e: Easily export messages and explore flexible
 pnp_salesforce_embed_growth.8616191: Enhance your efficiency and secure your data with Business+. Try it out for no extra charge for the first {trialDurationInDays, plural, =1 {day} other {# days}}. After that, you’ll be charged {costPerMonth} per person per month.
 pnp_salesforce_embed_growth.8d886c0: Something went wrong
 pnp_salesforce_embed_growth.985b967: Unlock AI and more with Business+
-pnp_salesforce_embed_growth.9875907: {totalCount, plural, =1 {{totalCount} teammate has requested Business+} other {{totalCount} teammates have requested Business+}}
 pnp_salesforce_embed_growth.9de3f70: Catch up quickly and reduce noise with automated summaries and daily recaps
 pnp_salesforce_embed_growth.9f6e8c6: Explore the premium features of our most popular plan for free with a {trialDuration}-day trial. After that, you’ll be charged {costPerMonth} per person/month.
 pnp_salesforce_embed_growth.a4c41c6: Compare plans
@@ -26700,7 +26716,6 @@ promotions.c6e94de: Plus access to archives for every existing conversation
 promotions.c7e769a: Don’t show this again
 promotions.c833553: Legal holds
 promotions.c92b416: Custom workflow steps
-promotions.c998e10: AI search can synthesize all of Slack’s data to find exactly what you’re looking for.
 promotions.ca89f1f: Best Value
 promotions.cba3a11: Enterprise search
 promotions.cbb3f0c: Make changes to any piece of CRM data directly inside of Slack.
@@ -26780,7 +26795,6 @@ promotions.ef558ec: Access logs
 promotions.ef89a3a: rocket
 promotions.efc3818: A designated Customer Success Manager, specialized programs, and our fastest support — live help via Help Agent, chat, phone, and an emergency hotline, with 24/7/365 15-minute target response for business-stopping issues.
 promotions.f0c0327: Unlocked with {planName}
-promotions.f0d312a: Unlock smarter search results for your whole team
 promotions.f1702b4: Messages
 promotions.f198240: Get a daily digest of what’s happening across your teams.
 promotions.f22b9a2: Access unlimited history and AI summaries
@@ -27473,12 +27487,6 @@ quote_reply.c154226: Quoting {author}
 quote_reply.d171eab: <author></author>: “<quote></quote>”
 quote_reply.d7600d9: Unknown author
 quote_reply.db86227: Quoted message unavailable.
-r2p_upvote.7ba5b73: I Want More
-r2p_upvote.c26bf60: Requested
-r2p_upvote.f64cb9f: I Want This
-r2p_upvote_banner.580fd72: Want daily recaps of this channel?
-r2p_upvote_banner.bbfa773: Close
-r2p_upvote_banner.bfb9b6b: Stay caught up on everything. Get recaps from any channel every morning.
 reactions.043cefe: {count} {count, plural, =1 {reaction} other {reactions}}, started a {numberWorkflows} workflow
 reactions.091908a: You <t1>reacted with {emoji}</t1>
 reactions.0c56731: reacted with {emoji} to start <t1>{name}</t1> workflow
@@ -29308,7 +29316,6 @@ search.d166e84: Friday
 search.d19ceca: Tip
 search.d1c71ed: Something went wrong! Please try again in a few minutes.
 search.d219c68: Location
-search.d24d692: This is taking a while but we haven’t given up yet…
 search.d2b28de: From {name}, {count, plural, =1 {{displayCount} result} other {{displayCount} results}}
 search.d2de1a2: Open link
 search.d31da28: Sidekicks
@@ -30382,6 +30389,7 @@ shared_channel_invites.5edd22a: Slack Connect invitations are only active for 14
 shared_channel_invites.62c30ad: Shared channels are one of the many features you get with a Slack paid plan. To accept this invitation, <a> upgrade your account</a>.
 shared_channel_invites.6709cad: Your admins have disabled Slack Connect channels in {workspaceName}. To change this, you’ll need to talk to them.
 shared_channel_invites.6a6a3b4: You’ll need to ask to join this channel
+shared_channel_invites.6bce552: To join this channel, you need permission to create a private one. <learn-more-link>Ask an admin for help</learn-more-link>.
 shared_channel_invites.6c8c81c: Slack Connect is a paid feature, so your team needs to upgrade in order for you to accept this invitation. Contact an admin for help.
 shared_channel_invites.76ef109: Something went wrong. You might want to try <restart-link>restarting the app</restart-link>.
 shared_channel_invites.826e68f: Already accepted
@@ -30926,8 +30934,13 @@ sidebar_sweeper_mute_channels.87a765c: Reverting those changes
 sidebar_sweeper_mute_channels.a707b2e: We’ve unmuted {channelCount, plural, =1{# channel} other {# channels}}. <a>See more suggestions</a>
 sidebar_sweeper_mute_channels.ccd5417: Feels good to get organized!
 sidekicks.05f1c86: Name cannot contain special characters.
+sidekicks.071622d: Create Sidekick
 sidekicks.0ce943b: Failed to auto-enhance instructions fancy. <retry>Try again</retry> or <dismiss>dismiss</dismiss>.
+sidekicks.0db38fb: Your sidekick was created, but the conversation with it didn’t open. Select it in the list to open it.
 sidekicks.0e36f81: Message agent…
+sidekicks.10e5adc: Making your sidekick
+sidekicks.127d997: Who can use it
+sidekicks.152c83c: Say it in your own words. Only you can use your sidekick. It asks you before it posts as you, or changes a channel or a calendar event.
 sidekicks.18e03e2: Channels
 sidekicks.1986fb9: Draft Agent
 sidekicks.1b92b5f: Sidekicks results
@@ -30935,7 +30948,10 @@ sidekicks.1f164a3: What information sources will the agent base its answers on?
 sidekicks.1f2589b: Crop your photo
 sidekicks.2145086: All custom agents
 sidekicks.26ef61b: Slack AI fills in the name, instructions, knowledge, and tools. You can change anything before you create the agent.
+sidekicks.2d750dd: Specific people
+sidekicks.31b57a4: That name can’t be used. Try another name.
 sidekicks.36092cb: test-{agentName}
+sidekicks.3a21cd2: You don’t have permission to create sidekicks.
 sidekicks.3dcc1e4: Auto-enhance Instructions
 sidekicks.40d9365: People and user groups
 sidekicks.44da555: Add instructions to test your agent
@@ -30948,22 +30964,27 @@ sidekicks.4b014fa: Run Task
 sidekicks.4e7015b: Your agents
 sidekicks.5168708: Memories
 sidekicks.5375063: Custom agent results
+sidekicks.5743f28: Brief me each morning
 sidekicks.594615b: Any file you use as a source may be cited in the sidekick’s response. Cited files will be shared with View access. You can further restrict this access by using Advanced Settings to Limit sharing to owners only.
 sidekicks.5ce2e6f: Agent
 sidekicks.6087e38: Pick a different default avatar.
 sidekicks.6430a67: Add a prompt to test your agent.
+sidekicks.64fe846: Only you
 sidekicks.65159d1: Drafting your agent
+sidekicks.68c2cc7: Model
 sidekicks.6a72085: All
 sidekicks.6ce6c51: Files
 sidekicks.6e157c5: Create
 sidekicks.6e3cf2f: Task enqueued! You will receive a response soon.
 sidekicks.709a232: Name
+sidekicks.70c17bb: Prepare me for my meetings
 sidekicks.77dfd21: Cancel
 sidekicks.79426a7: The current setting didn’t load. It won’t change unless you choose an option.
 sidekicks.7d32276: Couldn’t draft your agent. Try again, or fill in the form yourself.
 sidekicks.7d3ff96: Default is Opus for a sidekick on the runtime and Sonnet for all other sidekicks.
 sidekicks.808d7dc: Default
 sidekicks.809e345: What actions can the sidekick take?
+sidekicks.82df003: Not sure. Suggest something.
 sidekicks.8421d4e: Who can use this sidekick?
 sidekicks.879f0b1: Channel
 sidekicks.88dc359: Select people and user groups
@@ -30973,28 +30994,38 @@ sidekicks.8c29271: Created by you
 sidekicks.8e424ae: Edit agent
 sidekicks.91b8a1c: Testing <@{agentUserId}> before it joins <#{targetChannelId}>.
 sidekicks.93a254b: Build an AI agent that joins this channel and answers questions here.
+sidekicks.99eea65: Name it yourself
+sidekicks.9c9f03a: Name (optional)
 sidekicks.9d0e05d: Edit Task
 sidekicks.9d1a690: Remove Task
 sidekicks.9e7621a: Add a prompt to test your sidekick.
 sidekicks.a397ce6: Add instructions to test your sidekick
 sidekicks.a43ccf7: Apply crop
 sidekicks.a7c6078: {agentName} was added to #{channelName}, but there was a problem archiving its test channel.
+sidekicks.a9fe143: Couldn’t create your sidekick. Try again.
 sidekicks.b02d736: Agent settings
 sidekicks.b4fdc42: No channels found
 sidekicks.b6210fc: Remove task?
 sidekicks.b6d6841: Private channels are only included in 1:1 DMs with a user that has access to those channels.
+sidekicks.b825d00: A general assistant for me. No job chosen yet.
+sidekicks.b92eab3: Your sidekick was created, but the conversation with it didn’t open. Try again.
 sidekicks.bff344d: Who can use this agent?
 sidekicks.c1a01a8: Untitled Sidekick
 sidekicks.c1fa6e2: Any file you use as a source may be cited in the agent’s response. Cited files will be shared with View access. You can further restrict this access by using Advanced Settings to Limit sharing to owners only.
+sidekicks.c212e10: What do you want help with?
 sidekicks.c33399d: Agent test channel
 sidekicks.c419024: {agentName} was created, but there was a problem setting up a private channel to test it.
 sidekicks.c44d0d4: Please try refreshing the tab.
 sidekicks.c74da09: Pick a random default avatar. The current avatar will be replaced.
+sidekicks.c756f6a: Everyone
 sidekicks.c8b3c35: What information sources will the sidekick base its answers on?
 sidekicks.c8c1f64: Auto-enhancing instructions…
+sidekicks.cdbe753: Watch a channel for me
 sidekicks.d0cf3ff: Edit Sidekick
 sidekicks.d289a00: Mention {agentName} to test it here. You can <edit>edit it</edit> anytime, and <ship>ship it to #{channelName}</ship> when it’s ready.
 sidekicks.d2e2c1a: Describe your agent
+sidekicks.d33a968: Your sidekick is still being created. Try again in a moment.
+sidekicks.d3aafd8: Edit name
 sidekicks.d41f9c2: Actions & Permissions
 sidekicks.d59144d: Error loading memory canvas: {error}
 sidekicks.d7e0376: Test in Private Channel
@@ -31006,6 +31037,7 @@ sidekicks.e26c4f0: Agent type
 sidekicks.e7b7dae: This setting has no effect for a sidekick on the runtime.
 sidekicks.e818193: Everyone internal in {teamName}
 sidekicks.e963907: Remove
+sidekicks.eb01bf0: Examples
 sidekicks.ed58f29: Instructions
 sidekicks.efc007a: Save
 sidekicks.f1fbb2b: Preview
@@ -32448,6 +32480,7 @@ singer.e994d95: <name>Ask Slackbot</name> <typed>“{query}”</typed>
 singer.e9a5edc: If anyone can, it’s you
 singer.e9b450d: Done
 singer.e9e9c62: Device Control and Data Access
+singer.ea8f0d0: Merge
 singer.eb63d01: Open Meeting Assistant, Recording {time}, {count} new
 singer.eb6771e: No unread conversations in this view.
 singer.eb78686: Percent of total
@@ -36517,7 +36550,6 @@ stories_av.638b395: Media time scrubber, {currentTime} / {totalTime}
 stories_av.63e89ca: This usually takes up to a minute
 stories_av.64b20dd: Generate transcript
 stories_av.6761b8a: Turn on captions
-stories_av.6897fbf: Retry recording
 stories_av.68f8a2f: Share your screen (optional)
 stories_av.6accd85: Caption generation started. This may take a few minutes.
 stories_av.6b296d3: Remove blur
@@ -37244,7 +37276,6 @@ table.11ddc5a: Load more rows
 table.913afff: Select all
 table.9ecde87: Load More
 table.c3cd636: Actions
-table.c40e355: {tableAriaLabel} is loading more rows
 table.e823e81: Row selection, {count, plural, =1 {# row} other {# rows}} selected
 tableau.0a9eea2: Preview includes applied filters.
 tableau.1b6d8c9: Loading preview…
@@ -38875,7 +38906,6 @@ unread.39fc721: Undo
 unread.804a1c7: Marked {numChannels, plural, =1 {# conversation} other {# conversations}} as read.
 unread.a863c67: Loading messages…
 unread.c636c58: Still loading… sorry for the long wait!
-upgrades.794b61a: {count, plural, =1 {# person wants this} other {# people want this}}
 upgrades_kit.44e5c34: Explore Your Plan
 upgrades_kit.70afe9e: Dismiss
 upgrades_kit.b2fc451: Your workspace is now on a Business+ trial. Check out the features you and your organization now have access to.
@@ -39419,7 +39449,6 @@ work-objects.0eb22a4: {commentCount, plural, one {# Comment in {appOrProductName
 work-objects.106821c: Editing {title}
 work-objects.1145743: All day
 work-objects.1215413: Update a task
-work-objects.13325f9: Couldn’t load older replies.
 work-objects.13f5256: To view this {displayType} in Slack, you need to configure your Tableau Next user.
 work-objects.13f67a5: Click preference options
 work-objects.1424336: Only include channels I’m in
@@ -39441,7 +39470,6 @@ work-objects.24897bc: Share…
 work-objects.25911d4: Show more
 work-objects.26ded30: This review has already been completed.
 work-objects.26ef965: Your live view as of {date}
-work-objects.297d69f: Comments posted on this {itemType} will sync back to {productName}.
 work-objects.2a03a4b: Undecided
 work-objects.2a275b6: Error saving to fields
 work-objects.2b226c7: Ascending
@@ -39463,7 +39491,6 @@ work-objects.385257b: Copy link to {workObjectDisplayType}
 work-objects.38b8274: Approve & Continue
 work-objects.3a25c2a: Attendees ({count})
 work-objects.3a49370: We’ll open in the browser next time!
-work-objects.3ac8588: Comments posted on this {itemType} will sync back to {productNameLink}.
 work-objects.3b8c00f: Leave us feedback…
 work-objects.3bc2662: Remove as tab
 work-objects.3c598e2: Summarize this file
@@ -39487,10 +39514,10 @@ work-objects.4d4d145: Data may be stale. Synced over {timeAgo} from {appName}
 work-objects.4d8856f: To view this {displayType} in Slack, you need to set up multifactor authentication (MFA).
 work-objects.4ef474a: Play video
 work-objects.4fae749: See all {count, plural, =1 {# attendee} other {# attendees}}
-work-objects.5123c76: There was an issue and we couldn’t display this {displayType}. Try again in a few minutes.
 work-objects.52d314d: This file is too big to preview
 work-objects.5301648: Edit
 work-objects.5414e5c: Already set up MFA?
+work-objects.545f51f: {appName} content panel
 work-objects.564d357: Write something
 work-objects.56e3bad: Refresh
 work-objects.5826e1d: Tentative
@@ -39584,7 +39611,6 @@ work-objects.a70ef65: Has multifactor authentication (MFA) been set up?
 work-objects.a75732d: Open in new window
 work-objects.a7ed2d5: Hide thread
 work-objects.a9ac081: Saving Changes…
-work-objects.aa8bb13: This file can’t be previewed in Slack.
 work-objects.adc4e96: Sort
 work-objects.ae79ea1: To
 work-objects.aec1734: Details tabs
@@ -39595,6 +39621,7 @@ work-objects.b1bf7d5: slackbot
 work-objects.b22a0d6: Just synced from {appName}
 work-objects.b25d721: {appName} (opens in new window)
 work-objects.b2aba32: Already updated your password?
+work-objects.b2ef6af: Synced
 work-objects.b3eecaf: Retrying preview…
 work-objects.b45dc38: Sorry, we couldn’t load this {fileType}.
 work-objects.b47d167: Unable to save preview click preference, please try again
@@ -39633,7 +39660,6 @@ work-objects.d37cad6: Email {name}
 work-objects.d525601: Show thread
 work-objects.d6a1465: Email Details
 work-objects.d7decf1: Filter
-work-objects.d80ec3d: An issue occurred
 work-objects.d9ba895: View latest details
 work-objects.da6a0bc: Explain this file to me: 
 work-objects.daaa0d8: View in browser
@@ -39651,7 +39677,6 @@ work-objects.e63b5c8: Only the person who asked Slackbot for this draft can save
 work-objects.e917761: As of {date} from {sourceUserName}
 work-objects.e9b450d: Done
 work-objects.ea96354: Compare Plans
-work-objects.eac1d41: Couldn’t load older comments.
 work-objects.eb9a4bc: Date
 work-objects.ebf1a18: {productName} previews will open in Slack. You can always change this setting in this menu.
 work-objects.ece233c: {count, plural, =0 {No channels found} =1 {# channel found} other {# channels found}}
@@ -41895,6 +41920,7 @@ workspace_apps_manage.0cc162e: Only you can message or mention it.
 workspace_apps_manage.0d4ceff: React to messages
 workspace_apps_manage.0d4fc81: Add to workspace
 workspace_apps_manage.0d8456b: Couldn’t reach an agent at this URL. Check the URL and try again.
+workspace_apps_manage.0e2d9b0: URL
 workspace_apps_manage.0e8328c: You can try this agent, but only an admin can add agents to this workspace.
 workspace_apps_manage.0e9111a: Check URL
 workspace_apps_manage.0e912e6: That URL isn’t valid. Check it and try again.
@@ -41908,7 +41934,6 @@ workspace_apps_manage.1145a8f: Agent card URL
 workspace_apps_manage.11909d7: Slack AI isn’t available here. Write the setup yourself under Advanced.
 workspace_apps_manage.11ff1c5: OAuth 2.0
 workspace_apps_manage.127d997: Who can use it
-workspace_apps_manage.136e2fe: Rated High risk in your scope ratings.
 workspace_apps_manage.13d9d7e: This request was already handled, so nothing changed. Close this to see the latest decision.
 workspace_apps_manage.143a828: Something went wrong and the request wasn’t denied. Your reason is still here. Try again in a few minutes.
 workspace_apps_manage.14c11b5: Published setup
@@ -41924,10 +41949,10 @@ workspace_apps_manage.16830b7: New key or token
 workspace_apps_manage.16f251e: {appName} wasn’t added to Slack. People can request it again.
 workspace_apps_manage.171447c: e.g. X-API-Key
 workspace_apps_manage.175b411: Review your AI agent
+workspace_apps_manage.179c292: e.g. https://agents.acme.ai/.well-known/agent-card.json
 workspace_apps_manage.17c3430: Slack reads the reply once the agent answers
 workspace_apps_manage.17dfbd5: Slack couldn’t reach the agent
 workspace_apps_manage.17ec20d: Read Docs
-workspace_apps_manage.180e9f0: This URL doesn’t look quite right. Enter an https URL.
 workspace_apps_manage.18e03e2: Channels
 workspace_apps_manage.190da9b: Salesforce Org
 workspace_apps_manage.1a410d8: This agent is already connected. Remove the existing one before connecting it again.
@@ -41975,7 +42000,6 @@ workspace_apps_manage.27861cd: This agent’s reply to the first message in the 
 workspace_apps_manage.27f4a61: Salesforce (each user connects their own account)
 workspace_apps_manage.281a695: Setup steps
 workspace_apps_manage.292a9b4: Slack can’t use the token URL in the agent card, and only an admin can enter a different one. Ask an admin to add this agent.
-workspace_apps_manage.2930fa0: Adds extra security to sign-in
 workspace_apps_manage.29b913c: Choose up to {limit, plural, one {# workspace} other {# workspaces}}
 workspace_apps_manage.2a02ed5: Describe the API or paste a link to its docs, or write the setup yourself, before going on.
 workspace_apps_manage.2a1bea9: Name the agent and request it
@@ -41986,12 +42010,12 @@ workspace_apps_manage.2b2aa0b: Describe the API or paste a link to its docs belo
 workspace_apps_manage.2b92ba0: Please enter a valid URL.
 workspace_apps_manage.2c05c3f: Couldn’t check whether this agent is already connected. Try again.
 workspace_apps_manage.2cc6b45: Couldn’t save the key, so the agent wasn’t added. Try again.
+workspace_apps_manage.2d42c5a: Paste the full agent card JSON document
 workspace_apps_manage.2d750dd: Specific people
 workspace_apps_manage.2e02623: Continue
 workspace_apps_manage.2e8ba77: The agent answered with an error. Check Details to see what it said.
 workspace_apps_manage.2f4cbcb: Request denied
 workspace_apps_manage.2f81a22: Access
-workspace_apps_manage.2f97930: Where do I find the agent card URL? <a>Learn more</a>
 workspace_apps_manage.2faf7d2: This host is already on the list.
 workspace_apps_manage.2fbf605: Slack AI is reading what the agent sent back.
 workspace_apps_manage.2fc4171: Slack sends requests to the agent without a credential.
@@ -42015,6 +42039,7 @@ workspace_apps_manage.34df966: This agent is already in this workspace. Find it 
 workspace_apps_manage.34f3cb4: More than one connected Salesforce org can reach this agent. Try again later.
 workspace_apps_manage.35792e2: Everyone in the workspace who uses this agent will use your key or password, so the agent acts as you for everyone.
 workspace_apps_manage.36f4ee5: Not set yet. Say where the reply is under Advanced.
+workspace_apps_manage.37069db: e.g. https://provider.com/oauth/token
 workspace_apps_manage.3745251: Request canceled
 workspace_apps_manage.38cbf1b: The reply from {path}, as it streams in.
 workspace_apps_manage.38d5d11: JSONPath to the user identifier in the response (ex. $.id, $.email, $.user.id).
@@ -42037,7 +42062,6 @@ workspace_apps_manage.407be24: Key owner: {name}
 workspace_apps_manage.408ec60: Couldn’t cancel this request. Try again in a moment.
 workspace_apps_manage.40db3c8: Agent details
 workspace_apps_manage.40e2db2: An admin already approved or declined this agent.
-workspace_apps_manage.41a8988: Ex. https://provider.com/oauth/authorize
 workspace_apps_manage.41c06c1: No one
 workspace_apps_manage.41d004f: Approve install for
 workspace_apps_manage.4294832: Example prompts
@@ -42045,7 +42069,6 @@ workspace_apps_manage.42a2a57: Next, choose how Slack signs in. Then Slack AI dr
 workspace_apps_manage.430b38b: Slack
 workspace_apps_manage.446472c: Enter both the credential header name and secret, or leave both empty.
 workspace_apps_manage.452ce9e: Post messages
-workspace_apps_manage.4579a59: Sends client credentials in the request header
 workspace_apps_manage.45deb1f: The agent didn’t answer in time. Try again, or check that it’s running.
 workspace_apps_manage.46a9a71: Enter the name of the header the key goes in.
 workspace_apps_manage.46e4e49: The agent won’t see earlier messages. Slack sends each one on its own. To change that, edit the setup under Advanced.
@@ -42071,16 +42094,17 @@ workspace_apps_manage.4b0b86f: Remembers
 workspace_apps_manage.4b468ec: Client secret
 workspace_apps_manage.4b4dcc4: Try the agent
 workspace_apps_manage.4b53f7a: Message {name}
+workspace_apps_manage.4b62dfd: Protect sign-in with PKCE
 workspace_apps_manage.4ba5d2f: Built by Slack
 workspace_apps_manage.4c43dfd: Only owners and admins can add agents.
 workspace_apps_manage.4c5a9ba: Slack sent the same conversation ID with a follow-up
 workspace_apps_manage.4cd5be3: Sign-in
 workspace_apps_manage.4d3d35e: Workflow Builder steps
 workspace_apps_manage.4d613e6: Slack hasn’t had a reply with these changes yet. Save anyway?
-workspace_apps_manage.4dc3f32: Paste your A2A agent card JSON
 workspace_apps_manage.4e1ba7e: People may get errors when they message it. Try it first to check that Slack can read its replies.
 workspace_apps_manage.4e69426: This workspace only allows apps from the Slack Marketplace, so an admin has to add this agent.
 workspace_apps_manage.4e7015b: Your agents
+workspace_apps_manage.4ef653a: Add an existing agent
 workspace_apps_manage.4f39a56: Endpoint to fetch user identity after authentication.
 workspace_apps_manage.4f522dc: Adding the agent…
 workspace_apps_manage.4fec8c0: Couldn’t save the OAuth client, so the agent wasn’t connected. Try again.
@@ -42120,7 +42144,6 @@ workspace_apps_manage.5a21d11: Fill in how Slack sends a message and reads the r
 workspace_apps_manage.5a3d379: Key refused
 workspace_apps_manage.5b3460f: This workspace doesn’t allow this agent.
 workspace_apps_manage.5b40d58: Check the details and save
-workspace_apps_manage.5b83c32: Ex. https://provider.com/oauth/token
 workspace_apps_manage.5bf64a2: Filter permissions
 workspace_apps_manage.5c177ee: Agent URL
 workspace_apps_manage.5c27006: Sending your request…
@@ -42142,15 +42165,17 @@ workspace_apps_manage.62d92a8: Couldn’t cancel the request for {appName}
 workspace_apps_manage.640ab2b: Test
 workspace_apps_manage.6443fcb: A2A agent
 workspace_apps_manage.64acf7e: Agents
+workspace_apps_manage.64b4b31: (Recommended)
 workspace_apps_manage.64fbd99: Change
 workspace_apps_manage.6579c59: Enter an https URL.
 workspace_apps_manage.658a1de: Requests to this agent run as the service account tied to this credential, not as individual Slack users.
 workspace_apps_manage.65ba1c0: Couldn’t register Slack with the agent’s sign-in server. Go back to Sign in and enter a client ID and secret.
-workspace_apps_manage.667c4ba: High risk
 workspace_apps_manage.6700697: Couldn’t load the access requested for this app.
+workspace_apps_manage.673344f: e.g. https://provider.com/oauth/authorize
 workspace_apps_manage.674b4ca: You haven’t added any agents.
 workspace_apps_manage.67e593b: It signs in with your client ID and secret, so only you can message or mention it.
 workspace_apps_manage.68c2cc7: Model
+workspace_apps_manage.6963cab: Set up your agent to work in Slack without having to rebuild it. <a>Learn more</a>
 workspace_apps_manage.6995157: Slack uses the new one once you save your changes.
 workspace_apps_manage.69b805c: Enter the password.
 workspace_apps_manage.69e1d33: Slack can’t sign in to this kind of agent yet. Ask whoever runs the agent for another way to sign in, such as a key or token.
@@ -42176,6 +42201,7 @@ workspace_apps_manage.7328726: Add Agent
 workspace_apps_manage.736a797: Slack hasn’t seen this agent reply yet. Request it anyway?
 workspace_apps_manage.7419d48: Auth type
 workspace_apps_manage.74bc7ab: Couldn’t deny {appName}
+workspace_apps_manage.751a4e6: High risk scope
 workspace_apps_manage.7600b30: Enter a link to the docs, not a webhook link.
 workspace_apps_manage.7605fa0: Connect to Slack AI features through MCP servers
 workspace_apps_manage.7631b14: Only me
@@ -42220,7 +42246,7 @@ workspace_apps_manage.84c2901: Username
 workspace_apps_manage.84d8abf: Cancel Request
 workspace_apps_manage.86119a4: Setup doesn’t match replies
 workspace_apps_manage.86770b7: Since {date}
-workspace_apps_manage.86fa46b: Ex. https://agents.acme.ai/.well-known/agent-card.json
+workspace_apps_manage.86b9a54: Check the URL for errors. It should start with https:// and have no spaces.
 workspace_apps_manage.8713850: Replace Key
 workspace_apps_manage.875bba1: It has an Agent Card.
 workspace_apps_manage.87a47ee: Shown in the agent’s DM to help people get started. Up to 4.
@@ -42246,13 +42272,11 @@ workspace_apps_manage.905cb32: You
 workspace_apps_manage.90f7659: Retry Deny
 workspace_apps_manage.9183fca: Add Anyway
 workspace_apps_manage.91c6185: This agent needs a key with every request. Go back and enter one under Authentication.
-workspace_apps_manage.924e1c4: Use PKCE
 workspace_apps_manage.928515b: The agent rejected the credential. Check the header name and secret.
 workspace_apps_manage.92f4ff6: Couldn’t save where this app can be used. No one can use it until you change who can use it.
 workspace_apps_manage.93039e6: Not set
-workspace_apps_manage.9356f00: Ex. https://provider.com/userinfo
+workspace_apps_manage.93110ee: We couldn’t reach that URL. It may be private or offline. Try pasting the agent card JSON document instead.
 workspace_apps_manage.9399be0: You can’t add agents here
-workspace_apps_manage.93cfc3e: JSON configuration
 workspace_apps_manage.958c084: Read mentions
 workspace_apps_manage.966eaca: Request Anyway
 workspace_apps_manage.9707fc9: The agent answered, but not in a form Slack could read. Check Details to see what came back.
@@ -42267,6 +42291,7 @@ workspace_apps_manage.9a46607: This is how people see the agent in Slack. You ca
 workspace_apps_manage.9b0e724: Slack AI drafted this from what you described. Check it and change what isn’t right.
 workspace_apps_manage.9b79be0: Everyone in the workspace who uses this agent will use your client ID and secret, so the agent has your app’s access for everyone.
 workspace_apps_manage.9bc2575: Send
+workspace_apps_manage.9bf39b8: Send credentials in the request header
 workspace_apps_manage.9d8ffd0: Slack couldn’t work this API out on its own. Paste a link to its OpenAPI document below, or write the setup yourself.
 workspace_apps_manage.9dd59ff: Canceling…
 workspace_apps_manage.9dfd396: Connect your Salesforce account to add this agent.
@@ -42285,6 +42310,8 @@ workspace_apps_manage.a504e31: Asked to stop
 workspace_apps_manage.a50919b: Drafted by Slack AI
 workspace_apps_manage.a540fe3: What Slack AI drafted
 workspace_apps_manage.a55aa91: Replace key
+workspace_apps_manage.a56058e: We couldn’t reach that URL. It may be private or offline. Try <a>pasting the agent card JSON document</a> instead.
+workspace_apps_manage.a56cabd: e.g. https://provider.com/userinfo
 workspace_apps_manage.a5b94c3: The agent keeps a session (Slack saves its ID for each thread)
 workspace_apps_manage.a5ee355: This agent needs a key or a sign-in client set up before Slack can use it, which only an admin can do. Ask an admin to add it.
 workspace_apps_manage.a617475: Slack AI is writing the setup: what Slack sends the agent, and where it finds the reply.
@@ -42342,7 +42369,6 @@ workspace_apps_manage.b9c735e: Add people
 workspace_apps_manage.ba0ef4c: Hide client secret
 workspace_apps_manage.ba35830: Connector
 workspace_apps_manage.bae7d5b: Status
-workspace_apps_manage.bb64b90: Set up authentication
 workspace_apps_manage.bba5ebe: Act as an AI assistant
 workspace_apps_manage.bbfa773: Close
 workspace_apps_manage.bc7819b: Unknown
@@ -42357,7 +42383,6 @@ workspace_apps_manage.c163a08: {count, plural, =1 {# requested} other {# request
 workspace_apps_manage.c209d52: The token server turned this client away. Check the client ID, secret and token URL, then try again.
 workspace_apps_manage.c20e08c: Other permissions
 workspace_apps_manage.c23540e: Scopes
-workspace_apps_manage.c2a6b40: Use HTTP Basic authentication
 workspace_apps_manage.c2ade53: This looks like a Salesforce agent, but no connected Salesforce org hosts it.
 workspace_apps_manage.c2ae6eb: People can’t use {appName} in DMs when only specific channels are allowed.
 workspace_apps_manage.c2cbdb0: You can add up to {max} hosts.
@@ -42383,10 +42408,8 @@ workspace_apps_manage.c907671: Showing {count, plural, =1 {# permission} other {
 workspace_apps_manage.c9143de: Paste the agent’s URL. Slack checks what’s there and works out how to talk to it.
 workspace_apps_manage.c9c5ffc: Choose how Slack signs in
 workspace_apps_manage.c9d5cf3: This URL is a web page, not the agent’s API. Paste the API’s URL instead, which the agent’s docs usually list.
-workspace_apps_manage.c9f71da: Connect an A2A agent
 workspace_apps_manage.ca09c54: Capabilities
 workspace_apps_manage.ca306a2: Enter client ID
-workspace_apps_manage.ca34f81: Ex. $.id, $.email, $.user.id
 workspace_apps_manage.ca4ca6d: This Agent Card doesn’t list an endpoint Slack can connect to.
 workspace_apps_manage.ca73a25: App collaborators
 workspace_apps_manage.ca87818: Slack AI couldn’t work out the API this time. Add more detail and try again.
@@ -42432,7 +42455,6 @@ workspace_apps_manage.daf8f33: Enter the name of the URL parameter the key goes 
 workspace_apps_manage.db10739: Enter client secret
 workspace_apps_manage.db3fa03: Approve this app for installation?
 workspace_apps_manage.dba97de: Review it on the Requests page
-workspace_apps_manage.dbd5c4c: We couldn’t access that URL. Use <a>JSON configuration</a> instead.
 workspace_apps_manage.dc3c6d2: Start Over
 workspace_apps_manage.dc3d879: Link to the API’s docs
 workspace_apps_manage.dc3decb: Details
@@ -42455,6 +42477,7 @@ workspace_apps_manage.e428d5f: Find the agent
 workspace_apps_manage.e51b7a9: Change how Slack signs in
 workspace_apps_manage.e6125b9: Choose at least one workspace to continue.
 workspace_apps_manage.e6d8a33: What Slack asks to be allowed to do. Separate them with spaces.
+workspace_apps_manage.e6de10c: Allow Slack access to your agent
 workspace_apps_manage.e6f82b7: Slack needs to know where the session ID is in the agent’s reply. Set {path} under Advanced.
 workspace_apps_manage.e7596a0: Direct messages
 workspace_apps_manage.e7b8014: The agent turned Slack’s sign-in away. Go back to Sign in to check the key and where it goes.
@@ -42471,6 +42494,7 @@ workspace_apps_manage.ebc9bae: You can manage its workspaces and access.
 workspace_apps_manage.ec9299c: Credential header name
 workspace_apps_manage.ecbeb10: Someone already asked for this agent, and an admin hasn’t decided yet.
 workspace_apps_manage.ed0672f: Slack couldn’t read this agent card. Check the JSON and try again.
+workspace_apps_manage.edca7fd: e.g. $.id, $.email, $.user.id
 workspace_apps_manage.edf1cf7: Couldn’t send your request. Try again.
 workspace_apps_manage.ee1acfa: Authentication
 workspace_apps_manage.ee39282: The credential header name or secret contains characters that aren’t allowed.
@@ -42486,12 +42510,12 @@ workspace_apps_manage.f127c39: Enter the username Slack signs in with.
 workspace_apps_manage.f141697: {appName} sees what each connected person can see, not only where it’s added.
 workspace_apps_manage.f1a22ce: Make it only mine
 workspace_apps_manage.f219cc0: Reason
+workspace_apps_manage.f2569c0: (HTTP Basic)
 workspace_apps_manage.f29b44f: Slack has sent too many requests to agents. Try again in a minute.
 workspace_apps_manage.f2a0aa3: The agent’s address must be a public https URL.
 workspace_apps_manage.f3ff189: Trusted agent hosts
 workspace_apps_manage.f4ce68d: Can’t reach agent
 workspace_apps_manage.f6b5a81: Go to Sign In
-workspace_apps_manage.f6bb52e: Where do I find the agent card JSON? <a>Learn more</a>
 workspace_apps_manage.f6fab23: Password saved
 workspace_apps_manage.f75d5a5: Couldn’t check whether this agent has already been added. Try again.
 workspace_apps_manage.f7cbbce: Identity URL
@@ -42504,6 +42528,7 @@ workspace_apps_manage.fa1633f: Anyone here can message or mention it, and it sig
 workspace_apps_manage.fa2984b: Save Changes
 workspace_apps_manage.fac6c6e: Approve {connectorName} for workflows
 workspace_apps_manage.fb78187: All channels except specific channels
+workspace_apps_manage.fc19d31: Your org rated these scopes High risk.
 workspace_apps_manage.fc9225a: Internal
 workspace_apps_manage.fca3101: Paste a curl command, an example request and reply, or a link to the API’s docs or OpenAPI document. Slack removes keys and tokens before Slack AI reads anything.
 workspace_apps_manage.fccbf44: Once approved, people in {targetName} can use {appName} steps in their workflows

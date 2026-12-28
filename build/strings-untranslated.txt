@@ -164,6 +164,7 @@ Allow automatic AI notes
 Allow automation unfurls to show record details too
 Allow for all objects except excluded ones
 Allow only for some objects
+Allow people to choose
 Allow requests from members
 Allow these people to access this source in AI search
 Allowed IP ranges
@@ -183,6 +184,7 @@ Allows the app to read the profile of signed-in users. It also allows the app to
 Already using Slack?
 Also reset password
 Alternate email
+Always prompt users to add alt text when attaching images
 An integration lets an identity provider manage users through SCIM without a stored token.
 Any change in visibility is forward looking only.
 Any custom setting
@@ -192,6 +194,7 @@ Any owner or admin
 Any translation
 Anyone will be able to add replies to messages posted in this channel.
 Anyone with @{emailDomain} can join
+Anyone with view or edit access to a canvas can print it.
 App ID
 App ID is
 App access is
@@ -275,7 +278,6 @@ Block file downloads on mobile apps
 Block members using this domain to join external workspaces
 Bot scopes requested
 Built by
-Business+ allows you to manage your team better with enhanced control and work faster with advanced AI and automations.
 Business+ plan
 By continuing, you agree to:
 By enabling, people at your organization with access to Slack AI will have the option of connecting their {appName} account. This lets them see information they already have access to in {appName} in their Slack search results. It will not create a new account or give people access to information to they didn’t already have.
@@ -287,6 +289,7 @@ CSS
 CUSTOMIZABLE
 CUSTOMIZED
 Calculating data…
+Calendar huddle privacy
 Callback IDs can’t be longer than {num} characters.
 Can access channel names/metadata
 Can access files
@@ -360,7 +363,6 @@ Check back in 24 hours to see additional metrics and details.
 Check back in 24 hours to see data about your organization’s members
 Check back in 24 hours to see data about your team’s members
 Check punctuation
-Check your email!
 Choose a Workspace Owner
 Choose a channel…
 Choose a limit for how many people are allowed in this specific channel. You can update limits for all private channels from the Channel Management settings.
@@ -656,6 +658,7 @@ Error report:
 Everyone except specific people
 Everyone except {counts}
 Everyone in the organization
+Everyone must request to join a calendar huddle, including people in your org. All calendar huddles will have this setting.
 Everyone with server access
 Everyone with server access, except specific people or groups
 Everyone, except guests (default)
@@ -682,6 +685,7 @@ External People
 External access blocked 
 External approval status
 External domains apply when rendering HTML in emails. By default, external content can be loaded from all domains.
+External people can use workflows created by your organization
 External people using workflows created by {orgName}
 External person
 External user cannot join this channel
@@ -809,6 +813,7 @@ In another workspace
 In order to use our services, you must agree to all the Terms of Services and to collection and use of your personal information.
 In workspace
 Inactive ({count})
+Include a link to your organization’s alt text policy
 Included in bill
 Includes external people, guests, and your coworkers
 Install link copied.
@@ -828,6 +833,7 @@ Invitation request approved
 Invitation requests approved
 Invitation search
 Invitation type
+Invitations can only be accepted from external people at verified organizations.
 Invite no longer exists:
 Invited Frontline
 Invites awaiting your approval
@@ -989,13 +995,12 @@ Members can only view lists. They can not create new lists.
 Members can see rich previews for URLs from apps that support rich previews
 Members couldn’t be added.
 Members filter
+Members from your organization can use workflows created by external organizations
 Members of selected workspaces will no longer have access to this server.
 Members of these workspaces will no longer have access to this {appType}. Org admins and owners will be notified that this {appType} will be removed.
 Members that could not be removed
 Members to remove
 Members using this domain can only accept Slack Connect invites from {orgName}
-Members who can edit a canvas can export it to Google Docs.
-Members who can edit a canvas can export it to Microsoft Word.
 Members who posted
 Members who reacted
 Members who read messages
@@ -1176,6 +1181,7 @@ Only specific members or groups
 Only specific people
 Only specific people or groups can use this server.
 Only specific people or groups with server access
+Only teams on paid plans can start direct messages with Slack Connect.
 Only the organization that hosts #{channelName} can change Slackbot access for it.
 Only the uppercase and lowercase letters differ. The value is case-sensitive, so copy it exactly.
 Oops! You have unsaved changes. Do you want to discard those changes?
@@ -1366,6 +1372,7 @@ Require mobile passcode:
 Require the user’s account
 Reset Search
 Resolution
+Respect user-level preferences for alt text reminders
 Restrict AI use of this channel’s content 
 Restrict Access
 Restrict Slackbot edits to assigned layouts
@@ -1777,7 +1784,6 @@ This only applies to devices that aren’t managed by an Enterprise Mobility Man
 This only applies to invoiced customers
 This org is using an outdated connection
 This person isn’t in any channels yet.
-This premium feature enhances your efficiency and secures your data with advanced AI, security features, and global compliance tools.
 This record couldn’t be found, but records can also take up to 24 hours to appear. Check again tomorrow to see it’s gone through. If it hasn’t, you can try again.
 This server hasn’t shared any tools with Slack.
 This server is not available to connect.
@@ -1795,6 +1801,7 @@ This will revoke all registered passkeys for all other members of {teamName}, ex
 Thread summaries
 Thread summaries viewed
 Three coworkers work together, sharing files, and sending messages back and forth.
+To accept this invitation, you’ll need to sign into your workspace.
 To accept your Slack Connect invitation, you need to be a member of this workspace. Contact a workspace admin to be added.
 To approve A2A agents, this rule also needs an Agent URLs condition.
 To comply with our legal obligations;
@@ -1905,6 +1912,7 @@ Velocity
 Verification
 Verification expired. Please check the checkbox again.
 Verify your GitHub identity
+Verify your email address to accept invitations with this account.
 Verify your email address, then try again.
 Verilog
 Video clip plays
@@ -1928,8 +1936,6 @@ Visibility of external organizations
 WIF integrations
 Waiting for approval
 Waiting for you to authorize
-Want advanced AI and security?
-Want to manage channels?
 Want to use Slack with a different team?
 We couldn’t confirm your changes were saved. Close and check the current settings before trying again.
 We couldn’t connect to Agentforce Builder to get the description. Try saving again. 
@@ -1964,6 +1970,7 @@ When a member requests an app to install, you’ll see their requests here.
 When a member sends a Slack Connect invitation, you’ll see it here.
 When a member sends or receives a Slack Connect invitation, you’ll see it here.
 When an organization installs the Slack Code app, it shows up here for you to approve. Already installed it? Enter the organization’s name below.
+When creating a calendar huddle, people can choose between “Only people in your org“ and “By request only“ for the privacy setting. If a huddle is set to “Only people in your org“, people from your organization can join instantly.
 When enabled, Slackbot can access and use data from this Salesforce organization when generating Al responses.
 When enabled, Slackbot can create new records and update existing records in this Salesforce organization. Requires data access to be enabled.
 When enabled, Slackbot can create, update, and delete records in this Salesforce organization. Requires data access to be enabled.
@@ -2055,6 +2062,7 @@ You do not have permission to create channels
 You do not have permission to manage this type of channel
 You don’t have permission to add domains.
 You don’t have permission to revoke passkeys.
+You don’t have permission to start direct messages with Slack Connect.
 You haven’t added any domains yet
 You may refuse to consent to the collection of this personal information by declining to provide it. If you refuse, you will not be able to use the Services.
 You might want to try adjusting your filters.

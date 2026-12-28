@@ -555,6 +555,8 @@ AgentDmDetailsProfile
 AgentDmDetailsProfileActions
 AgentDmDetailsSections
 AgentDmDetailsSettings
+AgentDmDetailsSetup
+AgentDmDetailsSetupRow
 AgentDmDetailsSidekickEditButton
 AgentDmDetailsSkills
 AgentDmDetailsSocialProof
@@ -802,20 +804,13 @@ AiStreamingError
 AiSuggestedItemRow
 AiSuggestedItems
 AiSummaryDescription
-AiSummaryDetailsSectionTypingEffect
 AiSummaryDetailsView
-AiSummaryFeedbackButtons
 AiSummaryFooter
 AiSummaryHeaderMegaphoneWrapper
-AiSummaryHeaderMenu
-AiSummaryHeaderMenuDateModal
 AiSummaryHeaderMenuItems
 AiSummaryHeaderSubtitle
 AiSummaryListItem
 AiSummaryMetadata
-AiSummaryReadyToast
-AiSummaryReadyToastItem
-AiSummaryThreadDetailSection
 AiSurfacesBlocks
 AiTranslationPill
 AiTranslationPrefs
@@ -1388,7 +1383,14 @@ BaseAiFeedbackButtonGroup
 BaseAiSummaryDetails
 BaseAiSummaryDetailsErrorState
 BaseAiSummaryDetailsLoadingState
+BaseAiSummaryDetailsSectionTypingEffect
 BaseAiSummaryFeedbackActionButton
+BaseAiSummaryFeedbackButtons
+BaseAiSummaryHeaderMenu
+BaseAiSummaryHeaderMenuDateModal
+BaseAiSummaryReadyToast
+BaseAiSummaryReadyToastItem
+BaseAiSummaryThreadDetailSection
 BaseAllUnreadsSectionFilter
 BaseAllUnreadsSortMenu
 BaseAnalyticsApps
@@ -1464,6 +1466,7 @@ BaseCanvasSearchInput
 BaseCanvasSearchInputWithAutocomplete
 BaseCatchupList
 BaseCatchupView
+BaseChannelContextSummarizeSubmenu
 BaseChannelEmailAddressesDomainAllowlist
 BaseChannelInfo
 BaseChannelInviteModalComponent
@@ -1743,6 +1746,7 @@ BaseMemberProfileName
 BaseMembersTableHeader
 BaseMessage
 BaseMessageActionsContainer
+BaseMessageAttachmentDefault
 BaseMessageAttachmentHuddleLink
 BaseMessageAttachmentSlackMessage
 BaseMessageAttachmentSlackMessageChannelName
@@ -1801,6 +1805,9 @@ BaseQuickReactionActions
 BaseQuickReactionsExample
 BaseRatingColumnEditor
 BaseRatingField
+BaseReadinessAccessState
+BaseReadinessAudioInputCheck
+BaseReadinessCameraResolution
 BaseRecap
 BaseRecapBanner
 BaseRecapRealTimeNuxBanner
@@ -1875,6 +1882,7 @@ BaseSearchInputWithAutocomplete
 BaseSearchNoResultsEmptyStateSlackbotAskSlackbot
 BaseSearchNoResultsEmptyStateSlackbotComposer
 BaseSearchNoResultsEmptyStateSlackbotWithPrompts
+BaseSearchSummaryDetails
 BaseSearchSummaryQuery
 BaseSectionHeadingConfirmationModal
 BaseSegmentPreview
@@ -1890,6 +1898,7 @@ BaseSetupComposerTip
 BaseSharedChannelNoteScreen
 BaseSharedChannelOrgList
 BaseSharedInviteLandingView
+BaseSharedInviteWorkspacesList
 BaseShareEventInChannel
 BaseSidebarMenuHeader
 BaseSlackAssistantProgressMsgText
@@ -1907,6 +1916,8 @@ BaseSlackbotSidebarUnreadsToggleButton
 BaseSlackbotSummarizeButton
 BaseSlackbotTabContent
 BaseSlackConnectWelcomeModalNonDismissible
+BaseSlashCommandsAutocompleteMenu
+BaseStartCallConfirmationModal
 BaseStaticFile
 BaseStepProfile
 BaseStepTeamName
@@ -2489,7 +2500,6 @@ ChannelConfigsTable
 ChannelConfigsTableEmptyState
 ChannelConfigsTableHeader
 ChannelContextMenu
-ChannelContextSummarizeSubmenu
 ChannelCreateForm
 ChannelDestination
 ChannelDetailsPane
@@ -4615,13 +4625,13 @@ FaceStack
 FactLine
 FactoryArchive
 FactoryDashboard
+FactoryFeatures
+FactoryMergeModal
 FactorySettings
 FactorySetupIntro
 FactorySetupWizard
 FactorySidebar
 FactoryStartTaskModal
-FactoryUpdateModal
-FactoryVersionCard
 FactoryWorkers
 FactRow
 Facts
@@ -7244,6 +7254,7 @@ MenuItemWrapper
 MenuSeparatorComponent
 MenuTrigger
 MenuTriggerButton
+MergeAction
 MergedByText
 MermaidCardActions
 MermaidPicturePending
@@ -7292,7 +7303,6 @@ MessageAttachment
 MessageAttachmentCalendarLink
 MessageAttachmentClientButtons
 MessageAttachmentCodeChannel
-MessageAttachmentDefault
 MessageAttachmentDefaultHoverCard
 MessageAttachmentFlickr
 MessageAttachmentGeneric
@@ -8802,11 +8812,8 @@ ReactionsSubmenu
 ReactionSummary
 ReactionTip
 ReactionTriggerSummary
-ReadinessAccessState
 ReadinessAudioConnectivity
-ReadinessAudioInputCheck
 ReadinessAudioOutputCheck
-ReadinessCameraResolution
 ReadinessCheck
 ReadinessCheckerPref
 ReadinessContentShareConnectivity
@@ -9755,7 +9762,7 @@ RequesterSelect
 RequestLicenseApprovalModal
 RequestPendingPermalinkDialog
 RequestReactivationModal
-RequestReviewAutoInstallCard
+RequestReviewAutoInstallRow
 RequestReviewersModal
 RequestRow
 RequestRowSkeleton
@@ -9774,8 +9781,6 @@ RequestToJoinWorkspaceToast
 RequestToPurchaseCta
 RequestToPurchaseCtaBase
 RequestToPurchaseModal
-RequestToPurchaseUpvoteCta
-RequestToPurchaseUpvoteSocialProof
 RequestWorkspaceDialog
 ResendInvitationModal
 ResendInviteModal
@@ -10307,7 +10312,6 @@ SearchSourceMoreMenu
 SearchSummary
 SearchSummaryAnswer
 SearchSummaryAnswerResults
-SearchSummaryDetails
 SearchSummaryError
 SearchSummaryLoadingState
 SearchSummaryRedesignHeader
@@ -10608,6 +10612,7 @@ SfEmbedRequestToPurchaseCtaBase
 SfEmbedRequestToPurchaseModal
 Sha
 ShareableFolderDetailView
+ShareAction
 ShareAiBlocksModal
 ShareAiBlocksModalAttachment
 ShareAiBlocksModalLabel
@@ -10657,7 +10662,6 @@ SharedInviteLinkProviderComponent
 SharedInviteVerifyEmailToAcceptError
 SharedInviteWorkspace
 SharedInviteWorkspacesGroup
-SharedInviteWorkspacesList
 SharedMessageMath
 SharedPreferenceCard
 SharedWorkflowMCPConnectionWrapper
@@ -11891,7 +11895,6 @@ SlackTeamMemberBase
 SlackThemes
 SlackTip
 SlashCommandList
-SlashCommandsAutocompleteMenu
 SlashCommandsAutocompleteMenuEntity
 SlashCommandsAutocompleteMenuEntityIcon
 SlashCommandsAutocompleteMenuItem
@@ -11949,7 +11952,6 @@ SnippetPreview
 SnowballHit
 SnowballThrows
 SnowballThrowsWhenAnimationsAreOn
-SocialProofAvatarStack
 SocialProofSkeleton
 SocialTemplatesForeword
 Soft
@@ -12090,7 +12092,6 @@ StageSelect
 StandaloneSetUpDomainWideAuthModal
 StandardResult
 StartButtonLabel
-StartCallConfirmationModal
 StarterButton
 StartFreeTrialCta
 StartHuddleSummary
