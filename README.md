@@ -31,6 +31,12 @@ Experiments are found like [taut](https://github.com/jeremy46231/taut)'s Experim
 
 The feed reports these as `<target>/<category>` (e.g. `android/feature-flags`); a category's first appearance only shows its count.
 
+## Community finds
+
+`build/community.txt` holds names other people found that the miner does not list, one `category: value` per line. They are kept out of the mined lists, which only say what the miner read itself. Sources live in `src/community.json`, with credit and whether the current web bundle has each name; run `node src/community.mjs` after editing it.
+
+- [ItsFelix5](https://github.com/ItsFelix5/slock) (slock): realtime events, message subtypes and message fields from a GATEWAY_EVENTS.md write-up.
+
 ## What is authenticated
 
 Not everything here comes from public files. The webpack manifest (and with it the ~1,800 async chunks) is read from the signed-in Hack Club enterprise-grid client page (`SLACK_CLIENT_URL`, default `https://app.slack.com/client/E09V59WQY1E`) with the `SLACK_D_COOKIE` secret. The entry scripts (`modern.vendor`, `application`, ...) come from a public client page. Debug output is redacted and never includes the page itself. `src/icon-notes.json` holds hand-written notes about single icons shown in the icons gallery.
