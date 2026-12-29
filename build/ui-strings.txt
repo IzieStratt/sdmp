@@ -836,6 +836,7 @@ A client secret is required.
 A coding agent works in its own code channel. Add one to this workspace to start.
 A collection must have a reference to the core
 A color string given in the format 
+A comment was added
 A company-wide memo, internal email addressing, and customer and billing threads.
 A connection to this test environment already exists.
 A connector resource references an invalid auth token or an auth token that does not belong to you. Reconnect your account to fix this step.
@@ -1689,6 +1690,7 @@ Add a message
 Add a message (optional)
 Add a message input
 Add a message shortcut\u2026
+Add a message to your admin request
 Add a message, if you\u2019d like.
 Add a name
 Add a name to represent your company or organization. This name will also be shown to other organizations that you work with using Slack.
@@ -2190,7 +2192,6 @@ Add your workspace icon
 Add yourself as an agent manager
 Add {agentName} to a workspace
 Add {agentName} to more workspaces
-Add {agentName} to workspaces
 Add {agentName} to {teamName}
 Add {appName}
 Add {appName} to workspaces
@@ -2480,7 +2481,6 @@ Agent name
 Agent not found
 Agent only responds when @mentioned
 Agent or app name
-Agent permissions
 Agent preview
 Agent profile
 Agent prompt blocks.actions callback failed
@@ -3839,7 +3839,6 @@ Ask whoever shared this huddle with you for a new link.
 Ask whoever shared this huddle with you for another way to join.
 Ask why the user left the agentic IA in the IA4 client footer of this workspace ID (set by Switch back to IA4)
 Ask your Salesforce admin to assign this user the Slack Access permission set.
-Ask your admin for access.
 Ask your admin to enable 
 Ask your owner to renew
 Ask your team to upgrade your plan
@@ -6225,6 +6224,7 @@ Choose who can manage the Channel Agent
 Choose who can see information about a channel before being invited to join, including when they see it in search or when it\u2019s mentioned.
 Choose who external people can invite to channels:
 Choose who to connect email for.
+Choose workspaces
 Choose your 1:1 layout
 Choose your account and review access in your browser. Then come back here.
 Choose your default skin tone
@@ -7602,6 +7602,7 @@ Copy this code block
 Copy this link to share the skill
 Copy this note
 Copy this note, then paste and send it in your meeting app so everyone knows.
+Copy this table?
 Copy thread link
 Copy to My Slackbot
 Copy to Your Calendar
@@ -14071,7 +14072,6 @@ Heading level 5
 Heading level 6
 Heading level {headingLevel}
 Heading to another meeting
-Heads up
 Heads up \u2014 AI notes and transcription are on
 Heads up \u2014 AI notes are on
 Heads up \u2014 Transcription is on
@@ -15791,7 +15791,6 @@ It\u2019s private: you\u2019ll need an invite to rejoin.
 It\u2019s quiet.
 It\u2019s quiet. Enjoy the peace\u2026
 It\u2019s quiet. Too quiet\u2026
-It\u2019s ready to use.
 It\u2019s that time of the week! Recognize people who went above and beyond this week and deserve some kudos
 It\u2019s the last day of your Pro trial
 It\u2019s the last day of your trial
@@ -17769,7 +17768,6 @@ Manage Channels
 Manage Connection
 Manage Connectors
 Manage DLP
-Manage Distribution
 Manage Guest Channels
 Manage Integrations
 Manage Members
@@ -18512,6 +18510,7 @@ Message actions: Flag message
 Message activity
 Message activity analytics
 Message add-on
+Message agent
 Message agent\u2026
 Message and file history
 Message anyone with an 
@@ -24836,7 +24835,6 @@ Request review
 Request sent
 Request sent to the {teamName} workspace!
 Request sent to your admin
-Request sent. Admins will review it.
 Request sent. You\u2019ll be notified once it\u2019s been shared with you.
 Request stopped
 Request submitted
@@ -25195,7 +25193,6 @@ Review VIP
 Review access requests ({ count })
 Review additional terms.
 Review agent
-Review agent details
 Review agent permissions
 Review and Complete
 Review and Send Request
@@ -25253,11 +25250,12 @@ Review tools for {name}
 Review type
 Review unavailable agent
 Review user field mapping
+Review what your agent can do in Slack
 Review what\u2019s ahead
 Review with {agent}
 Review worker
 Review workflow access
-Review your AI agent
+Review your agent
 Review your changes
 Review your channel resources
 Review your current pipeline
@@ -26197,6 +26195,7 @@ Search workflow triggers
 Search workflows
 Search workflows at {teamName}
 Search workflows you\u2019ve created and can manage
+Search workspace
 Search workspaces
 Search workspaces by name
 Search your history
@@ -26847,7 +26846,6 @@ Send reminders about unresolved requests
 Send reply
 Send reply to this channel
 Send reply to this conversation
-Send request to admin
 Send scheduled reminders to make sure opportunity details are accurate.
 Send status updates, track decisions, and keep all tasks and files related to a project in one spot. Everyone can collaborate without switching tabs.
 Send survey results
@@ -27604,6 +27602,7 @@ Share this skill
 Share this skill set
 Share this surface
 Share this surface?
+Share this table?
 Share this template
 Share this template view
 Share this with {memberCount, plural, =1 {{memberCount} person} other {{memberCount} people}} in {destinationChannelName}?
@@ -30722,6 +30721,7 @@ Tell Slackbot about yourself. It\u2019ll tailor its answers to your role and sty
 Tell Slackbot what to produce
 Tell me about this window.
 Tell me about what you can do.
+Tell me how you want to use {channel} \u2014 or ask me anything
 Tell me more
 Tell me what changed on a record and I\u2019ll update it.
 Tell me what connecting {app} lets Slackbot do
@@ -36273,7 +36273,6 @@ Where can new channels live when MPDMs are changed to a private channel?
 Where can new channels live when invitations are automatically accepted?
 Where can this app be used?
 Where conversations happen
-Where do you want to use {agentName}?
 Where editor save blocked: entity-based app has no members
 Where is my pipeline coming from?
 Where it can be used
@@ -36957,7 +36956,6 @@ You can list up to 50 domains and URL prefixes.
 You can list up to {max} domains and URL prefixes.
 You can make this app more helpful
 You can manage AI features and who can access them at any time in the admin dashboard.
-You can manage its workspaces and access.
 You can manage where it\u2019s available.
 You can manually deactivate this account anytime
 You can navigate messages with a text cursor. Press F7 to turn off.
@@ -37022,6 +37020,7 @@ You can select up to {maxSelectedItems} items.
 You can select up to {maxSelectedItems} people.
 You can select up to {max} rating lists and scopes.
 You can send the owner a reminder.
+You can start messaging it now.
 You can still build a form manually and connect it to this step later.
 You can still build a form manually connect it to this step later.
 You can still find any item you had previously cleared.
@@ -37932,6 +37931,7 @@ Your agenda is getting its prep game on\u2026 :muscle:
 Your agent groups related work into projects as it goes. The first one shows up here.
 Your agent keeps what it learns about you, your projects and your people here.
 Your agent sessions
+Your agent was sent to admins for approval.
 Your agents
 Your alert is now live
 Your always on work assistant.
@@ -38522,7 +38522,7 @@ ZoomAudioDevice (Virtual)
 \xd7
 \xd7{multiplier, number}
 \xf7
-]:void 0)??(t?O[e??
+]:void 0)??(a?H[e??
 ]:void 0)??(z?eV[H??
 ^(?:start|create|open|kick off|spin up|make) (?:a |an |new |a new )?
 _blank_
@@ -46773,7 +46773,7 @@ zzz
 {name} installed
 {name} installed. Connect your account to finish.
 {name} is already a member of this channel.
-{name} is already added
+{name} is already being used by this org
 {name} is already in this workspace. Switched to a direct message.
 {name} is already in {count, plural, one {that channel} other {those channels}}.
 {name} is already installed for your team.
