@@ -85,6 +85,7 @@ agents.threads.archive: channel, thread_ts
 agents.threads.rename: channel, name, thread_ts
 ai.agents.channelAgent.configure: channel_id, custom_instructions, include_all_files, include_all_messages, proactive_replies
 ai.agents.channelAgent.getConfiguration: channel_id
+ai.alpha.agent.memories.list: agent_id
 ai.alpha.agents.channels.list: cursor, include_closed, limit
 ai.alpha.agents.diveDeeper: channel, message_ts, thread_ts
 ai.alpha.agents.sessions.list: cursor, limit
@@ -354,8 +355,8 @@ conversations.canCreateSharedInvite: channel_id
 conversations.canSetProperties: channel_id, props
 conversations.channelPrefixes.list: team_id
 conversations.close: channel
-conversations.convertToPrivate: channel, name, user_ids, workspace
-conversations.convertToPublic: channel
+conversations.convertToPrivate: action_type, channel, client_req_id, count, cursor, name, resource_id, resource_type, search_session_id, user_ids, view, workspace
+conversations.convertToPublic: action_id, app_id, channel, client_token, message_ts, type
 conversations.createChild: channel, migrate_history_end_ts, migrate_history_start_ts, user_ids
 conversations.createFromDmMpdm: is_private, migrate_history_start_ts, name, source_channel_id, team_id, user_ids
 conversations.createFromMessage: channel, name, ts
@@ -394,6 +395,7 @@ conversations.requestSharedInvite.deny: invite_id, message
 conversations.revokeSharedInvite: invite_id
 conversations.setProperties: channel_id, props
 conversations.setPurpose: channel, purpose
+conversations.setRetention: alias_for, image, mode, name
 conversations.setTeams: channel, internal_team_ids, upgrade_to_org_wide
 conversations.setTopic: channel, topic
 conversations.sharedInviteAcceptanceEligibility: team_id
@@ -401,7 +403,7 @@ conversations.sharedInviteInfo: context, sig
 conversations.sharedInviteLinkCopied: invite_id
 conversations.teamConnections: channel
 conversations.threads.list: channel_id, cursor, limit
-conversations.unarchive: channel, name
+conversations.unarchive: channel
 conversations.updateDefaultState: channel_id, set_as_default
 conversations.updateTab: channel_id, data, id, label
 conversations.validateName: name, team_id
@@ -442,7 +444,7 @@ enterprise.auth.sso.rebind: user
 enterprise.channels.admin.listDefault: limit
 enterprise.channels.admin.removeDefault: channel
 enterprise.channels.admin.removeMandatory: channel, prefs
-enterprise.channels.admin.setDefault: channel, prefs
+enterprise.channels.admin.setDefault: channel, files, num_minutes, prefs
 enterprise.channels.admin.setMandatory: channel, prefs
 enterprise.info: include_primary_owner, include_profile_fields
 enterprise.migrations.decline: blocks, broadcast, channels, initial_comment, link, thread_ts, title
@@ -932,7 +934,7 @@ tractorChannelSetupTour.addResources: channel_id, file_ids
 transcripts.feedback: additional_feedback, file_id, rating, reasons
 unread.collapse: channel
 unread.expand: channel
-unread.markRead: markers
+unread.markRead: markers, name, new_name
 userAlerts.ack: alert_type
 usergroups.create: name, team_id
 usergroups.list: usergroup_id

@@ -1897,6 +1897,7 @@ ai-features	new_agent_conversation	2026-11-10
 ai-features	new_agentforce_dm_conversation	2026-11-10		
 ai-features	new_slackbot_conversation	2026-11-10		
 ai-features	new_team_ai_app_invites_channel_nudge_popout	2026-11-10		
+ai-features	new_team_slackbot_onboarding_v2	2026-12-29		
 ai-features	no_agent	2026-11-20		
 ai-features	no_agent_urls_condition	2026-11-13		
 ai-features	no_slackbot_access	2026-12-04		
@@ -4164,6 +4165,21 @@ analytics-event-ids	201587	2026-11-10
 analytics-event-ids	201600	2026-11-10		
 analytics-event-ids	201601	2026-11-10		
 analytics-event-ids	201602	2026-11-10		
+analytics-event-ids	201603	2026-12-29		
+analytics-event-ids	201604	2026-12-29		
+analytics-event-ids	201605	2026-12-29		
+analytics-event-ids	201606	2026-12-29		
+analytics-event-ids	201607	2026-12-29		
+analytics-event-ids	201608	2026-12-29		
+analytics-event-ids	201609	2026-12-29		
+analytics-event-ids	201610	2026-12-29		
+analytics-event-ids	201611	2026-12-29		
+analytics-event-ids	201612	2026-12-29		
+analytics-event-ids	201613	2026-12-29		
+analytics-event-ids	201614	2026-12-29		
+analytics-event-ids	201615	2026-12-29		
+analytics-event-ids	201616	2026-12-29		
+analytics-event-ids	201617	2026-12-29		
 analytics-event-ids	202009	2026-11-10		
 analytics-event-ids	2027	2026-11-10		
 analytics-event-ids	2031	2026-11-10		
@@ -4865,6 +4881,12 @@ analytics-event-ids	316004	2026-11-20
 analytics-event-ids	316005	2026-11-20		
 analytics-event-ids	316006	2026-11-20		
 analytics-event-ids	316007	2026-12-04		
+analytics-event-ids	318006	2026-12-29		
+analytics-event-ids	318007	2026-12-29		
+analytics-event-ids	318008	2026-12-29		
+analytics-event-ids	318020	2026-12-29		
+analytics-event-ids	318021	2026-12-29		
+analytics-event-ids	318022	2026-12-29		
 analytics-event-ids	319001	2026-11-24		
 analytics-event-ids	319002	2026-11-24		
 analytics-event-ids	322001	2026-12-08		
@@ -5941,7 +5963,7 @@ analytics-events	component: slack_connect_received_shared_channel_card	2026-11-1
 analytics-events	component: slack_connect_sidebar_section_badge	2026-11-10		
 analytics-events	component: slack_connect_slackbot_message_create_new_resource_button	2026-11-10	2026-12-02	2026-12-03
 analytics-events	component: slack_connect_slackbot_message_upload_files_button	2026-11-10	2026-12-02	2026-12-03
-analytics-events	component: slack_connect_start_free_trial	2026-11-10		
+analytics-events	component: slack_connect_start_free_trial	2026-11-10	2026-12-29	2026-12-29
 analytics-events	component: slack_connect_straight_to_paid_modal	2026-11-10		
 analytics-events	component: slack_connect_suggested_workspace	2026-11-10		
 analytics-events	component: slack_connect_upgrade_modal	2026-11-10		
@@ -6764,7 +6786,7 @@ analytics-events	element: champion_suggestion_message	2026-11-10
 analytics-events	element: champion_suggestion_message_dismiss	2026-11-10		
 analytics-events	element: champion_suggestion_message_sent	2026-11-10		
 analytics-events	element: champion_suggestion_message_template	2026-11-10		
-analytics-events	element: change_channel_name	2026-11-10		
+analytics-events	element: change_channel_name	2026-11-10	2026-12-29	2026-12-29
 analytics-events	element: change_owner	2026-11-10		
 analytics-events	element: change_preferences_link	2026-11-10		
 analytics-events	element: change_settings	2026-11-10		
@@ -6799,7 +6821,7 @@ analytics-events	element: checkout_link	2026-11-10
 analytics-events	element: checkout_plus_button	2026-11-10		
 analytics-events	element: checkout_standard_button	2026-11-10		
 analytics-events	element: checkout_with_renew_online	2026-11-10		
-analytics-events	element: choose_workspace	2026-11-10		
+analytics-events	element: choose_workspace	2026-11-10	2026-12-29	2026-12-29
 analytics-events	element: clear-button	2026-11-10		
 analytics-events	element: click	2026-11-10	2026-12-17	2026-12-17
 analytics-events	element: click_behavior_pref_browser	2026-11-10		
@@ -8311,8 +8333,8 @@ analytics-events	element: session_end	2026-11-10
 analytics-events	element: session_item	2026-11-10		
 analytics-events	element: session_timeout	2026-11-10		
 analytics-events	element: set_as_meeting_notes	2026-11-10		
-analytics-events	element: set_channel_as_private	2026-11-10		
-analytics-events	element: set_channel_as_public	2026-11-10		
+analytics-events	element: set_channel_as_private	2026-11-10	2026-12-29	2026-12-29
+analytics-events	element: set_channel_as_public	2026-11-10	2026-12-29	2026-12-29
 analytics-events	element: set_status_modal	2026-11-10		
 analytics-events	element: set_up_your_slack	2026-11-10		
 analytics-events	element: settings	2026-11-10		
@@ -8398,7 +8420,7 @@ analytics-events	element: sign_in_instead	2026-11-10
 analytics-events	element: sign_in_success_pane	2026-11-10		
 analytics-events	element: sign_in_to_another_account_crm_frontdoor	2026-11-10		
 analytics-events	element: sign_in_to_your_workspace	2026-11-10		
-analytics-events	element: sign_into_different_workspace	2026-11-10		
+analytics-events	element: sign_into_different_workspace	2026-11-10	2026-12-29	2026-12-29
 analytics-events	element: sign_out	2026-11-10		
 analytics-events	element: skills_create_menu	2026-11-10		
 analytics-events	element: skills_popup_banner	2026-11-10		
@@ -10096,8 +10118,8 @@ analytics-events	step: workflows_reacji_trigger_emoji_picker_section	2026-11-10
 analytics-events	step: workspace_add_members	2026-11-10		
 analytics-events	step: ws_apps_manage_needs_review_app_name_click	2026-11-10		
 analytics-events	step: ws_apps_manage_needs_review_view	2026-11-10		
-analytics-events	step_variant: accept	2026-11-10		
-analytics-events	step_variant: accept_with_trial	2026-11-10		
+analytics-events	step_variant: accept	2026-11-10	2026-12-29	2026-12-29
+analytics-events	step_variant: accept_with_trial	2026-11-10	2026-12-29	2026-12-29
 analytics-events	step_variant: activity_view	2026-11-10	2026-11-13	2026-11-13
 analytics-events	step_variant: additional_fields_error	2026-11-10		
 analytics-events	step_variant: ai_workspace_setup	2026-11-10		
@@ -12077,6 +12099,7 @@ api-methods	agents.threads.rename	2026-10-23
 api-methods	agents.threads.unpin	2026-10-23		
 api-methods	ai.agents.channelAgent.configure	2026-10-23		
 api-methods	ai.agents.channelAgent.getConfiguration	2026-10-23		
+api-methods	ai.alpha.agent.memories.list	2026-12-29		
 api-methods	ai.alpha.agents.channels.list	2026-10-19		
 api-methods	ai.alpha.agents.diveDeeper	2026-10-23		
 api-methods	ai.alpha.agents.sessions.list	2026-10-23		
@@ -13928,6 +13951,7 @@ api-methods-upstream	agents.threads.rename	2026-11-10
 api-methods-upstream	agents.threads.unpin	2026-11-10		
 api-methods-upstream	ai.agents.channelAgent.configure	2026-11-10		
 api-methods-upstream	ai.agents.channelAgent.getConfiguration	2026-11-10		
+api-methods-upstream	ai.alpha.agent.memories.list	2026-12-29		
 api-methods-upstream	ai.alpha.agents.channels.list	2026-11-10		
 api-methods-upstream	ai.alpha.agents.diveDeeper	2026-11-10		
 api-methods-upstream	ai.alpha.agents.sessions.list	2026-11-10		
@@ -23436,6 +23460,7 @@ components	AnimatedLauncherError	2026-12-14
 components	AnimationPref	2026-10-23		
 components	AnnotationCanvasReactionBar	2026-10-23		
 components	AnnotationGutterViewInner	2026-10-23		
+components	AnnounceChannelField	2026-12-29		
 components	AnnounceHuddleReaction	2026-10-23	2026-12-18	2026-12-18
 components	AnnounceOnMount	2026-12-14		
 components	AnnouncerAPIContext	2026-10-23		
@@ -23572,6 +23597,7 @@ components	AppProfileCardInstallationSummary	2026-10-23	2026-11-03	2026-11-04
 components	AppRequestAccessModal	2026-11-13	2026-12-13	2026-12-14
 components	AppRequestAccessSection	2026-12-14		
 components	AppRequestAccessStep	2026-12-14		
+components	AppRequestAccessSummaryText	2026-12-29		
 components	AppRequestAgentDetails	2026-12-14		
 components	AppRequestAppIcon	2026-12-14		
 components	AppRequestDeniedStep	2026-12-14		
@@ -23579,6 +23605,7 @@ components	AppRequestDenyStep	2026-12-14
 components	AppRequestDetails	2026-11-13		
 components	AppRequestIdentity	2026-12-14		
 components	AppRequestMetadata	2026-12-14		
+components	AppRequestReviewAccessSummary	2026-12-29		
 components	AppRequestReviewAlert	2026-11-11		
 components	AppRequestReviewFlow	2026-11-13		
 components	AppRequestReviewFooter	2026-11-11		
@@ -23745,9 +23772,9 @@ components	AssignWorkspacesPane	2026-10-23
 components	AssignWorkspacesTable	2026-10-23		
 components	AssignWorkspacesTableHeader	2026-10-23		
 components	AssignedGroupMembers	2026-10-23		
-components	AssignedItemGroupHeaderRow	2026-10-23		
+components	AssignedItemGroupHeaderRow	2026-10-23	2026-12-29	2026-12-29
 components	AssignedItems	2026-10-23		
-components	AssignedItemsRefineHeaderRow	2026-10-23		
+components	AssignedItemsRefineHeaderRow	2026-10-23	2026-12-29	2026-12-29
 components	AssignedItemsSortMenuButton	2026-10-23		
 components	AssignedTaskView	2026-10-23		
 components	AssignedTasksPage	2026-10-23		
@@ -24066,6 +24093,8 @@ components	BaseArchiveDialog	2026-10-23
 components	BaseArchiveView	2026-12-14		
 components	BaseArchiveViewContextMenu	2026-12-14		
 components	BaseAriaLiveRegion	2026-10-23		
+components	BaseAssignedItemGroupHeaderRow	2026-12-29		
+components	BaseAssignedItemsRefineHeaderRow	2026-12-29		
 components	BaseAutoClog	2026-10-23		
 components	BaseAutoSlackLaunchpadEditProfileModal	2026-10-23	2026-11-11	2026-11-11
 components	BaseAutoSlackSalesforceChannelAutoPeekRecordOverviewCoachmark	2026-10-23	2026-11-07	2026-11-07
@@ -24403,6 +24432,7 @@ components	BaseMembersTableHeader	2026-11-04
 components	BaseMessage	2026-10-23		
 components	BaseMessageActionsContainer	2026-10-23		
 components	BaseMessageAttachmentDefault	2026-12-28		
+components	BaseMessageAttachmentGeneric	2026-12-29		
 components	BaseMessageAttachmentHuddleLink	2026-12-26		
 components	BaseMessageAttachmentSlackMessage	2026-10-23		
 components	BaseMessageAttachmentSlackMessageChannelName	2026-10-23		
@@ -24435,6 +24465,7 @@ components	BaseMrkdwnChannelComponent	2026-12-18
 components	BaseMrkdwnLink	2026-10-23		
 components	BaseMultiSelectElementDialog	2026-10-30		
 components	BaseMultiSelectField	2026-10-23		
+components	BaseMyTasksRowMenuTrigger	2026-12-29		
 components	BaseNewTeamCloudStorageHeroBanner	2026-10-23	2026-11-07	2026-11-07
 components	BaseNewTeamLaunchpadSidebarSetupSpaceHeader	2026-10-23	2026-11-07	2026-11-07
 components	BaseNotConnectedSection	2026-10-23		
@@ -24476,6 +24507,8 @@ components	BaseRatingField	2026-10-23
 components	BaseReadinessAccessState	2026-12-28		
 components	BaseReadinessAudioInputCheck	2026-12-28		
 components	BaseReadinessCameraResolution	2026-12-28		
+components	BaseReadinessContentShareConnectivity	2026-12-29		
+components	BaseReadinessTCPConnectivity	2026-12-29		
 components	BaseRecap	2026-10-23		
 components	BaseRecapBanner	2026-10-23		
 components	BaseRecapRealTimeNuxBanner	2026-10-23		
@@ -24562,6 +24595,7 @@ components	BaseSegmentPreview	2026-10-23
 components	BaseSelectColumnEditor	2026-12-14		
 components	BaseSelectColumnEditorContent	2026-12-14		
 components	BaseSelectField	2026-10-23		
+components	BaseSelectMenuTrigger	2026-12-29		
 components	BaseSelectOptionColorMenuTrigger	2026-12-14		
 components	BaseSelectSalesforceOrg	2026-10-23		
 components	BaseSelectUserGroupsTable	2026-11-03		
@@ -24615,8 +24649,10 @@ components	BaseTable	2026-10-23
 components	BaseTableauContainer	2026-10-23	2026-11-04	2026-11-04
 components	BaseTabsRevealCoachmark	2026-10-23		
 components	BaseTaskApprovalSecondaryView	2026-12-18		
+components	BaseTaskRow	2026-12-29		
 components	BaseTeamIcon	2026-10-23		
 components	BaseTeamPickerMenu	2026-10-23		
+components	BaseTeamSiteTopNav	2026-12-29		
 components	BaseTemplatePreview	2026-10-23		
 components	BaseTemplatePreviewStepList	2026-10-23		
 components	BaseText	2026-10-23		
@@ -25293,6 +25329,7 @@ components	ChannelExpertSourceCapacity	2026-10-23
 components	ChannelExpertSourceFile	2026-10-23		
 components	ChannelExpertTabbedContent	2026-10-23	2026-11-11	2026-11-11
 components	ChannelFacepile	2026-10-28		
+components	ChannelField	2026-12-29		
 components	ChannelForeword	2026-10-23		
 components	ChannelForewordButtons	2026-10-23		
 components	ChannelForewordCard	2026-10-23		
@@ -26150,9 +26187,11 @@ components	ConnectionErrorAlert	2026-10-23	2026-11-11	2026-11-11
 components	ConnectionModal	2026-10-23		
 components	ConnectionPanel	2026-10-23		
 components	ConnectionPolicyContext	2026-10-23		
+components	ConnectionRow	2026-12-29		
 components	ConnectionSettings	2026-10-23		
 components	ConnectionStatus	2026-10-23		
 components	ConnectionUpdateStatus	2026-10-23		
+components	ConnectionsChecklist	2026-12-29		
 components	ConnectionsPageHeaderDescription	2026-10-23		
 components	Connector	2026-10-23		
 components	ConnectorAppIcon	2026-10-23		
@@ -26702,6 +26741,7 @@ components	DeprecatedCoachmarkAnchor	2026-10-23
 components	DeprecatedCoachmarkCloseButton	2026-10-23		
 components	DeprecatedConversationsSelect	2026-11-04		
 components	DeprecatedDialog	2026-10-30		
+components	DeprecatedDialogInner	2026-12-29		
 components	DeprecatedEducationalButton	2026-10-23		
 components	DeprecatedEducationalContextBar	2026-10-23	2026-11-12	2026-11-13
 components	DeprecatedEnhancedSelect	2026-10-23		
@@ -26755,7 +26795,7 @@ components	DiagnosticsErrorBar	2026-10-23
 components	Dialog	2026-10-23		
 components	DialogImpl	2026-10-23		
 components	DialogModal	2026-10-23		
-components	DialogSpeedBump	2026-10-23		
+components	DialogSpeedBump	2026-10-23	2026-12-29	2026-12-29
 components	DialogTitleInput	2026-10-23		
 components	DictationButtonView	2026-10-23		
 components	DictationShortcutSetting	2026-10-23		
@@ -27640,6 +27680,8 @@ components	FactoryLiveStatus	2026-12-29
 components	FactoryLiveStatusSidebar	2026-12-29		
 components	FactoryMergeModal	2026-12-28		
 components	FactorySettings	2026-12-23		
+components	FactorySetupChecklist	2026-12-29		
+components	FactorySetupConnect	2026-12-29		
 components	FactorySetupIntro	2026-12-23		
 components	FactorySetupWizard	2026-12-23		
 components	FactorySidebar	2026-12-22		
@@ -30035,6 +30077,7 @@ components	MembershipTrendsChart	2026-12-14
 components	MembershipTrendsContainer	2026-12-14		
 components	MemoriesTab	2026-10-23		
 components	MemoryActionsToolbar	2026-10-23		
+components	MemoryCanvasTab	2026-12-29		
 components	MemoryCitation	2026-10-23		
 components	MemoryFormFields	2026-10-23		
 components	MemoryListItem	2026-10-23		
@@ -30121,7 +30164,7 @@ components	MessageAttachmentCodeChannel	2026-12-16
 components	MessageAttachmentDefault	2026-10-23	2026-12-28	2026-12-28
 components	MessageAttachmentDefaultHoverCard	2026-10-23		
 components	MessageAttachmentFlickr	2026-10-23		
-components	MessageAttachmentGeneric	2026-10-23		
+components	MessageAttachmentGeneric	2026-10-23	2026-12-29	2026-12-29
 components	MessageAttachmentHuddleLink	2026-10-23	2026-12-26	2026-12-26
 components	MessageAttachmentImageCard	2026-10-23		
 components	MessageAttachmentLoom	2026-10-23		
@@ -30539,7 +30582,7 @@ components	MyStuffPeekView	2026-11-12
 components	MyStuffViewSidebar	2026-10-23		
 components	MyTaskApprovalFooterComponent	2026-12-18		
 components	MyTasksRowMenu	2026-10-23		
-components	MyTasksRowMenuTrigger	2026-10-23		
+components	MyTasksRowMenuTrigger	2026-10-23	2026-12-29	2026-12-29
 components	NEWBadge	2026-10-23	2026-12-13	2026-12-14
 components	NFXSteps	2026-10-23	2026-12-19	2026-12-19
 components	NFXStepsComponent	2026-12-19		
@@ -31028,6 +31071,7 @@ components	PeekMessageRow	2026-10-28
 components	PeekMessageRowContent	2026-10-28		
 components	PeekSection	2026-10-23		
 components	PeekSectionBody	2026-11-06	2026-12-18	2026-12-18
+components	PeekSurface	2026-12-29		
 components	PeekTabsV2	2026-12-29		
 components	PeekTrigger	2026-10-23		
 components	PeekTriggerContext	2026-10-23		
@@ -31538,7 +31582,8 @@ components	PullRow	2026-12-14
 components	PurposeButton	2026-10-23		
 components	PushedDownInviterSubText	2026-10-23		
 components	QRCodeSigninModal	2026-10-23		
-components	QaEnvironmentRow	2026-12-23		
+components	QaEnvironmentRow	2026-12-23	2026-12-29	2026-12-29
+components	QaWorkspaceField	2026-12-29		
 components	QrCodeAction	2026-10-23		
 components	QrCodePreview	2026-10-23		
 components	QueryDecisions	2026-12-18		
@@ -31717,10 +31762,10 @@ components	ReadinessAudioOutputCheck	2026-10-23
 components	ReadinessCameraResolution	2026-10-23	2026-12-28	2026-12-28
 components	ReadinessCheck	2026-10-23		
 components	ReadinessCheckerPref	2026-12-14		
-components	ReadinessContentShareConnectivity	2026-10-23		
+components	ReadinessContentShareConnectivity	2026-10-23	2026-12-29	2026-12-29
 components	ReadinessCopyResults	2026-10-23		
 components	ReadinessPrimaryButton	2026-10-23		
-components	ReadinessTCPConnectivity	2026-10-23		
+components	ReadinessTCPConnectivity	2026-10-23	2026-12-29	2026-12-29
 components	ReadinessUDPConnectivity	2026-10-23		
 components	ReadinessVideoConnectivity	2026-10-23		
 components	ReadinessVideoInputCheck	2026-10-23		
@@ -32187,6 +32232,7 @@ components	RimetoProfileSharedWorkspacesChannelsField	2026-10-23
 components	RimetoProfileTrailheadSection	2026-10-23	2026-11-11	2026-11-11
 components	RingedProfilePicture	2026-10-23		
 components	RoleChangeRefreshDialog	2026-10-23		
+components	RoleChannelField	2026-12-29		
 components	RoleDescriptionCell	2026-11-06		
 components	RoleMemberActionMenuButton	2026-10-23		
 components	RoleMgmt	2026-10-23		
@@ -32791,7 +32837,7 @@ components	SelectMembersPane	2026-10-23
 components	SelectMembersResultsRow	2026-10-23		
 components	SelectMembersTable	2026-10-23		
 components	SelectMembersTableHeader	2026-10-23		
-components	SelectMenuTrigger	2026-10-23		
+components	SelectMenuTrigger	2026-10-23	2026-12-29	2026-12-29
 components	SelectNotificationTypeButton	2026-10-23		
 components	SelectNotificationTypeHeader	2026-10-23		
 components	SelectNotificationTypePage	2026-10-23		
@@ -33211,6 +33257,8 @@ components	SidebarVisualUpdatesCoachmark	2026-10-23	2026-11-07	2026-11-07
 components	SidekickAvatarCropModal	2026-10-23		
 components	SidekickAvatarUpload	2026-10-23		
 components	SidekickGridItem	2026-10-23		
+components	SidekickMemoriesList	2026-12-29		
+components	SidekickMemoryItem	2026-12-29		
 components	SidekickMsgFooterButtonGroup	2026-10-23		
 components	SidekickPreview	2026-10-23		
 components	SidekickPreviewEmptyState	2026-10-23		
@@ -35068,7 +35116,7 @@ components	TeamSiteEnterpriseWorkspacesSearcherModal	2026-10-23
 components	TeamSiteNavigation	2026-10-23		
 components	TeamSiteNavigationMenu	2026-10-23		
 components	TeamSiteScopeOfRole	2026-10-23		
-components	TeamSiteTopNav	2026-10-23		
+components	TeamSiteTopNav	2026-10-23	2026-12-29	2026-12-29
 components	TeamSwitcherMenu	2026-10-23		
 components	TeamSwitcherPeekTrigger	2026-10-23		
 components	TeamSwitcherTeamRow	2026-10-23		
@@ -37936,6 +37984,7 @@ components	showToast	2026-10-23
 components	singerEntityMenuTemplate	2026-12-14		
 components	skillNameWithEmoji	2026-10-23		
 components	sourceLink	2026-12-22		
+components	splitLegacyOverlays	2026-12-29		
 components	stateFromProps	2026-10-23	2026-11-05	2026-11-05
 components	statusMark	2026-10-26		
 components	stepControls	2026-12-14		
@@ -45893,6 +45942,7 @@ error-codes	install_failed	2026-11-10
 error-codes	install_inactive_agent_not_allowed	2026-11-10		
 error-codes	install_request_failed	2026-11-10		
 error-codes	installed_team_not_found	2026-11-10		
+error-codes	instance_url_error	2026-12-29		
 error-codes	instance_url_unavailable	2026-11-10		
 error-codes	insufficent_access	2026-11-10		
 error-codes	insufficient_access	2026-11-10		
@@ -46088,6 +46138,7 @@ error-codes	invalid_user	2026-11-10
 error-codes	invalid_user_ids	2026-11-10		
 error-codes	invalid_value_path	2026-11-10		
 error-codes	invalid_view_metadata	2026-11-10		
+error-codes	invalid_webhook_schema_ref	2026-12-29		
 error-codes	invalid_workflow	2026-11-10		
 error-codes	invalid_workflow_auth_strategy	2026-11-10		
 error-codes	invalid_workflow_id	2026-11-10		
@@ -46741,6 +46792,7 @@ error-codes	unknown_step_id	2026-12-22
 error-codes	unknown_tool_id	2026-11-10		
 error-codes	unknown_trigger_id	2026-11-10		
 error-codes	unknown_type	2026-11-10		
+error-codes	unknown_webhook_schema_ref	2026-12-29		
 error-codes	unknown_workflow_id	2026-11-10		
 error-codes	unsupported	2026-11-10		
 error-codes	unsupported_app	2026-11-10		
@@ -46945,6 +46997,7 @@ errors	autocomplete_agents	2026-10-21
 errors	automations_gallery	2026-10-23		
 errors	automations_hub	2026-10-23		
 errors	billing_settings_load	2026-10-23		
+errors	biz_plus_stp_tasklist_completion_seen	2026-12-29		
 errors	bk_file_input_remove	2026-10-21		
 errors	blank_name	2026-12-05	2026-12-18	2026-12-18
 errors	blocked_file_type	2026-10-21		
@@ -48146,7 +48199,7 @@ experiments	agentic_ia_slackbot_rev2	2026-11-03
 experiments	agentic_ia_slackbot_sessions_in_slackbot	2026-10-23		
 experiments	agentic_ia_slackbot_split_label	2026-11-20		
 experiments	agentic_ia_slackbot_tabs	2026-11-20	2026-11-30	2026-12-01
-experiments	agentic_ia_todos_split_view	2026-12-05	2026-12-07	2026-12-08
+experiments	agentic_ia_todos_split_view	2026-12-05		
 experiments	agentic_ia_todos_split_view_overview_tab	2026-11-12		
 experiments	agentic_ia_translations	2026-11-04		
 experiments	agentic_ia_visual_refresh	2026-11-20		
@@ -48238,7 +48291,7 @@ experiments	at_menu_hide_external_bots	2026-10-23	2026-10-26	2026-10-27
 experiments	attachments_and_unfurls_max_width	2026-10-23		
 experiments	attrited_grids_data_deletion	2026-10-24	2026-11-07	2026-11-07
 experiments	audit_logs_archive_exports	2026-11-11		
-experiments	audit_logs_client	2026-10-23		
+experiments	audit_logs_client	2026-10-23	2026-12-29	2026-12-29
 experiments	auto_requests_for_app_updates	2026-10-27		
 experiments	auto_status_edu	2026-10-23		
 experiments	autocomplete_affinity_ml_model	2026-10-23	2026-12-02	2026-12-03
@@ -48823,6 +48876,7 @@ experiments	huddles_jit	2026-10-23	2026-11-02	2026-11-03
 experiments	huddles_jit_decouple_activity	2026-10-23	2026-10-30	2026-10-30
 experiments	huddles_jit_fe_v2	2026-10-24	2026-10-30	2026-10-30
 experiments	huddles_leave_icon	2026-10-23		
+experiments	huddles_leave_on_pagehide	2026-12-29		
 experiments	huddles_link_v2	2026-10-23		
 experiments	huddles_links_autoinvite	2026-10-23		
 experiments	huddles_lite_mode	2026-10-23		
@@ -48847,7 +48901,7 @@ experiments	huddles_post_reconnect_audio_reattach	2026-12-15
 experiments	huddles_prejoin_release_on_invite_cancel	2026-11-20		
 experiments	huddles_prejoin_stop_teardown	2026-10-29	2026-11-08	2026-11-09
 experiments	huddles_preview_permission_gate	2026-10-23		
-experiments	huddles_preview_permission_in_window	2026-10-23		
+experiments	huddles_preview_permission_in_window	2026-10-23	2026-12-29	2026-12-29
 experiments	huddles_preview_v2	2026-10-23		
 experiments	huddles_quieter_recording_voiceovers	2026-10-23		
 experiments	huddles_raised_hand_queue	2026-10-23		
@@ -48865,10 +48919,10 @@ experiments	huddles_screenshare_sharpening	2026-11-20
 experiments	huddles_screenshare_stall_recovery	2026-12-16		
 experiments	huddles_self_view_hidden_announcement	2026-11-20		
 experiments	huddles_sending_audio_recovery	2026-10-30		
-experiments	huddles_serial_guard_settle_superseded	2026-10-23		
+experiments	huddles_serial_guard_settle_superseded	2026-10-23	2026-12-29	2026-12-29
 experiments	huddles_share_button_glow	2026-10-23		
 experiments	huddles_show_bad_quality_survey	2026-10-23	2026-11-05	2026-11-05
-experiments	huddles_skip_unchanged_device_reapply	2026-10-23		
+experiments	huddles_skip_unchanged_device_reapply	2026-10-23	2026-12-29	2026-12-29
 experiments	huddles_snowball_throw	2026-12-12		
 experiments	huddles_spooktober	2026-10-23		
 experiments	huddles_status_ultra	2026-10-23		
@@ -48881,7 +48935,7 @@ experiments	huddles_updated_audio_detection_trigger	2026-10-23
 experiments	huddles_use_udp_port_3478	2026-10-23		
 experiments	huddles_version_warning_banners	2026-10-23		
 experiments	huddles_voice_focus_model_ladder	2026-10-23		
-experiments	huddles_voice_focus_swap_timeout	2026-10-23		
+experiments	huddles_voice_focus_swap_timeout	2026-10-23	2026-12-29	2026-12-29
 experiments	huddles_voice_isolation_mac	2026-12-10		
 experiments	huddles_winter	2026-10-23		
 experiments	ia4_admin_and_settings_translations	2026-10-23		
@@ -49089,6 +49143,7 @@ experiments	nested_secondary_animation	2026-10-23
 experiments	nested_secondary_view	2026-10-23		
 experiments	new_email_rendering	2026-10-23		
 experiments	new_team_launchpad_v2	2026-10-24		
+experiments	new_team_slackbot_onboarding_v2	2026-12-29		
 experiments	new_year_promo_fy27	2026-10-23	2026-11-30	2026-12-01
 experiments	newxp_plans_comparison_vs_stp	2026-12-16		
 experiments	nl_switcher	2026-11-07		
@@ -49864,7 +49919,7 @@ experiments	two_factor_recommend_totp_app	2026-11-11
 experiments	uad_workspace_user_groups	2026-10-23	2026-11-11	2026-11-12
 experiments	uam_invitations	2026-12-04		
 experiments	uam_manage_members	2026-11-30		
-experiments	ufm_deferred_state_channels	2026-12-05	2026-12-15	2026-12-16
+experiments	ufm_deferred_state_channels	2026-12-05		
 experiments	unarchive_channel_banner_polish	2026-10-23		
 experiments	unfurl_skeleton_retry	2026-12-04		
 experiments	unfurl_skeletons	2026-10-23		
@@ -50273,7 +50328,7 @@ experiments-upstream	assistive_summaries_mode	2026-11-10
 experiments-upstream	attachments_and_unfurls_max_width: on	2026-11-10		
 experiments-upstream	attrited_grids_data_deletion: on	2026-11-10		
 experiments-upstream	audit_logs_archive_exports: on	2026-11-11		
-experiments-upstream	audit_logs_client: on	2026-11-10		
+experiments-upstream	audit_logs_client: on	2026-11-10	2026-12-29	2026-12-29
 experiments-upstream	auto_status_edu: on	2026-11-10		
 experiments-upstream	autocomplete_affinity_ml_model: on	2026-11-10	2026-12-02	2026-12-03
 experiments-upstream	autocomplete_flannel_fuzzy_match_passthrough: treatment	2026-11-10	2026-11-11	2026-11-11
@@ -50826,6 +50881,7 @@ experiments-upstream	huddles_ignore_av1_freeze: on	2026-11-10
 experiments-upstream	huddles_invite_modal_freemium_improvements: on	2026-11-10		
 experiments-upstream	huddles_invite_modal_upgrade_speedbump: control, treatment	2026-11-10	2026-11-20	2026-11-20
 experiments-upstream	huddles_leave_icon: on	2026-11-10		
+experiments-upstream	huddles_leave_on_pagehide: on	2026-12-29		
 experiments-upstream	huddles_link_v2: on	2026-11-10		
 experiments-upstream	huddles_links_autoinvite: on	2026-11-10		
 experiments-upstream	huddles_lite_mode: on	2026-11-10		
@@ -50846,7 +50902,7 @@ experiments-upstream	huddles_noise_suppression_awareness: on	2026-11-10
 experiments-upstream	huddles_post_reconnect_audio_reattach: on	2026-12-15		
 experiments-upstream	huddles_prejoin_release_on_invite_cancel: on	2026-11-20		
 experiments-upstream	huddles_preview_permission_gate: on	2026-11-10		
-experiments-upstream	huddles_preview_permission_in_window: on	2026-11-10		
+experiments-upstream	huddles_preview_permission_in_window: on	2026-11-10	2026-12-29	2026-12-29
 experiments-upstream	huddles_preview_v2: on	2026-11-10		
 experiments-upstream	huddles_quieter_recording_voiceovers: on	2026-11-10		
 experiments-upstream	huddles_raised_hand_queue: on	2026-11-10		
@@ -50863,9 +50919,9 @@ experiments-upstream	huddles_screenshare_sharpening: control, treatment	2026-11-
 experiments-upstream	huddles_screenshare_stall_recovery: on	2026-12-16		
 experiments-upstream	huddles_self_view_hidden_announcement: on	2026-11-20		
 experiments-upstream	huddles_sending_audio_recovery: on	2026-11-10		
-experiments-upstream	huddles_serial_guard_settle_superseded: on	2026-11-10		
+experiments-upstream	huddles_serial_guard_settle_superseded: on	2026-11-10	2026-12-29	2026-12-29
 experiments-upstream	huddles_share_button_glow: on	2026-11-10		
-experiments-upstream	huddles_skip_unchanged_device_reapply: on	2026-11-10		
+experiments-upstream	huddles_skip_unchanged_device_reapply: on	2026-11-10	2026-12-29	2026-12-29
 experiments-upstream	huddles_snowball_throw: on	2026-12-12		
 experiments-upstream	huddles_spooktober: on	2026-11-10		
 experiments-upstream	huddles_status_ultra: on	2026-11-10		
@@ -50877,7 +50933,7 @@ experiments-upstream	huddles_updated_audio_detection_trigger: on	2026-11-10
 experiments-upstream	huddles_use_udp_port_3478: on	2026-11-10		
 experiments-upstream	huddles_version_warning_banners: on	2026-11-10		
 experiments-upstream	huddles_voice_focus_model_ladder: on	2026-11-10		
-experiments-upstream	huddles_voice_focus_swap_timeout: on	2026-11-10		
+experiments-upstream	huddles_voice_focus_swap_timeout: on	2026-11-10	2026-12-29	2026-12-29
 experiments-upstream	huddles_voice_isolation_mac: on	2026-12-10		
 experiments-upstream	huddles_winter: on	2026-11-10		
 experiments-upstream	ia4_admin_and_settings_translations: on	2026-11-10		
@@ -51067,6 +51123,7 @@ experiments-upstream	nested_secondary_animation: on	2026-11-10
 experiments-upstream	nested_secondary_view: on	2026-11-10		
 experiments-upstream	new_email_rendering: on	2026-11-10		
 experiments-upstream	new_team_launchpad_v2: control, treatment	2026-11-10		
+experiments-upstream	new_team_slackbot_onboarding_v2: control, treatment	2026-12-29		
 experiments-upstream	new_year_promo_fy27: control, treatment	2026-11-10	2026-11-30	2026-12-01
 experiments-upstream	new_year_promo_jan27: control, treatment	2026-12-03		
 experiments-upstream	newxp_plans_comparison_vs_stp: control, treatment	2026-12-16		
@@ -56349,7 +56406,7 @@ message-subtypes	error_user_oauth	2026-11-20
 message-subtypes	es_es	2026-11-10	2026-11-20	2026-11-20
 message-subtypes	es_la	2026-11-10	2026-11-20	2026-11-20
 message-subtypes	esc	2026-11-10		
-message-subtypes	escape	2026-11-10		
+message-subtypes	escape	2026-11-10	2026-12-29	2026-12-29
 message-subtypes	eu_central_1	2026-11-10		
 message-subtypes	eu_central_2	2026-11-10		
 message-subtypes	eu_north_1	2026-11-10		
@@ -68107,6 +68164,7 @@ redux	unknown:commitPendingBulkClearsReaching	2026-12-14
 redux	unknown:commitPendingClearIfToastGone	2026-12-14		
 redux	unknown:commitPendingMove	2026-12-14		
 redux	unknown:composerOfficeFileUploadedEvent	2026-12-17		
+redux	unknown:connectFactoryChannels	2026-12-29		
 redux	unknown:conversationMarkConflict	2026-12-14		
 redux	unknown:convertSuggestedPromptToDelta	2026-12-14		
 redux	unknown:copyLinkToCodeChannelArtifact	2026-12-14		
@@ -68415,6 +68473,7 @@ redux	unknown:moveMessageToThreadWithUndo	2026-12-14
 redux	unknown:moveToFlowStep	2026-12-14		
 redux	unknown:navigateToActiveTrialPage	2026-12-14		
 redux	unknown:navigateToForwardedMessage	2026-12-14		
+redux	unknown:newTeamSlackbotOnboardingV2MaybeLogExposure	2026-12-29		
 redux	unknown:newxpPlansComparisonVsStpMaybeLogExposure	2026-12-16		
 redux	unknown:noteConnectInviteAnswered	2026-12-14		
 redux	unknown:noteSkeletonSignals	2026-12-14		
@@ -68712,6 +68771,7 @@ redux	unknown:segmentedTeamCreationStpFinished	2026-12-14
 redux	unknown:selectSavedView	2026-12-14		
 redux	unknown:sendCanvasCatchUpToSlackbot	2026-12-21		
 redux	unknown:sendDraftFromTriage	2026-12-14		
+redux	unknown:sendFactoryConnectMessage	2026-12-29		
 redux	unknown:sendGatedMentionToSlackbot	2026-12-14		
 redux	unknown:sendGatedMentionToSlackbotCircular	2026-12-14		
 redux	unknown:sendGatedMentionToSlackbotHandler	2026-12-14		
@@ -68771,6 +68831,7 @@ redux	unknown:setFileUploadConnectNudgeFile	2026-12-17
 redux	unknown:setFilesShowBadge	2026-12-14		
 redux	unknown:setFindInChannelHighlight	2026-12-14		
 redux	unknown:setFocusedHistoryPrewarmItems	2026-12-14		
+redux	unknown:setFormErrorFromApi	2026-12-29		
 redux	unknown:setHandledSearchOutcome	2026-12-14		
 redux	unknown:setHuddleAgentForIm	2026-12-14		
 redux	unknown:setInitialHistoryEntryForWindowAndRecents	2026-12-19		
@@ -68852,6 +68913,7 @@ redux	unknown:setTcOnboardingReskinStateMachineRequested	2026-12-22
 redux	unknown:setTcOnboardingReskinUserObjectState	2026-12-16		
 redux	unknown:setTcOnboardingReskinWaitTimedOut	2026-12-22		
 redux	unknown:setThreadName	2026-12-15		
+redux	unknown:setUpFactoryChannels	2026-12-29		
 redux	unknown:setUserPrefAloneTimeoutPrompt	2026-12-14		
 redux	unknown:setUserPrefsVersion	2026-12-14		
 redux	unknown:setViewColumns	2026-12-21		

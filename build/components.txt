@@ -889,6 +889,7 @@ AnimatedLauncherError
 AnimationPref
 AnnotationCanvasReactionBar
 AnnotationGutterViewInner
+AnnounceChannelField
 AnnounceOnMount
 AnnouncerAPIContext
 AnnouncerAPIProvider
@@ -1010,6 +1011,7 @@ AppProfile
 AppProfileCard
 AppRequestAccessSection
 AppRequestAccessStep
+AppRequestAccessSummaryText
 AppRequestAgentDetails
 AppRequestAppIcon
 AppRequestDeniedStep
@@ -1017,6 +1019,7 @@ AppRequestDenyStep
 AppRequestDetails
 AppRequestIdentity
 AppRequestMetadata
+AppRequestReviewAccessSummary
 AppRequestReviewAlert
 AppRequestReviewFlow
 AppRequestReviewFooter
@@ -1141,9 +1144,7 @@ AspectBox
 AssignChannelsError
 AssignChannelsTableHeader
 AssignedGroupMembers
-AssignedItemGroupHeaderRow
 AssignedItems
-AssignedItemsRefineHeaderRow
 AssignedItemsSortMenuButton
 AssignedTasksPage
 AssignedTaskView
@@ -1437,6 +1438,8 @@ BaseArchiveDialog
 BaseArchiveView
 BaseArchiveViewContextMenu
 BaseAriaLiveRegion
+BaseAssignedItemGroupHeaderRow
+BaseAssignedItemsRefineHeaderRow
 BaseAutoClog
 BaseAvatar
 BaseAvatarStack
@@ -1747,6 +1750,7 @@ BaseMembersTableHeader
 BaseMessage
 BaseMessageActionsContainer
 BaseMessageAttachmentDefault
+BaseMessageAttachmentGeneric
 BaseMessageAttachmentHuddleLink
 BaseMessageAttachmentSlackMessage
 BaseMessageAttachmentSlackMessageChannelName
@@ -1778,6 +1782,7 @@ BaseMrkdwnChannelComponent
 BaseMrkdwnLink
 BaseMultiSelectElementDialog
 BaseMultiSelectField
+BaseMyTasksRowMenuTrigger
 BaseNotConnectedSection
 BaseNumberColumnEditor
 BaseOnboardingTasksSidebarMenuLink
@@ -1808,6 +1813,8 @@ BaseRatingField
 BaseReadinessAccessState
 BaseReadinessAudioInputCheck
 BaseReadinessCameraResolution
+BaseReadinessContentShareConnectivity
+BaseReadinessTCPConnectivity
 BaseRecap
 BaseRecapBanner
 BaseRecapRealTimeNuxBanner
@@ -1889,6 +1896,7 @@ BaseSegmentPreview
 BaseSelectColumnEditor
 BaseSelectColumnEditorContent
 BaseSelectField
+BaseSelectMenuTrigger
 BaseSelectOptionColorMenuTrigger
 BaseSelectSalesforceOrg
 BaseSelectUserGroupsTable
@@ -1926,8 +1934,10 @@ BaseSuggestionAskSlackbot
 BaseTable
 BaseTabsRevealCoachmark
 BaseTaskApprovalSecondaryView
+BaseTaskRow
 BaseTeamIcon
 BaseTeamPickerMenu
+BaseTeamSiteTopNav
 BaseTemplatePreview
 BaseTemplatePreviewStepList
 BaseText
@@ -2529,6 +2539,7 @@ ChannelExpertSettingsWhoCanManage
 ChannelExpertSourceCapacity
 ChannelExpertSourceFile
 ChannelFacepile
+ChannelField
 ChannelForeword
 ChannelForewordButtons
 ChannelForewordCard
@@ -3266,6 +3277,8 @@ ConnectInfoTip
 ConnectionModal
 ConnectionPanel
 ConnectionPolicyContext
+ConnectionRow
+ConnectionsChecklist
 ConnectionSettings
 ConnectionsPageHeaderDescription
 ConnectionStatus
@@ -3770,6 +3783,7 @@ DeprecatedCoachmarkAnchor
 DeprecatedCoachmarkCloseButton
 DeprecatedConversationsSelect
 DeprecatedDialog
+DeprecatedDialogInner
 DeprecatedEducationalButton
 DeprecatedEnhancedSelect
 DeprecatedHuddleName
@@ -3825,7 +3839,6 @@ DiagnosticsErrorBar
 Dialog
 DialogImpl
 DialogModal
-DialogSpeedBump
 DialogTitleInput
 DictationButtonView
 DictationShortcutSetting
@@ -4632,6 +4645,8 @@ FactoryLiveStatus
 FactoryLiveStatusSidebar
 FactoryMergeModal
 FactorySettings
+FactorySetupChecklist
+FactorySetupConnect
 FactorySetupIntro
 FactorySetupWizard
 FactorySidebar
@@ -7229,6 +7244,7 @@ MemberSuggestion
 MemberTooltipAvatarStack
 MemoriesTab
 MemoryActionsToolbar
+MemoryCanvasTab
 MemoryCitation
 MemoryFormFields
 MemoryListItem
@@ -7310,7 +7326,6 @@ MessageAttachmentClientButtons
 MessageAttachmentCodeChannel
 MessageAttachmentDefaultHoverCard
 MessageAttachmentFlickr
-MessageAttachmentGeneric
 MessageAttachmentImageCard
 MessageAttachmentLoom
 MessageAttachmentMusicService
@@ -7743,7 +7758,6 @@ MyStuffPeekView
 MyStuffViewSidebar
 MyTaskApprovalFooterComponent
 MyTasksRowMenu
-MyTasksRowMenuTrigger
 Name
 NameChip
 NameDescriptionFields
@@ -8210,6 +8224,7 @@ PeekItemClickContext
 PeekMessageRow
 PeekMessageRowContent
 PeekSection
+PeekSurface
 PeekTabsV2
 PeekTrigger
 PeekTriggerContext
@@ -8659,7 +8674,7 @@ PullRequestStatuses
 PullRow
 PurposeButton
 PushedDownInviterSubText
-QaEnvironmentRow
+QaWorkspaceField
 QrCodeAction
 QrCodePreview
 QRCodeSigninModal
@@ -8822,10 +8837,8 @@ ReadinessAudioConnectivity
 ReadinessAudioOutputCheck
 ReadinessCheck
 ReadinessCheckerPref
-ReadinessContentShareConnectivity
 ReadinessCopyResults
 ReadinessPrimaryButton
-ReadinessTCPConnectivity
 ReadinessUDPConnectivity
 ReadinessVideoConnectivity
 ReadinessVideoInputCheck
@@ -9900,6 +9913,7 @@ RimetoProfileSections
 RimetoProfileSharedWorkspacesChannelsField
 RingedProfilePicture
 RoleChangeRefreshDialog
+RoleChannelField
 RoleDescriptionCell
 RoleMemberActionMenuButton
 RoleMgmt
@@ -10450,7 +10464,6 @@ SelectMembersPane
 SelectMembersResultsRow
 SelectMembersTable
 SelectMembersTableHeader
-SelectMenuTrigger
 SelectNotificationTypeButton
 SelectNotificationTypeHeader
 SelectNotificationTypePage
@@ -10825,6 +10838,8 @@ SideGroup
 SidekickAvatarCropModal
 SidekickAvatarUpload
 SidekickGridItem
+SidekickMemoriesList
+SidekickMemoryItem
 SidekickMsgFooterButtonGroup
 SidekickPreview
 SidekickPreviewEmptyState
@@ -12066,6 +12081,7 @@ SplitDragContextProvider
 SplitDropTarget
 SplitDropTargetOverlay
 SplitInput
+splitLegacyOverlays
 SplitViewToFloatingViewNavigationProvider
 SplitViewToFloatingViewTransition
 SponsoredConnectionsAcceptChannelInviteModal
@@ -12545,7 +12561,6 @@ TeamSiteEnterpriseWorkspacesSearcherModal
 TeamSiteNavigation
 TeamSiteNavigationMenu
 TeamSiteScopeOfRole
-TeamSiteTopNav
 TeamSwitcherMenu
 TeamSwitcherPeekTrigger
 TeamSwitcherTeamRow
