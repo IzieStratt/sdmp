@@ -4578,6 +4578,7 @@ canvas.8ba4137: Editing {field}
 canvas.8d937e7: Someone else updated this record after you started editing.
 canvas.942cdcf: Sync latest version?
 canvas.94e4d05: {canvasName}: …
+canvas.9584970: View reactions, {count, plural, one {# reaction} other {# reactions}}
 canvas.9ce3bd4: OK
 canvas.a5d9694: More record actions
 canvas.aa89a85: Catch up with Slackbot
@@ -4591,7 +4592,6 @@ canvas.d401f77: Edit in Salesforce
 canvas.d70dc2b: Couldn’t save changes
 canvas.d726f56: Open Salesforce record
 canvas.da61d4b: {count, plural, one {# other} other {# others}}
-canvas.db84d98: View reactions
 canvas.dd508ea: This field can’t be updated
 canvas.df316e1: …
 canvas.e6ffc02: {users} commented
@@ -7151,7 +7151,6 @@ checklist_block.1763987: Item removed
 checklist_block.25911d4: Show more
 checklist_block.2a6885e: Share a copy of this checklist?
 checklist_block.2ecb68b: More actions for {title}
-checklist_block.31d63dc: {count, plural, one {# remaining} other {# remaining}}
 checklist_block.46e39f6: Something went wrong, try again
 checklist_block.4c852b2: Show less
 checklist_block.55536dc: This shares a copy of the checklist as it is now. People can see its items, but they can’t check them or add new ones, and the copy won’t update.
@@ -16483,6 +16482,7 @@ factory.13496a8: Succinct: what, why, how, plus repro steps
 factory.1384422: CI
 factory.13ea28e: Reply style
 factory.15bc6af: Merged “{name}”. It’s listed under My features.
+factory.15d223c: {count} passed
 factory.160b6f9: Task workers write descriptions this way.
 factory.170621a: 90 days
 factory.176e595: 14 days
@@ -16490,6 +16490,7 @@ factory.1893086: Test users, one per role the feature needs
 factory.189b3e1: Records a Playwright video of each PR on your dev env and reports pass or fail.
 factory.18d62dd: Rows per list
 factory.193ce37: Every change to your factory is a feature. Share yours, and merge the ones other engineers built.
+factory.19567ac: Create My Factory
 factory.1a7aba1: America/Chicago (Central)
 factory.1b305db: Features in your factory · newest first
 factory.1d5131a: Add at least one repo to continue.
@@ -16501,8 +16502,8 @@ factory.23d33e2: Draft
 factory.23d3c1a: Jira
 factory.23dd10d: Refresh cadence
 factory.24345a1: Today
+factory.246d4f8: Your factory has loaded.
 factory.24c2830: Merge “{name}”
-factory.2529436: Only when something happens
 factory.2621c6f: Archive
 factory.28aa268: Reported in the last 24 hours
 factory.28e9b05: “{name}” still applies.
@@ -16513,14 +16514,13 @@ factory.2dd2bed: today
 factory.2e0420f: Ask me before approving
 factory.2ee3700: Your own dev env. QA workers deploy each PR’s branch to it.
 factory.300b100: None in this range
+factory.3030eb5: You can change all of this later in Settings.
 factory.319bb81: Sent to
 factory.31fca4f: Frontend rotation
 factory.3281188: CSV
 factory.32ff5d4: Report feed keeps items for
 factory.3326d7f: {name}, reported in the last 24 hours
-factory.337f71a: Post {command} in its channel to get a report now.
 factory.35f49dc: Sent
-factory.3662738: Resume New Workers
 factory.36a9b94: None yet.
 factory.379258b: How often the Director reads reports, checks GitHub and rebuilds the dashboard. Reports that arrive between runs are applied right away.
 factory.39fc721: Undo
@@ -16528,6 +16528,7 @@ factory.3a476c4: Dev env
 factory.3aa8cbe: Show Fewer
 factory.3bf0f4b: Task Manager
 factory.3c74843: Exporting. The Director posts the CSV in its channel.
+factory.3c880c7: PRs
 factory.3dd3302: GitHub login
 factory.3eaf838: The same choices as in Settings
 factory.3ed4174: Repos and review
@@ -16542,20 +16543,18 @@ factory.4464f00: {devEnv} · {workspace} · {users, plural, =0 {no test users} o
 factory.4481467: Wake expiry
 factory.4489ad8: Your own dev env. QA workers record their Playwright videos here.
 factory.4627023: Hide requests older than 90 days
-factory.468b049: New workers are paused. Running workers finish their tasks; the Task Manager queues new tasks until you resume.
 factory.46f68c6: Software Factory
 factory.4a4816f: No task workers yet.
 factory.4cd3455: Platform reviewers
-factory.4dcfd52: No report yet
 factory.4efb4f3: Europe/London (UK)
 factory.4f7b3cf: Managers
 factory.5098dd1: Checks
 factory.50d0d8d: Shared
+factory.516e53c: Some of the Director’s updates since its last snapshot aren’t shown. They’ll appear once it posts a new one.
 factory.519154f: in the last 7 days
 factory.52bdc43: Every 2 hours
 factory.53e890d: Projects
 factory.55af204: PR
-factory.5715dbd: Sent to the Task Manager.
 factory.5752ef9: The PR Review Manager reviews these and posts comment reviews as you.
 factory.57e9da1: Rotations
 factory.581e501: How the Director answers after each refresh.
@@ -16563,7 +16562,7 @@ factory.5846955: Legend
 factory.58f5a0d: QA Manager
 factory.5967e86: QA environment
 factory.596a4ba: Your improvements · newest first
-factory.5cadf04: Start a Task
+factory.5ca1d3d: What should the worker do?
 factory.5d1953a: Step {number} of {count}: {title}
 factory.5fa9962: Reviews PRs requested from you and your rotations. Approving stays with you.
 factory.5fc7e38: open
@@ -16571,12 +16570,10 @@ factory.612e12d: Results
 factory.613fb61: Where QA signs in.
 factory.61cc55a: Add
 factory.62789ce: Managers report only when something happens
-factory.6308768: Ask for a Report
 factory.6403f2b: New
 factory.643655c: Workflow creator (test)
 factory.64fe846: Only you
 factory.65590e1: How your factory works for you. Changes go to the Director, which passes them to the managers.
-factory.6583212: The three managers that run your factory, and the task workers they start. Up to 10 task workers run at once.
 factory.68f4949: Monthly export
 factory.696d8d4: Review queue
 factory.6b32985: Last 30 days
@@ -16605,7 +16602,6 @@ factory.7bb0ddf: Task
 factory.7d275db: The factory is broken, something blocks a merge or deploy, or a manager calls it urgent. Once per item.
 factory.7d4278a: 30 days
 factory.80e9901: None yet
-factory.80ef5bb: Muted updates
 factory.833218d: Add a repo
 factory.84d78fd: Mute automatic PR updates in manager channels
 factory.8514dd3: Task in progress
@@ -16621,8 +16617,8 @@ factory.8992d09: The factory is broken, something blocks a merge or deploy, or a
 factory.8c2d9db: Ready for review
 factory.8e425fd: Task workers
 factory.8fbcd9a: {description} Their change isn’t merged.
+factory.90545c6: One record per month: the month’s data as CSV and a one-page PDF. Exported on the 1st of each month, then pruned from the {dashboard}.
 factory.905cb32: You
-factory.906e7b8: Sent to the Task Manager: “{text}” in {repo}. It opens a worker channel and a draft PR, and the worker shows up here.
 factory.90f41a1: Shared on
 factory.91c94e2: No improvements sent yet.
 factory.91cf4f5: Around the clock
@@ -16640,17 +16636,16 @@ factory.97c89a4: Action
 factory.98966ae: Where your PRs live
 factory.99613c7: Blocked
 factory.997dd46: QA Manager · records videos on {devEnv}
-factory.99cbcf6: Last report
-factory.99edd8c: Worker
 factory.9b33134: Add your dev env to continue.
 factory.9b98e1a: Recording
 factory.9bc2575: Send
 factory.9be1668: Changes requested
 factory.9c11653: {name}, in progress
 factory.9ce3bd4: OK
-factory.9d3965b: Pause New Workers
+factory.9d5aecb: {merged} merged · {closed} closed
 factory.9d8838d: Task done
 factory.9f9643d: See a Sample Factory
+factory.a03c96f: Set up my factory
 factory.a0944a5: A factory is a set of Speck sessions that work for you around the clock. They pick up your tasks, review the PRs you’re asked to review, record QA videos of your changes and keep this tab up to date. You make the decisions; it does the rest.
 factory.a1265ae: Channel to announce PRs in
 factory.a1bf92e: Cancelled
@@ -16661,8 +16656,12 @@ factory.a725020: State
 factory.a812ac4: Mark drafts ready when QA passes
 factory.a815a9a: This is a sample factory with made-up data.
 factory.a876a16: Reads every report, checks GitHub and refreshes this tab every hour. Tells you only what needs you.
+factory.a878a06: There’s no recent factory snapshot from Speck in the Director channel. Ask the Director to post one.
 factory.a8c8caf: Backend rotation
+factory.a8d9507: Monthly records · newest first
+factory.a93b220: Ex. Add an empty state to the reports page when there are no reports
 factory.ab39b03: Add your GitHub login to continue.
+factory.ab6d90c: No months archived yet. The first export runs on the 1st.
 factory.ac7f958: Resolve
 factory.ad565d9: Feature
 factory.ad6b4ba: Every 4 hours
@@ -16679,43 +16678,46 @@ factory.b52b36b: Back
 factory.b56888d: America/Los_Angeles (Pacific)
 factory.b673bb7: All managers
 factory.b68734c: Added
-factory.b6ace89: Manager channel
 factory.b6bd42e: In progress
 factory.b6ef3ac: Workers
 factory.b83c4cd: Reviews
-factory.b8b9b5c: {running} running · {waiting} waiting on you · {done} done
 factory.b98cc23: Send to
 factory.bae7d5b: Status
 factory.bc98198: Next
 factory.bccc1f7: Outside these hours the Director skips its runs. In your time zone.
 factory.bd31cc4: Mention me only for urgent items
 factory.be8f2e9: Not set up
+factory.bf5e35b: There was a problem loading this factory. Give it another try in a few minutes.
+factory.c10e8a3: Your factory has loaded. Some of the Director’s updates since its last snapshot aren’t shown.
+factory.c1ccb2b: Step {number} of {count}
 factory.c2e0ecf: Director channel
 factory.c317510: My review rotations
 factory.c3e3cd3: Your factory is being set up. These pages fill in as the Director reports.
 factory.c607d13: Director picks
 factory.c701f5b: On slack-github.com. Used for every PR and review search.
 factory.c7136b8: America/New_York (Eastern)
+factory.c75be82: Start a task
 factory.c7f73bb: Settings
 factory.c9560d9: approved
 factory.c9a5883: Test org or workspace
-factory.c9e579d: Reporting
 factory.cb5424f: Changed
 factory.cc1e326: My features
 factory.cd2d666: Keep Mine
 factory.cd6b8f2: Quiet for more than 24 hours
-factory.ceaf999: Task workers · in progress first
+factory.ce72852: {approved} approved · {commented} commented · {changes} changes requested
 factory.cf1b916: Last update
 factory.d075806: Renew the wake 2 days before it expires, and always before a monthly export.
 factory.d0a86be: What it changes
+factory.d27b19f: The Task Manager opens a worker channel and a draft PR.
+factory.d39141d: Tasks done
 factory.d443a11: Environment
 factory.d47089a: Creating your factory makes these private channels, with only you in them:
 factory.d48e383: CI stays on for a manager that fixes CI failures itself.
+factory.d591ef7: Exported
 factory.d613d88: PDF
 factory.d65986f: QA videos
 factory.d6e91b2: in progress
 factory.d765c5f: Where QA videos are recorded
-factory.d7dee5c: Open Channel
 factory.d84c1eb: Repos
 factory.d851aef: QA
 factory.d87f47b: Dashboard
@@ -16724,13 +16726,14 @@ factory.d94d937: {name} · {login} · {timeZone}
 factory.d97d1ee: Show
 factory.db0fcbc: e.g. Don’t record a QA video for a PR that only changes copy; ask me first
 factory.dbebd8f: not set up
-factory.decd7ca: Latest
 factory.df7193a: Remove {name}
 factory.df833fe: Last 7 days
 factory.e00cd5e: Accounts QA signs in as in your test org.
+factory.e202891: Loading your factory…
 factory.e36d29d: None of your features change this manager.
 factory.e47b9b1: Factory
 factory.e68b20a: Test users
+factory.e6ca572: Repo
 factory.e9b450d: Done
 factory.ea8f0d0: Merge
 factory.edab5b7: Waiting on you
@@ -16748,6 +16751,7 @@ factory.f6f4da8: Project
 factory.f90453e: dashboard
 factory.f907964: Shared by other engineers · newest first
 factory.faa9e7e: Started
+factory.fac3279: {count} created
 factory.fc338f8: Features
 factory.fe73d79: Quiet
 factory.fec97fe: Add a test user
@@ -17790,7 +17794,6 @@ form.f4e1241: No items
 form.fa518aa: Loading results…
 form_inputs.0c132b4: Still loading {count, plural, =1 {# more entry} other {# more entries}}
 form_inputs.381c4bf: Clear Filters
-form_inputs.3dfe35e: {count, plural, =1 {# character} other {# characters}} remaining
 form_inputs.571a455: {tokenLabel} added. No unknown entries left
 form_inputs.61cc55a: Add
 form_inputs.72ef74c: {tokenLabel} added. All entries resolved
@@ -18667,7 +18670,6 @@ huddles.2a4dc3f: Copy Huddle Link
 huddles.2a58b96: You’re already in a huddle with {listOfPersons}.
 huddles.2a636cb: Microphone: {deviceName}
 huddles.2ae0dd0: Decline {name}
-huddles.2b08798: Number of huddles
 huddles.2bb4007: <strong>Please enable your camera in your browser’s address bar.</strong>
 huddles.2c01a4f: Use microphone only
 huddles.2c63958: Going?
@@ -19214,6 +19216,7 @@ huddles.975adcb: {participants, plural, =0 {{firstParticipant} was} =1 {{firstPa
 huddles.97b63e7: Allow huddles in this channel?
 huddles.9838569: (Optional) Open your device’s system preferences and grant camera access to Slack. If you’ve already done so, quit and reopen Slack.
 huddles.98768a8: Join Zoom
+huddles.98cf89d: {time} · {freeCount} of {checkedCount}
 huddles.98f55db: Ignore
 huddles.99990dd: Clouds
 huddles.99cba5c: Join Google Meet
@@ -19598,6 +19601,7 @@ huddles.db990aa: Calendar account
 huddles.db9b82b: {title}, {subtitle}
 huddles.dbb2313: Screen share
 huddles.dbe399e: An external huddle link was shared with you
+huddles.dbf774a: You and {name} are both free
 huddles.dc00cb5: Slack doesn’t have camera access
 huddles.dc5e7b0: Meet with anyone, even if they aren’t on Slack yet
 huddles.dc78c41: No active huddle yet
@@ -19978,13 +19982,11 @@ ia4.77c33ad: Edit workspace details
 ia4.77dfd21: Cancel
 ia4.78501f9: Slackbot replied.
 ia4.7a6bb6a: Next reminder
-ia4.7afbc42: {workspace}, workspace filter
 ia4.7b44610: Very satisfied
 ia4.7b58a34: Channels keep your work focused, by giving each topic, project or team its own space. {currentStep} of {totalSteps}
 ia4.7b8a268: Send messages, create canvases — if you can do it in Slack, you can start it from here.<steps></steps>
 ia4.7bfdb93: Pocket agent, meeting in progress
 ia4.7c3d598: App Details
-ia4.7ca4f21: Showing only conversations <strong>without external people</strong>
 ia4.7d50e31: People & access
 ia4.7d5ab95: Slack Pro
 ia4.7d5fadf: Today - Action Items
@@ -20125,7 +20127,6 @@ ia4.eac7a00: Dissatisfied
 ia4.eb15e02: Message to Slackbot
 ia4.ec3d9e2: Prep with Slackbot
 ia4.ec5cfba: Current plan
-ia4.ee217b8: Showing only conversations that <strong>include external people</strong>
 ia4.ee86451: Admin tools
 ia4.eff152e: Hide workspace switcher
 ia4.f03b60f: Beta
@@ -28183,6 +28184,7 @@ saved_for_later.8954a5c: Untitled item
 saved_for_later.8bb6efd: Now you’ve got Later
 saved_for_later.8c07a91: Move to-dos to Saved
 saved_for_later.8d9c672: Remove from Later
+saved_for_later.8e165c4: Loading to-dos…
 saved_for_later.8ed7169: A file you saved was not found. Remove it from Saved?
 saved_for_later.905cb32: You
 saved_for_later.90709a5: You are currently editing this To-do
@@ -29611,7 +29613,6 @@ setup_page.2b4fe9e: Next ({count, plural, one {# invite} other {# invites}})
 setup_page.2d0ab40: This will be the name of your Slack workspace.
 setup_page.2e02623: Continue
 setup_page.2f4782c: Are you sure you want to skip this step without inviting <strong>{email1}</strong>, <strong>{email2}</strong>, and {otherEmailsCount, plural, =1 {# other} other {# others}}?
-setup_page.3005f8b: Selected channels section
 setup_page.30aa71c: Suggested from Google Contacts:
 setup_page.3456bcb: Do later
 setup_page.34d8272: 2 - 15
@@ -29659,7 +29660,6 @@ setup_page.5c4c2f1: Enter your full name
 setup_page.5e4b659: Welcome to Slack!
 setup_page.5f5c438: No, thanks
 setup_page.6150d37: Typically this takes around <strong>10 to 15 minutes</strong> — or about how long you need to make a decent sandwich.
-setup_page.615f87d: No one’s been added yet. <br></br>You can add up to 15 people.
 setup_page.61cc55a: Add
 setup_page.61eafdf: Couldn’t send invitations to {emailOne} and {emailTwo}.
 setup_page.624fb21: Try again.
@@ -29709,7 +29709,6 @@ setup_page.81a5f00: Selected channels
 setup_page.824ce01: Back to region selection
 setup_page.824d76b: Learn more
 setup_page.834c4d4: For some reason, that didn’t work. Please try again to continue.
-setup_page.83cb601: See {extraItemsCount} more
 setup_page.84f26e4: Upload Photo
 setup_page.850a65b: 1,001 +
 setup_page.8607943: Other coworkers who received this invite from {invitingMemberName} at {invitingTeamName} may have a harder time finding and joining this workspace.
@@ -29748,7 +29747,6 @@ setup_page.a0630b0: Share invite link
 setup_page.a094a45: On Free Slack plans, Customer Data older than one year may be deleted on a rolling basis. Should a Free team with Customer Data stored in the selected region be inactive for more than a year, the entire workspace may be deleted and/or new activity be ineligible for storage in the selected Data Residency Region.
 setup_page.a16b881: <strong>{channelName}</strong> is where you’ll work with {invitingMember} and others from <strong>{invitingTeam}</strong>. You can post and reply to messages, but you’ll need to get approval before you can add any other people to the channel.
 setup_page.a35975b: Welcome to Slack
-setup_page.a70b5d2: People section
 setup_page.a86519a: Just one more step to start on <strong>the Pro plan</strong> — complete checkout to get premium features such as an unlimited message archive, group video calls, Slack Connect to work with other organizations, guest accounts and more.
 setup_page.a986560: Default region
 setup_page.aaf87fe: Education
@@ -29795,7 +29793,6 @@ setup_page.c5281ca: Couldn’t accept invitation
 setup_page.c6f09f1: <a>Don’t notify me when new members join.</a>
 setup_page.c7303d9: Hi, I’m Slackbot, your AI teammate, built right into Slack.
 setup_page.c8115f7: I’m just looking around
-setup_page.c8190ed: Direct messages section
 setup_page.c8a4874: Got It
 setup_page.c8d72e6: Ex. {email1}, {email2}
 setup_page.cbf8ad5: Change team logo
@@ -29832,7 +29829,6 @@ setup_page.e7596a0: Direct messages
 setup_page.e82cd59: Project brief
 setup_page.e915c05: Slack is a great place to work together as a team.
 setup_page.e91d322: And working with your apps.
-setup_page.e9b450d: Done
 setup_page.e9ec172: Let {inviterName} know you’re here
 setup_page.eaabce3: Give your {name} template a name
 setup_page.ebe5599: Add coworker by email
@@ -32410,7 +32406,6 @@ singer.de02ef8: Ask Slackbot instead
 singer.de22a5e: Meeting thread, {count} new
 singer.de2937e: Pop-ups
 singer.de4446d: Put away all
-singer.decd7ca: Latest
 singer.ded0a5d: Show me
 singer.dee8f16: Let everyone know first
 singer.defdba4: Reply…
@@ -35032,33 +35027,16 @@ slackbot_nux_carousel.efdfbe9: Accepted setups will show up here.
 slackbot_nux_carousel.f798a77: Go to step {step}
 slackbot_nux_carousel.f995b13: Added to your todo list
 slackbot_yearbook.09ca55c: Share
-slackbot_yearbook.170725a: Replay 2026 didn’t load
-slackbot_yearbook.19eaf1a: Shared your Replay 2026 card
-slackbot_yearbook.1ce77bf: You’ve reached your task limit. Pause or delete a task, then try again.
-slackbot_yearbook.21c773a: Your Friday recap is still being set up. Try again when it’s done.
 slackbot_yearbook.23c9aa1: Add a message, if you’d like.
-slackbot_yearbook.2ccd34b: There was a problem sharing your card. Try again.
-slackbot_yearbook.3a498d6: Sharing card
-slackbot_yearbook.413b695: Loading Replay 2026
 slackbot_yearbook.5112632: Choose a conversation where you can share files.
 slackbot_yearbook.563862b: Check your connection and try again.
-slackbot_yearbook.5c06e98: That link can’t be opened from Replay 2026.
-slackbot_yearbook.60fe03e: Share your Replay 2026 card
 slackbot_yearbook.6403f2b: New
-slackbot_yearbook.66e992a: Close Replay 2026
-slackbot_yearbook.677aa14: Replay 2026
-slackbot_yearbook.73be182: There was a problem making your card. Try again.
-slackbot_yearbook.8508a50: Your Morning briefing is set up. You’ll get one every weekday morning.
-slackbot_yearbook.a0a7a24: Your Morning briefing is still being set up. Try again when it’s done.
-slackbot_yearbook.a851bfc: That can’t be set up from Replay 2026.
-slackbot_yearbook.b424b98: Made with AI from your public messages. Only you can see this unless you share it.
-slackbot_yearbook.c14f612: That’s still being set up.
-slackbot_yearbook.c54af05: That task is paused. Resume the task to run it again.
-slackbot_yearbook.c877ed0: There was a problem setting that up. Try again.
+slackbot_yearbook.6e157c5: Create
+slackbot_yearbook.709a232: Name
 slackbot_yearbook.cef2fe0: Try Again
+slackbot_yearbook.d44f1a8: New list
 slackbot_yearbook.e0def02: Message (optional)
-slackbot_yearbook.e2574e9: Remove Replay 2026 from sidebar
-slackbot_yearbook.eeac046: Your Friday recap is set up. You’ll get one every Friday.
+slackbot_yearbook.fb91e24: Update
 slackforce.0007f12: At least one stage is required.
 slackforce.0021d9f: Reload activity
 slackforce.00bc0f9: Show All Open Tasks
