@@ -1741,6 +1741,7 @@ ai-features	invoking_llm	2026-11-10
 ai-features	is_agent_response_mode_enabled	2026-11-10		
 ai-features	is_agentforce_bot	2026-11-10		
 ai-features	is_ai_app	2026-11-10		
+ai-features	is_custom_agent_test_channel	2026-12-30		
 ai-features	is_from_ai	2026-11-10		
 ai-features	is_skill_invocation	2026-11-10		
 ai-features	is_slackbot	2026-11-10		
@@ -3241,12 +3242,15 @@ ai-features	templates_gallery_ai_builder	2026-11-10
 ai-features	texty_mcp_connectors_button	2026-11-10		
 ai-features	texty_skills_button	2026-11-10		
 ai-features	third_party_agent	2026-11-10		
+ai-features	third_party_agent_test_channel_banner	2026-12-30		
 ai-features	third_party_agents_list	2026-12-30		
 ai-features	third_party_agents_list_row	2026-12-30		
 ai-features	third_party_agents_list_test	2026-12-30		
 ai-features	third_party_agents_list_working	2026-12-30		
+ai-features	third_party_agents_next_page	2026-12-30		
 ai-features	third_party_agents_page	2026-12-21		
 ai-features	third_party_agents_section	2026-12-21		
+ai-features	third_party_agents_show_more	2026-12-30		
 ai-features	tile_agent_channel_create	2026-11-10		
 ai-features	today_custom_prompts	2026-11-10	2026-11-20	2026-11-20
 ai-features	today_focus_ask_slackbot	2026-11-10		
@@ -5945,7 +5949,7 @@ analytics-events	component: slack_connect_accept_modal	2026-11-10
 analytics-events	component: slack_connect_accepted_another_workspace_modal	2026-11-10	2026-12-29	2026-12-30
 analytics-events	component: slack_connect_admin_ctas	2026-11-10		
 analytics-events	component: slack_connect_confirm_trust_modal	2026-11-10		
-analytics-events	component: slack_connect_confirm_workspace_modal	2026-11-10		
+analytics-events	component: slack_connect_confirm_workspace_modal	2026-11-10	2026-12-30	2026-12-30
 analytics-events	component: slack_connect_dm_trial_admin_coachmark	2026-11-10		
 analytics-events	component: slack_connect_dm_trial_banner	2026-11-10		
 analytics-events	component: slack_connect_dm_trial_ineligible_banner	2026-11-10		
@@ -8527,6 +8531,7 @@ analytics-events	element: slackbot_mcp_app_ui_message_shown	2026-11-10
 analytics-events	element: slackbot_mcp_app_update_model_context	2026-11-10		
 analytics-events	element: slackbot_mcp_app_update_model_context_rejected	2026-11-10		
 analytics-events	element: slackbot_mcp_browse_apps	2026-11-10		
+analytics-events	element: slackbot_mcp_browse_apps_add_custom_mcp	2026-12-30		
 analytics-events	element: slackbot_mcp_bulk_permission_change	2026-11-10		
 analytics-events	element: slackbot_mcp_connect_result	2026-11-10		
 analytics-events	element: slackbot_mcp_connect_start	2026-11-10		
@@ -9050,7 +9055,7 @@ analytics-events	entry_point: baby_window	2026-11-10
 analytics-events	entry_point: banner	2026-11-10		
 analytics-events	entry_point: biz_plus_pocket_guide	2026-11-10		
 analytics-events	entry_point: biz_plus_stp_tasklist_popout	2026-12-16		
-analytics-events	entry_point: block_email_verification	2026-11-10		
+analytics-events	entry_point: block_email_verification	2026-11-10	2026-12-30	2026-12-30
 analytics-events	entry_point: board_lane_button	2026-11-10		
 analytics-events	entry_point: boot	2026-11-10		
 analytics-events	entry_point: bottom_bar	2026-11-10		
@@ -10141,8 +10146,8 @@ analytics-events	step_variant: auto_draft	2026-11-10
 analytics-events	step_variant: browser_attach_create	2026-11-10		
 analytics-events	step_variant: browser_attach_unhide	2026-11-10		
 analytics-events	step_variant: channel	2026-11-10		
-analytics-events	step_variant: confirm_trust	2026-11-10		
-analytics-events	step_variant: confirm_trust_suspicious	2026-11-10		
+analytics-events	step_variant: confirm_trust	2026-11-10	2026-12-30	2026-12-30
+analytics-events	step_variant: confirm_trust_suspicious	2026-11-10	2026-12-30	2026-12-30
 analytics-events	step_variant: confirmed_with_email	2026-11-10		
 analytics-events	step_variant: connection_limit_exceeded	2026-11-10		
 analytics-events	step_variant: couldnt_accept_guest	2026-11-10		
@@ -24491,6 +24496,7 @@ components	BaseOnboardingTasksSidebarMenuLink	2026-10-23
 components	BaseOnedriveErrorModals	2026-10-23	2026-12-18	2026-12-18
 components	BaseOutdatedBrowserBanner	2026-12-14		
 components	BaseOutdatedDesktopOsBanner	2026-12-14		
+components	BasePaidBenefitsCard	2026-12-30		
 components	BasePasskeyPromoBanner	2026-11-07	2026-12-18	2026-12-19
 components	BasePeerTile	2026-12-18		
 components	BasePeerTileList	2026-12-14		
@@ -24848,6 +24854,7 @@ components	BrowseActionButton	2026-11-13
 components	BrowseActionsMenu	2026-11-13		
 components	BrowseAppListItem	2026-10-23		
 components	BrowseAppsList	2026-10-23		
+components	BrowseAppsModal	2026-12-30		
 components	BrowseAppsPane	2026-10-23		
 components	BrowseFilterShortcutChips	2026-12-16		
 components	BrowseFilterSubmenuComponent	2026-12-14		
@@ -31035,7 +31042,7 @@ components	Pagination	2026-10-23
 components	PaginationBar	2026-10-23		
 components	PaginationBullet	2026-10-23	2026-11-07	2026-11-07
 components	PaidBadge	2026-10-23		
-components	PaidBenefitsCard	2026-10-23		
+components	PaidBenefitsCard	2026-10-23	2026-12-30	2026-12-30
 components	PaidBenefitsView	2026-10-23	2026-10-24	2026-10-24
 components	PaidBenefitsViewPnP	2026-10-23		
 components	PaidBenefitsViewPnPHeader	2026-10-23		
@@ -31205,9 +31212,11 @@ components	PinnedAgentsCard	2026-12-14
 components	PinnedAgentsOpenProvider	2026-12-14		
 components	PinnedAgentsScrim	2026-12-14		
 components	PinnedDropZoneRowElement	2026-10-23		
+components	PinnedFile	2026-12-30		
 components	PinnedItemRemove	2026-10-23		
 components	PinnedItemRemoveConfirm	2026-10-23		
 components	PinnedItemsListIA	2026-10-23		
+components	PinnedMessage	2026-12-30		
 components	PinnedPickerFileRow	2026-11-11		
 components	PinnedPickerModal	2026-11-03		
 components	PinnedPickerRow	2026-11-03		
@@ -33094,6 +33103,8 @@ components	ShareExternalRecordModal	2026-10-23
 components	ShareFileAsChannelFolderItemConfirmationModal	2026-10-23		
 components	ShareFileAsFolderItemErrorDialog	2026-10-23		
 components	ShareFileAsTabConfirmationModal	2026-10-23		
+components	ShareFilesAsFolderItemsConfirmationModal	2026-12-30		
+components	ShareFilesAsFolderItemsUploadErrorDialog	2026-12-30		
 components	ShareForm	2026-12-14		
 components	ShareItemMenuItem	2026-10-23		
 components	SharePrompt	2026-10-23		
@@ -33286,10 +33297,14 @@ components	SidekickAvatarCropModal	2026-10-23
 components	SidekickAvatarUpload	2026-10-23		
 components	SidekickGridItem	2026-10-23		
 components	SidekickMemoriesList	2026-12-29		
+components	SidekickMemoryActions	2026-12-30		
+components	SidekickMemoryEntryItem	2026-12-30		
 components	SidekickMemoryItem	2026-12-29	2026-12-30	2026-12-30
+components	SidekickMemoryPage	2026-12-30		
+components	SidekickMemoryPreferences	2026-12-30		
 components	SidekickMemoryTopic	2026-12-30		
 components	SidekickMsgFooterButtonGroup	2026-10-23		
-components	SidekickPreferenceItem	2026-12-30		
+components	SidekickPreferenceItem	2026-12-30	2026-12-30	2026-12-30
 components	SidekickPreview	2026-10-23		
 components	SidekickPreviewEmptyState	2026-10-23		
 components	SidekickTopicItem	2026-12-30		
@@ -35220,6 +35235,7 @@ components	TenuredTeamSolutions	2026-10-23	2026-12-13	2026-12-14
 components	TenuredTeamSolutionsHeader	2026-10-23	2026-12-13	2026-12-14
 components	Term	2026-10-23		
 components	TermsOfService	2026-10-23		
+components	TestChannelBanner	2026-12-30		
 components	TestFileUpload	2026-10-23		
 components	TestPromptPanel	2026-10-23		
 components	TestUser	2026-12-23		
@@ -35293,6 +35309,7 @@ components	ThemeSurprisePresetButton	2026-10-23
 components	ThinkingAnimation	2026-10-23		
 components	ThinkingSteps	2026-10-23		
 components	ThirdPartyAgentTasksEmptyState	2026-10-23		
+components	ThirdPartyAgentTestChannelBanner	2026-12-30		
 components	ThirdPartyAppsBanner	2026-10-23		
 components	ThirdPartyAuthAccountList	2026-10-23		
 components	ThirdPartyAuthAccountPicker	2026-10-23		
@@ -37143,7 +37160,7 @@ components	maybeRenderChannelInviteManageInvitations	2026-10-23
 components	maybeRenderCheckbox	2026-10-23		
 components	maybeRenderChildren	2026-10-23		
 components	maybeRenderCoachmarkAnchor	2026-10-24		
-components	maybeRenderConnectInviteCoachmark	2026-10-23		
+components	maybeRenderConnectInviteCoachmark	2026-10-23	2026-12-30	2026-12-30
 components	maybeRenderContactSharingPrefContent	2026-10-23		
 components	maybeRenderCustomizeMenu	2026-10-23		
 components	maybeRenderDatePicker	2026-10-23		
@@ -37251,7 +37268,7 @@ components	onRenderError	2026-10-23
 components	onRenderSpeedBump	2026-10-23		
 components	onRequestAppModal	2026-10-23		
 components	onRevokeRoleClick	2026-10-23		
-components	onSubmit	2026-10-23		
+components	onSubmit	2026-10-23	2026-12-30	2026-12-30
 components	open	2026-12-14		
 components	openActivateSalesforceOrgDialog	2026-10-23		
 components	openAgentInstallModal	2026-10-23		
@@ -38006,6 +38023,7 @@ components	select	2026-10-23
 components	sendEmails	2026-10-23		
 components	setTaskPublished	2026-11-12		
 components	setupPageMount	2026-10-23		
+components	shareConfirmationContent	2026-12-30		
 components	shareInChannelTitleMessage	2026-10-23		
 components	showCantJoinToast	2026-12-14		
 components	showDictationToast	2026-10-23		
@@ -38071,6 +38089,7 @@ components	useAppCategoriesButton	2026-10-23
 components	useAppScopeGroups	2026-12-14		
 components	useAppsIndexResults	2026-11-11	2026-11-14	2026-11-14
 components	useArchiveActivityItem	2026-10-23		
+components	useAskSidekickAboutMemory	2026-12-30		
 components	useAskSlackbotMenuItems	2026-12-22		
 components	useAskSlackbotSuggestionLabelContent	2026-10-23		
 components	useAudioOutSettingsMenuItems	2026-10-23		
@@ -57943,6 +57962,7 @@ message-subtypes	tue	2026-11-10
 message-subtypes	tuesday	2026-11-21		
 message-subtypes	tumbler_glass	2026-11-10		
 message-subtypes	two	2026-11-10		
+message-subtypes	two_factor_freeze	2026-12-30		
 message-subtypes	two_factor_setup_required	2026-11-10		
 message-subtypes	txt	2026-11-10	2026-12-11	2026-12-11
 message-subtypes	typ	2026-11-10		
@@ -68657,6 +68677,7 @@ redux	unknown:promptFileShareChoice	2026-12-14
 redux	unknown:promptSlackbotForApp	2026-12-15		
 redux	unknown:provideSingerVoiceWindow	2026-12-14		
 redux	unknown:pushChildWindowEntryToRecents	2026-12-19		
+redux	unknown:putRequestInMessagesComposer	2026-12-30		
 redux	unknown:qualifyReplayDeckActions	2026-12-29		
 redux	unknown:queueCodeChannelPullRequestListRead	2026-12-14		
 redux	unknown:readCatalog	2026-12-18		
@@ -69098,6 +69119,7 @@ redux	unknown:updateTaskV2	2026-12-14	2026-12-22	2026-12-22
 redux	unknown:updateTaskV2Label	2026-12-15	2026-12-15	2026-12-16
 redux	unknown:updateTcOnboardingReskinStateMachine	2026-12-22		
 redux	unknown:updateViews	2026-12-17		
+redux	unknown:uploadConfirmedFilesToChannelFolder	2026-12-30		
 redux	unknown:uploadFilesToCollection	2026-12-16		
 redux	unknown:uploadMeetingRecording	2026-12-14		
 redux	unknown:upsertApprovalPending	2026-12-18		

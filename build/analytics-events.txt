@@ -579,7 +579,6 @@ component: slack_ai_translations_bar_menu
 component: slack_connect_accept_modal
 component: slack_connect_admin_ctas
 component: slack_connect_confirm_trust_modal
-component: slack_connect_confirm_workspace_modal
 component: slack_connect_dm_trial_admin_coachmark
 component: slack_connect_dm_trial_banner
 component: slack_connect_dm_trial_ineligible_banner
@@ -3000,6 +2999,7 @@ element: slackbot_mcp_app_ui_message_shown
 element: slackbot_mcp_app_update_model_context
 element: slackbot_mcp_app_update_model_context_rejected
 element: slackbot_mcp_browse_apps
+element: slackbot_mcp_browse_apps_add_custom_mcp
 element: slackbot_mcp_bulk_permission_change
 element: slackbot_mcp_connect_result
 element: slackbot_mcp_connect_start
@@ -3487,7 +3487,6 @@ entry_point: baby_window
 entry_point: banner
 entry_point: biz_plus_pocket_guide
 entry_point: biz_plus_stp_tasklist_popout
-entry_point: block_email_verification
 entry_point: board_lane_button
 entry_point: boot
 entry_point: bottom_bar
@@ -4525,8 +4524,6 @@ step_variant: auto_draft
 step_variant: browser_attach_create
 step_variant: browser_attach_unhide
 step_variant: channel
-step_variant: confirm_trust
-step_variant: confirm_trust_suspicious
 step_variant: confirmed_with_email
 step_variant: connection_limit_exceeded
 step_variant: couldnt_accept_guest

@@ -656,7 +656,7 @@ $ {amount} USD
 :(B?(0,C.SR)(n,U):void 0)??
 :(F?(0,S.SR)(t,!1):void 0)??
 :(F?(0,x.SR)(t,O):void 0)??
-:(R?(0,S.SR)(t,!1):void 0)??
+:(P?(0,S.SR)(t,!1):void 0)??
 :(U?(0,w.SR)(i,B):void 0)??
 :(ad?(0,eD.SR)(ek,ao):void 0)??
 :(ad?(0,eO.SR)(eA,ac):void 0)??
@@ -4987,6 +4987,8 @@ Call to workflowCopyFetcher failed
 Call voice
 Call with Slackbot
 Call with Slackbot in {workspace}
+Call with {name}
+Call with {name} in {workspace}
 Call {listOfNamesWithConjunction}
 Call {name}
 Callback IDs can\u2019t be longer than {num} characters.
@@ -5099,6 +5101,7 @@ Can\u2019t add a new folder
 Can\u2019t add more than {remainingSlots, plural, =1 {# canvas} other {# canvases}}. Remove some to continue.
 Can\u2019t add more than {remainingSlots, plural, =1 {# channel} other {# channels}}. Remove some to continue.
 Can\u2019t add more than {remainingSlots, plural, =1 {# list} other {# lists}}. Remove some to continue.
+Can\u2019t add the request to the message field right now. Give it another try.
 Can\u2019t add these canvases right now.
 Can\u2019t add these lists right now.
 Can\u2019t add this file
@@ -5619,6 +5622,7 @@ Change the way Slackbot responds to you in private messages.
 Change this channel\u2019s notifications
 Change this group DM\u2019s notifications
 Change this later in Settings.
+Change this memory ({id}):
 Change this username?
 Change to Limited
 Change to Multi-Channel Guest
@@ -7098,6 +7102,7 @@ Connect my existing factory
 Connect over 2,600 apps and keep everything in one place
 Connect over A2A
 Connect securely with people outside your company
+Connect the apps your admins have approved to get more done in Slack.
 Connect the apps your team uses
 Connect the tools and services you use every day right into Slack
 Connect to Gmail
@@ -8026,6 +8031,8 @@ Couldn\u2019t load more channels.
 Couldn\u2019t load more code channels.
 Couldn\u2019t load more comments.
 Couldn\u2019t load more conversations
+Couldn\u2019t load more custom agents
+Couldn\u2019t load more custom agents.
 Couldn\u2019t load more files
 Couldn\u2019t load more lines. Try again.
 Couldn\u2019t load more requests. Try again.
@@ -8696,8 +8703,10 @@ Custom User Groups
 Custom \xb7 {type}
 Custom agent results
 Custom agent tabs
+Custom agent test channel
 Custom agents
 Custom agents aren\u2019t available
+Custom agents loaded
 Custom agents you create or co-own will appear here.
 Custom by section
 Custom channel summary date range picker
@@ -10374,6 +10383,7 @@ Edit member limit
 Edit member limit for this channel
 Edit members
 Edit memory
+Edit memory: {memory}
 Edit message
 Edit message history
 Edit message link
@@ -10774,6 +10784,7 @@ End users will need to re-authorize this app for changes to take effect.
 End voice mode
 End your current voice call?
 End your voice call with Slackbot?
+End your voice call with {name}?
 End-of-day wrap-up
 End-of-week recap
 Ended
@@ -10951,6 +10962,7 @@ Enter, tab or comma to separate keywords.
 Entering Slackbot voice mode will end your huddle.
 Entering at the ladder entry model
 Entering blockquote
+Entering voice mode will end your huddle.
 Entering {background_color_name} color callout
 Enterprise
 Enterprise Grid plan
@@ -13042,6 +13054,7 @@ Forget browser sign-ins
 Forget the Quip client without tearing it down
 Forget the current user explicit personal default view by list ID
 Forget the pending state of a persisted mark replay discarded
+Forget this memory ({id}).
 Forget which secondary containers were left expanded
 Forget\u2026
 Forked heads not found.
@@ -17084,6 +17097,7 @@ Loading more channels\u2026
 Loading more code channels
 Loading more comments
 Loading more conversations\u2026
+Loading more custom agents
 Loading more files
 Loading more messages\u2026
 Loading more replies
@@ -19018,6 +19032,7 @@ More connected apps
 More conversation actions
 More conversations
 More copy options
+More custom agents loaded
 More detail
 More details
 More details:
@@ -24460,6 +24475,7 @@ Remove member
 Remove members
 Remove members from #{channelName}?
 Remove memory
+Remove memory: {memory}
 Remove mention
 Remove message
 Remove message link
@@ -26616,7 +26632,6 @@ Select a section in the template gallery to publish your template.
 Select a starting on date
 Select a starting on time
 Select a team
-Select a teammate
 Select a time
 Select a time period
 Select a time range to view analytics for
@@ -28721,6 +28736,7 @@ Slack read {title} and put its text in the box, so you can add detail and try ag
 Slack reads the reply once the agent answers
 Slack registers itself
 Slack registers itself with the server automatically. Override only if needed.
+Slack request to getSlackObjects failed
 Slack request to getSlackObjects timed out
 Slack retains Customer Data in accordance with a Customer\u2019s instructions and as required by applicable law. Customers may customize their retention settings.
 Slack selected the wrong microphone/speaker, or couldn\u2019t find my device
@@ -30851,6 +30867,7 @@ Team state not available while initializing PrejoinMediaSessionService
 Team support template
 Team support template with a pre-scheduled weekly huddle
 Team usage
+Teammate
 Teammates
 Teammates to invite
 Teammates waiting on you
@@ -31529,6 +31546,7 @@ The value is over 8192 bytes as JSON
 The value must be JSON-serializable
 The value must be at least 2 characters long
 The very beginning
+The voice couldn\u2019t be played.
 The wiki couldn\u2019t load. Try again later.
 The wiki isn\u2019t available for your account yet.
 The window changed or is no longer available. Keep it open and ask again.
@@ -32073,6 +32091,7 @@ This channel has been disconnected. You\u2019ll need to ask someone at {teamName
 This channel has more people than a huddle can hold ({max}).
 This channel has reached capacity, so you can\u2019t add more people right now.
 This channel is a perfect fit
+This channel is for testing a custom agent. Until it\u2019s shipped, only the person who made it can use it.
 This channel is full.
 This channel is inactive. Archive it for everyone \u2014 the contents will still be available in search, and you can always unarchive it in the future.
 This channel is inactive. Leave the channel to tidy up your sidebar \u2014 you can always rejoin it later.
@@ -33717,6 +33736,7 @@ Try this skill
 Try today
 Try uploading a .zip version of these files instead.
 Try uploading a .zip version of this file instead.
+Try voice mode
 Try with Slack lists, or search for a step from an external app.
 Try {feature}
 Try {recordType} Research
@@ -34797,6 +34817,7 @@ Uploading\u2026
 Uploading\u2026 {percent}%
 Uploads a file to be used as an CRM email attachment via Salesforce
 Uploads disabled
+Uploads files to a channel folder
 Upon Request
 Upon accepting your invite, they\u2019ll set up the shared channel in their own workspace.
 Upsert User group
@@ -37020,6 +37041,7 @@ You added {userName} (agent) to this huddle. Anyone in the huddle can remove it 
 You already have a conversation with this name. Consider using a unique name to tell them apart.
 You already have a copy of this skill in your library.
 You already have a message in progress. Mention @Slackbot in a message to set up a task.
+You already have a message in progress. Send or delete it, then try again.
 You already have a section with this name.
 You already have a status scheduled at this time
 You already have a status scheduled to start at {time}, which will clear this status.
@@ -37768,6 +37790,7 @@ You\u2019re already in this huddle
 You\u2019re already in this huddle. You joined in a different tab.
 You\u2019re already in {channel}
 You\u2019re already on a voice call with Slackbot in another conversation. Starting a new one will end it.
+You\u2019re already on a voice call with {name} in another conversation. Starting a new one will end it.
 You\u2019re already one impressive human. Together with AI agents, you\u2019ll be a force to be reckoned with. Browse agents that take the grunt work out of your day, and the guesswork out of decisions.
 You\u2019re already signed in to\u2026
 You\u2019re approved. Join the huddle when you\u2019re ready.
@@ -37828,6 +37851,7 @@ You\u2019re on a free trial of the Pro plan, our treat. Enjoy access to these fe
 You\u2019re on a roll \u2014 say hello to DMs and Activity
 You\u2019re on a roll using Slack CRM
 You\u2019re on a voice call with Slackbot. Joining this huddle will end it.
+You\u2019re on a voice call with {name}. Joining this huddle will end it.
 You\u2019re on the most popular premium plan, Slack Pro \u2014 with features designed to help teams work better, together \u2014 through {trialEndDate}, absolutely free.
 You\u2019re on the {planName} version of Slack.
 You\u2019re on your way to faster sales through Slack
@@ -45492,6 +45516,7 @@ zzz
 {agentName} is reading Salesforce and writing it down as facts, each with its source. Other apps come in as people connect their own. You can carry on, and {agentName} will let you know when it\u2019s ready.
 {agentName} is ready to help. Send it a message to see what it can do.
 {agentName} is ready to test.
+{agentName} is ready to test. Only you can use it until you ship it.
 {agentName} is requesting permission to access the {teamName} {teamTypeStr}
 {agentName} is responding
 {agentName} is thinking
@@ -46136,6 +46161,7 @@ zzz
 {count, plural, one {# person or group here is} other {# people and groups here are}} excluded in the People setting above. Remove them to save.
 {count, plural, one {# person you work with uses} other {# people you work with use}} Slackbot tasks
 {count, plural, one {# person} other {# people}} requested to join this channel.
+{count, plural, one {# preference} other {# preferences}}
 {count, plural, one {# prioritized} other {# prioritized}}
 {count, plural, one {# remaining} other {# remaining}}
 {count, plural, one {# request couldn\u2019t be approved because this channel is full.} other {# requests couldn\u2019t be approved because this channel is full.}}
@@ -46214,6 +46240,7 @@ zzz
 {count, plural, one {Shared channel} other {Shared channels}}
 {count, plural, one {Show # card} other {Show all # cards}}
 {count, plural, one {Show # more line} other {Show # more lines}}
+{count, plural, one {Show # more} other {Show # more}}
 {count, plural, one {Showing # skill} other {Showing # skills}}
 {count, plural, one {Skill used} other {Skills used}}
 {count, plural, one {Slackbot prompt} other {Slackbot prompts}}
@@ -46914,6 +46941,7 @@ zzz
 {name} declined this call
 {name} details
 {name} disconnected.
+{name} ended voice mode
 {name} file.
 {name} group
 {name} hasn\u2019t connected a calendar, so there are no suggested times
@@ -46971,6 +46999,7 @@ zzz
 {name} is now disabled.
 {name} is now enabled.
 {name} is now shared with everyone.
+{name} is speaking
 {name} is too large. The limit is {limit}.
 {name} is trying to reach you
 {name} joined
@@ -47010,6 +47039,7 @@ zzz
 {name} template features:
 {name} text box
 {name} unpinned
+{name} uses AI and can make mistakes.
 {name} was already removed.
 {name} was invited using Slack Connect.
 {name} wasn\u2019t fully removed. Remove it again to finish.

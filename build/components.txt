@@ -1789,6 +1789,7 @@ BaseNumberColumnEditor
 BaseOnboardingTasksSidebarMenuLink
 BaseOutdatedBrowserBanner
 BaseOutdatedDesktopOsBanner
+BasePaidBenefitsCard
 BasePeerTile
 BasePeerTileList
 BasePendingRequestAlert
@@ -2088,6 +2089,7 @@ BrowseActionButton
 BrowseActionsMenu
 BrowseAppListItem
 BrowseAppsList
+BrowseAppsModal
 BrowseAppsPane
 BrowseFilterShortcutChips
 BrowseFiltersMenu
@@ -6920,7 +6922,6 @@ maybeRenderChannelInviteManageInvitations
 maybeRenderCheckbox
 maybeRenderChildren
 maybeRenderCoachmarkAnchor
-maybeRenderConnectInviteCoachmark
 maybeRenderContactSharingPrefContent
 maybeRenderCustomizeMenu
 maybeRenderDatePicker
@@ -8005,7 +8006,6 @@ onRenderError
 onRenderSpeedBump
 onRequestAppModal
 onRevokeRoleClick
-onSubmit
 OooMpdmMessage
 OooMpdmTooltip
 OooProfileLink
@@ -8174,7 +8174,6 @@ PageWorkflowEditor
 Pagination
 PaginationBar
 PaidBadge
-PaidBenefitsCard
 PaidBenefitsViewPnP
 PaidBenefitsViewPnPHeader
 PaidFeatureBadge
@@ -8332,9 +8331,11 @@ PinnedAgentsOpenProvider
 PinnedAgentsScrim
 PinnedAgentSuggestionRowElement
 PinnedDropZoneRowElement
+PinnedFile
 PinnedItemRemove
 PinnedItemRemoveConfirm
 PinnedItemsListIA
+PinnedMessage
 PinnedPickerFileRow
 PinnedPickerModal
 PinnedPickerRow
@@ -10654,6 +10655,7 @@ ShareChannelSectionChannelList
 ShareChannelSectionChannelListItem
 ShareChannelSectionChannelListLoading
 ShareChannelSectionListItemUnknown
+shareConfirmationContent
 ShareContactModal
 ShareContextButton
 SharedChannelConnectionInfo
@@ -10702,6 +10704,8 @@ ShareExternalRecordModal
 ShareFileAsChannelFolderItemConfirmationModal
 ShareFileAsFolderItemErrorDialog
 ShareFileAsTabConfirmationModal
+ShareFilesAsFolderItemsConfirmationModal
+ShareFilesAsFolderItemsUploadErrorDialog
 ShareForm
 shareInChannelTitleMessage
 ShareItemMenuItem
@@ -10847,9 +10851,12 @@ SidekickAvatarCropModal
 SidekickAvatarUpload
 SidekickGridItem
 SidekickMemoriesList
+SidekickMemoryActions
+SidekickMemoryEntryItem
+SidekickMemoryPage
+SidekickMemoryPreferences
 SidekickMemoryTopic
 SidekickMsgFooterButtonGroup
-SidekickPreferenceItem
 SidekickPreview
 SidekickPreviewEmptyState
 SidekicksAutoEnhanceInstructionsErrorBanner
@@ -12636,6 +12643,7 @@ TemplateTriggerSetup
 Term
 TermsOfService
 TestableAutomatedSubtype
+TestChannelBanner
 TestFileUpload
 TestPromptPanel
 TestUser
@@ -12707,6 +12715,7 @@ ThemeSurprisePresetButton
 ThinkingAnimation
 ThinkingSteps
 ThirdPartyAgentTasksEmptyState
+ThirdPartyAgentTestChannelBanner
 ThirdPartyAppsBanner
 ThirdPartyAuthAccountList
 ThirdPartyAuthAccountPicker
@@ -13267,6 +13276,7 @@ useAppAggregationTooltip
 useAppCategoriesButton
 useAppScopeGroups
 useArchiveActivityItem
+useAskSidekickAboutMemory
 useAskSlackbotMenuItems
 useAskSlackbotSuggestionLabelContent
 useAudioOutSettingsMenuItems
