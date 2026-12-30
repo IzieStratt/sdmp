@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "coverage": {"web":{"apiMethods":1767,"featureFlags":2018},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":643,"featureFlags":640},"ios":{"apiMethods":null,"featureFlags":null}},
+ "coverage": {"web":{"apiMethods":1768,"featureFlags":2016},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":643,"featureFlags":640},"ios":{"apiMethods":null,"featureFlags":null}},
  "notes": {
    "web": "api-methods.txt; flags: feature-flags.txt (prefix dropped) and experiments.txt",
    "desktop": "only the Electron shell's own API calls; the app runs the web client for everything else, which is not repeated here. No flag list is mined.",
    "android": "api-methods.txt; flags: android_* feature flags and the web flag names the app also reads (shared-flags.txt)",
    "ios": "not mined: App Store binaries are FairPlay-encrypted, only store metadata is available. Absent from a row means unknown, not missing."
  },
- "summary": {"apiMethods":{"web":1233,"web+android":534,"android":109,"desktop":2},"featureFlags":{"web":1990,"android":612,"web+android":28}},
+ "summary": {"apiMethods":{"web":1234,"web+android":534,"android":109,"desktop":2},"featureFlags":{"web":1988,"android":612,"web+android":28}},
  "apiMethods": {
   "activity.archive": ["web","android"],
   "activity.badgeCounts": ["android"],
@@ -446,6 +446,7 @@
   "apps.index.list": ["web"],
   "apps.index.search": ["web"],
   "apps.limit": ["web"],
+  "apps.managed.customAgents.list": ["web"],
   "apps.manifest.export": ["web"],
   "apps.onboarding.list": ["web"],
   "apps.permissions.internal.add": ["android"],
@@ -2715,7 +2716,6 @@
   "app_acl_channel_restriction_feature": ["web"],
   "app_acl_exclude_member_entities": ["web"],
   "app_acl_picker_admin_channel_lookup": ["web"],
-  "app_acls_manage_admin_channel_restrictions": ["web"],
   "app_dynamic_autocomplete": ["web"],
   "app_dynamic_autocomplete_pilot_rollout": ["web"],
   "app_fetch_do_not_overwrite_full_profile": ["web"],
@@ -3371,7 +3371,6 @@
   "huddles_sales_effects": ["web"],
   "huddles_screen_picker_app_groups": ["web"],
   "huddles_screenshare_frame_nudge": ["web"],
-  "huddles_screenshare_permission_refresh": ["web"],
   "huddles_screenshare_popout": ["web"],
   "huddles_screenshare_restrict_own_audio": ["web"],
   "huddles_screenshare_share_audio": ["web"],

@@ -703,6 +703,7 @@ $ {amount} USD
 :void 0,credentialless:em?
 :void 0,credentialless:m?
 :void 0,credentialless:o?
+:void 0,dockFloor:t?
 :void 0,overlayClassName:H?
 :void 0,overlayClassName:e?
 :void 0,role:Q?
@@ -710,8 +711,8 @@ $ {amount} USD
 :void 0,role:Z?
 :void 0,skipDoneDialog:!0,buttonClassName:t?
 :void 0,subHeadingClassName:tJ,titleImage:tQ,className:tf?
-:void 0,wrapperClassName:eM?
-:void 0,wrapperClassName:tU?
+:void 0,wrapperClassName:ej?
+:void 0,wrapperClassName:tF?
 :void 0:e.header?
 :void 0:isHuddlesBackgroundWorkerSupported()?
 :wave: Hello, all!
@@ -3076,6 +3077,7 @@ An admin already approved or denied this request.
 An admin approves agents in this workspace. This is how people see it in Slack once it\u2019s approved.
 An admin deactivated this skill, so Slackbot won\u2019t use it.
 An admin deactivated this skill, so Slackbot won\u2019t use it. You can still edit it to fix the issue, then ask an admin or Skill Manager to reactivate it.
+An admin didn\u2019t approve it.
 An admin disabled this agent, so it can\u2019t be tested until it\u2019s enabled again.
 An admin disconnected {acceptingTeamName} and {invitingTeamName} so this invitation can\u2019t be accepted anymore.
 An admin does not allow that tool
@@ -3091,7 +3093,9 @@ An admin has turned off Slackbot memory, so your text couldn\u2019t be saved.
 An admin may need to approve this.
 An admin may need to review this invitation to {name}.
 An admin may need to review this invitation.
+An admin needs to approve it before you can test it.
 An admin needs to approve this app again.
+An admin needs to install it.
 An admin or source owner has restricted one or more of the selected sources for use with AI steps. Remove restricted sources.
 An admin turned off transcription for this workspace, so Slackbot can\u2019t take meeting notes.
 An admin turned off transcription for {workspace}, so Slackbot can\u2019t take meeting notes.
@@ -3334,6 +3338,7 @@ Apache Conf
 Aperture priority
 Apologies! Links from Box can\u2019t be added this way yet.
 App
+App ACL channel hydration: saved channels not found
 App ACL channel hydration: transient failures, retry required
 App ACL group hydration dropped unresolvable ids
 App ACL member channel search cursor did not advance
@@ -4766,10 +4771,12 @@ Build workflows from a single prompt with the power of AI and Workflow Builder.
 Build your own
 Build your own in workflow builder
 Builder user ID:
+Building it took too long.
 Building the Wiki
 Building the table\u2026
 Building up steam\u2026
 Building {teamName}\u2019s Wiki
+Building\u2026
 Buildkite
 Built By
 Built by
@@ -6157,6 +6164,7 @@ Choose channels
 Choose channels for your recap
 Choose date and time
 Choose default skin tone
+Choose different access
 Choose existing channel
 Choose field types for your columns
 Choose from over 2,600 apps in the Slack App Directory to support whatever work you do \u2013 from Salesforce, Jira, Google Drive, ChatGPT, and more.
@@ -6705,7 +6713,6 @@ Collaborate with your team on sales, support and marketing at no extra cost.
 Collaborate with your team on sales, support and marketing, without leaving Slack.
 Collaborate with your team on sales, support and marketing.
 Collaborating on a class project
-Collaboration illustration
 Collaborative lists
 Collaboratively manage projects and organize tasks in Slack lists.
 Collaboratively manage projects and organize tasks.
@@ -8077,6 +8084,7 @@ Couldn\u2019t load tools.
 Couldn\u2019t load versions.
 Couldn\u2019t load your choices.
 Couldn\u2019t load your conversations. Try again.
+Couldn\u2019t load your custom agents
 Couldn\u2019t load your external-facing profile photo.
 Couldn\u2019t load your lists.
 Couldn\u2019t load your memories
@@ -9916,7 +9924,6 @@ Download CSV
 Download Image
 Download JSON
 Download Location
-Download SSB Full-Screen Modal
 Download Slack for {operatingSystem}
 Download all
 Download already in progress
@@ -9935,6 +9942,7 @@ Download original
 Download responses
 Download table
 Download the Slack apps
+Download the Slack desktop app
 Download the Slack mobile app
 Download the mobile app
 Download the mobile app so you have access to your team from anywhere.
@@ -15886,6 +15894,7 @@ Item unavailable
 Item view
 Items added
 Items deleted
+Its connection to the partner was revoked.
 Its skills won\u2019t be deleted, and will move to the category you pick.
 JOIN
 JS AES decrypt
@@ -17142,6 +17151,7 @@ Loading work object results\u2026
 Loading workflows
 Loading years\u2026
 Loading your Salesforce fields\u2026
+Loading your custom agents
 Loading your day\u2026
 Loading your factory\u2026
 Loading your tasks\u2026
@@ -21173,7 +21183,7 @@ Once you enter the Tenant ID, a consent link will appear here.
 Once you feel comfortable with the channel\u2019s set up, this is where you can invite your teammates to join.
 Once you\u2019ve confirmed your identity, we\u2019ll remember this device for next time.
 Once you\u2019ve installed agents, they\u2019ll be listed here.
-Once your admin set up Salesforce org connections, Salesforce orgs that you have access to will appear here.
+Once your admin sets up Salesforce org connections, Salesforce orgs that you have access to will appear here.
 Once your request has been approved, you can join the huddle
 One December 2000 announcement.
 One Drive File Picker
@@ -23747,6 +23757,7 @@ Ready to publish?
 Ready to send
 Ready to send your message?
 Ready to ship
+Ready to test
 Ready to upgrade Slack? Here
 Ready to upgrade Slack? Here's {discountOfferPercent}% off.
 Ready to upgrade?
@@ -24960,6 +24971,7 @@ Request {name}, opens in your browser
 Requested
 Requested By
 Requested a reinstall of {name}, opens in your browser
+Requested access
 Requested access on {requestDate}
 Requested apps next page unavailable
 Requested apps received
@@ -27516,6 +27528,7 @@ Setting up Window draw target position tracking
 Setting up cursor in draw window tracking
 Setting up customer management
 Setting up emoji failed, trying to move forward anyway...
+Setting up its test channel\u2026
 Setting up legacy encoded streams
 Setting up my notifications
 Setting up new audio input track handler
@@ -28626,6 +28639,7 @@ Slack couldn\u2019t read its reply
 Slack couldn\u2019t read this agent card. Check the JSON and try again.
 Slack couldn\u2019t read this agent\u2019s saved key. Go back to Sign in to replace it.
 Slack couldn\u2019t send this message
+Slack couldn\u2019t set up its test channel.
 Slack couldn\u2019t work the API out from these docs on its own, and Slack AI isn\u2019t available. Write the setup yourself.
 Slack couldn\u2019t work this API out on its own. Describe it or paste a link to its docs below, or write the setup yourself.
 Slack couldn\u2019t work this API out on its own. Paste a link to its OpenAPI document below, or write the setup yourself.
@@ -29296,6 +29310,7 @@ Something went wrong when trying to access this OneDrive account. You\u2019ll ne
 Something went wrong when trying to fetch dynamic options:
 Something went wrong when trying to fetch the template list.
 Something went wrong while approving the mapping update: {errorMessage}
+Something went wrong while building it.
 Something went wrong while connecting Google Drive. Wait a few minutes, and then try again.
 Something went wrong while converting this lead. Please try again.
 Something went wrong while converting this {lead} record. Please try again.
@@ -29976,6 +29991,7 @@ Status names must be {max} characters or fewer.
 Status report
 Status scheduled.
 Status set
+Status unavailable
 Status update:
 Status {index} of {numStatuses}
 Status:
@@ -30913,6 +30929,7 @@ Terms of service
 Test
 Test Speaker
 Test account details for your service
+Test channel failed
 Test conversation
 Test email
 Test failed. {error}
@@ -30924,6 +30941,7 @@ Test run
 Test runs use your own connection to each MCP server in this step.
 Test users
 Test workspace
+Test {agentName} in its test channel
 Test {stepName}
 Testing <@{agentUserId}> before it joins <#{targetChannelId}>.
 Testing API connectivity...
@@ -31598,6 +31616,7 @@ There was a problem adding this huddle to your calendar. Give it another try in 
 There was a problem adding your Salesforce organization
 There was a problem adding your org
 There was a problem adding {host}. Try again in a few minutes.
+There was a problem checking this app for MCP servers, so who can use it can\u2019t be changed yet.
 There was a problem completing your migration
 There was a problem connecting to Google Drive. Give it another try in a few minutes, or contact your admin.
 There was a problem connecting to {appName}.
@@ -32969,6 +32988,8 @@ To add this file, you\u2019ll need to connect to {provider_name}.
 To add this guest to more channels, send a request to your Workspace Admin to upgrade them to a Multi-Channel Guest.
 To add this guest to more channels, upgrade them to a Multi-Channel Guest.
 To approve A2A agents, this rule also needs an Agent URLs condition.
+To approve, use the requested access. You can change access after you approve.
+To approve, use {requesterName}\u2019s suggestion. You can change access after you approve.
 To attach the window in front without dragging, press A.
 To change how Slack signs in, remove the agent and add it again.
 To change more fields at once, narrow your filter to {max} items or fewer.
@@ -34896,6 +34917,7 @@ Use the arrow keys to move the panel
 Use the arrow keys to move through the values.
 Use the canvas to write your own skill instructions
 Use the keyboard shortcut {shortcut} to turn Privacy Mode on and off.
+Use the requested access
 Use the server\u2019s own sign-in page
 Use the suppressErrors option to suppress these errors
 Use these emoji to respond quickly and get work done. 
@@ -34916,6 +34938,7 @@ Use {WorkspaceNotificationSummaryShortcut} from anywhere in Slack to get a summa
 Use {calendar} instead
 Use {contact} records to keep track of interactions with prospective customers.
 Use {name} in Slackbot conversations
+Use {requesterName}\u2019s suggestion
 Use {skillName}
 Use {skillSetName}
 Use {skillSetName} in Slackbot
@@ -36501,6 +36524,7 @@ Who can use this data source in workflows?
 Who can use this feature?
 Who can use this server?
 Who can use this sidekick?
+Who can use {appName} and where
 Who can use {appName} in workflows
 Who can use {appName}?
 Who can use {permissionLocalizedDisplayName}?
@@ -36658,7 +36682,7 @@ Work object search: sort changed
 Work objects results threw an error while loading
 Work objects results timed out
 Work on record
-Work out which actions a Replay deck can offer
+Work out where a Replay deck can send someone to connect apps
 Work securely and efficiently
 Work securely with clients or partners
 Work securely with external organizations
@@ -37269,7 +37293,6 @@ You cannot publish with a restricted step in your workflow
 You cannot publish with an invalid step
 You cannot upload more than 10 files.
 You cannot use a canvas that is already bound to a different type of rendering context.
-You changed where this app can be used, and you don\u2019t have permission to manage channels. Keep the requested channels, or ask an admin with that permission to approve this request.
 You chose not to authenticate this app, so no information about this link can be shown.
 You chose not to install this app, so no information about this link can be shown.
 You completed this to-do
@@ -38530,6 +38553,7 @@ Your workspace can\u2019t upload more files
 Your workspace doesn\u2019t let you create channels. Ask an admin, or I can find an existing one.
 Your workspace doesn\u2019t let you do that here. An admin can change it.
 Your workspace has just been upgraded to Slack Enterprise Grid, which makes it simpler for large organizations to work together.
+Your workspace has reached its app limit.
 Your workspace has reached its invitation limit. Once people accept the existing invitations, you\u2019ll be able to send out more.
 Your workspace has reached its limit of pending Slack Connect invitations. Revoke some or wait for them to be accepted, then try again.
 Your workspace is currently on the free version of Slack.

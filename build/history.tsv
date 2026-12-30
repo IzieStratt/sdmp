@@ -1829,6 +1829,7 @@ ai-features	mcp_servers_admin	2026-11-10
 ai-features	mcp_servers_changed	2026-11-10		
 ai-features	mcp_servers_list	2026-11-10		
 ai-features	mcp_servers_settings_modal	2026-11-10		
+ai-features	mcp_servers_unknown	2026-12-30		
 ai-features	mcp_service	2026-12-02		
 ai-features	mcp_service_type	2026-12-02		
 ai-features	mcp_slack_connect_allowlist	2026-11-11		
@@ -3234,6 +3235,10 @@ ai-features	templates_gallery_ai_builder	2026-11-10
 ai-features	texty_mcp_connectors_button	2026-11-10		
 ai-features	texty_skills_button	2026-11-10		
 ai-features	third_party_agent	2026-11-10		
+ai-features	third_party_agents_list	2026-12-30		
+ai-features	third_party_agents_list_row	2026-12-30		
+ai-features	third_party_agents_list_test	2026-12-30		
+ai-features	third_party_agents_list_working	2026-12-30		
 ai-features	third_party_agents_page	2026-12-21		
 ai-features	third_party_agents_section	2026-12-21		
 ai-features	tile_agent_channel_create	2026-11-10		
@@ -5931,7 +5936,7 @@ analytics-events	component: slack_ai_recap_sort_button	2026-11-10
 analytics-events	component: slack_ai_search_nux_banner	2026-11-10	2026-12-15	2026-12-16
 analytics-events	component: slack_ai_translations_bar_menu	2026-11-10		
 analytics-events	component: slack_connect_accept_modal	2026-11-10		
-analytics-events	component: slack_connect_accepted_another_workspace_modal	2026-11-10		
+analytics-events	component: slack_connect_accepted_another_workspace_modal	2026-11-10	2026-12-29	2026-12-30
 analytics-events	component: slack_connect_admin_ctas	2026-11-10		
 analytics-events	component: slack_connect_confirm_trust_modal	2026-11-10		
 analytics-events	component: slack_connect_confirm_workspace_modal	2026-11-10		
@@ -5957,7 +5962,7 @@ analytics-events	component: slack_connect_message_input_suggestion_button	2026-1
 analytics-events	component: slack_connect_message_pane_banner	2026-11-10		
 analytics-events	component: slack_connect_nux_ctas	2026-11-10		
 analytics-events	component: slack_connect_page	2026-11-10		
-analytics-events	component: slack_connect_pending_in_another_workspace_modal	2026-11-10		
+analytics-events	component: slack_connect_pending_in_another_workspace_modal	2026-11-10	2026-12-29	2026-12-30
 analytics-events	component: slack_connect_received_dm_card	2026-11-10		
 analytics-events	component: slack_connect_received_shared_channel_card	2026-11-10		
 analytics-events	component: slack_connect_sidebar_section_badge	2026-11-10		
@@ -7109,7 +7114,7 @@ analytics-events	element: dms_tab_filter-all-button	2026-11-10
 analytics-events	element: dms_tab_filter-external-button	2026-11-10		
 analytics-events	element: dms_tab_filter-internal-button	2026-11-10		
 analytics-events	element: dms_tab_new-message-button	2026-11-10		
-analytics-events	element: do_not_upgrade	2026-11-10		
+analytics-events	element: do_not_upgrade	2026-11-10	2026-12-29	2026-12-30
 analytics-events	element: do_nothing	2026-11-10		
 analytics-events	element: domain_activated	2026-11-10		
 analytics-events	element: domain_propagated	2026-11-10		
@@ -7369,7 +7374,7 @@ analytics-events	element: global_create_menu	2026-11-10
 analytics-events	element: go-back	2026-11-10		
 analytics-events	element: go_to_channel	2026-11-10		
 analytics-events	element: go_to_hub_in_other_workspace	2026-11-10		
-analytics-events	element: go_to_workspace_link	2026-11-10		
+analytics-events	element: go_to_workspace_link	2026-11-10	2026-12-29	2026-12-30
 analytics-events	element: google_contacts_confirm	2026-11-10	2026-11-20	2026-11-20
 analytics-events	element: google_drive_document	2026-11-10		
 analytics-events	element: google_drive_presentation	2026-11-10		
@@ -9343,6 +9348,7 @@ analytics-events	entry_point: record_view	2026-11-10
 analytics-events	entry_point: related-channels-add-or-create-channel-modal	2026-11-10		
 analytics-events	entry_point: reminder	2026-12-05		
 analytics-events	entry_point: remove_zone	2026-11-10		
+analytics-events	entry_point: replay_2026	2026-12-30		
 analytics-events	entry_point: reply	2026-12-05		
 analytics-events	entry_point: reply-bar	2026-11-10		
 analytics-events	entry_point: request_to_purchase_modal	2026-11-10		
@@ -12337,6 +12343,7 @@ api-methods	apps.index.filters.list	2026-10-23
 api-methods	apps.index.list	2026-10-23		
 api-methods	apps.index.search	2026-10-23		
 api-methods	apps.limit	2026-10-19		
+api-methods	apps.managed.customAgents.list	2026-12-30		
 api-methods	apps.manifest.export	2026-10-23		
 api-methods	apps.onboarding.list	2026-10-19		
 api-methods	apps.permissions.internal.add	2026-10-23	2026-12-04	2026-12-05
@@ -14182,6 +14189,7 @@ api-methods-upstream	apps.index.filters.list	2026-11-10
 api-methods-upstream	apps.index.list	2026-11-10		
 api-methods-upstream	apps.index.search	2026-11-10		
 api-methods-upstream	apps.limit	2026-11-10		
+api-methods-upstream	apps.managed.customAgents.list	2026-12-30		
 api-methods-upstream	apps.onboarding.list	2026-11-10		
 api-methods-upstream	apps.permissions.internal.add	2026-11-10	2026-12-04	2026-12-05
 api-methods-upstream	apps.permissions.internal.addScope	2026-11-10	2026-12-04	2026-12-05
@@ -25941,6 +25949,7 @@ components	ComposerDestinationSelectSuggestionButtons	2026-10-23
 components	ComposerDestinationSelectSuggestions	2026-10-23		
 components	ComposerDestinationSelectText	2026-10-23		
 components	ComposerDestinationText	2026-10-23	2026-12-13	2026-12-14
+components	ComposerDock	2026-12-30		
 components	ComposerEditLinkPopover	2026-10-23		
 components	ComposerExpandToggleArea	2026-12-14		
 components	ComposerExpandToggleButton	2026-10-23		
@@ -25964,6 +25973,7 @@ components	ComposerResizeHandle	2026-12-14
 components	ComposerSendingInvitesStatusText	2026-10-23		
 components	ComposerSubheader	2026-10-23		
 components	ComposerSuggestionPlaceholder	2026-10-23		
+components	ComposerSurface	2026-12-30		
 components	ComposerTabHint	2026-10-23		
 components	ComprehensibleInviteList	2026-10-23		
 components	ComprehensibleInviteListExternalLimited	2026-10-23		
@@ -36139,10 +36149,12 @@ components	WfbAiStepToolsRailTabDot	2026-10-23	2026-11-07	2026-11-07
 components	WfbPreviewBlocks	2026-10-23		
 components	WhereChannelFields	2026-12-14		
 components	WhereEditorNote	2026-12-14		
+components	WhereFields	2026-12-30		
 components	WhereRow	2026-12-14		
 components	WhereSummary	2026-12-14		
 components	WhoCanManageRadio	2026-10-23		
 components	WhoEntityFields	2026-12-14		
+components	WhoFields	2026-12-30		
 components	WhoRow	2026-12-14		
 components	WhyWarning	2026-12-14	2026-12-14	2026-12-15
 components	WidgetBlock	2026-10-23		
@@ -36202,6 +36214,8 @@ components	WithTextTruncation	2026-10-23
 components	WithTooltip	2026-10-23		
 components	WithheldTopicItem	2026-12-15		
 components	WizardModal	2026-10-23		
+components	WizardModalInner	2026-12-30		
+components	WizardModalPopoutButton	2026-12-30		
 components	WizardSpeedBump	2026-10-23		
 components	WoodpeckerRedirectBanner	2026-10-23		
 components	WorkObjectAskSlackbotButton	2026-10-23		
@@ -47669,6 +47683,7 @@ errors	rename_channel	2026-10-23
 errors	rename_channel_from_setup_tour	2026-11-06		
 errors	rename_channel_modal_icon_emoji	2026-12-11		
 errors	rename_team_modal	2026-10-21		
+errors	replay_deck_actions	2026-12-30		
 errors	report_trace	2026-10-23		
 errors	request_failed	2026-10-21		
 errors	request_limit	2026-11-05		
@@ -48253,7 +48268,7 @@ experiments	app_acl_aaa_rule	2026-10-23
 experiments	app_acl_channel_restriction_feature	2026-10-23		
 experiments	app_acl_exclude_member_entities	2026-10-23		
 experiments	app_acl_picker_admin_channel_lookup	2026-10-23		
-experiments	app_acls_manage_admin_channel_restrictions	2026-10-27		
+experiments	app_acls_manage_admin_channel_restrictions	2026-10-27	2026-12-29	2026-12-30
 experiments	app_channel_tabs	2026-10-23	2026-11-12	2026-11-12
 experiments	app_context	2026-10-23	2026-11-14	2026-11-14
 experiments	app_dynamic_autocomplete	2026-10-23		
@@ -48911,7 +48926,7 @@ experiments	huddles_screen_picker_app_groups	2026-11-06
 experiments	huddles_screenshare_frame_nudge	2026-12-18		
 experiments	huddles_screenshare_max_width	2026-10-23	2026-10-29	2026-10-29
 experiments	huddles_screenshare_min_frame_rate	2026-12-10	2026-12-14	2026-12-15
-experiments	huddles_screenshare_permission_refresh	2026-10-23		
+experiments	huddles_screenshare_permission_refresh	2026-10-23	2026-12-29	2026-12-30
 experiments	huddles_screenshare_popout	2026-10-23		
 experiments	huddles_screenshare_restrict_own_audio	2026-12-16		
 experiments	huddles_screenshare_share_audio	2026-10-23		
@@ -50293,7 +50308,7 @@ experiments-upstream	animated_text_streaming_agentforce: on	2026-11-10	2026-11-1
 experiments-upstream	app_acl_channel_restriction_feature: on	2026-11-10		
 experiments-upstream	app_acl_exclude_member_entities: on	2026-11-10		
 experiments-upstream	app_acl_picker_admin_channel_lookup: on	2026-11-10		
-experiments-upstream	app_acls_manage_admin_channel_restrictions: on	2026-11-10		
+experiments-upstream	app_acls_manage_admin_channel_restrictions: on	2026-11-10	2026-12-29	2026-12-30
 experiments-upstream	app_channel_tabs: on	2026-11-10	2026-11-12	2026-11-12
 experiments-upstream	app_context: on	2026-11-10	2026-11-14	2026-11-14
 experiments-upstream	app_dynamic_autocomplete: on	2026-11-10		
@@ -50314,7 +50329,7 @@ experiments-upstream	app_update_button_mcp_connect: on	2026-11-13
 experiments-upstream	appapprovals_activation_metrics_logging: on	2026-11-14		
 experiments-upstream	approvals_in_todos: on	2026-11-10		
 experiments-upstream	apps_connection_status: on	2026-11-10		
-experiments-upstream	apps_connection_status_unfinished_connect_translations: on	2026-11-20		
+experiments-upstream	apps_connection_status_unfinished_connect_translations: on	2026-11-20	2026-12-29	2026-12-30
 experiments-upstream	apps_store_isolate_other_org_installs: on	2026-11-10		
 experiments-upstream	apps_trial_banner_nux_order_last_day: on	2026-11-20		
 experiments-upstream	aria_application_usage: on	2026-11-10		
@@ -50911,7 +50926,7 @@ experiments-upstream	huddles_sales_effects: on	2026-11-10
 experiments-upstream	huddles_screen_picker_app_groups: on	2026-11-10		
 experiments-upstream	huddles_screenshare_frame_nudge: on	2026-12-18		
 experiments-upstream	huddles_screenshare_min_frame_rate: on	2026-12-10	2026-12-14	2026-12-15
-experiments-upstream	huddles_screenshare_permission_refresh: on	2026-11-10		
+experiments-upstream	huddles_screenshare_permission_refresh: on	2026-11-10	2026-12-29	2026-12-30
 experiments-upstream	huddles_screenshare_popout: on	2026-11-10		
 experiments-upstream	huddles_screenshare_restrict_own_audio: on	2026-12-16		
 experiments-upstream	huddles_screenshare_share_audio: on	2026-11-10		
@@ -53523,7 +53538,7 @@ key-bindings	down	2026-11-10
 key-bindings	down | shift+down	2026-11-10		
 key-bindings	end	2026-11-10		
 key-bindings	enter	2026-11-10		
-key-bindings	escape	2026-11-10		
+key-bindings	escape	2026-11-10	2026-12-29	2026-12-30
 key-bindings	f	2026-11-10		
 key-bindings	f1	2026-11-10		
 key-bindings	f7	2026-11-10		
@@ -53635,7 +53650,7 @@ key-bindings	shift+pageup	2026-11-10
 key-bindings	shift+tab	2026-11-10		
 key-bindings	space	2026-11-10		
 key-bindings	tab	2026-11-10		
-key-bindings	tab | shift+tab	2026-11-10		
+key-bindings	tab | shift+tab	2026-11-10	2026-12-29	2026-12-30
 key-bindings	u	2026-11-10		
 key-bindings	up	2026-11-10		
 key-bindings	up | down	2026-11-10		
@@ -68314,6 +68329,7 @@ redux	unknown:fetchViewerUnfurlPreview	2026-12-14
 redux	unknown:fetchWifIntegrations	2026-12-16	2026-12-17	2026-12-17
 redux	unknown:fileSearchSortChanged	2026-12-14		
 redux	unknown:findTaskForReport	2026-12-14		
+redux	unknown:findWhereToConnectApps	2026-12-30		
 redux	unknown:finishChannelPreviewRequestAction	2026-12-14		
 redux	unknown:finishWikiPerKind	2026-12-14	2026-12-18	2026-12-18
 redux	unknown:flushDelayedMark	2026-12-14		
@@ -69628,7 +69644,7 @@ shortcuts	ctrl+z	2026-10-23
 shortcuts	down	2026-10-21		
 shortcuts	enter	2026-10-21		
 shortcuts	esc	2026-10-21		
-shortcuts	escape	2026-10-21		
+shortcuts	escape	2026-10-21	2026-12-29	2026-12-30
 shortcuts	left	2026-10-21		
 shortcuts	mod+,	2026-10-23		
 shortcuts	mod+.	2026-10-23		

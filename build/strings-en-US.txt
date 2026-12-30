@@ -3689,6 +3689,7 @@ auth_provider_block.04f5713: {provider_name}: Disconnected
 auth_provider_block.1dcf84d: {provider_name}: loading…
 auth_provider_block.283354a: More options for {provider_name}
 auth_provider_block.3107a14: {provider_name}: {action}…
+auth_provider_block.4efc1c3: {provider_name}: Not connected yet. Try again.
 auth_provider_block.5194e17: {provider_name}: Connected
 auth_provider_block.636c7b9: {provider_name}: Connection failed. Please try again.
 auth_provider_block.8d2e46b: Not connected yet. Try again.
@@ -4667,6 +4668,7 @@ channel-email-addresses.1ac9085: Email address copied to clipboard.
 channel-email-addresses.1ff1fc8: Channel Email Crop
 channel-email-addresses.2fd9076: Image file
 channel-email-addresses.37f90ee: Email address revoked
+channel-email-addresses.3f773ec: Icon select
 channel-email-addresses.45c9322: Now that you have set an email address for {channelDisplayName}, would you like me to share it with everyone else in this channel? They’ll see it along with some brief instructions for how to use it.
 channel-email-addresses.48faa2a: Sorry! Something went wrong. Please try again.
 channel-email-addresses.49e26d9: Preview Image
@@ -8378,8 +8380,6 @@ contextual_help.c8a4874: Got It
 contextual_help.d2b7376: F6
 contextual_help.f39b8ff: {ctrlKey}+{f6Key}
 conversations_archive.2aac3a4: Channel archive suggestion
-conversations_leave_recommendations_api.6eb8af0: Your list looks fresh! <clap></clap>
-conversations_leave_recommendations_api.8f0c948: No new recommendations right now, but check back later for updates.
 countries.00f33fc: Antarctica
 countries.027a12c: Belarus
 countries.027ed37: Bermuda
@@ -9348,10 +9348,30 @@ current_status.fc05e0e: celebrate
 current_status.fc6428a: dnd
 current_status.ff274b1: haircut
 current_status.ffbaf58: video
+custom_agents.09fef5d: Failed
+custom_agents.0a1ea52: Waiting for approval
 custom_agents.0d7d3eb: Custom agents
+custom_agents.20f8758: Loading your custom agents
+custom_agents.24094a3: Setting up its test channel…
+custom_agents.25430cf: An admin needs to approve it before you can test it.
+custom_agents.38e9094: Test {agentName} in its test channel
+custom_agents.43b04b7: An admin didn’t approve it.
+custom_agents.4e5ea00: An admin needs to install it.
 custom_agents.4f56b77: Agents you make with partners like Vercel show up here.
 custom_agents.5ce01b0: Custom agents aren’t available
+custom_agents.640ab2b: Test
+custom_agents.71bd8bc: Couldn’t load your custom agents
+custom_agents.7cc766c: Building…
+custom_agents.82f24a4: Building it took too long.
+custom_agents.8534705: Test channel failed
 custom_agents.b3b3a49: No custom agents yet
+custom_agents.cef2fe0: Try Again
+custom_agents.d0dfa23: Ready to test
+custom_agents.d1b4ec4: Your workspace has reached its app limit.
+custom_agents.d5bbe4e: Its connection to the partner was revoked.
+custom_agents.e230568: Something went wrong while building it.
+custom_agents.e6aeceb: Slack couldn’t set up its test channel.
+custom_agents.f261ff7: Status unavailable
 custom_emoji_list.08f4b30: Add emoji to your organization
 custom_emoji_list.10557f5: Remove Pack
 custom_emoji_list.159031e: Upload Image
@@ -17777,9 +17797,7 @@ fullscreen_modal.9ce3bd4: OK
 fullscreen_modal.abb761d: esc
 fullscreen_modal.bbfa773: Close
 gantry_boot_fallback_views.34b1507: Reload Slack
-general.095a6ce: ”
 general.1758356: or
-general.54a985b: “
 general.cffa50a: and
 generic_dialog.04a2122: Confirm
 generic_dialog.08b0290: Your work won’t be saved — are you sure you want to close?
@@ -20183,6 +20201,7 @@ introductions.700ced1: This invite simply disappears, as if nothing ever happene
 introductions.71b4899: Block Invitations
 introductions.77dfd21: Cancel
 introductions.7b52603: What would you like to do?
+introductions.7cc6589: handshake
 introductions.907db67: Ignore this invitation
 introductions.964b706: {imMember}{maybeImMemberEmail} won’t be notified you’ve done this. If you change your mind, you can search for their name to start the conversation.
 introductions.ab36156: You’ll no longer receive Slack Connect invitations sent from {imMember}.
@@ -21977,6 +21996,7 @@ meetings.6f3b15f: Join Meeting
 megaphone_journey_internal_dummy.1703068: Dummy journey
 megaphone_journey_internal_dummy.1d6c4e1: Dummy journey tip, day {day}
 megaphone_journey_internal_dummy.2c4e947: Step {step}, day {day}. This is the only page of your walkthrough; close it to finish.
+megaphone_journey_internal_dummy.4f22008: Dummy coachmark
 megaphone_journey_internal_dummy.8787649: Dummy journey nudge, day {day}
 megaphone_journey_internal_dummy.a7497d2: Dummy journey: {daysLeft, plural, =1 {# day left} other {# days left}}
 megaphone_journey_internal_dummy.bc98198: Next
@@ -25327,6 +25347,7 @@ pages_account.8375f5c: Protect your account
 pages_account.b1e5359: Not Now
 pages_account.d4867fb: Review Emails
 pages_account.f053bce: You signed in with your backup email. Review your primary and backup email now.
+pages_downloads.0f38ad6: Download the Slack desktop app
 pages_downloads.23aa0c6: Problems downloading? <a>Try again</a>
 pages_downloads.26d9c28: Windows
 pages_downloads.27fe7f5: With the Slack desktop app, your team is easier to find — no need to juggle browser tabs.
@@ -26504,6 +26525,7 @@ promotions.5c8bcbc: Take control of how your data is used on mobile devices with
 promotions.5cc710a: Easily create workflows with natural language prompts.
 promotions.5ebf9b2: Keep a record of team achievements
 promotions.61527d0: Get {discountPercent}% Off Slack {plan}
+promotions.61bb8d2: back
 promotions.626cdd1: Customizable security settings and user roles
 promotions.62eef82: Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.
 promotions.63f3ab9: Get a comprehensive summary of your meetings complete with a transcript, key takeaways, and action items.
@@ -27747,6 +27769,7 @@ referral_welcome_modal.baeb154: Get answers from your team’s conversations and
 referral_welcome_modal.c5bccc1: Your team now has access to advanced AI and other premium features, through your {partnerName} partnership discount.
 refreshed_header.3cd1f50: New to Slack?
 refreshed_header.3f4f547: Create an account
+refreshed_header.430b38b: Slack
 refreshed_header.5eaf09a: Sign in to another account
 refreshed_header.b8cc542: New to Slack’s Developer Program?
 refreshed_header.c2d7919: Missing something?
@@ -28677,7 +28700,6 @@ search.49898c3: To leave this channel, you’ll need to switch to the {channelTe
 search.498b3d8: Another workspace
 search.499a81d: {title}, selected
 search.4a0447d: Agent conversations
-search.4a63147: Search external connections
 search.4a6971a: Hide from sidebar
 search.4a7f6f5: Connect app
 search.4b1e950: Connectors
@@ -28855,6 +28877,7 @@ search.7215c51: Could we ask you a few quick questions about your most recent na
 search.721b52d: Search invitations
 search.723196d: Direct messages with your team
 search.7235700: Sorted by
+search.7239f09: {roomName} with {channelName}
 search.724b62a: Your search experience
 search.7259f0a: File id: {fileId}
 search.728a88f: Delete the search query {query} from your query history
@@ -28963,7 +28986,6 @@ search.8a4c571: Search across people, channels, files, workflows, and more
 search.8af5dea: Build with Slackbot
 search.8bfb162: Slackbot didn’t find an answer. You can ask Slackbot in the message box.
 search.8c20da9: We’re giving you a free peek into the power of Business+. Ask a question to get started.
-search.8c47c42:  — Search
 search.8c61b2e: Recent agents & tools
 search.8c85c11: PDFs
 search.8c9111d: , deactivated
@@ -29106,7 +29128,6 @@ search.ab3ccc8: people
 search.ab538ef: You replied
 search.ab7f431: Can’t leave
 search.abd3e82: You made it
-search.abea65a: Search messages
 search.ac1fe62: No matches in this channel
 search.ac26a7a: Translation
 search.ac6bdcf: Recently edited workflows
@@ -29464,6 +29485,7 @@ search.fc52535: Ask Slackbot:
 search.fc762b5: Ctrl Click
 search.fc7f864: Direct message
 search.fcb367b: Search in channel
+search.fcccd96: {roomName} in {channelName}
 search.fcfd453: All workflows & tasks
 search.fd316b7: Recently viewed
 search.fd70341: In {count, plural, =1 {{count} place} other {{count} places}}
@@ -29550,6 +29572,7 @@ setup_page.0c77aee: Media
 setup_page.0c87fcf: Your workspace is ready to go! :sparkles:
 setup_page.0cebb89: Copy Invite Link
 setup_page.0cf1da7: Enter email addresses, Example: {email1}, {email2}
+setup_page.0e8e35d: DMs
 setup_page.0ff7c5a: You can’t invite yourself
 setup_page.10edcb1: No matches found - Try using their email instead
 setup_page.13d2cd4: You’ve accepted this invite from {invitingMember}! To keep things secure, admins from {invitingTeam} need to approve it before you’re added to <strong>{channelName}</strong>.
@@ -30364,6 +30387,7 @@ shared_channel_invites.62c30ad: Shared channels are one of the many features you
 shared_channel_invites.6709cad: Your admins have disabled Slack Connect channels in {workspaceName}. To change this, you’ll need to talk to them.
 shared_channel_invites.6a6a3b4: You’ll need to ask to join this channel
 shared_channel_invites.6bce552: To join this channel, you need permission to create a private one. <learn-more-link>Ask an admin for help</learn-more-link>.
+shared_channel_invites.6bce552: }:Object.fromEntries(Object.entries(e).map(([e,t])=>[e,replaceUsers(t)])):e;return e?.map(e=>"rich_text"===e.type?replaceUsers(e):e)}let Oo=(0,tC.Ay)("Nudge a sent channel message that asks people to find a time to meet",async(e,t,{channelId:a,message:n})=>{try{if(!(0,oY.tG)(t())&&!(0,oY.kJ)(t())||n.thread_ts&&n.thread_ts!==n.ts&&!(0,c1.SM)(n))return;let s=t();if(!(0,Oi.E)(s,{id:a}).length)return;let r=(0,On.ax)(s,withUserMentionsAsIds(n.blocks),{linkFormat:"prefer_url"});if(!hasFindTimeAsk(r))return;let i=(0,oY.tG)(s),countOutcome=e=>{i||(0,gT.Cy)({getState:t}).count(
 shared_channel_invites.6c8c81c: Slack Connect is a paid feature, so your team needs to upgrade in order for you to accept this invitation. Contact an admin for help.
 shared_channel_invites.76ef109: Something went wrong. You might want to try <restart-link>restarting the app</restart-link>.
 shared_channel_invites.826e68f: Already accepted
@@ -30826,7 +30850,6 @@ shortcuts_speedbump.77dfd21: Cancel
 shortcuts_speedbump.817d879: Select workspace to run slash command
 shortcuts_speedbump.a77bce4: Run Slash Command
 sidebar-sweeper-archive-channels.8297bb1: Got it!
-sidebar-sweeper-archive-channels.c4dade8: We’ll let you know when the cleanup’s complete.
 sidebar-sweeper-leave-channels.37cd170: There was a little hiccup while leaving some channels. <a>Try again</a>
 sidebar-sweeper-leave-channels.6e26ebb: 45 days
 sidebar-sweeper-leave-channels.6f1b7d6: {monthsAgo} months
@@ -30841,8 +30864,6 @@ sidebar-sweeper-leave-channels.f52f8f2: Choose to tidy up anytime. <a>See more s
 sidebar-sweeper-leave-channels.f6443e9: Oops!
 sidebar_sweeper.03cb728: Leave and Finish
 sidebar_sweeper.04a2122: Confirm
-sidebar_sweeper.052a026: Don’t mute
-sidebar_sweeper.16d8bc9: {channelName} was selected for both leaving and archiving, so it will only be archived.
 sidebar_sweeper.17b8c92: Leave channels
 sidebar_sweeper.2040c1d: <strong>You are leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.</strong> Just a heads up that to rejoin these channels you’ll need to be invited again
 sidebar_sweeper.2621c6f: Archive
@@ -30850,14 +30871,11 @@ sidebar_sweeper.2a30808: {memberCount, plural, =1{# member} other {# members}}
 sidebar_sweeper.2e02623: Continue
 sidebar_sweeper.333252a: Archive channels
 sidebar_sweeper.3da4745: Skip
-sidebar_sweeper.4298887: {channelCount, plural, =1{# channel to archive} other {# channels to archive}}
 sidebar_sweeper.43d657e: Leave inactive channels animation
 sidebar_sweeper.44075ab: That means…
 sidebar_sweeper.4cecd94: Last active over {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.55a1da8: Mute Channels
 sidebar_sweeper.56e2f5d: Later
-sidebar_sweeper.59bd416: Don’t leave
-sidebar_sweeper.5b89feb: No changes to review
 sidebar_sweeper.5efcf00: Archive channels first — leaving channels is up next.
 sidebar_sweeper.64e1c28: Archive and Finish
 sidebar_sweeper.657af25: You added {numOfVip, plural, =1 {# person} other {# people}} to VIP
@@ -30865,44 +30883,31 @@ sidebar_sweeper.687be00: Organize my sidebar
 sidebar_sweeper.6d0cd7e: Heads up: to rejoin, you’ll need to be invited back.
 sidebar_sweeper.6f1b7d6: {monthsAgo} months
 sidebar_sweeper.77dfd21: Cancel
-sidebar_sweeper.7a175b4: This channel was selected for both leaving and archiving, so it will only be archived.
-sidebar_sweeper.7abbafc: Don’t archive
 sidebar_sweeper.7c590ea: No one will be able to send new messages.
 sidebar_sweeper.7e3520a: Leave
 sidebar_sweeper.8297bb1: Got it!
 sidebar_sweeper.83ee3c5: Leave Channels
-sidebar_sweeper.854b4d4: Remove {channelName} from channels to mute
 sidebar_sweeper.86040a0: Step {stepNumber} of {totalSteps}
-sidebar_sweeper.8622b87: Ask Slackbot to organize your sidebar
 sidebar_sweeper.8f609b7: Mute channels
 sidebar_sweeper.9055ccb: Tidy Up
 sidebar_sweeper.9ce3bd4: OK
 sidebar_sweeper.9cf25ad: Archive Channels
 sidebar_sweeper.a2a8a8e: Remind Me Later
-sidebar_sweeper.a708eed: This channel was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.a7b5c3a: Last viewed {monthsAgo, plural, =1{# month} other {# months}} ago
 sidebar_sweeper.a92043f: External members will be removed, but still have access to the chat history.
 sidebar_sweeper.ad6e27a: Contents stay searchable, and channels can be unarchived at any time.
-sidebar_sweeper.ae1c1ce: You haven’t selected any channels to leave or archive this time. Your sidebar will remain as is.
 sidebar_sweeper.b0559ff: ✨ You have some channels you haven’t visited in a while, ready to clean them up? ✨
 sidebar_sweeper.b52b36b: Back
 sidebar_sweeper.b74bdee: Finish
 sidebar_sweeper.bbfa773: Close
-sidebar_sweeper.bccdef2: {channelCount, plural, =1{# channel} other {# channels}} to archive for everyone
-sidebar_sweeper.c007f48: Remove {channelName} from channels to archive
 sidebar_sweeper.c3002dd: You’re archiving {archiveCount, plural, =1 {# channel} other {# channels}} and leaving {privateLeaveCount, plural, =1 {# private channel} other {# private channels}}.
 sidebar_sweeper.c8a4874: Got It
 sidebar_sweeper.d2e31f2: Review your changes
 sidebar_sweeper.d532d52: Archive inactive channels
-sidebar_sweeper.dd1a05b: You’re almost done — a less cluttered sidebar awaits.
 sidebar_sweeper.f1a7175: Last active {monthsAgo, plural, =1{# month} other {# months}} ago · {memberCount, plural, =1{# member} other {# members}}
-sidebar_sweeper.f4ced48: {channelCount, plural, =1{# channel to leave} other {# channels to leave}}
-sidebar_sweeper.f5e5d23: Remove {channelName} from channels to leave
-sidebar_sweeper.f73809f: {channelName} was selected for both muting and archiving, so it will only be archived.
 sidebar_sweeper.f9141b5: You’re leaving {channelCount, plural, =1 {# private channel} other {# private channels}}.
 sidebar_sweeper.fa58738: Clean up your sidebar
 sidebar_sweeper.fc191e3: This section will now show unread messages and mentions from <strong>{names}</strong>.
-sidebar_sweeper.fc86c47: {channelCount, plural, =1{# channel to mute} other {# channels to mute}}
 sidebar_sweeper_mute_channels.139f0cb: You’ve muted {channelCount, plural, =1{# channel} other {# channels}}! <a>Undo</a>
 sidebar_sweeper_mute_channels.87a765c: Reverting those changes
 sidebar_sweeper_mute_channels.a707b2e: We’ve unmuted {channelCount, plural, =1{# channel} other {# channels}}. <a>See more suggestions</a>
@@ -34678,7 +34683,6 @@ slackbot-home.0004651: Any decisions?
 slackbot-home.0217856: No meetings
 slackbot-home.03bedbf: Draft emails in your own voice
 slackbot-home.043d199: Get the most out of Slack
-slackbot-home.0451e38: Catch me up on {channelName} before my meeting {meetingTitle}
 slackbot-home.05dffc0: Catch me up on what changed in this canvas since I last viewed it
 slackbot-home.060597f: Describe how you want your sidebar to look
 slackbot-home.0997b9a: Give me the vibe of this channel: key topics, tone, and anything unresolved
@@ -34686,7 +34690,6 @@ slackbot-home.09bf3cb: Draft a meeting invite
 slackbot-home.0bf888d: Anything unanswered?
 slackbot-home.0c21989: In {channelName}
 slackbot-home.1004020: Stop using this canvas as context
-slackbot-home.102c1c6: Asked in {channelName} · I’ll draft it for you
 slackbot-home.10a24ce: What’s in my sidebar?
 slackbot-home.1106768: Set up a workflow in seconds
 slackbot-home.1174433: Untitled meeting
@@ -34702,10 +34705,8 @@ slackbot-home.2310131: Retrying…
 slackbot-home.246ea29: Your favorite coworker is ready!
 slackbot-home.26464be: See how people communicate here
 slackbot-home.27e90df: at
-slackbot-home.2c814fd: Prep for {meetingTitle}
 slackbot-home.2ea4229: Your day, summarized in seconds
 slackbot-home.2f50c3e: Set up Slack {preposition, select, for {for} other {to}} {useCase}
-slackbot-home.2fad9c4: {meetingTitle} in {minutes, plural, other {# min}}
 slackbot-home.305c538: With a fresh set of tools, Slackbot now has a dedicated page where you can dig into more complex work.
 slackbot-home.30f7a1e: Is there anything in this channel that needs my attention or reply?
 slackbot-home.311f0a5: Build a dashboard in minutes
@@ -34772,7 +34773,6 @@ slackbot-home.90a7c45: Help me draft a meeting invite
 slackbot-home.90e40d5: Get started
 slackbot-home.957fe4e: Reading your {label} messages
 slackbot-home.96402f0: Stop using this file as context
-slackbot-home.9853d0b: Starts in {minutes, plural, other {# min}} · agenda and who’s attending
 slackbot-home.985612b: Show full calendar
 slackbot-home.9884ae2: Stop using your conversation with {label} as context
 slackbot-home.9af8429: Summarize this list
@@ -34796,7 +34796,6 @@ slackbot-home.b68899f: Loading calendar
 slackbot-home.b90b3ae: Help me write a follow-up for my last meeting
 slackbot-home.ba5b467: Hey, {firstName} — Slackbot skills are here.
 slackbot-home.babd626: What should I do next?
-slackbot-home.bec5a5d: Catch up on {channelName} before you join.
 slackbot-home.bf49bb2: + {count} More
 slackbot-home.bf8499e: Anything for me?
 slackbot-home.bf93215: Summarize any decisions or open questions in this group conversation
@@ -37614,7 +37613,6 @@ team.a1e34f9: More actions
 team.a8f5121: Slack and Salesforce are disconnected. Contact a Slack admin for help.
 team.a9414b4: Edit Settings
 team.ac6b1e7: Multi-Channel Guests see a partial directory and can only access messages and files from selected channels.
-team.ac78403: Not installed in #{channelName}
 team.b31e9fc: {channelMemberCount, plural, =1 {# person} other {# people}} in this channel
 team.b3a4c2e: Edit Header Section
 team.b3dd46b: A place for important notifications
@@ -38576,7 +38574,6 @@ trials.1f9c9c4: Highlights
 trials.20e5427: Trial tasks
 trials.22c637a: Start Free Trial
 trials.230b85f: Group meetings with instant notes
-trials.248cbe7: Something went wrong. Try again later.
 trials.24de936: Upgrade to Pro
 trials.2710146: Do more with Slack Pro
 trials.284775a: This is a paid feature, available with your free trial
@@ -41808,6 +41805,7 @@ workflow_preview.59db474: Starts from a button
 workflow_preview.b52b36b: Back
 workflow_preview.f1fbb2b: Preview
 workflow_step_entity.9534c5c: Additional context:
+workflow_template_preview.584654d: Message Preview
 workflow_template_preview.7f47769: workflow icon
 workflow_template_preview.887f895: This is just a preview
 workflow_template_preview.b52b36b: Back
@@ -41863,7 +41861,6 @@ workspace_apps_manage.05ca0fa: Slack drafted this from the API’s description. 
 workspace_apps_manage.05df3c8: Slack sent the earlier messages with a follow-up
 workspace_apps_manage.0678063: The identity URL must be a valid HTTPS URL on the same domain as the authorization URL.
 workspace_apps_manage.06b3003: If the agent answers {statuses} because the session ran out, Slack starts a new one and sends the message again.
-workspace_apps_manage.07f9de1: After you approve, you can choose who can use {appName}.
 workspace_apps_manage.07fd81c: Agent URLs
 workspace_apps_manage.081b3b5: Next, choose how Slack signs in, and Slack checks again.
 workspace_apps_manage.081f97d: Security & compliance
@@ -41890,7 +41887,6 @@ workspace_apps_manage.0e8328c: You can try this agent, but only an admin can add
 workspace_apps_manage.0e9111a: Check URL
 workspace_apps_manage.0e912e6: That URL isn’t valid. Check it and try again.
 workspace_apps_manage.0efd4d4: Any other API, like a custom chat endpoint. You describe it in a later step.
-workspace_apps_manage.0f3e808: Specific channels
 workspace_apps_manage.0f4bcb1: Paste the Agent card URL to connect it. <a>Learn about A2A agent.</a>
 workspace_apps_manage.1007c4f: Redirect URL
 workspace_apps_manage.1076935: Deny {connectorName} for workflows
@@ -41913,7 +41909,6 @@ workspace_apps_manage.161ba97: Starts each conversation with
 workspace_apps_manage.1631340: Key saved
 workspace_apps_manage.1645ea9: Slack hasn’t seen this agent reply yet. Add it anyway?
 workspace_apps_manage.16830b7: New key or token
-workspace_apps_manage.16f251e: {appName} wasn’t added to Slack. People can request it again.
 workspace_apps_manage.171447c: e.g. X-API-Key
 workspace_apps_manage.179c292: e.g. https://agents.acme.ai/.well-known/agent-card.json
 workspace_apps_manage.17c3430: Slack reads the reply once the agent answers
@@ -41930,7 +41925,6 @@ workspace_apps_manage.1b75c17: New client secret
 workspace_apps_manage.1bc3656: Replace Client Secret
 workspace_apps_manage.1c08dde: Slack couldn’t read this agent’s saved key. Go back to Sign in to replace it.
 workspace_apps_manage.1c6674d: Reads
-workspace_apps_manage.1c6fdb2: Couldn’t load this app’s access.
 workspace_apps_manage.1c77974: It publishes how Slack should talk to it.
 workspace_apps_manage.1d5ae57: Enter a docs link with no port, or with port 443 or 8443.
 workspace_apps_manage.1db6eae: Couldn’t load this request.
@@ -41941,12 +41935,10 @@ workspace_apps_manage.1eb04a3: Dynamic client registration
 workspace_apps_manage.1ec5eb5: Choose another way to sign in, or ask an admin to add this agent.
 workspace_apps_manage.205b456: Workspaces
 workspace_apps_manage.20a4b2f: Something went wrong and {appName} wasn’t approved. Your selections are still here. Try again in a few minutes.
-workspace_apps_manage.20ab15d: Allow {scope} on behalf of a user
 workspace_apps_manage.212887e: Only you can message or mention it, and you sign in to it with your own account.
 workspace_apps_manage.214c77e: Connect over A2A
 workspace_apps_manage.215f889: Something in this request isn’t valid, so it can’t be approved or denied. Cancel the request instead.
 workspace_apps_manage.2162fc3: Can’t reach an agent at this URL. Check the URL and try again.
-workspace_apps_manage.224a33e: Slack couldn’t create the auto-install rule. You can set it up in automated app approval rules.
 workspace_apps_manage.226f5b1: Only you can message or mention it. It signs in with the key you entered.
 workspace_apps_manage.23063b5: Replace key for {name}
 workspace_apps_manage.2313814: This workspace has reached its app limit, so this agent can’t be added until an app is removed.
@@ -41955,8 +41947,6 @@ workspace_apps_manage.239d1c1: Your unsaved changes will be lost.
 workspace_apps_manage.23b73ff: Didn’t reach the agent
 workspace_apps_manage.23e2b49: Most model servers and AI gateways offer this kind of API.
 workspace_apps_manage.24c3924: Remove {host}
-workspace_apps_manage.24ca33d: Slack couldn’t create the rule for trusted agent hosts. You can set it up in automated app approval rules.
-workspace_apps_manage.251c7e8: Verified by Slack
 workspace_apps_manage.25447e4: The request sends the earlier messages with {messages}. To send only the new message, replace it with {message} under Advanced.
 workspace_apps_manage.256ad78: Can’t cancel this request.
 workspace_apps_manage.264e082: This URL doesn’t point to a valid Agent Card. Check the URL and try again.
@@ -41964,7 +41954,6 @@ workspace_apps_manage.2675884: Couldn’t preview this agent card. Try again.
 workspace_apps_manage.26e7286: Couldn’t load this app’s channels. Close this and try again.
 workspace_apps_manage.26fb03f: Approving…
 workspace_apps_manage.270fb97: Sends messages to
-workspace_apps_manage.2716611: We couldn’t load who can use it in workflows.
 workspace_apps_manage.27861cd: This agent’s reply to the first message in the requester’s latest successful test:
 workspace_apps_manage.27f4a61: Salesforce (each user connects their own account)
 workspace_apps_manage.281a695: Setup steps
@@ -41984,7 +41973,6 @@ workspace_apps_manage.2d750dd: Specific people
 workspace_apps_manage.2e02623: Continue
 workspace_apps_manage.2e67836: Advanced: edit as JSON
 workspace_apps_manage.2e8ba77: The agent answered with an error. Check Details to see what it said.
-workspace_apps_manage.2f4cbcb: Request denied
 workspace_apps_manage.2f81a22: Access
 workspace_apps_manage.2faf7d2: This host is already on the list.
 workspace_apps_manage.2fbf605: Slack AI is reading what the agent sent back.
@@ -42000,7 +41988,6 @@ workspace_apps_manage.3199b82: None (public)
 workspace_apps_manage.31b6d03: Deny Request
 workspace_apps_manage.31f6dfc: The request doesn’t include the earlier messages yet. Add {history} to it under Advanced, or choose “Slack sends only the new message” under Remembers.
 workspace_apps_manage.32512d3: Send a message to check that Slack reaches the agent
-workspace_apps_manage.339e092: Loading steps
 workspace_apps_manage.33d371b: This URL doesn’t point to a valid agent card. Check the URL and try again.
 workspace_apps_manage.341433f: API style
 workspace_apps_manage.34ac019: Try It First
@@ -42114,7 +42101,6 @@ workspace_apps_manage.5a3d379: Key refused
 workspace_apps_manage.5a4b2f5: Restarted an expired session
 workspace_apps_manage.5b3460f: This workspace doesn’t allow this agent.
 workspace_apps_manage.5b40d58: Check the details and save
-workspace_apps_manage.5bf64a2: Filter permissions
 workspace_apps_manage.5c177ee: Agent URL
 workspace_apps_manage.5c27006: Sending your request…
 workspace_apps_manage.5c3638b: This connector is built by Slack, so it can only be denied for the whole organization. Nothing was denied. Ask an org admin to deny it.
@@ -42122,7 +42108,6 @@ workspace_apps_manage.5ce2e6f: Agent
 workspace_apps_manage.5d05f35: Change where the key goes
 workspace_apps_manage.5d3026e: Each person signs in the first time they use the agent. To try it now, paste an access token. It isn’t saved.
 workspace_apps_manage.5e078e1: Signs in
-workspace_apps_manage.5ec3e03: {appName} is approved for {targetName}
 workspace_apps_manage.5fb2b89: Slack sends messages to this URL. To connect to the agent at another domain, remove it and add it again.
 workspace_apps_manage.5fd80cf: Didn’t get a session ID back
 workspace_apps_manage.5fda0fc: Slack AI changed the setup
@@ -42167,7 +42152,6 @@ workspace_apps_manage.6eae048: Name the agent and add it
 workspace_apps_manage.6f02957: To check them now, paste an access token under Try the agent.
 workspace_apps_manage.6f5d90a: This app can’t be approved because it’s restricted for your whole organization. To approve it, remove the restriction from your organization’s settings, or ask an org admin.
 workspace_apps_manage.6f666c8: Test conversation
-workspace_apps_manage.701ecbe: Reviewed before listing on the Slack Marketplace
 workspace_apps_manage.709a232: Name
 workspace_apps_manage.719ea39: Clear
 workspace_apps_manage.72328d9: Enter the URL Slack gets a token from.
@@ -42183,19 +42167,16 @@ workspace_apps_manage.751a4e6: High risk scope
 workspace_apps_manage.7600b30: Enter a link to the docs, not a webhook link.
 workspace_apps_manage.7605fa0: Connect to Slack AI features through MCP servers
 workspace_apps_manage.7631b14: Only me
-workspace_apps_manage.766c494: {userCount, plural, =1 {# person} other {# people}}
 workspace_apps_manage.76ae85c: Send a follow-up to check that the agent keeps the conversation
 workspace_apps_manage.772f80a: Hide key
 workspace_apps_manage.776bb4e: {host} removed
 workspace_apps_manage.77bbea2: Agent card found.
 workspace_apps_manage.77dfd21: Cancel
-workspace_apps_manage.77f4cc3: You don’t have permission to change this.
 workspace_apps_manage.784c835: What did I say first?
 workspace_apps_manage.786ac10: Binding JSON
 workspace_apps_manage.7877378: Slack first talks to it when someone messages it and signs in. To check it now, paste an access token under Try the agent.
 workspace_apps_manage.78efe8e: {host} added
 workspace_apps_manage.794cbe2: Send a message to check that Slack can reach {name} and read its replies. Nothing is added yet.
-workspace_apps_manage.79ac60c: Allow {scope}
 workspace_apps_manage.79ce7d3: Send a Follow-Up
 workspace_apps_manage.7a16f0d: Slack gives each thread an ID the agent uses
 workspace_apps_manage.7a43377: Slack AI changed the setup.
@@ -42204,7 +42185,6 @@ workspace_apps_manage.7b2c7f1: Approve
 workspace_apps_manage.7b3eb4d: The agent turned this username and password away. Check them, then try again.
 workspace_apps_manage.7b519ad: Add the agent card JSON.
 workspace_apps_manage.7b55d10: Slack reached the agent
-workspace_apps_manage.7ba7ed5: Loading permissions
 workspace_apps_manage.7beb712: Slack AI isn’t available here, so paste a link to an OpenAPI document, or write the setup yourself.
 workspace_apps_manage.7c63bb6: Loading agent card…
 workspace_apps_manage.7d38bd8: Fix It with Slack AI
@@ -42220,6 +42200,7 @@ workspace_apps_manage.81502b2: Something went wrong and the request wasn’t den
 workspace_apps_manage.816ddda: You can’t approve apps here. Nothing was approved. Ask an admin who can manage apps.
 workspace_apps_manage.8173977: You don’t have permission to connect this agent. Ask a workspace admin for help.
 workspace_apps_manage.81da1b3: Start of the response
+workspace_apps_manage.820d600: Checking…
 workspace_apps_manage.83537bd: App actions
 workspace_apps_manage.83c9609: Slack AI is working out the API…
 workspace_apps_manage.83d6233: Check the credential. The header name can’t contain spaces or be a standard header like Host, and the secret must be on one line.
@@ -42239,7 +42220,6 @@ workspace_apps_manage.87e9c5d: Show secret
 workspace_apps_manage.8823757: Couldn’t approve {appName}
 workspace_apps_manage.8827f40: The agent card needs to be a single JSON object, not a list or a value.
 workspace_apps_manage.888adb2: Enter a domain or URL prefix.
-workspace_apps_manage.8b639cc: Optional. Uncheck to leave it out
 workspace_apps_manage.8be3c94: Password
 workspace_apps_manage.8c47fd1: Keep Request
 workspace_apps_manage.8c5c6bd: Continue to Access
@@ -42254,14 +42234,12 @@ workspace_apps_manage.8e6e6f9: Everyone in the workspace
 workspace_apps_manage.8e77345: This request was already handled, so nothing changed.
 workspace_apps_manage.8ee4224: Agents are added for the whole organization. Add this one from the org dashboard, or ask an Org Owner or Admin.
 workspace_apps_manage.8f183c4: The agent is limiting requests right now. Wait a moment, then try again.
-workspace_apps_manage.8f64847: Automatic update · {timeAgo}
 workspace_apps_manage.8f82e32: Deny {appName}?
 workspace_apps_manage.905cb32: You
 workspace_apps_manage.90f7659: Retry Deny
 workspace_apps_manage.9183fca: Add Anyway
 workspace_apps_manage.91c6185: This agent needs a key with every request. Go back and enter one under Authentication.
 workspace_apps_manage.928515b: The agent rejected the credential. Check the header name and secret.
-workspace_apps_manage.92f4ff6: Couldn’t save where this app can be used. No one can use it until you change who can use it.
 workspace_apps_manage.93039e6: Not set
 workspace_apps_manage.93110ee: We couldn’t reach that URL. It may be private or offline. Try pasting the agent card JSON document instead.
 workspace_apps_manage.9399be0: You can’t add agents here
@@ -42271,7 +42249,6 @@ workspace_apps_manage.966eaca: Request Anyway
 workspace_apps_manage.9707fc9: The agent answered, but not in a form Slack could read. Check Details to see what came back.
 workspace_apps_manage.97523a0: Couldn’t save the OAuth client, so the agent wasn’t added. Try again.
 workspace_apps_manage.979bb1a: Token URL
-workspace_apps_manage.983095c: Marketplace
 workspace_apps_manage.9884cf5: Guests can’t add agents to this workspace.
 workspace_apps_manage.98a7151: API description
 workspace_apps_manage.98acde6: {seconds, plural, =1 {# second} other {# seconds}}
@@ -42289,7 +42266,6 @@ workspace_apps_manage.9dfd396: Connect your Salesforce account to add this agent
 workspace_apps_manage.9f5cd8a: Retry
 workspace_apps_manage.9fef5f5: The agent answered, but Slack didn’t find a reply where it looked. Check Details to see what came back.
 workspace_apps_manage.a0d641b: Domains
-workspace_apps_manage.a1fdf1d: (on behalf of a user)
 workspace_apps_manage.a210201: URL to initiate the Auth handshake and show the consent screen.
 workspace_apps_manage.a22cbc9: The agent kept its session for a follow-up
 workspace_apps_manage.a2d02ef: Your admins see this with your request.
@@ -42343,10 +42319,8 @@ workspace_apps_manage.b3ac794: Keep Saved Client Secret
 workspace_apps_manage.b3cec85: More actions for {name}
 workspace_apps_manage.b3f06c6: Help your Slack admin to understand why you need this agent.
 workspace_apps_manage.b46f85a: Header name
-workspace_apps_manage.b471f41: {count, plural, =1 {# permission} other {# permissions}} already approved
 workspace_apps_manage.b4721b7: This app is no longer available, so it can’t be approved. Cancel the request instead.
 workspace_apps_manage.b51b4de: Slack keeps what it signs in with encrypted and doesn’t show it, but you can replace it. To sign in another way, remove the agent and add it again.
-workspace_apps_manage.b5231c0: You can change this after you approve.
 workspace_apps_manage.b52b36b: Back
 workspace_apps_manage.b58f962: Slack read its reply
 workspace_apps_manage.b5dd7ff: Test reply
@@ -42376,7 +42350,6 @@ workspace_apps_manage.bee3de4: The agent publishes this for Slack. Check it and 
 workspace_apps_manage.bf5b990: (opens in a new tab)
 workspace_apps_manage.bf6bded: This agent now requires a sign-in or API key to connect. If it uses an API key, choose “Use a shared API key” and enter it.
 workspace_apps_manage.c0bce50: Couldn’t add this agent. Check the URL and try again.
-workspace_apps_manage.c163a08: {count, plural, =1 {# requested} other {# requested}}
 workspace_apps_manage.c209d52: The token server turned this client away. Check the client ID, secret and token URL, then try again.
 workspace_apps_manage.c20e08c: Other permissions
 workspace_apps_manage.c23540e: Scopes
@@ -42401,7 +42374,6 @@ workspace_apps_manage.c824f05: The agent didn’t accept this key. Check the key
 workspace_apps_manage.c82dc89: Slack can’t connect to private or internal addresses.
 workspace_apps_manage.c87372e: Approval pending
 workspace_apps_manage.c8ea25a: Slack sends only the new message
-workspace_apps_manage.c907671: Showing {count, plural, =1 {# permission} other {# permissions}}
 workspace_apps_manage.c9143de: Paste the agent’s URL. Slack checks what’s there and works out how to talk to it.
 workspace_apps_manage.c9c5ffc: Choose how Slack signs in
 workspace_apps_manage.c9d5cf3: This URL is a web page, not the agent’s API. Paste the API’s URL instead, which the agent’s docs usually list.
@@ -42411,9 +42383,7 @@ workspace_apps_manage.ca4ca6d: This Agent Card doesn’t list an endpoint Slack 
 workspace_apps_manage.ca6e642: Not the reply? Choose another part of the response
 workspace_apps_manage.ca73a25: App collaborators
 workspace_apps_manage.ca87818: Slack AI couldn’t work out the API this time. Add more detail and try again.
-workspace_apps_manage.cb0b64d: Who can use it in workflows
 workspace_apps_manage.cc42103: Check the OAuth client ID and secret.
-workspace_apps_manage.cc5544c: New installations and reinstalls are restricted. Existing installations keep working.
 workspace_apps_manage.cc58fe5: Test failed. {error}
 workspace_apps_manage.cd4f557: Couldn’t check this URL. Check your connection and try again.
 workspace_apps_manage.cdd7bb2: Setup
@@ -42433,7 +42403,6 @@ workspace_apps_manage.d192659: Describe the API, or paste a link to its docs
 workspace_apps_manage.d1a0ac9: To leave a field out until it has a value, add a question mark, as in {example}.
 workspace_apps_manage.d1a4d27: This agent has already been added. Remove it before adding it again.
 workspace_apps_manage.d200b07: This setup has problems to fix
-workspace_apps_manage.d2e98ea: This app has MCP servers. To change who can use it, go to the Member Permissions tab on the app’s page.
 workspace_apps_manage.d34ebbb: Pick the way {host} expects Slack to sign in. Slack stores any key, password or secret encrypted.
 workspace_apps_manage.d3704a7: This isn’t valid JSON. Check for a missing bracket or quote.
 workspace_apps_manage.d37c710: With this body
@@ -42467,13 +42436,11 @@ workspace_apps_manage.df251b0: Find
 workspace_apps_manage.dfb416a: Where Slack gets a token to sign in with.
 workspace_apps_manage.e0111cf: The agent didn’t send back a session ID, so each message starts over
 workspace_apps_manage.e09212c: Skills
-workspace_apps_manage.e094235: It’s now in Slack.
 workspace_apps_manage.e098580: Only you can message or mention it. It signs in with the username and password you entered.
 workspace_apps_manage.e199884: The agent didn’t accept this credential. Check the header name and secret.
 workspace_apps_manage.e21a631: The setup isn’t valid. Go back to Test to see what to fix.
 workspace_apps_manage.e2ba203: Enter the authorization URL, where people sign in.
 workspace_apps_manage.e2c8195: Choose a workspace
-workspace_apps_manage.e330964: The request has been resolved.
 workspace_apps_manage.e3d92ad: No matches found.
 workspace_apps_manage.e40123b: Hide password
 workspace_apps_manage.e428d5f: Find the agent
@@ -42490,7 +42457,6 @@ workspace_apps_manage.e982bce: The agent turned this key away. Check the key and
 workspace_apps_manage.e9b450d: Done
 workspace_apps_manage.e9e57c8: Couldn’t save who can use this app in workflows. Try again.
 workspace_apps_manage.e9eb45f: Slack can’t use the authorization URL in the agent card, and only an admin can enter a different one. Ask an admin to add this agent.
-workspace_apps_manage.ea07e7f: {filterName}, {count, plural, =1 {# permission} other {# permissions}}
 workspace_apps_manage.ea0ced9: Sends
 workspace_apps_manage.eaf7b5e: Everyone in {targetName}
 workspace_apps_manage.ec9299c: Credential header name
@@ -42526,8 +42492,6 @@ workspace_apps_manage.f7cbbce: Identity URL
 workspace_apps_manage.f7ff9e8: Hello
 workspace_apps_manage.f86dfde: Reached the agent
 workspace_apps_manage.f8a0f87: The agent won’t see earlier messages. Slack sends each one on its own. Add {history} to the request under Advanced, or choose “Slack sends only the new message” under Remembers.
-workspace_apps_manage.f8b4643: You changed where this app can be used, and you don’t have permission to manage channels. Keep the requested channels, or ask an admin with that permission to approve this request.
-workspace_apps_manage.f97aa5c: Suggested by {requesterName}
 workspace_apps_manage.f9c9d8c: Request for {appName} cancelled.
 workspace_apps_manage.fa09e8a: Slack needs somewhere to send the thread ID. Add {threadId} to the URL, a header or the request under Advanced.
 workspace_apps_manage.fa1633f: Anyone here can message or mention it, and it signs in with your client ID and secret for all of them.
@@ -42538,9 +42502,7 @@ workspace_apps_manage.fb78187: All channels except specific channels
 workspace_apps_manage.fc19d31: Your org rated these scopes High risk.
 workspace_apps_manage.fc9225a: Internal
 workspace_apps_manage.fca3101: Paste a curl command, an example request and reply, or a link to the API’s docs or OpenAPI document. Slack removes keys and tokens before Slack AI reads anything.
-workspace_apps_manage.fccbf44: Once approved, people in {targetName} can use {appName} steps in their workflows
 workspace_apps_manage.fd2139b: Why do you need it?
-workspace_apps_manage.fd90558: People in {targetName} won’t be able to install {appName}.
 workspace_apps_manage.fdb1712: This is how Slack talks to the agent now. Change what you need, then try it.
 workspace_apps_manage.fdcc910: Redirect URL copied
 workspace_apps_manage.fdfef25: Add workspaces
