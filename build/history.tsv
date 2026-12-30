@@ -2156,9 +2156,9 @@ ai-features	salesforce_channels_swarm_knowledge_ai	2026-11-10
 ai-features	salesforce_connections_slackbot_write_settings_modal_permission	2026-11-10		
 ai-features	salesforce_enforce_slackbot_rules	2026-11-20		
 ai-features	salesforce_mcp_admin_notifications	2026-11-10		
-ai-features	salesforce_mcp_server_acls_support_exclude_fe	2026-11-10		
+ai-features	salesforce_mcp_server_acls_support_exclude_fe	2026-11-10	2026-12-30	2026-12-30
 ai-features	salesforce_mcp_server_defaults	2026-11-10		
-ai-features	salesforce_mcp_tool_acls_fe_tools_table	2026-11-10		
+ai-features	salesforce_mcp_tool_acls_fe_tools_table	2026-11-10	2026-12-30	2026-12-30
 ai-features	salesforce_record_summarize_with_ai	2026-11-10		
 ai-features	salesforce_restricted_with_ai	2026-11-10		
 ai-features	salesforce_setup_slackbot_rules	2026-11-20		
@@ -29842,7 +29842,7 @@ components	McpServerOrgNameCell	2026-10-23
 components	McpServerPermissionsServerAccessSection	2026-10-23		
 components	McpServerSourceRow	2026-10-23		
 components	McpServerStatusTag	2026-10-23		
-components	McpServerToolPermissionsSection	2026-10-23		
+components	McpServerToolPermissionsSection	2026-10-23	2026-12-30	2026-12-30
 components	McpServerToolTypeDefaultsSection	2026-10-23		
 components	McpServerToolsCard	2026-10-23		
 components	McpServerToolsModal	2026-10-23		
@@ -29863,7 +29863,7 @@ components	McpToolDetailsModal	2026-10-23
 components	McpToolEditAccessCell	2026-10-23		
 components	McpToolItemRow	2026-10-23		
 components	McpToolNameCell	2026-10-23		
-components	McpToolPermissionRow	2026-10-23		
+components	McpToolPermissionRow	2026-10-23	2026-12-30	2026-12-30
 components	McpToolPermissionsBlock	2026-10-23		
 components	McpToolSummary	2026-12-14		
 components	McpToolSummaryDetails	2026-12-14		
@@ -33268,10 +33268,13 @@ components	SidekickAvatarCropModal	2026-10-23
 components	SidekickAvatarUpload	2026-10-23		
 components	SidekickGridItem	2026-10-23		
 components	SidekickMemoriesList	2026-12-29		
-components	SidekickMemoryItem	2026-12-29		
+components	SidekickMemoryItem	2026-12-29	2026-12-30	2026-12-30
+components	SidekickMemoryTopic	2026-12-30		
 components	SidekickMsgFooterButtonGroup	2026-10-23		
+components	SidekickPreferenceItem	2026-12-30		
 components	SidekickPreview	2026-10-23		
 components	SidekickPreviewEmptyState	2026-10-23		
+components	SidekickTopicItem	2026-12-30		
 components	SidekicksAutoEnhanceInstructionsErrorBanner	2026-10-23		
 components	SignInAgainAlert	2026-12-18		
 components	SignInMethod	2026-10-23		
@@ -49319,8 +49322,8 @@ experiments	salesforce_data_fields_in_canvas_team_toggle	2026-10-23
 experiments	salesforce_data_fields_related_object_support	2026-10-23		
 experiments	salesforce_enforce_slackbot_rules	2026-11-20		
 experiments	salesforce_field_name_render_time_recovery	2026-10-23		
-experiments	salesforce_mcp_server_acls_support_exclude_fe	2026-10-23		
-experiments	salesforce_mcp_tool_acls_fe_tools_table	2026-10-23		
+experiments	salesforce_mcp_server_acls_support_exclude_fe	2026-10-23	2026-12-30	2026-12-30
+experiments	salesforce_mcp_tool_acls_fe_tools_table	2026-10-23	2026-12-30	2026-12-30
 experiments	salesforce_setup_slackbot_rules	2026-11-20		
 experiments	salesforce_slackbot_rules	2026-10-24	2026-11-20	2026-11-20
 experiments	salesforce_team_auto_slack_dev_sandbox	2026-11-01		
@@ -49776,7 +49779,7 @@ experiments	slackforce_site_auth_failure_translations	2026-10-23	2026-11-23	2026
 experiments	slackforce_unfurl_click_target	2026-10-23		
 experiments	slackforce_wfb_ephemeral_message_buttons	2026-10-23		
 experiments	slackforce_workspace_channel_notification_settings	2026-10-23		
-experiments	slackified_checkbox	2026-10-23		
+experiments	slackified_checkbox	2026-10-23	2026-12-30	2026-12-30
 experiments	slackiversary	2026-10-23		
 experiments	slackiversary_admin_controls	2026-10-23		
 experiments	slackiversary_force_visible	2026-10-23		
@@ -51700,7 +51703,7 @@ experiments-upstream	slackforce_sign_in_cta_copy_v2: on	2026-11-10
 experiments-upstream	slackforce_site_auth_failure_translations: on	2026-11-10	2026-11-23	2026-11-24
 experiments-upstream	slackforce_unfurl_click_target: on	2026-11-10		
 experiments-upstream	slackforce_wfb_ephemeral_message_buttons: on	2026-11-10		
-experiments-upstream	slackified_checkbox: on	2026-11-10		
+experiments-upstream	slackified_checkbox: on	2026-11-10	2026-12-30	2026-12-30
 experiments-upstream	slackiversary: control, treatment	2026-11-10		
 experiments-upstream	slackiversary_force_visible: on	2026-11-10		
 experiments-upstream	slackscribe_transcribe: on	2026-11-10		
@@ -68731,6 +68734,7 @@ redux	unknown:requestCancelSucceeded	2026-12-14
 redux	unknown:requestChannelPreviewNavigation	2026-12-16		
 redux	unknown:requestSearchAnswer	2026-12-14		
 redux	unknown:requestSingerCodeReviewers	2026-12-14		
+redux	unknown:requestedAppsFilterTeamChanged	2026-12-30		
 redux	unknown:requestedAppsNextPageUnavailable	2026-12-14		
 redux	unknown:requestsSectionClosed	2026-12-14		
 redux	unknown:requestsSectionOpened	2026-12-14		

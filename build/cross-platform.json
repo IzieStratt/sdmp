@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "coverage": {"web":{"apiMethods":1768,"featureFlags":2016},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":643,"featureFlags":640},"ios":{"apiMethods":null,"featureFlags":null}},
+ "coverage": {"web":{"apiMethods":1768,"featureFlags":2013},"desktop":{"apiMethods":2,"featureFlags":null},"android":{"apiMethods":643,"featureFlags":640},"ios":{"apiMethods":null,"featureFlags":null}},
  "notes": {
    "web": "api-methods.txt; flags: feature-flags.txt (prefix dropped) and experiments.txt",
    "desktop": "only the Electron shell's own API calls; the app runs the web client for everything else, which is not repeated here. No flag list is mined.",
    "android": "api-methods.txt; flags: android_* feature flags and the web flag names the app also reads (shared-flags.txt)",
    "ios": "not mined: App Store binaries are FairPlay-encrypted, only store metadata is available. Absent from a row means unknown, not missing."
  },
- "summary": {"apiMethods":{"web":1234,"web+android":534,"android":109,"desktop":2},"featureFlags":{"web":1988,"android":612,"web+android":28}},
+ "summary": {"apiMethods":{"web":1234,"web+android":534,"android":109,"desktop":2},"featureFlags":{"web":1985,"android":612,"web+android":28}},
  "apiMethods": {
   "activity.archive": ["web","android"],
   "activity.badgeCounts": ["android"],
@@ -3799,8 +3799,6 @@
   "salesforce_enforce_slackbot_rules": ["web"],
   "salesforce_field_name_render_time_recovery": ["web"],
   "salesforce_live_data_imports_warning": ["web"],
-  "salesforce_mcp_server_acls_support_exclude_fe": ["web"],
-  "salesforce_mcp_tool_acls_fe_tools_table": ["web"],
   "salesforce_org_allowlist_middleware": ["web"],
   "salesforce_quip_cloud": ["web"],
   "salesforce_record_use_subject_searchfield_for_case_obj": ["web"],
@@ -4203,7 +4201,6 @@
   "slackforce_unfurl_click_target": ["web"],
   "slackforce_wfb_ephemeral_message_buttons": ["web"],
   "slackforce_workspace_channel_notification_settings": ["web"],
-  "slackified_checkbox": ["web"],
   "slackiversary": ["web"],
   "slackiversary_admin_controls": ["web"],
   "slackiversary_force_visible": ["web"],
