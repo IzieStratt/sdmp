@@ -2319,6 +2319,7 @@ app_action_picker.48ce9cd: Leave huddle
 app_action_picker.4b1e950: Connectors
 app_action_picker.522d603: Followed thread
 app_action_picker.524932e: Browse files
+app_action_picker.56dbe58: Add from Google Drive
 app_action_picker.5944ae2: keys
 app_action_picker.5b7111c: Manage apps
 app_action_picker.67786fd: Opening {connector_name} settings
@@ -2539,6 +2540,7 @@ app_details.f3ef89c: Ask each time
 app_details.f7d19e6: Your requests were denied in {firstWorkspaceName} and {secondWorkspaceName}.
 app_details.fb91e24: Update
 app_details.fc4a695: App
+app_dialog.0997bad: Header Icon
 app_dialog.26dc55d: We had some trouble connecting. <a>Try again?</a>
 app_dialog.2dacf65: Submit
 app_dialog.38ffdb9: You can't enter more than {maxLength, plural, =1 {# character} other {# characters}}.
@@ -4116,6 +4118,7 @@ bookmarks-bar.ca3cddd: Bookmarks
 bookmarks-bar.d051707: Link
 bookmarks-bar.d371a4a: Edit bookmark
 bookmarks-bar.d6943c1: To add this file, you’ll need to connect to {provider_name}.
+bookmarks-bar.df680dd: Message from {authorName}
 bookmarks-bar.e963907: Remove
 bookmarks-bar.e97f15f: Add a bookmark
 bookmarks-bar.eb20283: Channel and DM tabs can have up to 100 total folders, folder items, pins, or workflows. To add another, remove one of those items from the conversation’s tabs or folders.
@@ -25584,6 +25587,7 @@ platform-admin.18001c5: Failed to save app access settings
 platform-admin.18a700b: Admins can change these when they review your request.
 platform-admin.18e03e2: Channels
 platform-admin.1ac0a74: Unpublish
+platform-admin.1acd3e9: {workflowName} will be removed from all workspaces in your organization, and people won’t be able to use it anymore.
 platform-admin.1b110ee: Select specific people or workspaces
 platform-admin.1b95d2b: {name} (group)
 platform-admin.1cb449c: Members
@@ -25614,9 +25618,12 @@ platform-admin.4642502: Please select a person or choose no one can use this ste
 platform-admin.47c4a8b: No decisions yet
 platform-admin.4b9addc: {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
 platform-admin.4c0adf4: {count, plural, =1 {# previously-permitted group} other {# previously-permitted groups}} couldn’t be loaded and will lose access if you save.
+platform-admin.4dc3277: Would you also like to unpublish?
 platform-admin.4e7afeb: Admin
 platform-admin.4f3023c: Some decisions couldn’t load.
 platform-admin.4f739b5: Loading people
+platform-admin.4fa0338: If you don’t unpublish the workflow it will continue to run but it won’t appear in the workflows tab. Unpublishing will stop the workflow from running until you publish it again in workflow builder.
+platform-admin.50f51ff: {workflow} has been unpublished
 platform-admin.5129522: {shownText} and {remaining, plural, =1 {# other} other {# others}}
 platform-admin.5301648: Edit
 platform-admin.58bca99: Your organization can’t limit where apps can be used. Choose All channels and try again.
@@ -25631,6 +25638,7 @@ platform-admin.6b01bde: Everyone except {usergroupCount, plural, =1 {# group} ot
 platform-admin.6c68b7e: This app doesn’t allow any groups
 platform-admin.709a232: Name
 platform-admin.74780a8: Continue to People
+platform-admin.75c6b02: Remove Only
 platform-admin.77dfd21: Cancel
 platform-admin.789c821: Everyone with app access, except {usergroupCount, plural, =1 {# group} other {# groups}} and {userCount, plural, =1 {# person} other {# people}}
 platform-admin.7b15e9e: Too many users to display. You may only add users here. To remove users, please use the API.
@@ -25704,6 +25712,7 @@ platform-admin.f840ac6: Canceled
 platform-admin.f8c049d: Updating channels…
 platform-admin.fc7f746: {personCount, plural, =0 {} =1 {# excluded person} other {# excluded people}}{both, select, true { and } other {}}{groupCount, plural, =0 {} =1 {# excluded group} other {# excluded groups}} couldn’t be loaded and will no longer be blocked if you save.
 platform-admin.ff8b1bc: This access proposal is too large. Select fewer people, groups, or channels and try again.
+platform-admin.ffb4cbc: Remove & Unpublish
 platform_ai.01d7a5d: Manage requests
 platform_ai.0266305: Hang tight! Building something new takes time… {emoji}
 platform_ai.0870ca2: Starting a workflow from a link, on a schedule, when an emoji reaction is used, and when a person joins a channel.
@@ -27844,7 +27853,9 @@ resurrected_user_welcome.3a0d006: Say Hi 👋
 resurrected_user_welcome.4198d85: View Message
 resurrected_user_welcome.64ba110: <span className="p-resurrected_user_welcome_personal_activity__unread_title_highlighted">{messageKey}</span> in direct message
 resurrected_user_welcome.8a5a02a: Top things to check out
+resurrected_user_welcome.8e53512: Previous slide
 resurrected_user_welcome.8ebf0e4: Ready to dive back in? Start here.
+resurrected_user_welcome.a4cf971: Next slide
 resurrected_user_welcome.ab1bf90: Join active channels
 resurrected_user_welcome.ae57a0e: <span className="p-resurrected_user_welcome_personal_activity__unread_title_highlighted">{messageKey}</span> in {channelName}
 resurrected_user_welcome.aeb4a30: Your team has been talking in these channels — see what the conversation is all about.
@@ -36923,7 +36934,6 @@ tabbed-channel.15eee9c: The Channel Expert will use the sources you add here to 
 tabbed-channel.15f7d54: Add canvas
 tabbed-channel.16b9cd9: Project overview for {channelName}
 tabbed-channel.17b2b83: New task
-tabbed-channel.187d67d: Unable to add item to folder
 tabbed-channel.1913553: Clear text
 tabbed-channel.1a92327: Can’t add this skill as a tab
 tabbed-channel.1b56311: Record details
@@ -37033,7 +37043,6 @@ tabbed-channel.6a72085: All
 tabbed-channel.6b21fb7: About
 tabbed-channel.6b5e20b: When you share {fileCount, plural, one {a file} other {files}} here, anyone in this conversation can access {fileCount, plural, one {it} other {them}}.
 tabbed-channel.6c26ac6: Add {name} to channel
-tabbed-channel.6c62409: Added {itemName} to <link>{folderName}</link>
 tabbed-channel.6ce6c51: Files
 tabbed-channel.6d76e54: New task from scratch
 tabbed-channel.6d8d09f: Draft a meeting agenda
@@ -37064,7 +37073,6 @@ tabbed-channel.7e3cd93: Add one from the top of this tab, or start from a recomm
 tabbed-channel.7ff9124: Add files and links to reference later
 tabbed-channel.81b585a: <strong>{title}</strong> has reached its sharing limit. To add it to a folder, you’ll need to stop sharing it with other people or channels.
 tabbed-channel.825ce9e: Workflows
-tabbed-channel.82a8858: {folderName} already includes {itemName}
 tabbed-channel.82f4718: To add this file as a tab, you’ll need to request access to view it.
 tabbed-channel.84027ac: Ask a channel manager to update agent sources
 tabbed-channel.85af7ad: When you share <b>{fileName}</b> here, <b>{channel}</b> can access it.
@@ -37160,7 +37168,6 @@ tabbed-channel.c4ca5a1: Featured workflows
 tabbed-channel.c4e8d62: When you share {fileCount, plural, one {a file} other {files}} here, <b>{channel}</b> can access {fileCount, plural, one {it} other {them}}.
 tabbed-channel.c56e29e: Can’t upload file
 tabbed-channel.c65d2d0: Search media
-tabbed-channel.c7c59db: {folderName} already includes this link
 tabbed-channel.c7f73bb: Settings
 tabbed-channel.c7f902b: Add a tab
 tabbed-channel.ca3cddd: Bookmarks
@@ -38433,18 +38440,24 @@ todos.e6da35a: Open items
 todos.e800137: You may want to try adjusting your filters.
 toggle_floating_sidebars.39bc84d: Show sidebars
 toggle_floating_sidebars.a290685: Hide sidebars
+tractor_channel_simplification.010eb34: Files to add
+tractor_channel_simplification.0e28b16: Add relevant resources
 tractor_channel_simplification.21d7bda: Send a message to get things going
 tractor_channel_simplification.363a942: Try a clear, team-based name so others can find it.
+tractor_channel_simplification.3650d5b: Connect Your Google Drive
 tractor_channel_simplification.3da4745: Skip
 tractor_channel_simplification.3e04902: Continue your setup
 tractor_channel_simplification.42fed29: Review your overview
 tractor_channel_simplification.45455fa: Couldn’t continue setup. Please try again.
 tractor_channel_simplification.4a41fe7: We couldn’t send your invites. Please try again.
 tractor_channel_simplification.4be366b: Get this channel ready
+tractor_channel_simplification.4bf2cc9: Upload Files
 tractor_channel_simplification.4e7e9f8: Welcome! Let’s use this channel to work together.
 tractor_channel_simplification.5035d7a: Try a clear, team-based name so others can find it. Names must be lowercase, without spaces or periods.
 tractor_channel_simplification.50597b5: Add Channel Description
 tractor_channel_simplification.50e2fdc: Email addresses
+tractor_channel_simplification.56dbe58: Add from Google Drive
+tractor_channel_simplification.58c7df1: Share any docs, images, or links you’ll want close at hand.
 tractor_channel_simplification.70afe9e: Dismiss
 tractor_channel_simplification.747004d: Invite your team so they can jump in right away.
 tractor_channel_simplification.768555a: Setting up your channel…

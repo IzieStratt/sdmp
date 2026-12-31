@@ -24014,7 +24014,7 @@ components	BackupButton	2026-10-23	2026-12-23	2026-12-23
 components	BackupEmailExplainerModal	2026-12-14		
 components	BackupEmailSidebarMenuHeaderSlot	2026-12-14		
 components	BackupEmailSidebarNudge	2026-12-14		
-components	BackupEmailSigninModalLauncher	2026-12-17		
+components	BackupEmailSigninModalLauncher	2026-12-17	2026-12-30	2026-12-31
 components	BackupEmailUpdateEmailsModal	2026-12-17		
 components	BackupEmailUpdateEmailsModalPreview	2026-12-17		
 components	Badge	2026-10-23		
@@ -27046,6 +27046,7 @@ components	DraggableCard	2026-12-14
 components	DraggableDroppable	2026-10-23		
 components	DraggableDroppableTabItem	2026-10-23		
 components	DraggableDroppableTabs	2026-10-23		
+components	DraggableDroppableTabsBar	2026-12-31		
 components	DraggableExplorerFile	2026-10-23		
 components	DraggableExplorerLink	2026-10-23		
 components	DraggableFileGalleryImageFile	2026-10-23		
@@ -27060,6 +27061,7 @@ components	DraggableTileSlot	2026-10-23	2026-12-13	2026-12-14
 components	DraggableUnifiedFileResult	2026-10-23		
 components	DraggableWorkObjectEntity	2026-10-23		
 components	DraggingTabPreviewLayer	2026-10-23		
+components	DraggingTabPreviewPosition	2026-12-31		
 components	DrawLine	2026-10-23		
 components	DrawTarget	2026-12-16		
 components	DrawnLinkUrl	2026-10-23		
@@ -29880,7 +29882,7 @@ components	McpTestRunBlocker	2026-12-14
 components	McpTestRunBlockerRow	2026-12-14		
 components	McpToolAgentCell	2026-10-23		
 components	McpToolAgentIndicator	2026-10-23		
-components	McpToolContent	2026-10-23		
+components	McpToolContent	2026-10-23	2026-12-30	2026-12-31
 components	McpToolDescription	2026-10-23		
 components	McpToolDetailsModal	2026-10-23		
 components	McpToolEditAccessCell	2026-10-23		
@@ -35042,6 +35044,8 @@ components	TabsItem	2026-10-23
 components	TabsItemAttentionContext	2026-10-23		
 components	TabsItemIcon	2026-10-23		
 components	TabsRevealCoachmark	2026-10-23		
+components	TabsSelectionIndicator	2026-12-31		
+components	TabsSelectionScope	2026-12-31		
 components	TabsV2	2026-12-16		
 components	TabsV2BrowseFilterBar	2026-12-17		
 components	TabsV2Item	2026-12-16		
@@ -39549,7 +39553,7 @@ dev-commands	app_settings_interactive_messages_throw: App Settings Interactivity
 dev-commands	backup_email_mock: Seed Primary Owner backup email UI with a happy-path stub state before backend APIs are wired (dev and QA only)	2026-12-17	2026-12-23	2026-12-23
 dev-commands	backup_email_mock: Seed Primary Owner backup email UI with a happy-path stub state before backend APIs are wired (dev only)	2026-12-05	2026-12-17	2026-12-17
 dev-commands	backup_email_mock: Seed Primary Owner backup email UI with a happy-path stub state before backend APIs are wired, or with api, call the APIs that are wired (dev and QA only)	2026-12-23		
-dev-commands	backup_email_signin_modal: Open the Primary Owner backup email sign-in modal on boot as showing 1, 2 or 3 before the backend tracks showings (dev and QA only)	2026-12-17		
+dev-commands	backup_email_signin_modal: Open the Primary Owner backup email sign-in modal on boot as showing 1, 2 or 3 before the backend tracks showings (dev and QA only)	2026-12-17	2026-12-30	2026-12-31
 dev-commands	build_manifest_last_modified: Override build manifest last-modified timestamp	2026-11-10		
 dev-commands	data_residency_region: Show a different Data Residency region on the admin Data location page, e.g. ap_southeast_2 (dev and QA only)	2026-11-10		
 dev-commands	enable_all_features: Enable all features (bypasses feature gates)	2026-11-10		
@@ -39583,6 +39587,7 @@ dev-commands	react_strict_mode: Enable React Strict Mode (dev only)	2026-11-10
 dev-commands	recommended_build_version: Recommended build version for cache-busting	2026-11-10		
 dev-commands	searchable_text_debug: Show searchable text debug panel in activity	2026-11-10		
 dev-commands	slack_debug: Force slackDebug availability	2026-11-10		
+dev-commands	squircle: What gets CSS corner-shape: squircle in the Slack 6 visual refresh: a comma-separated list of buttons, menus, peeks, overlays, inputs, surfaces, media and sidebar, or all, or off. None by default. Circles and pills stay round	2026-12-31		
 dev-commands	tbd_client: Boot the TBD client: a full-screen conversation with Albert. Needs Albert enabled for the team. The desktop app sets the tbdClient desktop signal instead	2026-11-10		
 dev-commands	tbd_demo: Fill the TBD client's Wiki with seeded articles and lay the demo's projects and statuses over its Work tab, for design review. Needs tbd_client	2026-11-10	2026-12-07	2026-12-08
 dev-commands	tbd_demo: Fill the TBD client's Wiki with seeded articles and lay the demo's projects and statuses over its agent's tasks, for design review. Needs tbd_client	2026-12-08		
@@ -48999,6 +49004,7 @@ experiments	huddles_voice_focus_model_ladder	2026-10-23	2026-12-30	2026-12-30
 experiments	huddles_voice_focus_swap_timeout	2026-10-23	2026-12-29	2026-12-29
 experiments	huddles_voice_isolation_mac	2026-12-10		
 experiments	huddles_winter	2026-10-23		
+experiments	i18n_welcome_back_carousel_arrow_labels	2026-12-31		
 experiments	ia4_admin_and_settings_translations	2026-10-23		
 experiments	ia4_admin_tools_menu_groups	2026-11-24		
 experiments	ia4_bloops	2026-10-23		
@@ -49020,7 +49026,7 @@ experiments	invite_email_input_smart_tokens_v2	2026-12-23
 experiments	invite_short_links	2026-11-30		
 experiments	invite_sidebar_entry_messaging_changes	2026-10-24	2026-11-12	2026-11-13
 experiments	invite_slash_command_in_threads	2026-10-26		
-experiments	invite_slash_command_multi	2026-10-31		
+experiments	invite_slash_command_multi	2026-10-31	2026-12-30	2026-12-31
 experiments	invited_user_glow_up	2026-10-23	2026-11-12	2026-11-13
 experiments	invited_user_glow_up_translations	2026-10-23	2026-11-12	2026-11-12
 experiments	inviter_joiner_first_dm_v2	2026-10-23	2026-11-14	2026-11-14
@@ -50612,7 +50618,7 @@ experiments-upstream	clips_pip: on	2026-11-10
 experiments-upstream	clips_super_reactions: on	2026-11-10		
 experiments-upstream	clips_thumbnail: on	2026-11-10		
 experiments-upstream	clips_video_effects_pipeline: on	2026-11-10	2026-11-23	2026-11-24
-experiments-upstream	clog_flush_interval_120s: on	2026-11-10		
+experiments-upstream	clog_flush_interval_120s: on	2026-11-10	2026-12-30	2026-12-31
 experiments-upstream	cn_hk_macao_compliance_2027_copy: on	2026-12-16		
 experiments-upstream	code_block_strings: on	2026-11-10		
 experiments-upstream	code_channel_composer_skills: on	2026-11-24		
@@ -50998,6 +51004,7 @@ experiments-upstream	huddles_voice_focus_model_ladder: on	2026-11-10	2026-12-30	
 experiments-upstream	huddles_voice_focus_swap_timeout: on	2026-11-10	2026-12-29	2026-12-29
 experiments-upstream	huddles_voice_isolation_mac: on	2026-12-10		
 experiments-upstream	huddles_winter: on	2026-11-10		
+experiments-upstream	i18n_welcome_back_carousel_arrow_labels: on	2026-12-31		
 experiments-upstream	ia4_admin_and_settings_translations: on	2026-11-10		
 experiments-upstream	ia4_admin_tools_menu_groups: on	2026-11-24		
 experiments-upstream	ia4_bloops: on	2026-11-10		
@@ -51019,7 +51026,7 @@ experiments-upstream	invite_email_input_smart_tokens_v2: control	2026-12-23
 experiments-upstream	invite_short_links: control, treatment	2026-11-30		
 experiments-upstream	invite_sidebar_entry_messaging_changes: control	2026-11-10	2026-11-12	2026-11-13
 experiments-upstream	invite_slash_command_in_threads: on	2026-11-10		
-experiments-upstream	invite_slash_command_multi: on	2026-11-10		
+experiments-upstream	invite_slash_command_multi: on	2026-11-10	2026-12-30	2026-12-31
 experiments-upstream	invited_user_glow_up: control, treatment	2026-11-10	2026-11-12	2026-11-13
 experiments-upstream	invited_user_glow_up_translations: on	2026-11-10	2026-11-12	2026-11-12
 experiments-upstream	inviter_joiner_first_dm_v2: control, treatment	2026-11-10	2026-11-14	2026-11-14
@@ -56147,7 +56154,7 @@ message-subtypes	city_sunset	2026-11-10
 message-subtypes	cityscape	2026-11-10		
 message-subtypes	cjs	2026-11-10		
 message-subtypes	clap	2026-11-10		
-message-subtypes	class	2026-12-12	2026-12-18	2026-12-18
+message-subtypes	class	2026-12-12		
 message-subtypes	classical_building	2026-11-10		
 message-subtypes	classify_text	2026-12-16		
 message-subtypes	clean	2026-11-10		
@@ -68614,7 +68621,8 @@ redux	unknown:openReplayDeckAction	2026-12-29
 redux	unknown:openRequestCardModal	2026-12-16		
 redux	unknown:openShare	2026-12-14		
 redux	unknown:openSidebarHtmlDocument	2026-12-14		
-redux	unknown:openSigninModalIfNoneOpen	2026-12-17		
+redux	unknown:openSigninModalIfEligible	2026-12-31		
+redux	unknown:openSigninModalIfNoneOpen	2026-12-17	2026-12-30	2026-12-31
 redux	unknown:openSkillsBrowserInWindow	2026-12-14	2026-12-14	2026-12-15
 redux	unknown:openSkillsModal	2026-12-14		
 redux	unknown:openSlackCrmTipsPanel	2026-12-17		
@@ -68821,6 +68829,7 @@ redux	unknown:saveFiltersPick	2026-12-14
 redux	unknown:saveMcpLinkTrustedHost	2026-12-14		
 redux	unknown:saveNudgePrefState	2026-12-14		
 redux	unknown:saveSidebarEdit	2026-12-14		
+redux	unknown:saveSigninModalShowing	2026-12-31		
 redux	unknown:saveSlackbotMcpServers	2026-12-18		
 redux	unknown:saveTaskV2Labels	2026-12-16		
 redux	unknown:scanCrmPulseFeed	2026-12-14		
@@ -68871,6 +68880,7 @@ redux	unknown:setAgentTaskTriggerTypes	2026-12-16
 redux	unknown:setAiSearchAccessType	2026-12-14		
 redux	unknown:setAllViewUnreadsFilter	2026-12-14		
 redux	unknown:setBackgroundWorkspacePrimaryView	2026-12-14		
+redux	unknown:setBackupEmailSigninModalShowing	2026-12-31		
 redux	unknown:setBetaSecuritySaveFailed	2026-12-14		
 redux	unknown:setBetaSecuritySaving	2026-12-14		
 redux	unknown:setBottomBarBannerActiveState	2026-12-14		
@@ -69578,7 +69588,7 @@ session-toggles	foreground_tag_respects_visibility	2026-11-20
 session-toggles	foreground_tag_shadow_args	2026-11-24		
 session-toggles	full_jitter_api_retry_backoff	2026-12-16		
 session-toggles	gantry_skip_redundant_users_info	2026-11-10		
-session-toggles	gs_member_subscribe_refusals	2026-11-10		
+session-toggles	gs_member_subscribe_refusals	2026-11-10	2026-12-30	2026-12-31
 session-toggles	hot_path_stable_shapes	2026-11-10	2026-11-24	2026-11-24
 session-toggles	huddles_lazy_media_runtime: treatment_idle, treatment_on_demand	2026-12-10	2026-12-18	2026-12-18
 session-toggles	keyed_message_pane_caches	2026-11-20		
